@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-11-27T00:49:53Z",
+  "device": "atlas",
+  "method": "Authorized Commander process, read-only project and runtime inspection",
+  "project": "/home/tomas/Workspace/ENSIMAG-BACO/BACO",
+  "files": 137,
+  "canonical_file_list_sha256": "cba5ebb385597f4639cfbc69cb1c99e32b66788bda2b2c9bb42a7b3b13d3ab1b",
+  "matches_original_baseline": true,
+  "project_symlinks": [],
+  "personal_data_directory": "/home/tomas/.local/share/ensimag-baco",
+  "personal_data_directory_exists": false,
+  "personal_database_exists": false,
+  "python": "3.14.4",
+  "chrome": "/usr/bin/google-chrome",
+  "node": "/usr/bin/node",
+  "rclone": "/usr/bin/rclone",
+  "port_8765_free": true,
+  "active_project_modified": false,
+  "installation_performed": false
+}

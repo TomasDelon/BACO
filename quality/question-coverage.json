@@ -1,0 +1,1276 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "exercises": 52,
+  "explicit_review_leaves": 126,
+  "by_td": {
+    "td1": 17,
+    "td2": 22,
+    "td3": 30,
+    "td4": 41,
+    "td5": 16
+  },
+  "span_hash_format": "SHA256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True, separators=(',',':'); full referenced block before source_slice",
+  "registry_authoring": "Manually curated per-question statement/correction intervals; no automated question-boundary inference.",
+  "extraction_review": "Author self-review of the new span registry; independent review of prior V1.1 corrections, not of this newly authored registry.",
+  "ledger": [
+    {
+      "td": "td1",
+      "exercise": "exo-1",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e1:q1",
+        "td1:e1:q2",
+        "td1:e1:q3",
+        "td1:e1:q4",
+        "td1:e1:q5",
+        "td1:e1:q6",
+        "td1:e1:q7"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)",
+        "(5)",
+        "(6)",
+        "(7)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-2",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e2"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-3",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e3:q1",
+        "td1:e3:q2",
+        "td1:e3:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-4",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e4:q1",
+        "td1:e4:q2",
+        "td1:e4:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-5",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e5"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-6",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "unit_ids": [
+        "td1:e6:q1",
+        "td1:e6:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-1",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e1:q1",
+        "td2:e1:q2",
+        "td2:e1:q3",
+        "td2:e1:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-2",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e2"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-3",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e3"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-4",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e4:q1",
+        "td2:e4:q2",
+        "td2:e4:q3",
+        "td2:e4:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-5",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e5"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-6",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e6"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-7",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e7"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-8",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e8:q1",
+        "td2:e8:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-9",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e9"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-10",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e10"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-11",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e11"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-12",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "unit_ids": [
+        "td2:e12:q1",
+        "td2:e12:q2",
+        "td2:e12:q3",
+        "td2:e12:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-1",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e1:q1",
+        "td3:e1:q2",
+        "td3:e1:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-2",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e2"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-3",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e3"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-4",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e4"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-5",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e5:q1",
+        "td3:e5:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-6",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e6"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-7",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e7"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-8",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e8"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-9",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e9"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-10",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e10"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-11",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e11"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-12",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e12:q1",
+        "td3:e12:q2",
+        "td3:e12:q3",
+        "td3:e12:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-13",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e13"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-14",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e14"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-15",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e15:q1",
+        "td3:e15:q2",
+        "td3:e15:q3",
+        "td3:e15:q4",
+        "td3:e15:q5",
+        "td3:e15:q6",
+        "td3:e15:q7",
+        "td3:e15:q8"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)",
+        "(5)",
+        "(6)",
+        "(7)",
+        "(8)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-16",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e16"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-17",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "unit_ids": [
+        "td3:e17"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-1",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e1"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-2",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e2:q1",
+        "td4:e2:q2",
+        "td4:e2:q3",
+        "td4:e2:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-3",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e3:q1",
+        "td4:e3:q2",
+        "td4:e3:q3",
+        "td4:e3:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-4",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e4:q1",
+        "td4:e4:q2",
+        "td4:e4:q3",
+        "td4:e4:q4",
+        "td4:e4:q5"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)",
+        "(5)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-5",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e5:q1",
+        "td4:e5:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-6",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e6:q1",
+        "td4:e6:q2",
+        "td4:e6:q3",
+        "td4:e6:q4",
+        "td4:e6:q5",
+        "td4:e6:q6"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)",
+        "(5)",
+        "(6)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-7",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e7:q1",
+        "td4:e7:q2",
+        "td4:e7:q3",
+        "td4:e7:q4"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-8",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e8:q1",
+        "td4:e8:q2",
+        "td4:e8:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-9",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e9"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-10",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e10"
+      ],
+      "explicit_leaf_labels": [
+        "Exercice entier"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-11",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e11:q1",
+        "td4:e11:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-12",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        4
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e12:q1",
+        "td4:e12:q2",
+        "td4:e12:q3",
+        "td4:e12:q4:a",
+        "td4:e12:q4:b",
+        "td4:e12:q4:c"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)(a)",
+        "(4)(b)",
+        "(4)(c)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-13",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        4
+      ],
+      "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "unit_ids": [
+        "td4:e13:q1",
+        "td4:e13:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-1",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "unit_ids": [
+        "td5:e1:q1",
+        "td5:e1:q2"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-2",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "unit_ids": [
+        "td5:e2:q1",
+        "td5:e2:q2:a",
+        "td5:e2:q2:b",
+        "td5:e2:q2:c",
+        "td5:e2:q2:d",
+        "td5:e2:q3:a",
+        "td5:e2:q3:b",
+        "td5:e2:q3:c"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)(a)",
+        "(2)(b)",
+        "(2)(c)",
+        "(2)(d)",
+        "(3)(a)",
+        "(3)(b)",
+        "(3)(c)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-3",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "unit_ids": [
+        "td5:e3:q1",
+        "td5:e3:q2",
+        "td5:e3:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-4",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "unit_ids": [
+        "td5:e4:q1",
+        "td5:e4:q2",
+        "td5:e4:q3"
+      ],
+      "explicit_leaf_labels": [
+        "(1)",
+        "(2)",
+        "(3)"
+      ],
+      "review_status": "checked against original PDF and current V1.1 statement and complete correction",
+      "independent_of_v11_authorship": true,
+      "mapping_author": "exercise_mapping"
+    }
+  ],
+  "qualifications": [
+    {
+      "item_id": "td2:e6",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} On considère d’abord $a\\ne0$, condition nécessaire pour parler d’hyperplans. Dans le cas dégénéré $a=0$, on prend la convention $\\inf\\varnothing=+\\infty$ pour la distance entre ensembles."
+      },
+      "reason": "Rendre disponible la convention nécessaire au cas dégénéré déjà traité dans la correction originale, sans en dévoiler les ensembles ni la distance.",
+      "source_refs": [
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/40/children/0",
+          "sha256": "ae7074378354ed2ca9a046457bb7d378e083c3b8577b23733a70a8f438b1753b"
+        },
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/40/children/6",
+          "sha256": "4da888462e32803a0d3481c03088b9ddd5a69b09d2ccff98ed2232e533d718e3"
+        }
+      ],
+      "kind": "necessary-qualification",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td2:e7",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} Pour la dernière question, prolonger la même définition de $V_\\theta$ aux valeurs $\\theta>1$."
+      },
+      "reason": "La feuille fixe initialement l’intervalle [0,1] puis demande le cas supérieur à 1 ; la correction originale explicite ce prolongement.",
+      "source_refs": [
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/42",
+          "sha256": "ae41ff00810a022bf06a418c240012b4397b81b53dd105f3223a15fe33a0153f"
+        },
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/44",
+          "sha256": "b0186a5a3317cb9b12bfe49b37a7f72a2c0f8a2c019cc2637e91c5c1ba90411b"
+        },
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/45/children/11",
+          "sha256": "e3db93552d3db196fed3ddd7e670adbac2affb7a283ace468f5142778389a7e5"
+        }
+      ],
+      "kind": "domain-convention",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e15:q3",
+      "block": {
+        "type": "paragraph",
+        "source": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+      },
+      "reason": "Rendre explicite la convention de différentiabilité sur un convexe non nécessairement ouvert, déjà présente dans la correction.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/7",
+          "sha256": "a6dfa2c31c61629c56b9605ed6b5855899506d1a0bcde518574ee5c31813e30b"
+        }
+      ],
+      "kind": "domain-convention",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e15:q4",
+      "block": {
+        "type": "paragraph",
+        "source": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+      },
+      "reason": "Rendre explicite la convention de différentiabilité sur un convexe non nécessairement ouvert, déjà présente dans la correction.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/7",
+          "sha256": "a6dfa2c31c61629c56b9605ed6b5855899506d1a0bcde518574ee5c31813e30b"
+        }
+      ],
+      "kind": "domain-convention",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e15:q5",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} Pour cette question, on suppose $C$ ouvert convexe, comme dans le critère du second ordre du cours."
+      },
+      "reason": "L’équivalence hessienne littérale est fausse sur un convexe de dimension inférieure. La correction V1.1 consigne déjà cette précision.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/23",
+          "sha256": "e61a5ae3e4eef3d819564bf411de46b4f4d20e5c151d002ee3bd1c9805a3e636"
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/25",
+          "sha256": "3b007c587714c14ee5cc7917a4d07090fa50ab4e256b591622bd41257770cac0"
+        }
+      ],
+      "kind": "necessary-qualification",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e15:q7",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} Dans cette question, $C=\\mathbb R^n$ et la convexité demandée porte sur tout cet espace."
+      },
+      "reason": "La non-existence d’un module uniforme est une propriété sur tout R^n ; sur un domaine borné la conclusion peut changer. C’est le domaine explicitement traité par la correction originale.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/29",
+          "sha256": "c7fe9bb54afecd102b9b13f6f25b2b16daebf62939b3d3c7a6334f4212828cd4"
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/35",
+          "sha256": "58dd1e3f1f316cdb6d1a4bcf7b3372af22c68f4e0988bb81a9cac96c6b558350"
+        }
+      ],
+      "kind": "necessary-qualification",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e15:q8",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} Ici, $C=\\mathbb R^n$. Dans la question reproduite ci-dessous, lire « il existe un module $\\mu>0$ de forte convexité » dans l’équivalence. Déterminer ensuite les modules admissibles et le plus grand d’entre eux."
+      },
+      "reason": "Distinguer le module fixé de l’existence d’un module. Le qualificatif « le module » désigne ici le plus grand module, conformément à la correction V1.1.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/36",
+          "sha256": "390c4d5554c3c768b39c216ed84fffe1376f2530d2db7d8d42f9fb85af227fb8"
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/38",
+          "sha256": "4994058a295c21801cb8aa7509eed69da8631f22b18e408b171ae72d75881ad5"
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/93/children/40",
+          "sha256": "22457cfb1b13241db3f279987980093254fe886c1c19bda2f30e878b4c72e7e2"
+        }
+      ],
+      "kind": "necessary-qualification",
+      "provenance": "DERIVED"
+    },
+    {
+      "item_id": "td3:e16",
+      "block": {
+        "type": "paragraph",
+        "source": "\\textbf{Précision de l’énoncé.} On suppose $f$ différentiable sur $\\mathbb R^n$."
+      },
+      "reason": "La feuille omet l’hypothèse nécessaire pour que le gradient existe partout ; la correction V1.1 l’explicite déjà.",
+      "source_refs": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/98/children/0",
+          "sha256": "4e55a370ecd2a5a41a2bdf1c67bd898b64ae516f07a07c88a07436aa04880c14"
+        }
+      ],
+      "kind": "necessary-qualification",
+      "provenance": "DERIVED"
+    }
+  ]
+}

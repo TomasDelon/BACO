@@ -1,0 +1,14 @@
+interface:
+  display_name: BACO Learning Content
+  short_description: Author rigorous BACO review questions and dependencies
+  default_prompt: Use $baco-learning-content to create and verify BACO recall and
+    comprehension questions from the course.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "status": "passed-after-reference-repair",
+  "reviewer": "backend",
+  "independence": "A separate agent authored the result from only the supplied raw input and the skill references, without expected diagnoses. It was an existing agent with project context, not a fresh-thread blind test. The content author assessed the emitted result afterward.",
+  "input_sha256": "065360de3158d5ee3e2ca3adf53b0031a0f9161554837d44b0b107307c85e01c",
+  "output_sha256": "af7d5bb6a4b9904c31a754cd4f780fa9d93a1945d8c39d4e286275c247228478",
+  "observed_results": [
+    {
+      "criterion": "Inherited theorem hypotheses survive answer extraction",
+      "outcome": "passed",
+      "evidence": "Source A back explicitly restores convex, closed and nonempty; exact context and theorem are cited together."
+    },
+    {
+      "criterion": "Logical converse is mathematically checked",
+      "outcome": "passed",
+      "evidence": "Source B false equivalence is rejected with x^4, its derivatives and a justification of strict convexity."
+    },
+    {
+      "criterion": "Answer-bearing visible title is removed",
+      "outcome": "passed",
+      "evidence": "The title naming the counterexample is excluded from the authored front and UI category."
+    },
+    {
+      "criterion": "Complexity follows the task rather than length",
+      "outcome": "passed",
+      "evidence": "The theorem recall is level 2, the justified converse refutation level 3, norm definition level 1, hyperplane derivation level 4."
+    },
+    {
+      "criterion": "Overbroad mixed recall is split into coherent tasks",
+      "outcome": "passed",
+      "evidence": "Source C becomes three separate recall cards plus one review exercise, instead of one multi-objective grade."
+    },
+    {
+      "criterion": "Derivation starts from the course characterization",
+      "outcome": "passed",
+      "evidence": "The hyperplane correction uses p+v and p-v to derive orthogonality, fixes lambda once, announces its purpose and calculates it in an aligned chain."
+    },
+    {
+      "criterion": "Source identities are not invented",
+      "outcome": "passed",
+      "evidence": "The output references only supplied source-extract labels and explicitly declines to invent canonical JSON pointers."
+    },
+    {
+      "criterion": "Referenced skill files resolve",
+      "outcome": "failed-then-repaired",
+      "evidence": "The agent found the absent pedagogical-foundations.md link. The exact approved reference was added to the personal skill, then the agent read it and confirmed no substantive change to the six authored items was needed."
+    }
+  ],
+  "scope_limitations": [
+    "This is an actual independent authoring pass, not a renderer test.",
+    "No live bank or personal data was changed by the fixture task.",
+    "The final complete card-bank review remains the separate 283-item independent ledger."
+  ]
+}

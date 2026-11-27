@@ -1,0 +1,3306 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "reviewer": "exercise_mapping",
+  "scope": "Independent comparison of registered records with frozen independent mathematical reviews. No new mathematical approval is inferred from hashing.",
+  "files": [
+    {
+      "path": "content/learning/cards.json",
+      "registered_sha256": "95da2f6a8109c7da7e8e287c3530ce588be33a5ef67b044783075bacb212cf70",
+      "reconstructed_reviewed_sha256": "6539ed4dc3bd30b618b302b359f36c698c81cdf39ada200e92fb1b4d24bafe8f",
+      "only_added_field": "semantic_hash",
+      "status": "pass"
+    },
+    {
+      "path": "content/learning/questions.json",
+      "registered_sha256": "94c92b9333a59592979120b4973f1c020e6b7be4da30602f3db24adbb2fa5c65",
+      "reconstructed_reviewed_sha256": "2d593605643905b20afdffb8b10a1b67497d9dafb58c37ce05ffff2a8c330d77",
+      "only_added_field": "semantic_hash",
+      "status": "pass"
+    }
+  ],
+  "counts": {
+    "cards": 283,
+    "questions": 126,
+    "items": 409,
+    "source_spans_materialized": 1170
+  },
+  "review_evidence": [
+    "quality/v2/independent-card-review.json",
+    "quality/v2/independent-question-review.json"
+  ],
+  "items": [
+    {
+      "id": "recall:cours-d1",
+      "status": "pass",
+      "front_sha256": "81080d1bf8eb6d83414080979a655d934ea11d1ff850bab8c084a3174ef4ca76",
+      "materialized_answer_sha256": "39a6bc9d402032f80376c1a92581eec1f6dc869d112db0f71ec4d5be42ba81fb",
+      "registered_semantic_hash": "9f7bc32fc56f166d22c91f183cb2b2bc18b5da7c3cd2ad1ec0a0c86bcea5c6d2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t1",
+      "status": "pass",
+      "front_sha256": "30e10d55eb053df78e5d1d64960713abc1df9240949f95c6f41e07a1c19eff18",
+      "materialized_answer_sha256": "284304a0fb87d8b12e6cc0b91220da6aaa40e00be58129b56e5d3a53fa19a8e6",
+      "registered_semantic_hash": "8de9b4a45db3af9593f0ff600939ad46e392b823bb19c2531f00506f0094c177",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:norm-comparison-explicit",
+      "status": "pass",
+      "front_sha256": "2ee8a02e9534ad4dbdffbe65ab52159862ef94edaeb5e03c1799ca0c85e50f64",
+      "materialized_answer_sha256": "8b25c5e39b43e63506dc38e7223f4f8e7cf4970d6e486be3991586f0352c64fd",
+      "registered_semantic_hash": "49b4c4b396b7b6c8d485f781da172e798e4fa152d2d468053a820600262f3d44",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:norm-comparison",
+      "status": "pass",
+      "front_sha256": "f34110cdcadaebda9e7c3cedf1e89903777487b788c42070548525aac9e8a231",
+      "materialized_answer_sha256": "a442ebdfad46eaa08131498ba043d14009a6f98cbe1aa232da4fb9957c97dbc5",
+      "registered_semantic_hash": "eea5dd2e4660f7ad7fdf29806c7d1a9378207dba62eb510bd57d371c1eafdef5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d2",
+      "status": "pass",
+      "front_sha256": "296a900a25fe313e6fd798899a2d13a377913d0ac825e5847195d167f6779152",
+      "materialized_answer_sha256": "d493ab01e2cf5ab6ab05744b75474ea4af6171abb1d26d3242ea905bb387f3ad",
+      "registered_semantic_hash": "25abae1fa759119e5f6cd0964884f3323113e739ce0573fa85c9966c6d6d2109",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:squared-norm-sum",
+      "status": "pass",
+      "front_sha256": "11701fb43d037715cf7b0a415c7bee1c883126d6974868b775bc100a64817ef7",
+      "materialized_answer_sha256": "1074bd728c52f2523d8ca990b2b56367d761c8291f068a3ee1793250bdf4f7f9",
+      "registered_semantic_hash": "96cb34cb7910f5c0180869bf6ef2f15696d8bb92d7f1ae1bd079e95be5055b0e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t2",
+      "status": "pass",
+      "front_sha256": "26f6dade716a904ada37d3aff9dcde8e4e138c6e80c74e6008f22712ca43717c",
+      "materialized_answer_sha256": "b74a9abe547f03ba272db10d8c01f417a82fa344d3fed15d07eb5949fb2fa25b",
+      "registered_semantic_hash": "a2f5a4c1bb9d2e822caafa3e175e77af4dcc4db69e36a6039aee3bbfc535b618",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:cauchy-equality",
+      "status": "pass",
+      "front_sha256": "924817cbe869a9818b3be8b2faa79af4abe3a711a39b4692b6cac7297263af46",
+      "materialized_answer_sha256": "4ba4bf3a451de43196f69190747149337a85c9d240e2f6f42ab26e94b1b32da1",
+      "registered_semantic_hash": "0386418fea7b62172023b58a251b41cce7c16b5922c5c0399e449cc824ab7f17",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d3",
+      "status": "pass",
+      "front_sha256": "dda52c917c05330f984660f1d2beb2f84f685db6377a888735253a426708b8bf",
+      "materialized_answer_sha256": "87278b848818e0e13854cb9c1c92de33b87711bdfe09de52f76f73bcfc246139",
+      "registered_semantic_hash": "d699566ef2b301e2007616aa73ef68a4aea4d0b2f20890f29874674b94711f86",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d4",
+      "status": "pass",
+      "front_sha256": "782a02417a2d7656ccc7e5f8096b627a2307bb3df0b760ea0793d5548b589163",
+      "materialized_answer_sha256": "f8aafa204faa292d003cf0006cdca2f36e980495251d672ff714dce5ceec03ec",
+      "registered_semantic_hash": "0be26ee548ee98dcf76b6f8c9be4205e8c840ad6e66ab15e7ebe6939bc12199a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d5",
+      "status": "pass",
+      "front_sha256": "49e10eb17bda16010d4eec7b880851c0b9cefa3a62e24e45f5b39f06d3499f3e",
+      "materialized_answer_sha256": "af122e75024dc882c0e1a95a9a8f2f7c466ddb99e78e4e5b187b151d6751e38c",
+      "registered_semantic_hash": "2bdca277e151d7d8239874e7e3b961aa234e3da5fb7188a8da90a4dc60cfc2a6",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:ball-translation",
+      "status": "pass",
+      "front_sha256": "3733b936c66bdaa82c283b548a524c9ab4257922a0d73fafeefb1b782b4ca13c",
+      "materialized_answer_sha256": "ecc765a38e2f7e654801a316ff1ecc8ac95288200d39950d3b50482a3d6564b9",
+      "registered_semantic_hash": "bf2e1ea71c744a057d0139d489520e30c9d2253fba37527b623ec26898a1a9a4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d6",
+      "status": "pass",
+      "front_sha256": "d6e2e01cb30fc2a846cde6895754c26520563e79189a651606f6f036b19a1642",
+      "materialized_answer_sha256": "725789a9837e4e51a02db92b353c52a71f02403e9a613d1031ac342b637be539",
+      "registered_semantic_hash": "2aab22148386d64159f0f68b40716135ac732d24745607f03f1957ed7c6e1ed0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d7",
+      "status": "pass",
+      "front_sha256": "49d6414307b89bed54ea9f6f851626ffe332318f0f19915d3348d83963c3f296",
+      "materialized_answer_sha256": "aedd459a2d4c1d34b7b43754012f0055ccda09006b5fea322e6de5e7a39480d6",
+      "registered_semantic_hash": "3e9ce19a3aa64de6cd8830554bab97e26b24c2fb47cbc6055faa2ceb324d6c6e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t3",
+      "status": "pass",
+      "front_sha256": "19c506e1b7e2d64f6118ad18e09426a6d0bf671902ec2e6a40a3d03f4ad64b87",
+      "materialized_answer_sha256": "93de3200c6096779bd7f4bc263f7c2d17c9542fe48588645e02ca077fd2ce57f",
+      "registered_semantic_hash": "f15a2fd549a90c87f4232129f2d5073732306786fe0b555bf823fae2e68e1073",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:open-intersection",
+      "status": "pass",
+      "front_sha256": "c3e7c277ccac10c48c187934f09fb056bbd36ca9958ea6e80c1d4caf4b3cf58d",
+      "materialized_answer_sha256": "2ae1536ee5d47f701d9c4d6a52de5b262a59ab460b098f51868134693dc94eaa",
+      "registered_semantic_hash": "cbe9810df36e649fc2f7c738f7fbf1065b92dd67f5b402e035117f63675f867b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p1",
+      "status": "pass",
+      "front_sha256": "fe26a6494ae1eb4c27ab66cba4f655d740e807e45da6b72925233fdc35d3e2c9",
+      "materialized_answer_sha256": "193fa3803c42fac5977795a0c5555094bcf1339856bc262f24ac50c83cc5f810",
+      "registered_semantic_hash": "5cb99e0067f840f76dfa294d24f484a7d0e12c978bf059a4078840e155614079",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d8",
+      "status": "pass",
+      "front_sha256": "42b47b7b366331e7151efb855effe897210170f0df18b7956f23d6bc5846ec3a",
+      "materialized_answer_sha256": "6b285ae574ac9acf373119dac62ad7d05434ae19478c5f5fa6fd478c6c82fe0e",
+      "registered_semantic_hash": "71cc4d9162bdc16a6ecaa0d9e286ce0a87d99a0b0ced37e6eb9c0d5356a5c76b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:topological-minimality",
+      "status": "pass",
+      "front_sha256": "cbbcfb8f206070d6e3102e2d85f6babbe6744a9c4ff5330066fc52ba47a82101",
+      "materialized_answer_sha256": "c1c753514ab58e50bf81ff0c837c3464fdd39e915f1ab4cb32fd4d17bc2e2adb",
+      "registered_semantic_hash": "3447e2d17527ea3687c78df52d529b8653aae1c354684e4ea0542962c048429c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d9",
+      "status": "pass",
+      "front_sha256": "c6f21856ea02378cb205cc90e2db253eff8edf43fdd291f67f6c7e587ce45dfe",
+      "materialized_answer_sha256": "36b057b311116fd8fd6d8d77efe50ef55745a82b8e2e15475e62b61131c25c51",
+      "registered_semantic_hash": "fcdf4df7965393494f55178d6b6bcd9b8a334cb00efd9177cea41f1a583390e0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t4",
+      "status": "pass",
+      "front_sha256": "91e9c9f1eea9048decf23d1fa766f7cc7c6dc40384bdd547c3606de812769e26",
+      "materialized_answer_sha256": "7aa2fcf3690c7779795aad920a9d82904feb4d287edcb4a52ea074dfe315ed65",
+      "registered_semantic_hash": "3e09f40a2cee7dc725f9a9bc051672e8d998988f59ee752bae3dad542e70659b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t5",
+      "status": "pass",
+      "front_sha256": "cc6ee7c3e7d4b1e1bf985acef3707737df65a7c4b5c52ca41035e0bf1ad999ca",
+      "materialized_answer_sha256": "3f5bf4e4525a332be8f6e5a0c957f5c24f732ccf21f5e1527caa20be4ed9cc8a",
+      "registered_semantic_hash": "6075639c43f152e0c39fc14ae5fa2cd1bbd4bd86981f57eb45eba373aa884c16",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d10",
+      "status": "pass",
+      "front_sha256": "ffdb8fbc16f0f0138a2649be8f87512c653d356d4f18361f441f24ab4953d05b",
+      "materialized_answer_sha256": "70e9059ea09fa7114ab574145e070566f861ce85e22e03bdd3f1e7d5bc3abff3",
+      "registered_semantic_hash": "3b98e231c5f177c61e8ff0ace693a0ba3e2c9d3eab4454786baa4fb5f646fd54",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d11",
+      "status": "pass",
+      "front_sha256": "63767a2fa9e24d3abbcf1794e777fbd54bb458f810a0bac8800ce9cd8da434e8",
+      "materialized_answer_sha256": "67cb8f77b04c497364b7cdacbb10bb156edaa5e895daddd53d4076479cd16514",
+      "registered_semantic_hash": "ad76f104837507ae30b6f0a7b63d8fa5089c7353c849fe1aa31c5ab333f32ec0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d12",
+      "status": "pass",
+      "front_sha256": "057019fe9f691cd663c72bc078c2c973e2fd2dad9e483fa393a51aac5939ebdf",
+      "materialized_answer_sha256": "5f5dee649bcccd23e49d9e17934ccbe47f46a574b3ad1a4e53d0e33a1b8211c1",
+      "registered_semantic_hash": "908fe008492dc9eec08e3f97416af2abbbcf31dc649bd406be9d983d3389568e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d13",
+      "status": "pass",
+      "front_sha256": "1888bef69a36bc7489c1bbd1caa0d62371a7c226b3e80068efe16f7d056fed1b",
+      "materialized_answer_sha256": "644b70a030ea34de2e7be06aca2f9469e5c818ff77317581843b0be3fdc7bf1d",
+      "registered_semantic_hash": "b2e680c22f0d57557c8d684c6a740e86835be56515e45bc925f333624b1efd3b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d14",
+      "status": "pass",
+      "front_sha256": "7c5373da68abc738e76fabb796ee4002aab60af9b590d3c97952793ee5076f60",
+      "materialized_answer_sha256": "4850bfa3410c2979dde5520a150ac2e1ba78bc72a9adfaf6317acd75b5936654",
+      "registered_semantic_hash": "81992923f95e154673e55ca2214d876bf81c630216d6aeb9de78522f02c24c52",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p2",
+      "status": "pass",
+      "front_sha256": "54d6a593f898a8d8f6d77aa52d69ad7de28441dd07a4e4dd701bc9d94f36288a",
+      "materialized_answer_sha256": "90018821cc3631174fb6dc5343f9c89d96528468c412f7b0d84b6409b4aee1ff",
+      "registered_semantic_hash": "b0126cf29e7d375077ecdd101eef8392a53d123e85b2f8d36803768d0ff4c131",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:direction-not-linear",
+      "status": "pass",
+      "front_sha256": "8bebf360a4097570b27f43d18c4cd345904076d4223c8abcd516c3ca7783ed43",
+      "materialized_answer_sha256": "00f659190f9c159bc69be551fdbd552387f39e03621b4163516553169be4ccb2",
+      "registered_semantic_hash": "3fdbeaf0ef69eebfbf7c2dd9cf10a43f102a55cb4d7ff6d0e71a043ef81dda91",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:quadratic-nonsymmetric",
+      "status": "pass",
+      "front_sha256": "f506ee25fc8f49f673d60b79f517330c5682f44d73b72896e3efd1a91a2ce70a",
+      "materialized_answer_sha256": "9b301c77775c972926a46d240a837d3da4e3c5f7ef8dfc1919b2eb00c8cd0b83",
+      "registered_semantic_hash": "0d591fb6c001b214107b1b522a4482b2795ea0b0e9e3d3560fcf66747c3989d4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:steepest-direction",
+      "status": "pass",
+      "front_sha256": "02f462861035ee5fa4919ce8827c8f2f92d1eb2d390dcc799f2c2b4d0873dd14",
+      "materialized_answer_sha256": "a0e4dcd6a5390791a4be761544726f68dc206b19713b24e9d083dd68a857b817",
+      "registered_semantic_hash": "3a94b7bc45b48f92231b1745ce0d1a254b325ce3f96250696f8141f346fbcd10",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d15",
+      "status": "pass",
+      "front_sha256": "5ca23ec850f14537c55e141f26663a655c3e5520c9399c6b728783c950854ae7",
+      "materialized_answer_sha256": "e55a399665d87c274342904572050972bb751fa3ca80fd7ec875c4997594f424",
+      "registered_semantic_hash": "6ae8e6309e1bd05359906f8326a33d9419bceaf4aa6beb4bcfb56f79f197618b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t6",
+      "status": "pass",
+      "front_sha256": "808b8483488a222e2861a3fa287975076be5b7cad5d274b820b058ab1a8128ee",
+      "materialized_answer_sha256": "aa032005f04ba33e6ff7766fa32ecc5bebf8763683b7151f79b31f02ed4e40a7",
+      "registered_semantic_hash": "c9ce4ded11250e6e0a2a352c08ea1baa6444ce947c9bafed859ac2ecf8fd551b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t7",
+      "status": "pass",
+      "front_sha256": "b8590c319feffd3c1790f988ea65ed9603f620172a089c475d62cd184bd6d912",
+      "materialized_answer_sha256": "43f7f66b2d1a99b9fd8dcad208259721711e4e46c05ebc16d12e9c869c5ff18b",
+      "registered_semantic_hash": "98e15b7030ee4da5fbf575954f81632fdb8d15305345d68357f929b16e3d31ba",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:chain-dimensions",
+      "status": "pass",
+      "front_sha256": "ba964e598dcf2c303e7d51bf60ffa9ea3a86bccd37ac80ecf3c83bf4d99e92d0",
+      "materialized_answer_sha256": "b812e825b55b4d076128d4564b314cda20e7f87fcccfc53d55f115e016a5754a",
+      "registered_semantic_hash": "d8b5a8c2718678453e256176ec16f8e871362725cf2d57a17f23271d5b40af5c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c1",
+      "status": "pass",
+      "front_sha256": "d77099567a8a73aee08c8cec5872d6dc4a6bfe9ce2419b2f29cb1a493f693598",
+      "materialized_answer_sha256": "ebc191d88209d118d8ef74031d09a697f9c38d9de8b21f2366ca7962d067a0ab",
+      "registered_semantic_hash": "c9bd458295de97b73f5b4a88e8361e97858fda6b958fc2a1e08eca73c1a5f571",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:optimal-step-orthogonality",
+      "status": "pass",
+      "front_sha256": "8863a481f1db3d641e89583406b910825aa014c910b496cfd2b30cfa289c3622",
+      "materialized_answer_sha256": "ab08227945df3688bff7dd335400a799bb49eacb2b283ed738b71bcb072c4165",
+      "registered_semantic_hash": "0684b524ea7d5566bc7fc14ea2097d591fb8fc14633a99f20de45825828ff1da",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d16",
+      "status": "pass",
+      "front_sha256": "00021cbb0c6f17a7f45c1b84b51da62dae6bb4074a6abd811dc2c125eb45d069",
+      "materialized_answer_sha256": "a5f8bcb590329431e9273eca7bed757e3b26ac50f9e1c96ce2120faec27b6de1",
+      "registered_semantic_hash": "2ce29906157ee72d41bce91a57316a0f87213cd3a3d6ace4fcac2c54e839bcd2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d17",
+      "status": "pass",
+      "front_sha256": "002aaa087a96012ca02bb5681a3e7e06539bae612d27dfb0235bf2f17c80d160",
+      "materialized_answer_sha256": "64b28d16b05a77873bb92c84459e0ec0a8d5990a680eb8da2228d7a7fd6021cb",
+      "registered_semantic_hash": "d13bbcfa347458d2e71184e3f3ba658a2b9fde5c5294340a8f22b1a05f3afeee",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t8",
+      "status": "pass",
+      "front_sha256": "af96da11e0dfd9927258f867d031f6b22d6b5416eb68408353d088a3e505c3f8",
+      "materialized_answer_sha256": "b57ef129ee5ddeca52a2639eaecd9fb95190d7391ccb07a40e274e26b8594101",
+      "registered_semantic_hash": "9894b0d26e9fc7be0bb6aff3237658a0f3c697a35bf4aa9d3099bd0af07d0e3b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c2",
+      "status": "pass",
+      "front_sha256": "f16e7a8c5bddcd69586639e51d0cad09600684f937d5c4cf76dda2d46ced9d24",
+      "materialized_answer_sha256": "9743823b3ff7bda60b0802fc487fd378f5ea94795f59df95c9b7d86d2a3fd0f4",
+      "registered_semantic_hash": "27b4da1f0df6f4b6e4d789c3e318b55299915a24a2e72336c6fb8013456dc42b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t9",
+      "status": "pass",
+      "front_sha256": "f22b2a5107466cc7fcc721e2ed199d2d1568838f8735b2fe658485501eaaa798",
+      "materialized_answer_sha256": "1654b8955dbfdb5b73120a1bfe0fd083f9f1a72fd7f96b2d58b47e263b9e3d8b",
+      "registered_semantic_hash": "a28626b8f5dc2a0015e913e19f200117a0f1652a3d62e999726cc489e432c170",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:taylor-first-local",
+      "status": "pass",
+      "front_sha256": "0b58fd99a0975b289bf63923596b63558f23b94b965189509de4f4991d502c32",
+      "materialized_answer_sha256": "c464a98618bf62dad05e366df9f232713f813fc29800472196ba4481150cef70",
+      "registered_semantic_hash": "50c04c810321f421c959e466abce118c0c5bfae0e614e0cd1523ea474e40be3a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:taylor-mean-value",
+      "status": "pass",
+      "front_sha256": "2cae0a4c87de8fdcb9b30b834a6c58157a8ffce69711710deaf8422b3a59d583",
+      "materialized_answer_sha256": "c7de05b9fa5dcfaba53cce9e74cfd0fb175f81b38b2ade52bfb007ce1a9fc092",
+      "registered_semantic_hash": "88f2ce8ce1e118d301ad36708ded3ec9c5b0cd3941c500583d3c1df361978c54",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t10",
+      "status": "pass",
+      "front_sha256": "ee01dda1caf9e92e12705fd82a2283e75643d103df6184fd7f7515d5fdf3b77d",
+      "materialized_answer_sha256": "ad06120eb751d5a4bd8010462755c3720a5eb8b60c9dbc3f884571ecae4217ea",
+      "registered_semantic_hash": "7a6cd35d1418ce3f866278405d37134531ef4e8709189a2a3dd6da57124ca7a4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:taylor-second-local",
+      "status": "pass",
+      "front_sha256": "6f158d2faa14228f30bb97a182a64f377e7738491a225ea27ca1fd6f552dc387",
+      "materialized_answer_sha256": "e95b63616132daf3ab2d939e08ea41edd40cf4eb074666a964fe39c1c83df131",
+      "registered_semantic_hash": "ddaaab9b3a60ea3a873c107e48a26a2c4e1da41f97f49262f23a9074d0d2e10b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:taylor-second-mean",
+      "status": "pass",
+      "front_sha256": "0d19f221af1dd1dffe84da4e5d3c66bac31d0cbe2432d381a1a0998f4bd7bd05",
+      "materialized_answer_sha256": "f04cff527fc2321eb27cb58588ecabbaa91ea39a9800aa9538662aeb0298cd4f",
+      "registered_semantic_hash": "3d2b686d53e857b890a4acf2cfdf461a7b75d5dded8a0973692e06d8f6987035",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d18",
+      "status": "pass",
+      "front_sha256": "15037e386911b9d81173ebffb7d8ac1ea82f907a041caeff07cbf0d3cea5e80c",
+      "materialized_answer_sha256": "3e5f885e0aa6e76654f4d57c34422e29d1f6142378ed714a837a1f7fddeed40c",
+      "registered_semantic_hash": "2e0ad5689a8d9698818af080bb01aa640a29d388a3dcf413d599d43ba446d04f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t11",
+      "status": "pass",
+      "front_sha256": "a46e5d2d90f759b6e4a6c647a7376980c5fbde791ec58e60171c5403be74ca7e",
+      "materialized_answer_sha256": "ce4f7052be9d2aefc74acc84ed073806b784263762907a78fa4b0d7fcb5b47ec",
+      "registered_semantic_hash": "7d1ad55f9baae7f9801b2809af6b8b88931d147a8d87a9ec81ce2a6246128bfe",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:affine-solutions",
+      "status": "pass",
+      "front_sha256": "c56d73c6e263d74c72470100e3acd2456fc8ebbe1a9fb1772019c02023516c19",
+      "materialized_answer_sha256": "fbda5f9382f72ef92d766b1e825da3cffabb7220136c818e8e5604b6897f1546",
+      "registered_semantic_hash": "f7302f81fbe99faed4c5f0503e386c8c50bdfbc72996e1bd79459815d8005b7b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d19",
+      "status": "pass",
+      "front_sha256": "9202d259c0541bf1fa5f62b7f73f28dcfe22627bb7c1c71221fee94333a248fd",
+      "materialized_answer_sha256": "2f6f5479f0482996549d5c0125726def62055eab49e97ebb1a7acefb570c58ab",
+      "registered_semantic_hash": "2ef9965d3e0b729c365e4f4da204cce9b43fbe53b934da9d9ee3b810ce074cd8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d20",
+      "status": "pass",
+      "front_sha256": "31895114a154fbedd2d5045e758560a6fd66c743d1a2470ca27e646cc20c09b3",
+      "materialized_answer_sha256": "c205cc716561b622db99e3ac7d651b01b060509c8a1ab02916920e4322f7f901",
+      "registered_semantic_hash": "fcc626e541ff139f0a86a5285729887e8929413cf80097953a71f29ff037c125",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d21",
+      "status": "pass",
+      "front_sha256": "4091a701944dc5db3dcafde4f61cabe69c8e993652a39b5521a52ed2f77d02a3",
+      "materialized_answer_sha256": "c5310b103787b714201c005c903663c534f38ddd6527520234de3ec854bd653f",
+      "registered_semantic_hash": "27586c03ef91033cf64e5d431e3d026380d9ad99c6ed9390cd59a04bebab8e70",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d22",
+      "status": "pass",
+      "front_sha256": "53ffa54e05d37090cb36aa9747809304f382b4fd88e5bce4b2a015ba01c3dd0f",
+      "materialized_answer_sha256": "e85b77c8578b5db259924a4d9278c027094ed1353e1a0c7377875851ce367827",
+      "registered_semantic_hash": "055670d74dfd7c2cdf68beff5a905c594a2ea3d838403ea4cb7f332c06600af5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t12",
+      "status": "pass",
+      "front_sha256": "3745c2ab0f956b58794f99c21838321139f15a42f5a55a98a6b956c1acb9ff78",
+      "materialized_answer_sha256": "470682d0eba4f6068832ad64ba238045c30bc1cbad9d199ec094b04dc7ea3e29",
+      "registered_semantic_hash": "456ac580cdc8ea1e78a4f92b7101312f9799d5c362775e4626fc4e8983b854ed",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t13",
+      "status": "pass",
+      "front_sha256": "5c582d1a7f9b2482274a3e33a8031a1e9d9048f7388e02590ab9ffc9942de53a",
+      "materialized_answer_sha256": "e089a775b164d6e15a64faafe1001063790b2492e6d856e67ee49cf1c46255fc",
+      "registered_semantic_hash": "041c8d2d9b69952462396425f6a41715fc1e4caf4ed5c562ee8398302a1f737b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d23",
+      "status": "pass",
+      "front_sha256": "f400c23ccb43e02100a12b0149389745e89a258f69bfad6e9a33d7ad8c03f301",
+      "materialized_answer_sha256": "8d2e39ee30f8c4f9e6a56eed58848a23b0a536c428e5e0144e53ac63674dc11a",
+      "registered_semantic_hash": "78a8041c599355d12b9f7abe0a051fa7048877401fab9f1c56f9a664e5f35825",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:affine-hull-combinations",
+      "status": "pass",
+      "front_sha256": "96d71794cf4e383f31a3e787475dd44b2a5b33db68fed684044a4d873224bf2d",
+      "materialized_answer_sha256": "e1880a01d27439a2ef9e311b4f3010491a147b7993ecefd5e8aaefc9f729ddf9",
+      "registered_semantic_hash": "1afe9def3cd6b19e0bc7aa2a3ebd280577b5384e13e729e6c6378bca9bd3be8e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t14",
+      "status": "pass",
+      "front_sha256": "2b377f1bee5442776011e29148217ab43d9ccb66530bdd9e54549f1d4b2c6bd2",
+      "materialized_answer_sha256": "a40cd0d3d7dc9133312fe12284c8473b18a2cd4a410072e07f04605eabd312ee",
+      "registered_semantic_hash": "ca28cb01f3a3e296793c905a820f2dc114db2a0eb2dc3b9e3e18377bd86ba51f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d24",
+      "status": "pass",
+      "front_sha256": "2ffdf4bbb39b9c8bbbdfd60c548b73d49726078396989170b0e64078a9b1d136",
+      "materialized_answer_sha256": "060d63b626eb05181c0458d59a04033299d72a35cb65678085df3eab0aae9fa2",
+      "registered_semantic_hash": "98e1aab9d168cf67ed1343c13402b0f61da4226c703a56c107407be13dfd7e05",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:affine-augmented-vectors",
+      "status": "pass",
+      "front_sha256": "63ab246f4f661eba1d0d76e1368eb7dc246388267415b919a2c0255caa76502d",
+      "materialized_answer_sha256": "1ac4f4921a613a9ad0c0f03cdbb3e296b23b5f3f4d1251d124dbaef469ef436a",
+      "registered_semantic_hash": "c9f75c8ea2464cb554afdb9c207558ca3d862d9a1749561988b330ecd82f3b3d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p3",
+      "status": "pass",
+      "front_sha256": "7d932407883e5269ba919afca97540710972fb6bfe0b6a0e46b0f8407bc58420",
+      "materialized_answer_sha256": "1ac4f4921a613a9ad0c0f03cdbb3e296b23b5f3f4d1251d124dbaef469ef436a",
+      "registered_semantic_hash": "8a5a7ceb9ba176e5314029bfb5f0016061142bb2a45fa1c9dc0043c73d058f89",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d25",
+      "status": "pass",
+      "front_sha256": "60fa3e30f74f2368ebc7249492366a34b71d8314cb34f36bc9ceffee80b21f7c",
+      "materialized_answer_sha256": "8bc7eee6eac98e8f89059e725b91da9fc3961223c3f60c8961e93d9ccc074aa8",
+      "registered_semantic_hash": "351f5b158527cbb3830e7a2ff06618ea4b73a883679964338ca5495c474769d9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t15",
+      "status": "pass",
+      "front_sha256": "ed20d52e6e3ae51e939c0c844bb06d88a05a989af3bd81ccc3de829dbed375a0",
+      "materialized_answer_sha256": "b27bda044ab2217825ca63433f08748e394d456ae99122d0d318870cc40f9938",
+      "registered_semantic_hash": "7a0269fe257ad8ebe0252c8bc0fa7de98e674b254991c6670007b3ad098e515e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:conditioning-one-step",
+      "status": "pass",
+      "front_sha256": "ade908bc720c39afa8ff15223b50f0b8e93b3f52d5f266d700ae8a8dc7cfdc59",
+      "materialized_answer_sha256": "fc21af1cb556e9885a9b383eba6d6dccdbc886a0326b699c79aac7f779577f9e",
+      "registered_semantic_hash": "4ec3234a3e9dce5ab84f5628422a595bd7731e28f2211c316469722a401223d8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:kantorovich-weight-choice",
+      "status": "pass",
+      "front_sha256": "89d66adcd746b978022925b9184100085daac67a2422cde4ce7da1ac5b956462",
+      "materialized_answer_sha256": "5d1561576478042d475c1bdd3116deece20a73df7a24143db1c1688da185240c",
+      "registered_semantic_hash": "aed13723a9abe029b1c6f362442ea2477519a583bc5ad64224e133aec47e207a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c3",
+      "status": "pass",
+      "front_sha256": "7a5b5eb41ea04e31b1a2b07fd84dfb0e537e4acd0e5e65f2ca16737dde0d1567",
+      "materialized_answer_sha256": "2bbdf024d579a9925a8736e21091a74d72e924f236d5c15eee677c2d54456798",
+      "registered_semantic_hash": "28a42a03997a4886993ad1d4cc3f54ef4d8ff5b9f93a5b0a6cf015537a8d2cfc",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p4",
+      "status": "pass",
+      "front_sha256": "aaf6f9c520e68be28a59a0da0db8010b112287f0a0cd9566e074b4e2d41cbe78",
+      "materialized_answer_sha256": "cb456eb801b5999bec164aff9f76169f02373bc8e9aadb15e21606b4499594cf",
+      "registered_semantic_hash": "cf9e352e96646e760bf53f2b51fa0014a2b5c503789dc24cb35c07366b63f074",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:constant-step-boundary",
+      "status": "pass",
+      "front_sha256": "b083604dcd701524474a5b45c14b499b675261606153565dc7b60f4f9c55232c",
+      "materialized_answer_sha256": "3c98d2836833c30d4bc6837e44b61777e2d62a45877afdc0dc56d9d3a98b7b53",
+      "registered_semantic_hash": "d8954cf21b16a07269dd0d9e93c6fdc1ee1b6d40e4af2693cdb0552da8b191a9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:rayleigh-attainment",
+      "status": "pass",
+      "front_sha256": "36fa7842dd2754e7cde5b1f051040115b854ab1e9bd932ccd40417cd95404dc8",
+      "materialized_answer_sha256": "dfc605c5366d1624c7da8dc7c54df96369bbb7c995988f2a29f8ae2d0567a212",
+      "registered_semantic_hash": "d1987c11aee0399002a356b8a13b6619eb8c4b991761933768d26125cd2950e4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d26",
+      "status": "pass",
+      "front_sha256": "7194899a58e41b8a86cdeac3a14801dec0161e124d64cab781d0c3812e7451aa",
+      "materialized_answer_sha256": "902a365fea04daeae9188fbd80f9159534caaa89e96e5553dfdb21c9e0892a9a",
+      "registered_semantic_hash": "bf8c636a29cd8500fc2a34e37ccccdcc46870041e59dd40d724bac1365d9b9d7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:loewner-order",
+      "status": "pass",
+      "front_sha256": "82083b035a4aa14592c11c8daa1d6b17c0fa4ece80d8c185807ecd6a6f06e428",
+      "materialized_answer_sha256": "d759233530d168f7498d32a892fa0dbda2296bc72a2e393660527ed1785ad8d9",
+      "registered_semantic_hash": "1221fdcaa24a96c367f3251e4fe3ebca8198d56ba17edf813c336731c665933b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p5",
+      "status": "pass",
+      "front_sha256": "5ba64e8db8d72eaad035bff8f49c1666e088e0872237e8a3d61c8b84fd36be1f",
+      "materialized_answer_sha256": "2f1b9983a49d84e4dd406420ccb43f7a79fc774971020b290eb6b0e8150e429e",
+      "registered_semantic_hash": "e5f2cdcc8f141ab741cb99c59ba0ac33c36678f03e0c5739a8d33d1487698478",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p6",
+      "status": "pass",
+      "front_sha256": "a8791378b5ed2967faf9e2b5c7b75b845fdb4c67576b8686e89e46b8df1c4b97",
+      "materialized_answer_sha256": "ce6e42b255e592295bd737021768c9a4b45f2cb367292947be35bbcfc5d0c2ee",
+      "registered_semantic_hash": "dcd22619263005e845cd6fd2c42e11761e5054e1bb1c4cf4252fa4a3c2673877",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t16",
+      "status": "pass",
+      "front_sha256": "7a15d03d39e72e4836bcfd31277583acdbd96b9a69d19a09c36d1ce9b4a5ccf3",
+      "materialized_answer_sha256": "a221d28d9c5add2e7e48358d05300a2a773e94471438e51a97387a7590fb44ff",
+      "registered_semantic_hash": "a1e61e93c76562b90b4d4351cc297400aa93243bacd8d145466eb920c2849b40",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c4",
+      "status": "pass",
+      "front_sha256": "756fd29f3792f04e4564667d78930eeb0ef4b3982dfc6524e04d867c7dee2557",
+      "materialized_answer_sha256": "7fffc566a2aeb1263d11a30f13719c7c85ac9e6cf7c453c98e7cd0591fda7f00",
+      "registered_semantic_hash": "dc8ac4cbcb6d2192406ff5ea3cf9505c30bfc6c0b7094afa2d2986c15c31b9e3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:positive-trace-det",
+      "status": "pass",
+      "front_sha256": "ef7aacb22a74be2c4656ad3953335260b434ed0262e394c5bfadb9940926fe69",
+      "materialized_answer_sha256": "c248dec9c62c8df222a52549bc314f4d353da0047c476234d0c42eabcea19abf",
+      "registered_semantic_hash": "c09a03496251808be0ec929f7161d1c9326eb7fc1806993af8879786ce7051ab",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t17",
+      "status": "pass",
+      "front_sha256": "8711680e57e680181ba6c912f7f65554d9b7527569bdf862e54d942a4d7c3f65",
+      "materialized_answer_sha256": "724c08b0767693cc2e6843b0a49bfa44dc9dacc7db3ef0ea2e4cbfe4610597b3",
+      "registered_semantic_hash": "12844e189a2b61cd334d7db5b00c16e4067e5c7020f85732e42d14916fd86b15",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:sylvester-semidefinite",
+      "status": "pass",
+      "front_sha256": "22573650e9572049b543b7bac8f2758346fdcd1fb11de93aee1c089427717082",
+      "materialized_answer_sha256": "81a449bdf9d6b4a1e7407c60ce50464a777ba44cb01ad778afa3903facf0cc5a",
+      "registered_semantic_hash": "69a1c78cecfddb13869108478b4e17e86c14db957e768f5c582702012d9c7419",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:symmetric-two-by-two",
+      "status": "pass",
+      "front_sha256": "618ebdd0f421320ae2b104585fc76d6828132dddb45accf264c2e704a2fe5b42",
+      "materialized_answer_sha256": "904e3f64a33122aa76f8099848e657bf9b320cea18879cdd6155616b0b39b9b4",
+      "registered_semantic_hash": "c5f01651845a8193b388bcf1a1e60a106a4ab9666e04ea341e1cc3cc5b4e9869",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d27",
+      "status": "pass",
+      "front_sha256": "1caa130b45cf3941317166715486ccf00e19b0b311cd4533e0b739e9edf4a2d3",
+      "materialized_answer_sha256": "5f067f8d1beca130b6f2c2b1171f8390beb0e855130b5425d43b5f78b9d7f6d3",
+      "registered_semantic_hash": "d1001aa91f874fd5384f4410cc65e835047f609ce37de8230d7bd96e64faf952",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p7",
+      "status": "pass",
+      "front_sha256": "2db55a4b49cb9990b9e2072571d12eac9fec9d030db272e60155ef046f8da06d",
+      "materialized_answer_sha256": "18e9f6fb592f384e3af76e768d05c8194a11dbdd299e0ab2d2fc279792a68537",
+      "registered_semantic_hash": "075f14e0494abbb079328049bee3553e488d7c1e753b79b3817594916890b6b7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:liminf-oscillation",
+      "status": "pass",
+      "front_sha256": "9c5b989b329914ebad8341c00ac2bb630273e7e1bdd74d0a23af46ecaeff7420",
+      "materialized_answer_sha256": "6cd251218cfe653cf3ff270da466440ad12035df5a3eb1e7bac9bbb4d0ca0152",
+      "registered_semantic_hash": "69d930813390a52fed20be29baae1d498283f2ad0e86446203a9f97c4b237a00",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p8",
+      "status": "pass",
+      "front_sha256": "52c1654ede9c47791241f2eb93a105ffb9f48fd431ca5154242cf81a42abd243",
+      "materialized_answer_sha256": "d4a4b239ba855dd739cd86ec1df72876fc7adab98a44cfa525278eb0a85d5f6a",
+      "registered_semantic_hash": "975f6eb2f6ddeeb978dbed4fb6eb536b60c77462a5193b658252c5ee45109923",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:liminf-epsilon",
+      "status": "pass",
+      "front_sha256": "7678f2a7380e295e55f1ce3f4259a4bb55e894d68251a863e6cd5a9058749223",
+      "materialized_answer_sha256": "c745955f3a115ec0bc432b21015c298dd791917ef19f99b7b67021c51e836379",
+      "registered_semantic_hash": "a351d5f64fdb34ee350bdf66f396878959ab3b6fd4d2da30c2af7c60910b2dad",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:liminf-eventual-order",
+      "status": "pass",
+      "front_sha256": "c0fa1d2e4d52038982600951512b74011ad5c2745649a15890535fa911e0fdf2",
+      "materialized_answer_sha256": "3cedf0b3cb63aae0ec2cec655575203e80681014250c8f09c6c8fefefb61335e",
+      "registered_semantic_hash": "0a5c4edcc942079e8c792c78d5d355b724f2f2f842b8b390c55dc846f1788c8b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:liminf-negation",
+      "status": "pass",
+      "front_sha256": "c1f3e9724fc48d92e8cdddecd2cc9543089adf18fd87881a5e1a4e6ddcba324c",
+      "materialized_answer_sha256": "d4a4b239ba855dd739cd86ec1df72876fc7adab98a44cfa525278eb0a85d5f6a",
+      "registered_semantic_hash": "6acc741c4e777be87bd1df78f73141e41b66fdb1b51d655dc04d2f1272436e0f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d28",
+      "status": "pass",
+      "front_sha256": "46a43f48ee29106cc29afc842e8980c438503c5609d23de9ec44481b3d3bb41a",
+      "materialized_answer_sha256": "f8ae6f7f50b63b96e6da7553da8a1848445c6278d038969df4844f7b2f23ba16",
+      "registered_semantic_hash": "794eedca7eb29eb62e6845dfead5582290ffaed22cba8f0528b24e47da17dbea",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:gauge-triangle",
+      "status": "pass",
+      "front_sha256": "031aa8a88fb99d2cc4d16cc6595f1d00428ea97a5e77debf93eba595af19908b",
+      "materialized_answer_sha256": "740de47711b44438cf1b808ab7e7fb4ef0e0461d7c855893828d5837dce7c543",
+      "registered_semantic_hash": "9f4319f5b6776604a6cca69e1347b2586f823210a0e19cbcc233ec7c9021d5dd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:sphere-not-convex",
+      "status": "pass",
+      "front_sha256": "38b12afe4866a25fc02710cf0a405ea23ebdce7f73d58ffced488492a8e4a8ee",
+      "materialized_answer_sha256": "b99ced382bf4bd0c6e57931c02e732d650862c0b9c303968f2eddef0c367d837",
+      "registered_semantic_hash": "8f1619debc82a17707bd7d23aca8c41b5e05e326cb1a4407ffa534fe8eb8b9ae",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d29",
+      "status": "pass",
+      "front_sha256": "0df2a0320615a1600dd26a4e8861c6fe48fa49bf5223eef17ab7f89056bec665",
+      "materialized_answer_sha256": "762feec42d3d979c9a212cf9f4ae9bd5baf7996cf53d23b48951f1a6c207f983",
+      "registered_semantic_hash": "c4c90156a659033b18f97f03b82c6f6571912edd5c6b920357953ac7fa2fc0d2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t18",
+      "status": "pass",
+      "front_sha256": "784c06d8d2db59581a068911b1b01abe858104621a00b0878be67c765d516d71",
+      "materialized_answer_sha256": "aa4a7b9a34d63bb47add53819c216ea0e06ad84c39102ec22372e0347bb7fe15",
+      "registered_semantic_hash": "5f6ff0bba574b8c41112ca99e6e8aa7d9d2c90d0a8c7a3396eb877ed233b4e0b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:affine-image",
+      "status": "pass",
+      "front_sha256": "ad94e04a87dd716231383924fdc52dfdeea291b9426dfbe7fc6d3a5cc1f2ae59",
+      "materialized_answer_sha256": "bfbe44eba75d39600e73059ef87b7d9ad03ee14f8f6a14f9226c8530b3f3e478",
+      "registered_semantic_hash": "7f90cda7f4f4f1e222404bc0cabf0ee44f889da8bcfca3822f071d358298e29c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:convex-union",
+      "status": "pass",
+      "front_sha256": "223a85bf4beb8ff0c56f346ada81de692c6bc7f7c0b6c22663a357e124a2adf8",
+      "materialized_answer_sha256": "ccc0ea58cdfbfbbd61c55dbecf8eede27e0f6512fd7f4aff150287e77171a8dd",
+      "registered_semantic_hash": "8414ea1266825a82399c2d0826bda13f4a61d0f3ab1c2be42e3c41897f71b9d9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:polyhedron-convex-closed",
+      "status": "pass",
+      "front_sha256": "452fb4f5e23c399a3e65d98fed8a4a5f90f5b74188c33fc435a05be8861c2dfe",
+      "materialized_answer_sha256": "1c313875a531079c3dbe8547646696b79c1ae6194aaf5d3e4eee2fde3607067b",
+      "registered_semantic_hash": "8a19d026b5ca6cec440b6f82f993240209a5df981c64edaf09f35ab5db098d70",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d30",
+      "status": "pass",
+      "front_sha256": "fe9226e6f46487d5725df0a04aa33c86237cd2044d75462812b6a0aa688abcdf",
+      "materialized_answer_sha256": "7cad02209f0a58d1929828351bfcdceef6391f95e1c44b2540d14aeaa265451a",
+      "registered_semantic_hash": "58b02dafb62565b924c0b0d3b3f8295c761e90e115764695d0da1be4ad0281e2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t19",
+      "status": "pass",
+      "front_sha256": "81235f135c380d9913ee58683313402d0c3b414decd655002a7502cd6be888a4",
+      "materialized_answer_sha256": "df1cf8b3bd1cbd34e84b8eb4c16502b58686664d11877bd61d8973b5efacf26d",
+      "registered_semantic_hash": "7b8e8ad31342c0753bcf3ed32613ea0ce71e57964c27a36ab341c0c2379ed6a7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d31",
+      "status": "pass",
+      "front_sha256": "0ce918d86c7ff0da466946d6dfa709cc2db83cd4447f6452c2b544be96537f10",
+      "materialized_answer_sha256": "4ef825cd42427572534a6ca4b82fcfa9ebf474abce154477dd57073c1c2549a3",
+      "registered_semantic_hash": "fbeeff763490b0141acfe717072bf158c78b13ed0b62efa20435696ea40d6af3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t20",
+      "status": "pass",
+      "front_sha256": "4d0f427951986dc3ede16fc5533306ab271cb8e32f857936f9b6d14089c994db",
+      "materialized_answer_sha256": "0ac07cbbf292e24596c5647b8d503b9d99a1fa36970388297ba2a471b85431d4",
+      "registered_semantic_hash": "e2caab30442d88856de01a35f5379d1c6619e8005827dd841eee216563c7fd55",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:minimal-hull-two-inclusions",
+      "status": "pass",
+      "front_sha256": "93c0ab1d463f9b16d062e58c284bc6e8fff04787992b1ebce426f25af8b07106",
+      "materialized_answer_sha256": "48033b0cc839dc75cb45bb2061cd72cae1980289d36ff7796a3449009c3a0432",
+      "registered_semantic_hash": "e3274874c1cf5d87a92f7e2ceea460717d0654e964f72cf0f0ca533b286de226",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t21",
+      "status": "pass",
+      "front_sha256": "794bcecda09d629482306f1e494b1b16b1c5cbcb185ea4f19febc8b73633bc8c",
+      "materialized_answer_sha256": "857b349a8f3d9f273a583b75c9e9404e43d5361863b53caac71dfa781094794a",
+      "registered_semantic_hash": "151d20a8f203af58c37ac8c068d1815509fc12182ce5afa5d0066d3dd032894c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:caratheodory-zero-weight",
+      "status": "pass",
+      "front_sha256": "63551cee581b328b30d828b478fb633c8b3e663a9577bea0580a3346c60a4933",
+      "materialized_answer_sha256": "4dcd436d4aa1c45cccfbe96fdcdb035c37df429ee1b97f6e9c74d779e7940543",
+      "registered_semantic_hash": "0e7a6c1f14c70cb9cc81871a564473280e7051e106b39f33da1dc8f7a51c1fae",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p9",
+      "status": "pass",
+      "front_sha256": "4cc464230b13a51368576fdd1c0d929bba913f680de8a09ecdc2ee3696538863",
+      "materialized_answer_sha256": "8cc5bf388421fab72cd6c1b1c2c96a1f8ca639e2558cf318f6a284edeaabee75",
+      "registered_semantic_hash": "a67c80f7919aa5e22ad2c10a9f57bcd9c43d90220cd066a4633d2499a543c730",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:closed-hull-limit",
+      "status": "pass",
+      "front_sha256": "d2a47344a9fb25fe2950dcd366118ce30e5f96a9841638f042f41ed306cd0b9c",
+      "materialized_answer_sha256": "9a738c3641a2be0fa20ee123a09ff327ad1ca5a10fcac5fe62657ad29f4875e6",
+      "registered_semantic_hash": "3c303c431fd8b4233cb8ea5cec16d14ad2c2c31e50cbf37127247453d0424b0f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:compact-hull-finite-domain",
+      "status": "pass",
+      "front_sha256": "4a301368f311f64ff63628259df52b8775b1d6af9383c54d09474df2100fcd4a",
+      "materialized_answer_sha256": "dd26d0e5b9bdd1a76e0ba56c0ca2f4155b0c4521b9588373394c16098f879497",
+      "registered_semantic_hash": "7c775ec5ff4731685cb3f23d3dde9ab583bf5f64afe553bef9df7b8b6605b622",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t22",
+      "status": "pass",
+      "front_sha256": "21db6bede9171f0634d365d06b203217758507836fe34bb9da0a07fe6909353c",
+      "materialized_answer_sha256": "e9e6702b353dab1ad60d5388f2920fd2a016ac36a235596a4d44b5430759ba83",
+      "registered_semantic_hash": "fa569c1a74ac8a01284a4d8c8c180e8e48dce52c78f2f51c8406c05694d43d6f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:closure-convex-limit",
+      "status": "pass",
+      "front_sha256": "b1a1b7705804530581f1e18ece4af4ea6527e4c0f59111760813b55ba4f06446",
+      "materialized_answer_sha256": "729ee09746cca19fb815889ffb8d711abc23be03bd905c7bb2512e24759a1072",
+      "registered_semantic_hash": "72106e94e4fd27f63f12efd6e8acfe5059fb56b59841f0d4f9e5f6479549cc70",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-l1",
+      "status": "pass",
+      "front_sha256": "9287d4b9e9df37124d9b91c68c062634f99c4ddd2b9694024860f1f3fd401ce2",
+      "materialized_answer_sha256": "b2e044d3caa2f08c78a99474e9090b883298d87838becc9393affc86844b509c",
+      "registered_semantic_hash": "02111757c2c350044ea24535357ac1052f8042df45054478cf15810cea6d534d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t23",
+      "status": "pass",
+      "front_sha256": "ce29442f6b17149c31997435f6eaa788c04453c83eb5a78ac88ce860add4c876",
+      "materialized_answer_sha256": "1245957909d255a343ffe8954a8cb097a27172cd419280663ab7c4d7bdcb82b7",
+      "registered_semantic_hash": "bf9f1289a8e672e86ca2820f09e085d0efb187852a6b0289a08859f441760819",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p10",
+      "status": "pass",
+      "front_sha256": "de06bab3aef8f455a655e7f237539009bdeb0684a705566d9f83e04b9ec15e1d",
+      "materialized_answer_sha256": "d8b22628fb82ee1acdabf46d29b0ecfebefa5dd6a9ce036c66e5761d13d795cf",
+      "registered_semantic_hash": "281103e33852bb1fc725881c37b5efebddde052148f7cd14a2c6c066015e7e2a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:relative-interior",
+      "status": "pass",
+      "front_sha256": "cfcb054bbd9524ad9600c21a1876464a3cf464bb42009951a3457bd708d849e5",
+      "materialized_answer_sha256": "fb6e05c9962062dee4380e01fb75a46871c34716771d478bc3338c9543254d3c",
+      "registered_semantic_hash": "0b430377f1581214360a79af428f386c610d58096b0e97e21405255a9f6ead16",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:segment-interior-endpoint",
+      "status": "pass",
+      "front_sha256": "553aed82d29a6901f07e013948420c6604c8f81ce38c04dac128b4c40e037447",
+      "materialized_answer_sha256": "e7dff4e3eb56b29dc5aebed8cd9db1363778cd5510125ad9ba398a29f502d63b",
+      "registered_semantic_hash": "1330cb966c5a54e6cb3da9093ed6fcdaedb19dd1116f87a17891522634902984",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d32",
+      "status": "pass",
+      "front_sha256": "7cc7916a7c65233eb961efed232f066cd2d3605adf96bea1aedbe117ebbaa526",
+      "materialized_answer_sha256": "c4ea2bdc93f013ad2f8cb94a977f6f3608ba4da97255dfe494ad3913dfa5cb1a",
+      "registered_semantic_hash": "2316d9f2ceea0679f01155373b8d2efc48252983d82927711afe53c20f38e779",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p11",
+      "status": "pass",
+      "front_sha256": "9b093f2bbe22ffd5f821c3d7a4fde214cbff40638b0364fbef798c5849f6d869",
+      "materialized_answer_sha256": "87d8b3d79f9a8a7dd446e5c89f4fb88a786834a94668564e852327ad531f6ac6",
+      "registered_semantic_hash": "8fe6a37997ec0f99ab11777aa91ac37e4466ad8d01669878809eb2b75f169358",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:cone-addition",
+      "status": "pass",
+      "front_sha256": "7ef34f5ee8f0936e0d7de0fb63508126a685e078e9e0faba78708462d3ee0cf2",
+      "materialized_answer_sha256": "2f446df4c6ebf2a4d46e43deabf533b41c906582a738a7073d0c274df8e92e26",
+      "registered_semantic_hash": "7085dee4a724ada4822ee7a6f9fb113f0dc0d99715f49636a5f26bbbffd7836e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:dual-cone-inclusion",
+      "status": "pass",
+      "front_sha256": "a80b2b5c01f4c5db14f772555433dbacc70bac45bcf5dd4880ad423864735c51",
+      "materialized_answer_sha256": "f9aeae2a3a0279af6df7bd0405899407c74e28385663f4bab7c8afc673ecb5dc",
+      "registered_semantic_hash": "5c264dbbfe8e3b635ba148dd6bf1625a9f61c6fca4925c64bdd12a4bdb5b9f4e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:normal-cone-interior",
+      "status": "pass",
+      "front_sha256": "7af7247d39f979c68c86565b15fb7f172c5a6d1163be2a84caa48db401467af0",
+      "materialized_answer_sha256": "2e2b6880cb00f41561f510cdc21d98efb6bf23b7176abda8f2b2aed09a54a9fb",
+      "registered_semantic_hash": "f7c1302459abaf5d4d04819674ec0e8be5094c2fcebe25fb6980910fe2f3d518",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d33",
+      "status": "pass",
+      "front_sha256": "d4e1a41b167622ad93b9c17d71155d849c2032deb3e5298cbb5c65347ffc3eb7",
+      "materialized_answer_sha256": "d0922a03a62032572862ebf7514cabde7f820007e0917e5d7d2b20b795edae51",
+      "registered_semantic_hash": "737441d368ba1d44dcb77937a844e40fd59124b659140aa48b7aa6c2d2773546",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d34",
+      "status": "pass",
+      "front_sha256": "292faf9349028aa79e311545b97deed7dd474d4c4c53508b43adaeae7f7f6ee4",
+      "materialized_answer_sha256": "8819370d95db94c92106db0d23d66222f8d51dc124fb86b2c6d44710397ad4b4",
+      "registered_semantic_hash": "b4b093a5c199a5d212b305496d9cb810de636cd6a211ec442cc3cf24fb7320c0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:matrix-extreme-rank",
+      "status": "pass",
+      "front_sha256": "adac687be395c4ec58f0e42b31644adc1b5c2d2187eb7b78827de9e41783ec7b",
+      "materialized_answer_sha256": "c17a4e3abc6074b5600b03c03f1ac5734c3bc4b6bd529b387d11f747c4ad040c",
+      "registered_semantic_hash": "557c6ccd535cb8f33dc81fee821d6a21ac82e9798d6de70ae14c067ddd7a6ef4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:orthogonal-spectral-extreme",
+      "status": "pass",
+      "front_sha256": "34256200761fd133327a055376a952c00ef69e3b1bf1bb221afa9e3f8bd595bd",
+      "materialized_answer_sha256": "0887251efbecacf2d72f8c5a0465caca5b1a11ce9c0023d3b2afb77814cb4f04",
+      "registered_semantic_hash": "1931b541365fbf2b63d982a4efafeca53202c92abd0daec953ca6e03e54114fa",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:affine-extreme-transport",
+      "status": "pass",
+      "front_sha256": "2e35eb7cd26616823465c3354ebbbe2025fab9ce5f8e0d1dfd1feed9f485c87b",
+      "materialized_answer_sha256": "a5f595792b3963d0831b07a2a1fcba159e955b9298bb58d92d67801451793f7a",
+      "registered_semantic_hash": "0122148d387d73700f7e4036030fe992f0f7e1504314c3daea5636ad505ad437",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p12",
+      "status": "pass",
+      "front_sha256": "54403961cb67b96256be107d3e24f7735c74db77da2c056719b97aac2b73b164",
+      "materialized_answer_sha256": "1811f3b428ab8c5b861544fa926665c447eaad407ddd376620dcc503e958d4b8",
+      "registered_semantic_hash": "616e8b4d671759693613e8fc275a10c1c28592bd81d8e9e22f0c20aa7a37b3f4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:exposed-extreme",
+      "status": "pass",
+      "front_sha256": "15c9370b6df11b5b89d6d1c4c40a81c49aac574a9e1201907b8d472b4d3c0ec7",
+      "materialized_answer_sha256": "af5fc4b815e9da20e76a2b1461f5d1e6891461f359279af7f120f472f6adaee9",
+      "registered_semantic_hash": "1139bdf86a9c0c9cf0dc667fde6f0dc56d2934ccd58b778dbf8eea5f1fa4608b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:extreme-nested-convexes",
+      "status": "pass",
+      "front_sha256": "7f267e589c9eec5ecaee1264ba9dcb646886b74d4e131070df7a4a3329783818",
+      "materialized_answer_sha256": "8a63302ac0135ff07044e61d4cbd537ed43664b281dff8b58227dcc3a7a6cfc4",
+      "registered_semantic_hash": "458a075ba739631ba7fd1498df636cc9e6e77b37b36195acf58221e718d806a1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:exposed-vs-extreme",
+      "status": "pass",
+      "front_sha256": "e3e7776218efee3aaf94d8a6182029845dfc0518acf3917275b4c51b4d4ad692",
+      "materialized_answer_sha256": "3df47eea735e84d9304ec8b07a27cb04ba9a338405680807531f14d042ed8602",
+      "registered_semantic_hash": "1e06f07b16bda3801a24cbfa3acafb1b066834a8fb177a0f62c79ebb50e497bc",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:extreme-ball-one",
+      "status": "pass",
+      "front_sha256": "ec4a72ddbaa868743712d1e280b2c0453fc5a2e4daa251a41d9933952fae59b0",
+      "materialized_answer_sha256": "c0542b94779d29822a6ed2a9eefa982b736fe562c3ce6fcb2df4eee4eb71c6f5",
+      "registered_semantic_hash": "f9e98c87f41ae9c9d735fe8a07ae36ebfa8d6f95286f074b45e88e1de14e223c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:extreme-midpoint-test",
+      "status": "pass",
+      "front_sha256": "37049cbde79de5578ddf8e0304f95483907fcaf2b1abd0b9ecb91e5ad9ba9c68",
+      "materialized_answer_sha256": "9e3aa93a1f8b9f27560b77e7115fdaa5d457776249077a6b3f395912464661a4",
+      "registered_semantic_hash": "7c9a9c7963f6a8675a32a0345dca69d02df1b910f058a8b6229c347d6b0a18d2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p13",
+      "status": "pass",
+      "front_sha256": "8180185107782e84fdc8b4a2fcb461af44efb006e7554d583719f14603f72207",
+      "materialized_answer_sha256": "db28ab01805ebb9f3969ed6b5142098a0c48be05e012fccdc683282aee5ca328",
+      "registered_semantic_hash": "dbfc92a6bdafaeec3460085db962d84d0ddec0838f89f238240ef1cf3f9118e2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p14",
+      "status": "pass",
+      "front_sha256": "22261ad5d70d37a083e19c00800221771e091720137a11ad5edc97874202b6bf",
+      "materialized_answer_sha256": "01322223713ce6c743276db92ff2af342fa7c51b27d7ef1533f02f90cafd9540",
+      "registered_semantic_hash": "8daf63748bf060b2df57722399d6a64426297c266f0af399e8b7a4ee27898046",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:farthest-extreme",
+      "status": "pass",
+      "front_sha256": "6b050935a0f1e0754cf6f10f23817efda0c73885324eb9024565e2e72fa9ced4",
+      "materialized_answer_sha256": "894cc8a86f0ac4fbf0875442e389fe49c73da437f466d20b1ddee2754ba22fa9",
+      "registered_semantic_hash": "549b9b87a95aea0924fe2628f350eeeae8aed73ab7416e6c426bcb8dee2a831d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t24",
+      "status": "pass",
+      "front_sha256": "e49c97d625f80c669fcf470f9103df860c42ebc9dd36665a70d344cad1a454cc",
+      "materialized_answer_sha256": "e0e536b8f818bded05db924ac9e1d24439df1414d95b6247fe977f45d3edba13",
+      "registered_semantic_hash": "f4f264f95c61a3c85c80c7372b608b04447d58b63648b15ed8d09f1ac32b6e61",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c5",
+      "status": "pass",
+      "front_sha256": "3986b796dc7f1d22b6685526f932eb9c6dd942d4627ebb305389ac1d5f7790c2",
+      "materialized_answer_sha256": "34718ff615e2cb7bc583eb6bc3024a6f4e9186df496476fc43cde7f1aa466d5f",
+      "registered_semantic_hash": "2c19e24b4ca7e4fcde64139add20316ce884825bc0b74fb4b8bcbd773e649cf3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p15",
+      "status": "pass",
+      "front_sha256": "eab100067dd176806527163e1430bf575fb76816be2668ef56061c45bfb50564",
+      "materialized_answer_sha256": "fe6bbdc7e320493ea1d3c545b26a5d8d08d7af33bf772f7ea311e271b95a1dab",
+      "registered_semantic_hash": "6f4ed7ba4dafd3568eb6652a2e7bff47070322a79a8745ac89bb049efa7d260d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:indispensable-generator",
+      "status": "pass",
+      "front_sha256": "6cb25896fdbbfa0ff87c11bda715f54f2fd0f39e60c27fad39dab321eaa6c61a",
+      "materialized_answer_sha256": "af6625968986d0d849e55f53eaa396dae4a539f3b4d0962dd08d3bb13070b7bf",
+      "registered_semantic_hash": "a039768cb85b347a93878920892688bdeee91edb269c469eb9f4bb21d86c8a1b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t25",
+      "status": "pass",
+      "front_sha256": "ee35e04031f401bc497c195d5fe7d353d68fab66e4149a7f224f199d79573708",
+      "materialized_answer_sha256": "ef3b26729827d497d6189875cdde90305ac9b0ac7ad158b320b2b6a397d53091",
+      "registered_semantic_hash": "2b95cc9d8237bbbd5383b749a98e472c02ad772c899744d0805f97199988af90",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:bistochastic-two-by-two",
+      "status": "pass",
+      "front_sha256": "4f9e87938b94f328dede3b96bf4c00b97da9856fab00c9a0791c79a249371bc0",
+      "materialized_answer_sha256": "d2d33cd699d8e1c111d18a7777391c9e285572f8f993cc529b879ca003308106",
+      "registered_semantic_hash": "cce0fdbeb34c2c675dcab351518fa0c0e301367c688ebbed98ded44fa978181c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:minkowski-hypothesis",
+      "status": "pass",
+      "front_sha256": "b3c11caa68a702ab400aa6f7dca44496de8842bb6af523132a5ae59c534bde74",
+      "materialized_answer_sha256": "4b09c8ef12fd06fdf4b6ed0afa438e1625fb386866c95f6f3f4a10f559c0ae1f",
+      "registered_semantic_hash": "89f11fbba2ac2bc0622a97d54ab062029126138f0e8888b64fdcaadd9b8ba558",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t26",
+      "status": "pass",
+      "front_sha256": "231f923d94439279e6e8876896aac240b89368bb058ceefb0306ed5813560359",
+      "materialized_answer_sha256": "e24a6d65e20e56de9126fdc7b64a0583e135bf5c75067274a51c37821d830cef",
+      "registered_semantic_hash": "4e378fbaa8d76e9293d1f0f338c30757eded49383ea608227c55685adce22d21",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:concavity-definition",
+      "status": "pass",
+      "front_sha256": "f572652a8e68e8b80829a3deaee241e59de907d168bf9ec275aa268b203c044b",
+      "materialized_answer_sha256": "a2285969aa08bfbcd066e19fb77a9276b16c74be401d922aad56bc5b4f8e0c78",
+      "registered_semantic_hash": "ba8285c05bbbb99bc099ad4869b876cd00a0b50440a3245862755f5a1e8065f0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d35",
+      "status": "pass",
+      "front_sha256": "c1b9687b32107b19b9e957b50dc76c1f94e41e673fadab4ac8b7fbd16129fdf8",
+      "materialized_answer_sha256": "bbef3b46318bd3fcdb6c5da3a687b6b24476699948e9a750cdb921431a535ee0",
+      "registered_semantic_hash": "6e7691b65c7405e81771b0806a919c07300c7938ac3f858b3edf1d84f31dfa7f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:strict-convex-definition",
+      "status": "pass",
+      "front_sha256": "d4655882d7ee6d86c1c1c526ac2e31a243258d9c73c6d02975802a15f3d59f53",
+      "materialized_answer_sha256": "848bd8d025718c32cb65be1752fb6a402c111a54bd03693bdf1f5d64d7647cd3",
+      "registered_semantic_hash": "995a2c8d67ea59ef8202b17276143b45406e4de764852f30aeeded6fb9633211",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:norm-not-strict",
+      "status": "pass",
+      "front_sha256": "859a8cf929542861ffc42a8363e316ad7625d76c7bc19876c057c7063c0e295f",
+      "materialized_answer_sha256": "603aaef962b2bcb79ff2f85eeac553e23b4c1d00a29f2a22c3caaf47366d15b6",
+      "registered_semantic_hash": "fd69bf34edf77ce57399539b87a2185b8e67cf17c6a3638c08f978a8c6deabcd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t27",
+      "status": "pass",
+      "front_sha256": "b472f2de6b096d7ec6f03219435ba506c16a1357e700cc69aaeb61026c9647b4",
+      "materialized_answer_sha256": "67521165a55e26b95a8dd3df74c6a36b08d7d8bc83aba3d68cdf00bf14fccd60",
+      "registered_semantic_hash": "14266d3919b1d0d8a0ffe59861bb2f279e136bbd5ded6606af0826077cdf801b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:barycenter-normalization",
+      "status": "pass",
+      "front_sha256": "3bb73aa0ebd5fbc99f3d2679a4ba3b3b419a3e4db56d84a4ea682c2abff57d6c",
+      "materialized_answer_sha256": "8a90fb8cacf2d3bad4fd6443f1da445d74b7b5d15e6089d9a68b70eca1af1a5f",
+      "registered_semantic_hash": "822d8e623b94c54d5d3eec745f585124f4423be88ddf0220f18d5e6d455ad481",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c6",
+      "status": "pass",
+      "front_sha256": "c484fec68d94b151e10413ef83efee5e002cefe99304cf5146e19ec94231a8d4",
+      "materialized_answer_sha256": "8c04da847899b3950d175021157d0f71f7c76ead1191924e84226d2eb6800128",
+      "registered_semantic_hash": "54a9098ab883252239837b5641f347fe4743bb58b3dd34b7f9072b661634e9fa",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t28",
+      "status": "pass",
+      "front_sha256": "f281d6f195a6e83cf912415dc4dfa4e13410d4bafdba429883d43c63b8193016",
+      "materialized_answer_sha256": "ced113aadc80104aa6980c6a9d0d65342e0fbaec810f0c776293a66b0b580984",
+      "registered_semantic_hash": "0187e62bebda240ba9f9e373760051f69f00764beb99f2c0b0308d1da6e85edd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:maximum-convex",
+      "status": "pass",
+      "front_sha256": "fa2c5f9d4be49eeee62e9975bd5960184371c027ac8fc87306e0e0bb6def4068",
+      "materialized_answer_sha256": "88e57483c70bc063cc94e8b53ccf3cdb67be08fe9d8940ef9cbb0be0c19a693a",
+      "registered_semantic_hash": "dca7e8334e86db62730a71239f41ac2f2be21e8a936af604590cd894548ce6e4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:minimum-not-convex",
+      "status": "pass",
+      "front_sha256": "067af981b10dabb4d14e5257cca661a7d0a2c7471c7ba76840ed86db682e3e3e",
+      "materialized_answer_sha256": "4b78aedf9e4e8be7727bb78b46dba9bb9b761d1371f6ebd4b05d353eb9111e9e",
+      "registered_semantic_hash": "04c1367cbb0f873cb4262b20b3fd1b4a6091038fb52fc0d250a701023b3e3083",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:product-convex-failure",
+      "status": "pass",
+      "front_sha256": "cf58bffc1e885a7cf319dbfca4b372791bde21f7be9ace2444ec0aa66d6758ba",
+      "materialized_answer_sha256": "4b89312f83eb2a1fcbe2145191c7b31efdc7cff6cb7d40fcf35252c4640375ba",
+      "registered_semantic_hash": "e83d1ab978fc99158e0daab80767a6b522321786c240100d22345d57b4cc3b64",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t29",
+      "status": "pass",
+      "front_sha256": "d6a27ebf67b6bd912387a4e6c461390efab25827377428ec5f5220860e9fa09e",
+      "materialized_answer_sha256": "b8c4abcd2ccfdb4b0d81940ad471128931b71eef02bdf8ed46876eb873916e31",
+      "registered_semantic_hash": "cdbc155dbc210e1bf9fe97b824df8c52d40f2c4ed9012f01c35943a7bce4644e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:composition-monotonicity",
+      "status": "pass",
+      "front_sha256": "f5bb519d4e69e482853a99db527e0a0cb43160c3c5ec22a64c8d012356a7762a",
+      "materialized_answer_sha256": "57adeda74872cde06c0901d0191f514c2d7a495ca2115ad6a9e03fe24629b43f",
+      "registered_semantic_hash": "e65cf11dc6f4fff13e553e3c07436c2eecd265dc101687da560f509f677a9846",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t30",
+      "status": "pass",
+      "front_sha256": "3b2e0e27a4def6f1c271247ad1dea7acf5c53bf0b25a3f5556a3a84b6db65132",
+      "materialized_answer_sha256": "ca89dfa2f79b565088c8859d7dd40a5e66e9d88c1d0eade4dc1433506ef8ffae",
+      "registered_semantic_hash": "9c1810daaf741c40861621616e6d24bbce55b12b670442ed593a225be3ac1513",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:partial-infimum-epsilon",
+      "status": "pass",
+      "front_sha256": "6c264fc081e9c1b1779cedbb7bc31d40743ac20411ae098dc03d3a7adbaebf58",
+      "materialized_answer_sha256": "1d820a3506ba4801f10832118760bbd0e875b486f776dc706111b32f91b04f8e",
+      "registered_semantic_hash": "28f12943c7d9c4d48f4179520750c918f0171cebd7536b3eadca04e1fe4b79cb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-l2",
+      "status": "pass",
+      "front_sha256": "f2f7da95542268c8252ed73cf41d9a80617e57312feb440e4cf8483cf1166a31",
+      "materialized_answer_sha256": "e785461ba8804face7b511adaa6c005caac64839b89514c56ac91f6bbca64c52",
+      "registered_semantic_hash": "254450bf18528d794c20258d5679b993f0a81c630549c652fd369cf7708ef2e9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:beyond-chord-identity",
+      "status": "pass",
+      "front_sha256": "3bc23a9f31e7e56b71bce292b835b16b8f092e7cc515dc5097b92084a1c9ee73",
+      "materialized_answer_sha256": "7890727791df9abb32d261248d08c05275b640294cb5833ef730ef911b96d8ca",
+      "registered_semantic_hash": "499d0314771dd3b0a133c711ebb50132ef1e63b0ec21e9108518fefe82c19a01",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t31",
+      "status": "pass",
+      "front_sha256": "f9ac4641c224cf042ee0e3330a29c134b1deccc3597fad4dd3bee3bcaa02b6ff",
+      "materialized_answer_sha256": "722eca677f0ab2ffe85ba7252b5568208ad483e7b89badc22d56710433320b81",
+      "registered_semantic_hash": "ccbb8efcec8f00742ce5e9ae2a678ed22e6884b633d4af18a29a5338a4fb5311",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:first-order-limit",
+      "status": "pass",
+      "front_sha256": "9fcad2016fcdee260e13aaa5ee4835db84838234362546c63c497f91b1216651",
+      "materialized_answer_sha256": "b0f521433e5a78c02cde2a57da613cb8def6bac15e0400ac7a0a5a47eb7f98c4",
+      "registered_semantic_hash": "a6909e33e7eec2931d0be53d6ee07439a8e95ecb42d145fe6a54f8464a83bb3e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c7",
+      "status": "pass",
+      "front_sha256": "7b4b237a78e21f6290befe34c29fae0044acd69fac685b53b40cf13e55907c97",
+      "materialized_answer_sha256": "4634bf64f5a9687c3e96f2934be794be13c6856f5e53a033994660574ccb3fb6",
+      "registered_semantic_hash": "2737646ec83e25a4a5732490badfd680367c228cb64370b42d871aba4ec51a6a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p16",
+      "status": "pass",
+      "front_sha256": "5a6b2b0fb55f354d3a4a7a3a2036b7eefa416da6b2a5674a486d16b5d043166f",
+      "materialized_answer_sha256": "a2eb68927f01284ccbf61207257a981e76b5af97b3b326433b4d9a3803b61399",
+      "registered_semantic_hash": "62a018c2e9f36a5874bfe0ac5b7d1f68f72a0157addf410834357c1d4d22434e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:strict-tangent",
+      "status": "pass",
+      "front_sha256": "c8b2d6f8f827c6233bdb324788532fb2d5d4268fff2a1df41d59bad74795de95",
+      "materialized_answer_sha256": "3e519448a945eccc785207cdbf26355b76f85d8d7861654cd4f8a84933900607",
+      "registered_semantic_hash": "b2668c6f82f7ce381f7d710c25ca23345bba6a26ea63b8f6fcb4addddd773330",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t32",
+      "status": "pass",
+      "front_sha256": "d3e9b84abb9eb3b21943091d9a573f672842dbf3cdc37506f455c3fcc9b04fce",
+      "materialized_answer_sha256": "e301d3b02176b35f034d34bc99fff0be4af3e0479ace4df20be6b9f03a233019",
+      "registered_semantic_hash": "2b1b023de8d7a392ec12966797cb848899383b30e63d40dfefe0297d0d0809f2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:strict-gradient-monotone",
+      "status": "pass",
+      "front_sha256": "41477eac7e15a0ca31406b88434eaaf73f7b64b7bae3fb6f46778d0ef6cdd462",
+      "materialized_answer_sha256": "e301d3b02176b35f034d34bc99fff0be4af3e0479ace4df20be6b9f03a233019",
+      "registered_semantic_hash": "516286af54a1c92e96db5763169747bb41dca4151e3337183171beb65c5157dc",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:gradient-monotonicity",
+      "status": "pass",
+      "front_sha256": "f66dfec3ef3fd4789078514a7a5274a1d95131650be27c7179ba7cd978febf91",
+      "materialized_answer_sha256": "f525840276631b5f9cdb98f54daa0ea9da148622f40807bdd8e05d0c6a26f195",
+      "registered_semantic_hash": "2d920c7094539e5f83cf371c91031462909af07b1b8175e2886f87284245b10f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t33",
+      "status": "pass",
+      "front_sha256": "d4edce382796df504b08d5a399723187daf0da530e6ab31609167e5ab8c35d3c",
+      "materialized_answer_sha256": "41e25154ce618f6c5a287f462607522cc7b4a39d5215bc939d7fad08b5826ed3",
+      "registered_semantic_hash": "68bfa501819cd48e6526d37e2da19a9f5bb0140e4b1d4654641efbc0507efb79",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:hessian-global",
+      "status": "pass",
+      "front_sha256": "1936f1314769530e960b3dab38b78376b2ee2d87a6e83e0608097baf19ec51b5",
+      "materialized_answer_sha256": "de742867b0cc41a1dac48462b497e8840f97af4df17cb97a5a6d68942f4118bb",
+      "registered_semantic_hash": "52458f440a19bde8d151e2f6d0d27e91826a08bd2ed6e15037766e1980d4084b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:logsumexp-translation",
+      "status": "pass",
+      "front_sha256": "551000072a8f90b88334620b5896a5b3feae3892b2ca24dfe7037936c4437285",
+      "materialized_answer_sha256": "918f25704d1faa7e857c5c8b81d12873a30f5807999fb26b5dca371c08345f50",
+      "registered_semantic_hash": "5c3b3af3be54e90970af575023c13b62bdf6f704456b7144d22a32f12d0e99b7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:quadratic-over-linear",
+      "status": "pass",
+      "front_sha256": "0c8d1815efdb9bb1c156df5ad1497ddabe4c1aef72d0a58957c1808b9c4f7b7a",
+      "materialized_answer_sha256": "de7b1a0490bc508c64c50856bfef0f52a8426725858bc80e3b0136a8a6065e41",
+      "registered_semantic_hash": "2c01d873e70f1826c6c21092d869a484592363426da690ec9466cdcadcf8e93e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p17",
+      "status": "pass",
+      "front_sha256": "383216884dc6a7697c2e282d38e752196794b0c9ef418a5e69a51d5ea55e8366",
+      "materialized_answer_sha256": "ea4e6ea6f9f6d156ea11eee27009250964cc3ca82a00111f82364b73d6474327",
+      "registered_semantic_hash": "91ef6d8806151aaca1064325f8eae5effee4062247755b32ce2180f13938a463",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:quadratic-kernel",
+      "status": "pass",
+      "front_sha256": "1813e85e82f4c48d40c83b5e5b37469637b61143512e5f1c08c7cca665887c52",
+      "materialized_answer_sha256": "7cc69b187ab23f5e1f4e74272eea19910362166b28227a56e5536fa734e8310b",
+      "registered_semantic_hash": "bb2a9eaa626cb6b6e841d6c0c217ce626f1126d90a2687f37ec68fefe991c2f4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:strict-hessian-converse",
+      "status": "pass",
+      "front_sha256": "ada38dc3d82b6ad6351f25d81b450150fb473ec3c5c5af96583f4af2d7cb33f4",
+      "materialized_answer_sha256": "a0a9adc076a92b7106501cc082a095289e5c5f94b7b56458ba07170b6f696816",
+      "registered_semantic_hash": "b6b1c15d6a2c336357447c7b8a9f333870cceb4b918785657ab1f73e8dfc5d10",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d36",
+      "status": "pass",
+      "front_sha256": "60aa696333e5d8dd4abded9d2491d8870c601a2f39da73bc8defa9598551c279",
+      "materialized_answer_sha256": "940d12f2e3e186da4ca3f79f5c3e7827f5565e48a8fbeae587ab0a6f05168a5f",
+      "registered_semantic_hash": "a69704aada3b10d2cab4fbd61006551970e443ddcfd563b98187daf0372e146d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p18",
+      "status": "pass",
+      "front_sha256": "2cf944e7601b5d564e8d00f4fbf63857547b54dd2a5f5be6b24ffd5cc8b78535",
+      "materialized_answer_sha256": "d0a2713d4df7e41cb6cda7e930f295c3e2d38113bb6158dc8764fc36214753e7",
+      "registered_semantic_hash": "568bb186c196210eb1382636924ede560c1667d33e5edcf9f13b83d65cf07195",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:strict-not-strong",
+      "status": "pass",
+      "front_sha256": "b841a714bea40fd789cff826232bc3af627ba68061c0f0bde3c8432dc446d783",
+      "materialized_answer_sha256": "24363efbc781e48c5da6ea79f3e8bc9ed7ee4eb8a24b0861b82189b0f086155e",
+      "registered_semantic_hash": "12b31819bf612fb01f36856cc1492f920bfecbfe39eb0354bfee91778180d84a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:strong-shift",
+      "status": "pass",
+      "front_sha256": "da50a1c73003e466f76eb0fedbc1e4b3280d3c462cecda52d774eeb554dba633",
+      "materialized_answer_sha256": "6a5b228d9ae29857f6fe4ea5f18f4f4790b7161a72b82af8cbd7530aea0f1502",
+      "registered_semantic_hash": "760a4d9bcbb478e5498b3ceee78fb4378f314cd126027567afca2e9fcc835fad",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t34",
+      "status": "pass",
+      "front_sha256": "b03d57519ee308e25e33eff5b952230da31e50974ff9d16a5efcea35c9cb30cb",
+      "materialized_answer_sha256": "3ae50565f3e05d7293a12c5b4e6d6c3ed17d4b744d398cd0e6ce44f95ab3d149",
+      "registered_semantic_hash": "74974c7519d412829b7eb6499114b1a95c9da5b31294cf5a3a2d8f3338984da7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t35",
+      "status": "pass",
+      "front_sha256": "2b5e1467847110ae90f155178aa6ce395ead0cd52d8b455669a6cb6361824b53",
+      "materialized_answer_sha256": "f84ca7163896f4b6f1cdcbd14946aaa79a526617262ecb1d07324e230f5a92cb",
+      "registered_semantic_hash": "d2d68bb8c8c7ab03ddd4fcb16d80a9eac9044643693f63b7f439ce6e59038f8d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:convex-boundary-continuity",
+      "status": "pass",
+      "front_sha256": "2bf0994daa2ec2f1a97606e26467f97d89238e6b46fadd2f36aec3dd1f15207f",
+      "materialized_answer_sha256": "b4e5fd0da6510c43a8c38cf2a1c13a3b23799bcd2afccfbf8b891bdb57e1ed2f",
+      "registered_semantic_hash": "f533a751b6a9baf21ef6f561d163641b4a4897d6a1d5ff57e608e22c164150fc",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t36",
+      "status": "pass",
+      "front_sha256": "5e6bf08a6f2ad715c4c1152c0ed025a0f241f628ae32e34e7bf093ee9ad55048",
+      "materialized_answer_sha256": "8c4ff22d6ad1980f60dbbcf5ff33beb2a8835ded4ebf23bfb2c0ec7d5019fb61",
+      "registered_semantic_hash": "51b906712be62d3ed74d49d39b7d2889b407c976cfc21f25365e05e1157153b8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:directional-convex-bound",
+      "status": "pass",
+      "front_sha256": "af8b6b7cca900de9c8acd786131c630a6353a6aefa8c9dfb3237e4f9cadd535e",
+      "materialized_answer_sha256": "dde3ef3c0f47c41fb4a4be06921f37f11489f18698c71bc9c1e767cc6a5f52fb",
+      "registered_semantic_hash": "e48e47797232bf3b71a05ffeb7de1d2400cacd4f9d3b6f74e57e11b903052051",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:convex-slope-monotonicity",
+      "status": "pass",
+      "front_sha256": "128652801e214f21477382802f826ea53ccbbcc66ac2d7377dc3ad25ba1f9f1b",
+      "materialized_answer_sha256": "a402b35bda995d66a0da7c8b9f1d842167151358349e26d0d4ab94600209ac52",
+      "registered_semantic_hash": "ae98ccaca506dd646fff4ca255e316cdd7bf569fe3b0dc48b3a1acefd701e825",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d37",
+      "status": "pass",
+      "front_sha256": "1066d09923e99b73d872f1e4febf402ad5c58f89ceb3551e8dcde73bb360b50a",
+      "materialized_answer_sha256": "a818babcb9d15ca8d8b528810b8248decc9d456a62eff74c161adf013f587a12",
+      "registered_semantic_hash": "0214d519c071938b06b4fe0afb9c8654f8947de293447e736fb8d343c6c1975e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t37",
+      "status": "pass",
+      "front_sha256": "5e471674780bd4bcfe7e700312e528d5058357a4d988b3b004401c603bc47e7b",
+      "materialized_answer_sha256": "260e5442f5b7ecaa8accbc077bb9898d78238b2f29d804c84fcbfcc5f8f3e8ea",
+      "registered_semantic_hash": "b7458011139256979d84b901d0e8eec0921a1464448528075cc0f12b1a01323f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d38",
+      "status": "pass",
+      "front_sha256": "338009c6cdead78bfa8fa04579ebcfc10e0f60012c4d484957ae0ce59a6cf151",
+      "materialized_answer_sha256": "254b9d6db0ff906750df62e9ef58ab109764cd365f164e733627ad88d9ffdded",
+      "registered_semantic_hash": "44c51065d7a9d658c576a029156e29a6d6862a6d19493cccdee0fe3f17119d4a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p19",
+      "status": "pass",
+      "front_sha256": "e47ad34b597c26a5ba040e73727b1cfd2fa0cd49b78af9ecf014abdc416666d9",
+      "materialized_answer_sha256": "b4ec83b16b7a970794d3c88ae2072f08644f1f7f69b185bc4bce5a09d698a3e4",
+      "registered_semantic_hash": "75eb282d5829f2a7b73ea0f9af84dd618ebd2d40fb9617c73ae3f14b995e40cb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:sublevel-vs-convex",
+      "status": "pass",
+      "front_sha256": "4c1015742ff2c65c30fac23de1d34cad81ad82443015dd427d48567bab496562",
+      "materialized_answer_sha256": "f856f32de289d52d2edc8dd616ad4f16d46305f063e35f552055cc4e03257b50",
+      "registered_semantic_hash": "e93140c63186db43e8f3620a3b7a78126fd078a01632eb06e5b6829fb07522fb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d39",
+      "status": "pass",
+      "front_sha256": "c0b6f3233315237d3c371cde6bf620428e53573ab0d320d97017d31010df2083",
+      "materialized_answer_sha256": "73328a0e5a265a779fdf3b6a05e24b02488be2dd02a950ae7829a2ae2e69c26a",
+      "registered_semantic_hash": "d5b7e11f1dca77afa3a5669c3991d5aca84e8bba78827f7ccbdd61d303e90507",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d40",
+      "status": "pass",
+      "front_sha256": "95fe3fc1eb7db72034b79fe9cfce5da08d76e3748c76e978f936730683a1e8ff",
+      "materialized_answer_sha256": "a32200cbe2713d1f4130288915addbcf1b7acf1dbcf15f9f4fc1a1d698827912",
+      "registered_semantic_hash": "254648677659acc031f5d966aeb751bbf4bd0bc0c8ef5a4812d1b2729bd3fc53",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d41",
+      "status": "pass",
+      "front_sha256": "3621842975c2779bcad9b77d9fbf52e35ce97e85ed1c9c2699f4e0ab4edffe7e",
+      "materialized_answer_sha256": "d5331aec305897b49c99a1c16d3d6ac78337311442f083ca0689691a78c37f3f",
+      "registered_semantic_hash": "47067fbfd7d147de1f82595129f236bb5c444fc6ea9fc445f567a20970e37584",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:indicator-encoding",
+      "status": "pass",
+      "front_sha256": "94d6737247f7a0e81e7ceeff9b20205400412340becde3a2bf6420a04aff7c11",
+      "materialized_answer_sha256": "85e32af116bf2fb00b679129721e26c2a3e4665db1afce15f67de66dfa9496fd",
+      "registered_semantic_hash": "1a89d9fb3de344d2cac92490afbb9b394b6b4c2efb0e06e6bfe73c0bb93d72d1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t38",
+      "status": "pass",
+      "front_sha256": "33f400026165eb200ae942be5f47f99b429942ec8e48519323f0f9dec667cd4f",
+      "materialized_answer_sha256": "fab7068564c70540a40fd6b0cb03327cfb7f0b3a607f9cf3c67b69e5ba7b7496",
+      "registered_semantic_hash": "32a9d2ddf4069d758116939636d34a667e08a0fce5f2e59410e78f6dd24b96e5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:epigraph-segment",
+      "status": "pass",
+      "front_sha256": "8356786cb1ffd8df963691945b41c6c12ce17604d0f073fd597ac1d5f6774185",
+      "materialized_answer_sha256": "40c26c927243fa0852c5798bf7badd93cf85bb86ce4e5cee902d8d9e4bfca2a8",
+      "registered_semantic_hash": "c58dc58ee8c41b80c57d17604f82722547a92772a14d97331bda1fb4607133f5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t39",
+      "status": "pass",
+      "front_sha256": "37917449229e0580d1f92bbaa40395ccdbad6134d0528c2beffc09e720be369d",
+      "materialized_answer_sha256": "2c20ef7850ed0ffefef9ae543826113fe2579d49f9444d685534646fc58865cd",
+      "registered_semantic_hash": "973adb181c61ecaad458ede565443ea1bdcd95cf563215eb53c1550b83cb4669",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:supremum-empty",
+      "status": "pass",
+      "front_sha256": "e8c31868ecf933583888ee2914a4316bc972f7bcc08eeda3f8511d5cb0d5e503",
+      "materialized_answer_sha256": "49fff98474a07aa243e05f4c0d0df6a3207c9e5cc0fee8d7b2239fe1e453585b",
+      "registered_semantic_hash": "da095e86377b56621383af91353ee4a6104a31c0fc3b5e5ffed551a1cf93805d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:support-convex",
+      "status": "pass",
+      "front_sha256": "393667d4e24aeaa1e45eb49c2115a3f3b7596d255898adf96b5c33dfd29ee941",
+      "materialized_answer_sha256": "84006467eedac78f97b0ac89f033219e2280eff3ade8a3deb2ea6b983dceceba",
+      "registered_semantic_hash": "a890e791e17839e81c0243a7f8356a2e1be4b1cbe439573f8835f37ea91895c5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d42",
+      "status": "pass",
+      "front_sha256": "0e3ae59852f31587be9bbeeb8d7add1488ca492ae60ee2542549bd75b9665e5d",
+      "materialized_answer_sha256": "396f7123158a74726b61057ca220812a3615789a2bc5359cd1b068a333756c4b",
+      "registered_semantic_hash": "589b7b4b9058d2c267c2bf93f28a259828c9e4fe31911e64aedd4ae724655189",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d43",
+      "status": "pass",
+      "front_sha256": "2030b7040ccd84a7f07e63e532465e78f10e9796fa6d7eba45f1f1a2cdc7ad78",
+      "materialized_answer_sha256": "187de06619a6f0e70c4b30afa7d81457ca8c52ecf14ec4452d1ec8b7260205e9",
+      "registered_semantic_hash": "9affb0d94401197d0018b4580982625587f6096b329f05e8214b004f2a2bb03b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:gamma-zero",
+      "status": "pass",
+      "front_sha256": "58b54aa13f1fcfa68fedeeaefb50207777089e9eb63156f578704fbbe43db123",
+      "materialized_answer_sha256": "2e0c7f518bc9b607b28f8f9c2ac5d2ad1da796da61975bdff44e4994c98652c2",
+      "registered_semantic_hash": "87c2d6ba065aec39f4e88acd1c139855f9e05ebdd4927fd30dc8f01b83b9a1f7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t40",
+      "status": "pass",
+      "front_sha256": "6a8aa9e4760da1a20ef8ff4b0cd6cb9de29256f422d6be618dbcf5266ab4c5af",
+      "materialized_answer_sha256": "e7b93660b34728f38326275803bb3bac63db2446d4a64c94ff3293b806602be4",
+      "registered_semantic_hash": "77e615a7d562a1e4b684a8764d20bf1898636ba5e68693b6a48e0ed83a18b5cf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:closed-linear-image",
+      "status": "pass",
+      "front_sha256": "e7d43f5dcc1dd0bf7ebefbe5cb891381f4db6f7c49ecf8ee8b3ed9e77fbc6058",
+      "materialized_answer_sha256": "f6589c1864853703f32a6e5b68c5602c7f4c6fcb85eb364fad488dcbcb38579d",
+      "registered_semantic_hash": "23952091c4cfd215fba2bd2b04ccc4ea6f4fef6f7d921669c2fa255e70faaf2c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:lsc-jump-direction",
+      "status": "pass",
+      "front_sha256": "a8f9a69fa623fca9075cefe78729afdb8af309a8fbc3e85262c7e8eb9b394ff2",
+      "materialized_answer_sha256": "1e45221016e7901179ed662fc6bafe1987ce424e3e2bb68948bd757a91e2d5e3",
+      "registered_semantic_hash": "83537683a7057cd03f730c664959e9838d7ca2d7a55b097b0b6edc809c921fed",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t41",
+      "status": "pass",
+      "front_sha256": "ce3b714f0427f8178b5e6a3c440fc7b9f3cdba00e9c6dc51e9b9590a3e82c54a",
+      "materialized_answer_sha256": "4c89872a63cb5dea99843b68f363a78c1bb6d1ef468917d0645cdd0d27551355",
+      "registered_semantic_hash": "15153e8b45226022854cc4fb2a8879cc30ea638035f2b96ba00762acd1ea1b65",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:interior-maximum",
+      "status": "pass",
+      "front_sha256": "852de2eac8535993753ee0972fbcba8e5f45399589cdb6f7f614fceb6d7d4a62",
+      "materialized_answer_sha256": "b31c4a410c5907ed765cebc753edf8815e58c31ddc3fcc880c868b6a5c318b5f",
+      "registered_semantic_hash": "81a4aaa7070ee9d7cc0bed5264379cbfb3ea92439292a89d347a4fc7cd7a315a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t42",
+      "status": "pass",
+      "front_sha256": "7f9706c336f4fc749fe2ff1c6f026e67683ecc6903f55449faa43b4f3d811f3b",
+      "materialized_answer_sha256": "9ffa2901eb003225a615430fa5ae359d5fc9c6dfe46db71c82510a9de31f7860",
+      "registered_semantic_hash": "594b2c65a46eaaeb4c1e27aabf6d3fc9dc330a1146f82fca6106e923d235219d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:entropy-extrema",
+      "status": "pass",
+      "front_sha256": "720d83194adac78983203656da9ec74e8494695cea3cdae7dcbd38edfed6c16a",
+      "materialized_answer_sha256": "1af93dabe387c51048fc4241fde7010dcf584c6e1a3bedd17e1b0337243e6acc",
+      "registered_semantic_hash": "60a6805c6465ed0d666519183a05acb5fcba14e6e3d124645a73f42855898557",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:maximum-not-minimum-vertex",
+      "status": "pass",
+      "front_sha256": "5ca5c0a0afe384fdf9314279ec1c46a8a2db8c9ad798f981fa3117b90be9cb7e",
+      "materialized_answer_sha256": "eea171f5814fef8e0cb71530d0d788f53b6b251b52f9aea22e51cbf3fbb3b072",
+      "registered_semantic_hash": "3dedb07dff3fd1e557b5dc1741c77144ec93bada82bc882196ca718aecca0dac",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p20",
+      "status": "pass",
+      "front_sha256": "7f1719aa1c8361a5ab297c5e1e2aec6f76a7aadb4d5dc6087d0483ecf3bd204e",
+      "materialized_answer_sha256": "6051f694d97c095f013c3df3abfc3bf65b9f28b47e3565f5c70855ec25062358",
+      "registered_semantic_hash": "6b41b7c93d4c36a97b997f1c742f8921b76c43d22890c38e0ef9c55dee22e741",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:weighted-ag",
+      "status": "pass",
+      "front_sha256": "6928962fdf569e3ec9876c385a0e75663d438300e5f33205379867c7a3a67c26",
+      "materialized_answer_sha256": "36aae5d71a853bff46ee1fd8c6ca36f04a335dd44479b80e7fca7a376c6b4771",
+      "registered_semantic_hash": "a1bf1305c191555c0fd4a1d701da577fa66ca13f050cc76a68aa9a7cc63eed07",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p21",
+      "status": "pass",
+      "front_sha256": "8651b29f3ddde52893a3f285c1bd9f64a4675b721c77f6fd6c5e0f8e341aaec1",
+      "materialized_answer_sha256": "f2147753e7aa370c3b523f55f8eb83e3914211fe7b6770b9e3ef7e48b8df7b42",
+      "registered_semantic_hash": "a981b9c41fd99baf0566c49aedc70364da3215316512a7320ece056fdedfa2b3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:young-from-ag",
+      "status": "pass",
+      "front_sha256": "120f62b86a7cb7dfea1638489649c2c9ead1a8f95ae7d3c6efc157eafafedb1a",
+      "materialized_answer_sha256": "653a5896262ba5877a83d8c6928ab66b5730435bb57a853f0ed9845c9eeb1e99",
+      "registered_semantic_hash": "e95ab21b1c3ec2876e30c33c2ea514837ee1bd17129944c353a0da2e164d8564",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p22",
+      "status": "pass",
+      "front_sha256": "50dd6d79f0529ef6ab6c717e6aa55513bfa2cf4b896d3075f78b9cbf40e0771a",
+      "materialized_answer_sha256": "9c09f7ccabd229a0c9eb907d16c42c778a366675d93ffff48008067640d24da0",
+      "registered_semantic_hash": "d9e40335c445bbef5f28229758a0a27c3558aa6aaf227cbdea4c4acaf5803ad6",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:holder-normalization",
+      "status": "pass",
+      "front_sha256": "39b5b6764db1b9714f447aa6fcd7f2568376131a11932c46668ad107319499c6",
+      "materialized_answer_sha256": "46c95dde9edce41257382a102768f875fffa3cb713db06e6a8f7444d43edec70",
+      "registered_semantic_hash": "d7885a9c4985e23c22fc996288a06d3209e6b1ede652388d5b3441bea483e60f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p23",
+      "status": "pass",
+      "front_sha256": "f97525e8bfef72b15df402e6d0b965c5cc2a3483f0e8ec6702564d4e1e96143d",
+      "materialized_answer_sha256": "b84bc1fc291d6d8bace0e113ac2540d48cecca177cf56d316657f01f0b0a0a8c",
+      "registered_semantic_hash": "e41fc7dba35f96ca23d934b8a199560293b21de2bd541da59e83c0d9d2c44c94",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:minkowski-normalization",
+      "status": "pass",
+      "front_sha256": "96ef3b7630a4bc8c784022d6657600fcbe4d807d4f5bb8f3d54ce071d0ffc26a",
+      "materialized_answer_sha256": "f162b294c2b9435010ea7e75bd1175c9dcb6bb52103cae2f2e03aa2166aef4a7",
+      "registered_semantic_hash": "abcf3ff6deb4c1c9bbfd87861a3eb506b1f3170d9588344d4e54681a3ec071cd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d44",
+      "status": "pass",
+      "front_sha256": "7ed7077df912159b7902fc8500b6d50555c1eef78c7569902c050cfc59eb6796",
+      "materialized_answer_sha256": "60bf4baffb56e080442384bfcfe7d18ca78422b444b5d09e07b076cdcb991b0e",
+      "registered_semantic_hash": "59a107645d08d758e974657176da713ccb52ac7f32da14b2ebeb8635d6459d07",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d45",
+      "status": "pass",
+      "front_sha256": "fc1993ff96b46ad4dd0bc21062f08b91fab0902360cfc40f4c85d6e87c6cfa61",
+      "materialized_answer_sha256": "2fabb9f7d57ca90347872aad790c1f00344c62d6576b4161975b4f806b35799f",
+      "registered_semantic_hash": "a31e5ef3900eb40119ee20c39460c8e63eefc31b52d76cfaa64827ec94a2bbd7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:infimum-not-attained",
+      "status": "pass",
+      "front_sha256": "390a79e061e3c3010e0622453767603c230afc12ffa5b3349f0c7186b931ad6d",
+      "materialized_answer_sha256": "841abca8a41c0702ed6658d52730fe26a90738fa89bee56ba1423551f27afb65",
+      "registered_semantic_hash": "c18a92e816bb0aa626b46e375b246ef904d05a506bb735933cfa77c22f6fa3bf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d46",
+      "status": "pass",
+      "front_sha256": "c4da3736fe494ebf0c478731678cdd37b720f48467a80e4cbf5bbf19b86a7103",
+      "materialized_answer_sha256": "274715d8322782c27213e6d2a7178d9ed706d3b6f4da538a88b9d5c6353d9ee2",
+      "registered_semantic_hash": "f6f6cacb4c2c4fe47d27bccc5695b8a9dc910fec3eb884d80ff43afc3f29bf9c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p24",
+      "status": "pass",
+      "front_sha256": "13dba2d146c3ec071d21a74f29f304ec849f2b1511b67ffbce927a12f82e086a",
+      "materialized_answer_sha256": "97991d6e34482f9a11f74ba0b93f519d94f984ae28d07bd78b77a77fca11e32e",
+      "registered_semantic_hash": "479d424cb2a7d8eca82ef21d05c2715c44e45db35420b1f4d49d0bbd7a2037f2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t43",
+      "status": "pass",
+      "front_sha256": "0a7a807eb790518d7cf0d7b6c9f857e12d68c85015706d4ee11831f64560f5d0",
+      "materialized_answer_sha256": "0239c082317257c3c77ce906ead4a62f3fe48e629d7bf33d14ca520ea18520b4",
+      "registered_semantic_hash": "4f7b3caa9b6429a3b1fc07d7f86f563208abf0204da9edb303583f121d0de834",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:fermat-interior",
+      "status": "pass",
+      "front_sha256": "bd4151433b07fca3d2893614b8b2d4e537aaf9829123be43c5815684d1571753",
+      "materialized_answer_sha256": "1d387a1383ead4d5f61c8ed42d00b42dddb6f3cb344a0af525fd46f28fec12cb",
+      "registered_semantic_hash": "9195bc68f9ce5b12b3d366803d2f69e150e16dd65c065a148e2532af4841cd13",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d47",
+      "status": "pass",
+      "front_sha256": "6ae899c3656e505665b1e96eb46b1c4a0f158da6ca0552513c2ed6c50c9c8072",
+      "materialized_answer_sha256": "040b0f9f92ce3f256dc770cf50c303a232f2f48849dc0ef5e345faa5eba9272e",
+      "registered_semantic_hash": "2d16ec4397161a76501ed7de7bce3a5381b0fe78d662c4ce0c7507b3c1656c25",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:stationary-not-optimal",
+      "status": "pass",
+      "front_sha256": "23f4b72983d00274107903968360b2cd0a68ad837278898fd91986098c873fd2",
+      "materialized_answer_sha256": "46c60416468d380f6553dd7a14cf603b93fedede91834c38d01c1d4c086e1f1b",
+      "registered_semantic_hash": "20e13946f5fc51b830745dc53591c9e29f9251b0b87cb7ee8c9304b9c5cbfac7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t44",
+      "status": "pass",
+      "front_sha256": "5bcc7081de783a1d5f9fb6212478a2b574f4a6755c9a69652fe7dcf6cbadd0c2",
+      "materialized_answer_sha256": "315e871e2800655bb135ba66636758bcc9cfd48b27b11502276be3c0a8bf8c29",
+      "registered_semantic_hash": "94b50df5debf2d374a0bec4a3abbd1f14ca3ec03bc2cdd2e70c0ad4cb885e0b4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:necessary-second-direction",
+      "status": "pass",
+      "front_sha256": "676f81dd9cc7d13e555432e40dc7a0931c6f49bb2cd5aa78049461048c8f8935",
+      "materialized_answer_sha256": "90b7d273e1f6d5e2bd3e5caacb76287ff47824974cdcbf85a44a17126ca99120",
+      "registered_semantic_hash": "fdab34fb54fbaebef51a25525387c51d148ea7175da3c9df3a6f7fab9cd6450e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t45",
+      "status": "pass",
+      "front_sha256": "eeced5f848414ed0291f61b1d2eefdd119260e48eca235e42e3fa677d2879cee",
+      "materialized_answer_sha256": "52c93c7fbd5041ff64bce72caf59f68f03675ccc99939578df80fdbfec42aeb2",
+      "registered_semantic_hash": "33d3b9c75ca1c91b4c594a5471dbde51b7d679c3f416cdb05570384e7da80e5e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:singular-hessian-inconclusive",
+      "status": "pass",
+      "front_sha256": "2376f7f2c8f9baffddcbc2560badd95ecc64d2bbd81116ab255a3f3a6ec61d32",
+      "materialized_answer_sha256": "c55038891c2653831af609c8b378a8d7724414c8b7d3e0edcb50ab8881000069",
+      "registered_semantic_hash": "6d109c7b35cfd0dabcd15b3b546db7363256fb0c48e625afac4f2847b840a232",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:sufficient-second-remainder",
+      "status": "pass",
+      "front_sha256": "6c87ead0feb06674c5992b30af58032c1eff6f86794651105c363c86a57848c1",
+      "materialized_answer_sha256": "f2a54f24bdabaaa67d648f4cfc494179edafc7064647e797f9e2d1b8d6d4e245",
+      "registered_semantic_hash": "ec0d37b7f353f8b1c876664d8b02b8d5f9fb4b54a795a8d7b9ccbb4b42926946",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t46",
+      "status": "pass",
+      "front_sha256": "f87eb918609160c21e1c3366efe9bbe54d9281137a1bf31e8477ae22bb64aa82",
+      "materialized_answer_sha256": "01dcfe1031258ba31908fe165a5051ad916987ed9d6310de2fee7fa4032e53e8",
+      "registered_semantic_hash": "d32da2f3836ae9e6190d9425fc41fc08acebccf89e65914a34f6547929be2ed6",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d48",
+      "status": "pass",
+      "front_sha256": "29c3b30b9bd009fc1821a0338600e7fa0fe081a1327ab41ae6ebade4886e617b",
+      "materialized_answer_sha256": "9e20cf1cd2606a5aa6d46eb410226d48f8d69347059d57894be295a74dea0b6a",
+      "registered_semantic_hash": "04f187e692bf2e4243ed02586229424ee1dd7af7f8911a14c14ae9925d5f4bd0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t47",
+      "status": "pass",
+      "front_sha256": "e4ddf6f6a62864b58ecc02977a8609f462da70f0e55bf5015264967df1dd8d19",
+      "materialized_answer_sha256": "6e13e48c34844ae66c560f645d50ab399aadc77445427d6f08971ba630da7d1d",
+      "registered_semantic_hash": "bd43b7a0ca0c233264c067d47285cf59c713e1ff5e7fb9579cf907b4e05dca44",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:saddle-directions",
+      "status": "pass",
+      "front_sha256": "72f46c47d5307c03b04ea1367a9a7d1fd29bcc2a99ae29a06a75287c5864eec0",
+      "materialized_answer_sha256": "df20960fbaedcf2e420635fec6532b19fb162617e956da4fbf3108e368952fba",
+      "registered_semantic_hash": "a1759c6e5aad6317f43b9dd6e50d2fe56498272fda48109d4d760f896550f2fb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d49",
+      "status": "pass",
+      "front_sha256": "287537dcc49b24f18a32ddcd1406d2b6bb47e6c8f05b48a4ff530364558bf333",
+      "materialized_answer_sha256": "a912dca91616244619af4b507aa40480ff392016b0b6564cb4832e287cce0c28",
+      "registered_semantic_hash": "114daa4c53610c3546b8bfaa5c01b9594cd00c9881a0aabceaf6f956ef1cdd45",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:coercivity-directions",
+      "status": "pass",
+      "front_sha256": "3bf23596bdb79185feea32d9c2288469d6ee9d95ba5e130b8a09a0e21282a742",
+      "materialized_answer_sha256": "4e6462ba190b2683a5ff4fdd8b064a831b3c479b05292b9b1a343fcaa4832401",
+      "registered_semantic_hash": "28b92ddeef0ef5c34c1a7899cadb7bb760199abd6bf8f5bf559f5ed338c86ad2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t48",
+      "status": "pass",
+      "front_sha256": "a2b098af8209a9d471a4a3863bc1b7d86887c850fe637298cc89a6af54db3c1e",
+      "materialized_answer_sha256": "7b39ca6948af5e049a5d66e26db6caa96cb2a865bd08b28ef5b4f45fbcec38cd",
+      "registered_semantic_hash": "ea773d9282c3bab29f0f4cc481c034a80e16a6c4cac9cd9500b3e8fc13994eca",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:coercivity-compact-reduction",
+      "status": "pass",
+      "front_sha256": "160733c49517090a1c6fdf42ebba403cdecb456f28ccb7d23d4d07f5aa6839e0",
+      "materialized_answer_sha256": "082bdd3b4f0ab2a11eb7e6cf577f96e145d98337a5846921bf3ec10295fef70e",
+      "registered_semantic_hash": "8e1f9126b4633cab153990d8bd469c2276b71764f2d977ceea53b5c9ecf8fd9b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t49",
+      "status": "pass",
+      "front_sha256": "bd396a2fbaa04af43ce0219f581a1785323a77b3af1e7ebe6eb839a290dcba9c",
+      "materialized_answer_sha256": "04820324d2519adab706e76d57c957feb44039315fb488b99a1af463104270d8",
+      "registered_semantic_hash": "818457c1efd41dca311488c7318908a9942761426d78f4d2255bef5b8db615c0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:lsc-minimizing-sequence",
+      "status": "pass",
+      "front_sha256": "8b8132a58bac4781289702b1d7b6887b740b0e7396f1b0666f33395d7d1052e2",
+      "materialized_answer_sha256": "304881aecc7b00d877f73341b099c822dbe5dce4e13ea3358f5b9bc9d42e60dd",
+      "registered_semantic_hash": "35d447b1b0d9e9d4b001f57e90cd584066c549facd9b1d4764845ce1b2f45536",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d50",
+      "status": "pass",
+      "front_sha256": "9bc63a28ca9163d10612978dfd58c0b7b3b970bba74daad307edfee989c8e808",
+      "materialized_answer_sha256": "9120e24d1d88188eb4a8404307d5c68297d6e000d06c0244b9fe12c85b101d96",
+      "registered_semantic_hash": "04c3244ca70a44ffa3069805c5066c1630b0b5db07c6e03323e7a646f5b4abed",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:convex-equality-constraint",
+      "status": "pass",
+      "front_sha256": "937ec46306fff2d459a7781d9fa1b77cc4f8cb7d06a9644304790db899759b79",
+      "materialized_answer_sha256": "01f2172e304e16da415f3e832e2cec284c54a00a7b5034f33252ae54ddb81525",
+      "registered_semantic_hash": "dc4fbd12ad02ccf2001a99f9d5df2f4b86e9b465f1b683b957b2104e4573e1bb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t50",
+      "status": "pass",
+      "front_sha256": "43ed6460262f73cd5c13557db75484fbfda7a69aed7b27b48ff740c24b169ec0",
+      "materialized_answer_sha256": "d07b922aafc68c1de31b47f2e04ee2619e9bd2220b7be3d3c2c5a1c8125973b5",
+      "registered_semantic_hash": "6778748b3954e859f6ac146ddfd28e8e8564d22360bee2e797032c8a337588f5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:local-global-segment",
+      "status": "pass",
+      "front_sha256": "c732f4ff3e47db56a938b0fe3e6e6c5f7f35374f7c0a4961c1fc7494e41ed670",
+      "materialized_answer_sha256": "5c5e38706ab79525c7db66e88f8e75afba5f39a1475c4e0c49815ec6b7c1ce8e",
+      "registered_semantic_hash": "406ba75180e68cf3f5120168e7ef9e2ffb143c6c2b8920b18cae87ec52a1ba0e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t51",
+      "status": "pass",
+      "front_sha256": "8c788c4bc01a5079e6e117f333111d572aea1495c2d0e43d3a46db798525ec21",
+      "materialized_answer_sha256": "6c97f3c00c4ea63cf3ca17df952a57f135a52db3c6297cb9be913e44370c40ef",
+      "registered_semantic_hash": "60af0696aac3d34f33b28090a38d6f422016896982158908b797034ee4a2e0f3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:least-squares-rank",
+      "status": "pass",
+      "front_sha256": "d2a5f6b219b77e1b171c43b17d4cef9ccdd2ec59be1058a324e6fd38576d7e61",
+      "materialized_answer_sha256": "0c9be5f4c4bd343fc5cbc213f60cb6baae32d29dbea73dd3e8d855c469f47a52",
+      "registered_semantic_hash": "1767ee48e69ab67ecbbb8a883c2f94fe0a87f8b3b77b1a7f0f6c343291bc2695",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:unique-is-not-existing",
+      "status": "pass",
+      "front_sha256": "3f7e3f147100a9e1ee5ad1af46fd5b69c877399ae4d398a3c714d92e25d2981b",
+      "materialized_answer_sha256": "fa7cd7f76b6fcc35c90cf5b3c2b8ac850b709c2b5360f95a99ced69c82313bf3",
+      "registered_semantic_hash": "f321fe72ad8444e60ba67ba5ae109751f9d515bad0466d43b9d8f0104b764707",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-c8",
+      "status": "pass",
+      "front_sha256": "9a777ffbfe41fe516802e72a654794046ee054f798914745ef258fb14e5ea178",
+      "materialized_answer_sha256": "fd5b7bf2cb9289dc11dc98adb64df3e55c0cb20788f60f08e9e696e40ade68d6",
+      "registered_semantic_hash": "1e10b03ab816389407a25b88e3c722828d06bdaffd15550d0831700ace7e156f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:strong-coercivity",
+      "status": "pass",
+      "front_sha256": "74866bb2b6c6845451bfeae084e5ade342fd52f24e6b11f89e83e407c05bd39c",
+      "materialized_answer_sha256": "3c9e31526b1fb17c691dc7f456e9f590a2ea01670f1a908a681e513733b68c47",
+      "registered_semantic_hash": "065225f2a9d17d9d581ee05e2df0ec825723132fe9da99e4a33425420318df26",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d51",
+      "status": "pass",
+      "front_sha256": "bb06bf762ca1ab073371fc809ce14d6fb211ca09b265fe9ad623686f233cd426",
+      "materialized_answer_sha256": "939ac2c2eb4d4fdbf2e110e441950c24107df0e982cdd4d67b0f70350eb9f827",
+      "registered_semantic_hash": "0af15350fe297a1542bfa86ed3d3087ddf358716975e1cfd5b340e6fed44a5f4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t52",
+      "status": "pass",
+      "front_sha256": "bd3c44a85bc034b9aecaa63eaa19ddb4089b4196a6f52049437c6987493b7574",
+      "materialized_answer_sha256": "12b4bef651cdd690227044816b7855f00d5ec23f429b755892df7d84256e119c",
+      "registered_semantic_hash": "49d1b3a436545462905e3acbfa63b258a1f6ffe92986e20b7edd898a90ad40c1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:boundary-stationarity",
+      "status": "pass",
+      "front_sha256": "aaac0727347a0f8ca4cd65852bf6d0f3f96b314fd91d0ed6d2f1026efe2827d0",
+      "materialized_answer_sha256": "cac9845ef1b660e2c9dc624cf67e5b9f22ef5600a675ca2c8f5b1d40e61be269",
+      "registered_semantic_hash": "4d6fb0ca9d179e5de45f9837002f9a20946994f44af4f4b85b2b17e7072f54c9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d52",
+      "status": "pass",
+      "front_sha256": "038e33fe37bffaecf1b4d3a64a00980bdf5ce4ff7f14ffb16c7ff0741ed49466",
+      "materialized_answer_sha256": "df095bcc5a508e7d5126372389730bb394164887539e93b94ed631f624af1ebc",
+      "registered_semantic_hash": "4f553911e28c68dd1d2268ef05758890cd24019f4bd7e32ac46505064bffb2bf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:smooth-curvature",
+      "status": "pass",
+      "front_sha256": "84079fa96a9f6d272b3545cfe1718aac7ae67b1ddf98cfdb80fd900a97a7a60c",
+      "materialized_answer_sha256": "ab2882925364b9c125c1c3678b1a04998f3df2fd7f64348bcc3cac48ee830933",
+      "registered_semantic_hash": "54a8e6697744d57a10de90698ff0a0979d31d52225ffcff942acba89e6a7e0d8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-l3",
+      "status": "pass",
+      "front_sha256": "638e09dc5c114fbc0d64395d9cfd4b7882d402abfcb559f02333f040cb202067",
+      "materialized_answer_sha256": "f47d290bae5d5176a1d45aa7bc6ee1dcfee1bf0fb5ae2e8760270c29442066c3",
+      "registered_semantic_hash": "14452c337e960d41e2a8ed96e6536a564da563e78bf2457039770d01c6d110d5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:descent-step",
+      "status": "pass",
+      "front_sha256": "2289232294ff131be5ea204eb0333dabb17acad0e5b84ba49938f18a6ec2723b",
+      "materialized_answer_sha256": "0aede58d42063b149edd51bf1811f25e5e2b961028be8c1766b518fa31b5ddcd",
+      "registered_semantic_hash": "9759a3fbd84471b2d1cd3583290a95106d120e023992547039f097139122d1d4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t53",
+      "status": "pass",
+      "front_sha256": "f117506795f4ca7cba7310eb5f5df335732540b5ad9e69aaa90fe3586f0ebedf",
+      "materialized_answer_sha256": "ff6fd4143fa8244158f678fc9699f5f19a94520189af4b8ce3685d42eb5ea19e",
+      "registered_semantic_hash": "c961eb16b77191af19132d713dd0c1bda872cd071d56c013f0b8bb38f9a7f5d2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:gradient-position-bound",
+      "status": "pass",
+      "front_sha256": "27d1f85a2ce5e22637609f4cb955d211723004734087149e9cb09497afe040d2",
+      "materialized_answer_sha256": "a0c7d9bd0aa7eed42353c23dba579f2d5ed3f0907469e4442a8433e411b8872d",
+      "registered_semantic_hash": "477a897819bf53a32fa59448054d68f2fa24f903ed30d4614c12af100c9761ec",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:gradient-value-bounds",
+      "status": "pass",
+      "front_sha256": "186ef1cc9c8c532f79d0c76cf553a12836def0b3e98f293f77e0f24fb9009c63",
+      "materialized_answer_sha256": "eb1167fe5cc16dba344a6e214c8f624cf00c8d9fb64cc143e4b3ad3c9aea43e9",
+      "registered_semantic_hash": "dbd25ed3a1e6b2ec33bf66ec546a1c6a294b7a3f813e8c0b2265b637e2d78c2b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:small-gradient-guarantee",
+      "status": "pass",
+      "front_sha256": "f260c2935c21e854b420d26144c1e9415e15e3aec9283b620960c100a9239d4f",
+      "materialized_answer_sha256": "b7f6948379aa714c038369a920a0131b1e4e3c269dffaa4320c67cfbbfb44cb4",
+      "registered_semantic_hash": "cd753e5eba4eb3fd3e25346828dbb573eab91da62a8b58dff20ba07d883ac07a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p25",
+      "status": "pass",
+      "front_sha256": "041daf12d7def5feb7fc9eabc165a1497460c08e645f09a2673b66983114c69b",
+      "materialized_answer_sha256": "a79a4389a02a687a2f3ba6d40d52d741ea487332ffb7eeb1e3d2aa322ef9de2e",
+      "registered_semantic_hash": "44d57b3419e2703935fc2b19bcbb405fe38b666affab5947f10be351ecf6f6bf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:linear-optimum-face",
+      "status": "pass",
+      "front_sha256": "1ae0c5776350ac1790097b8a3ebd05b2d9f1164e0ae59424e13826a5fd5ba821",
+      "materialized_answer_sha256": "702e285dedd87168f3d9ca4569c667b5ce3c2a9b5ac907bef7c6fee35bc8c663",
+      "registered_semantic_hash": "9b37b07539f11ecce6819a1db2e54e1baba47da30b6f35db24f16059bc3410b9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t54",
+      "status": "pass",
+      "front_sha256": "7842f6b596198b3c73a2eb7549d9f67cf4313ab76f535cc154ec5f0d16b1d25e",
+      "materialized_answer_sha256": "8bf22bc29389578a412140258bf8cd38cee3d1e6a40b18581d06da8a8a95cc47",
+      "registered_semantic_hash": "519df359df11cb716e436bcdba18c6f50516155c8a86872cd9885d88f5c64d5e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projection-hypotheses",
+      "status": "pass",
+      "front_sha256": "e816694329f8ecc6a415962518ed00c38aef6405aebf6ecfa1cd949223146ba4",
+      "materialized_answer_sha256": "fa5c17061b67d70beb48da451161605919244686fca50d33a1c12d95c5498cf4",
+      "registered_semantic_hash": "9598229138635fba72eca6a16eae0a3b5578aea106111a2ec76548d123d823b1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-d53",
+      "status": "pass",
+      "front_sha256": "ce2bb1c856762fea3bcc7e69a79a4665f1124420081552eb3b8fe65c8cab29e7",
+      "materialized_answer_sha256": "7da4244420c0c6a79225d3459956c0e156f75f01f8b26826d2ba412c3cda7523",
+      "registered_semantic_hash": "0a06a47d7592cc46c2df4ac41b5e0fefe454bddc163ef27eba5d91ca1adeed6b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:projection-fixed-set",
+      "status": "pass",
+      "front_sha256": "92381c62f343ff11bd9bd3a324da17d2ca05ecf09975f4091b956618e1a78f27",
+      "materialized_answer_sha256": "78cfcd1826e1bbc090ee5e9bc53b088c9ba25df05c9b8e6fb2e28622aa17c8b0",
+      "registered_semantic_hash": "23908f759e5ea1b606e474e133c4cf696002d566a317e77a6df99534ee407964",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t55",
+      "status": "pass",
+      "front_sha256": "56c898a9d69a5ffe3e9bcc91b93327174c35d916ea8e674cef61d20248394901",
+      "materialized_answer_sha256": "baa2e486d4a05bb3c5ff7bf73529f73bc998ae45354ec5175b59091918d6a328",
+      "registered_semantic_hash": "d76cb2c25724bb7b6227d3652d9a6b62add089a8e50c6eb081226cc25c609cd8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projection-hyperplane-form",
+      "status": "pass",
+      "front_sha256": "d84f71a39275b778d17f8af47f334106ddd95bea07cda6ea241d588e8bba075c",
+      "materialized_answer_sha256": "0f7346beca28c3dadb3e96ecc60823b2ce699a98e46c752e5139ce9886918bc2",
+      "registered_semantic_hash": "fa4e307d7a27bc11f889542b5bd9ba9851ff30c932f7bcda3d6a7a9bac59ea98",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projection-sign",
+      "status": "pass",
+      "front_sha256": "31899e666e49046771f56feb19984ffbfaf1d5a6dd96412e6d311c79c9e793b0",
+      "materialized_answer_sha256": "9c946087a23e5a31592c9f3b2de1ea9aa2caa18487ec3801c2c4e4898f1b9d19",
+      "registered_semantic_hash": "ba20a3c6680b5991a34f9f24c3634d3ef22c69d386b820507aa8e7ff7076f5bf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:separation-from-projection",
+      "status": "pass",
+      "front_sha256": "bb7473909676664d157435214b3ac50c7e343ae25489cae86d7879922ea8db8c",
+      "materialized_answer_sha256": "ee254cc7f01250b922087a876042a1f2885f89ec4babc87c2a3c50febc48dc35",
+      "registered_semantic_hash": "46edf0a7adff376726d90d5def274debdc714836da713f24e977b7cb7e121ff0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-t56",
+      "status": "pass",
+      "front_sha256": "be7e7312d49e651488118e2ca27e489bc122548e4988ee2ac420abafec6359d7",
+      "materialized_answer_sha256": "0d6034e36d0cedb2225d8aff0b2ea3d258f2aa2d25a36af1f48d775ef8acb9d6",
+      "registered_semantic_hash": "e032891ff6185261c3fea70f054a449fc59761f9d530dff196ee54ff50f418e3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:projection-lipschitz",
+      "status": "pass",
+      "front_sha256": "7ccdb0ff8e68a1a720c74e799ed82cbbd056f3334e984292d622003a0f3064ca",
+      "materialized_answer_sha256": "f722515bb20e01d16854825449aea3af36723dc8dd887b413fcee7f931ab5f8d",
+      "registered_semantic_hash": "ce3d4e689d052360173eaa53421f83db73271aee9e1ded57914acbb520b3de81",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projection-nonexpansive",
+      "status": "pass",
+      "front_sha256": "6684320b62432e5a849bd38d3fc0a161adcb3d9e23d0e1932f3d773e4002a919",
+      "materialized_answer_sha256": "48bc1938656f812bd3c960c4425abe647d3d6d146dbe942e20ea02f11dcb2e3c",
+      "registered_semantic_hash": "6f721c1943adf776329803b1bd7d35a24007f3f223c38fe786712f4e07ec3733",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-p26",
+      "status": "pass",
+      "front_sha256": "b9d5fe5c35c5b87b27cd7f325a601ceee195faa73a972bdd7dcbc92190a9382b",
+      "materialized_answer_sha256": "22db0d678d5e7acabc41aa0396762eea414946f60929d340b20eeef7e8a304f3",
+      "registered_semantic_hash": "8cd5af199309fb471e625c00022af1fdc37fdfd454ab7295b6040ebbb0ff06e7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projected-fixed-point",
+      "status": "pass",
+      "front_sha256": "b414910117c1413424776e794cec0db83bbb33a4696a40fcad64ea82fc3f238d",
+      "materialized_answer_sha256": "62314da2d7bfd6c08caf4bcfe4b800ee6db5607b0e8fca716db6e0e29c472eb2",
+      "registered_semantic_hash": "77f1af02a9970099cc53caddb2e0490a5cec0d77026a528fec3ddfe22418d032",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:cours-projected-gradient",
+      "status": "pass",
+      "front_sha256": "0d11788c0394b96d2284150c96c429db1b08054be47e59dbd9b5cdfa4ff8a79f",
+      "materialized_answer_sha256": "1e852fbd7e4de8172ec78b81e01df536864db1954bee9f24aeea233ea9187bdf",
+      "registered_semantic_hash": "43f33e1a8439edd9c3c9412e28c97b8247a52d6c9b0668e37b9c5e7f0f836d1c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "understanding:projected-step-feasibility",
+      "status": "pass",
+      "front_sha256": "565729fdb03970169d7c1f013edbe0e423b48a4c7b8e9b60ade304754cbd5d9f",
+      "materialized_answer_sha256": "74c7f68938fb2255854df90015bd8324f3a45567bbaee58db8d250cb291f9102",
+      "registered_semantic_hash": "58d3facfe01cdd6218b5d1c07bfaa673c321add544d3ea1ea77d05a1d04506cb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td5:td5-spectral",
+      "status": "pass",
+      "front_sha256": "09d99a01f99e9c4ac039fb75c8eb43d954a4f98f22b021392a2ff75efd4059ec",
+      "materialized_answer_sha256": "fee45fe2f97ac055c4c344c01be4a3bfcc3ab81f6f2be1e191f3eb44cc82f05f",
+      "registered_semantic_hash": "d7525bd7e904eabed5085a824fbbdfd87f3837c14b5e5ab94f2d17163dea8f8a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td2:convex-proof",
+      "status": "pass",
+      "front_sha256": "b5fb77b0b70017d6ce6348806916613539ba632f9e42fe084f659ff5be6ba2e0",
+      "materialized_answer_sha256": "cda1039d60d70a8d1a75ee45c0706a917074b44b72c8daa41db10fe38236852a",
+      "registered_semantic_hash": "1519b7b5ee9fbdd1b43b4914233b6256d702947752fc9b6c9dbc690a54ca397b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td1:method-linear",
+      "status": "pass",
+      "front_sha256": "ede438415e7940faf7c2c52a3846bf812eb12ca238f79a5e8bc8c65c5bad431b",
+      "materialized_answer_sha256": "1a72c32e1d9911ef544be4c5dbd5d0839dbf012e1859cfc2e3c376f46d7dc5ec",
+      "registered_semantic_hash": "05fad99703f0d49ef6b76ce4078b806d5e7cabed0348f656b9b8f4b36658c493",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td5:td5-condition",
+      "status": "pass",
+      "front_sha256": "e1a04654376e3aab363a0db982763f81566743547eb275c0a818291de1dfbd84",
+      "materialized_answer_sha256": "5487163b5fb25f309adc38d00f1a83a66b1b79ebc397f13054215817beb9ede7",
+      "registered_semantic_hash": "02e780e05f20fe7b49e403fdd29d4249405c4392f0cb8ff8f8ced51909051e85",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td4:td4-convex-gradient",
+      "status": "pass",
+      "front_sha256": "a67ccc8b4f1dff0f21fb8e915b713250bcc41a0cd45b9c89b960500140306646",
+      "materialized_answer_sha256": "f4cffaec4ace86afba39543ade9bfcedac2a954f8bb0b0f950adbd802a3d7f38",
+      "registered_semantic_hash": "7152d4ec47533232442e59e6ddc7ca23550542ed67171b1dbb58565928e98941",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td2:distance-sets",
+      "status": "pass",
+      "front_sha256": "cc51f3ef47f8883ecc5691551ab4a6a8e137e4a1a9aef40f25e1204ad58021d3",
+      "materialized_answer_sha256": "c2ea26ae32dcdc21efe52b64e9a3fd1d578267167bcf879b46bbfc63ba463fd4",
+      "registered_semantic_hash": "8639447b3730252f94f7fa88e57c646a591273969b2cc843706268cba67f8aeb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:td4:td4-direction",
+      "status": "pass",
+      "front_sha256": "17ca1189177e7691d99a6f5432d8d328cff35a9fd4204502fce4005cec0a0940",
+      "materialized_answer_sha256": "a4497eac934ec6ee372ccb137609376db6df72e63342167c8828c6840a0654f0",
+      "registered_semantic_hash": "c946bfe265f55471fadaa294588ddc3650156de737804b799a26dbd27ced6f29",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "recall:liminf-cluster-values",
+      "status": "pass",
+      "front_sha256": "43ba3581bb06d8fa4678fb2bcfbd0416d12bb7a99acedbf14f061c72a0ba8c1b",
+      "materialized_answer_sha256": "3889b944cf72834b131288e51ebecc0066b6b8b829809079a6cc103bd3a3cce1",
+      "registered_semantic_hash": "81756448221a99d98134af79c1ba5d3d6b015e35cfe165cd9b4d3b427911a8a1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q1",
+      "status": "pass",
+      "front_sha256": "567af5eb96bac783fdd1c6f68e3dbb92e01e51788c16143aac173c3cee5e4781",
+      "materialized_answer_sha256": "6b3cfc83ec1d1c2bd786a591beb013f0a9b3c64b9c4bd2866a4a9e5463d18d74",
+      "registered_semantic_hash": "bbd31d31bbae8344cfd30244ea439e273f5da43f0d6236897dfd69ecd23c5c30",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q2",
+      "status": "pass",
+      "front_sha256": "a307cf36a17b3b96e727c9074153e0681b10bce420aa214147c05fe4e5433d87",
+      "materialized_answer_sha256": "6fc35c7312d25b9633384412f4da7589fdc50cd339b2da9f319526f8fa4d7fa4",
+      "registered_semantic_hash": "1c09ab25763799eb4f0cc3d2aa1d2c1d42b092c670e21bcbc69c4e47e5b0c333",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q3",
+      "status": "pass",
+      "front_sha256": "96208bd0b18ee2f67cb334fe907b99df6873f9a1571d8641c26db4c3a8d4abce",
+      "materialized_answer_sha256": "db61c3faebca5ddf3ba4cc9d524d16acae956fd228e5a137a163bba80bc19e06",
+      "registered_semantic_hash": "4e4ce497d11a249db1d6b21a52a92cd4878376b78c27a2ab882178789ae4c73a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q4",
+      "status": "pass",
+      "front_sha256": "50fab14aba87e4cacb2a0ea08e577b3232efd14f4f57250ade7fb0cdf0fb1183",
+      "materialized_answer_sha256": "563b8f0af10bf87e8bc5fe1fb46210e22bb35f62104d204dd4867598c3ea26a5",
+      "registered_semantic_hash": "f68a7b8af6581f804385c7a38ecdf2bc835ac6ea0a85f5fd6d45e60d87482dd6",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q5",
+      "status": "pass",
+      "front_sha256": "78cde4b46c55f9289f8976ba1ee920480a0e47a7be0d9703252f3387829d73d3",
+      "materialized_answer_sha256": "0c930c4254b7daf190b0db5736fb78542faf99a0e376a693f3a131a34df38f48",
+      "registered_semantic_hash": "8358619a1531d196889ac9f2c76fa7147f48588ef850991401ddb5fd11743f38",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q6",
+      "status": "pass",
+      "front_sha256": "26d8656f454fa730dd1589db351409f254c6a284beee5177fd57639402a794b7",
+      "materialized_answer_sha256": "4195b8fd13094392aac891a022e2f5988569ff4f890f3003fb5fea516a673717",
+      "registered_semantic_hash": "6d236462660d2237aa9d3b09dbb0b17744b97efce8dbdd99a44d87af6b0de018",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e1:q7",
+      "status": "pass",
+      "front_sha256": "4647d639d16e471affd02c4f39dfdc7606bfbe77d05e5df2e4b379b00f9e57ae",
+      "materialized_answer_sha256": "b30b355177bd58ae096180068484d0a911faed0c9be5cb3d931390b15cd4fbd0",
+      "registered_semantic_hash": "2231f6b7398e692412904c1dfc06c9f0032232a648257d1b369e9e9f1095514e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e2",
+      "status": "pass",
+      "front_sha256": "2595ee9e83f88656d053cc2191b17b193913e040f2d349c567a1bb6d598c8449",
+      "materialized_answer_sha256": "1b831e39f8a0ea0407d3372e46570a0e84d177e05b5c944e019420499c3965f1",
+      "registered_semantic_hash": "d84dbcaa2094f7607564dfbf101d4f15a10f8b0e01d5623e60c6db9a743cb7ff",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e3:q1",
+      "status": "pass",
+      "front_sha256": "6765ad20b78b4147c85a88e70b61366dfb2c253df5ef87fec042d8e190464d54",
+      "materialized_answer_sha256": "dddb46d95d421babad181628b49b8a9d6210ecf6d28aba6f99049ee568c493bd",
+      "registered_semantic_hash": "439b891603797e6c0e2a62a09209b591063addd60a837fc078504a176267f0bd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e3:q2",
+      "status": "pass",
+      "front_sha256": "81d16c554544c1503fa29dedd119b63cef71405c111b9e2312fc5fddeab49865",
+      "materialized_answer_sha256": "ee400a99f48f4101872d877d65d4a3d480a4b43d3ee0630c6b4892f160d09d89",
+      "registered_semantic_hash": "a55a4f824867a7a3afad1304aed1c2f4501eff8b6c3f66617fdb77cdd72e1c2a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e3:q3",
+      "status": "pass",
+      "front_sha256": "a59be74c780ff03d13dc108ca95d1dbb1614a380b28c26da8462e566eee508cf",
+      "materialized_answer_sha256": "c4abf371f5fb01f4cb3926bf6a2950d47b4f693282204f7b19faee9a3ab53a3e",
+      "registered_semantic_hash": "9494e76a095c2d7a8887162ddf95f102ca6a9e1ad831794ad00f715fd40e715b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e4:q1",
+      "status": "pass",
+      "front_sha256": "437f89bb3f3ac77401f374f46bd291796172be39d9f8be9a575764c6c8dc4033",
+      "materialized_answer_sha256": "98d12c64426f49f9c185838d8d009105ed5352b6f8a837e5a00288e77b42a735",
+      "registered_semantic_hash": "281a9dbeb1d85597f4e43c782caac62311f6882b025e7f44409b0dab44b68542",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e4:q2",
+      "status": "pass",
+      "front_sha256": "76a108cd648d241b91e86b69dd6184d94e2162e9c3127adce1e5e51e4a4ca404",
+      "materialized_answer_sha256": "7cfedcc546e0393fefa9d645ae9ad4f2b25852322f22351e189c2d7e4f2200c5",
+      "registered_semantic_hash": "97f09a8be9fd0c9846afc5c7f06b84d04625d52df5093469abbf62087cba42b4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e4:q3",
+      "status": "pass",
+      "front_sha256": "b3a9ddcad82b54a0f046621a14d71d50917f710958eaec77e261735c7bfc0047",
+      "materialized_answer_sha256": "35b7256f8a6c850ffcc60566e7eb3c15a3e888ba743e9dc4a4d2d30d49fa370c",
+      "registered_semantic_hash": "81874b8a3aad756b217b17319623a4c1846e04ecf223ce352af8e33ce4439d6e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e5",
+      "status": "pass",
+      "front_sha256": "9492d194e1be3057b7737b16ba6006504f3754cd2cb13d8abb3fddcd69ddb93d",
+      "materialized_answer_sha256": "a7a86f40c405239bb742e7f18f1744fcd60028ef8607b10af0f3d1f31f2f32c0",
+      "registered_semantic_hash": "c23319b4146eea89b9002b668ce4722e6be61f65472c56f37f5cb3edb2142160",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e6:q1",
+      "status": "pass",
+      "front_sha256": "b62091b7146d25ca5a31c81c6a31af4462f380b5c44bf3ad0ccad5670385540a",
+      "materialized_answer_sha256": "85451aec72a724265587760793c2880ef35ce14434d92c40441692e9a657f75b",
+      "registered_semantic_hash": "10de9807a429222e84bf0827e34eafc18ab0c8c8d960deff60447b5d38bf290e",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td1:e6:q2",
+      "status": "pass",
+      "front_sha256": "158ebe4fdaa9515f361df08793871081d4968d29698507d7feaa8441a48fc8c6",
+      "materialized_answer_sha256": "f41feb5019e47cd2a2750bdf6dbe91cc87b09eb69ec33438040eb63980c74f71",
+      "registered_semantic_hash": "509a8c09b79a06a5af6142970690348f7d17aa4f5792faab708684386f9332fe",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e1:q1",
+      "status": "pass",
+      "front_sha256": "e83e4d1f9b9fc88f84d78a1fc23e7469a2311bfbb4d5b57ef792269718cf2477",
+      "materialized_answer_sha256": "5673184d5f1348f9d3e7f36f27ffdab8786e271b2d7a26320c14520925c6e5a6",
+      "registered_semantic_hash": "9f522a4736f6f317aefb9a76af2254494b8dcfbd34318a7682fc60b19037e45d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e1:q2",
+      "status": "pass",
+      "front_sha256": "c5d440950f0521206966b2c3171fa8dc922eedfab3d38b20d3ceee65aa1d3f0b",
+      "materialized_answer_sha256": "bbc57f94e05e13edca37058ae49e24a3207ca2bdb88374c6b1ea28b61ea0498b",
+      "registered_semantic_hash": "b02e7dab9871773551a5496f4b7e90b74ba8634655239ef461a830535187260d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e1:q3",
+      "status": "pass",
+      "front_sha256": "41f0c61124b36b672cdeb0163bec3a3c8dbadeecd75b8da63656f90d55030c36",
+      "materialized_answer_sha256": "b7301f33861006e31c58a69e64677b66f6d2a9bcc9436d204d554225123a9ea7",
+      "registered_semantic_hash": "2c44337bf5e5245d879347ff4ea41fb06829ca913bf28986c8760ffcc55eb8ed",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e1:q4",
+      "status": "pass",
+      "front_sha256": "a44d8959fc2e104e6591893036ebdd45a00265b2d048e46692e5523424be5bef",
+      "materialized_answer_sha256": "f98020f31f4ac5dcd1b34ace8fbdca763249d417f30684d41c3f077c7e1258a3",
+      "registered_semantic_hash": "d7e88885047343fd54ddd99a56cba979223ba901cf2151195cac51e88d530985",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e2",
+      "status": "pass",
+      "front_sha256": "b076dfa92a3a9a16df46a6d64c0d57b47342da0ba7e57a738905e94a8926faf3",
+      "materialized_answer_sha256": "2b5dae678de7d96e67ff896aa8991cbb0b0d3e55ac4c32d7b77f0d5a5672a6fe",
+      "registered_semantic_hash": "599445824f6522f337b6cc9416afd184c2579ef92d41613949fcead6a1b693ec",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e3",
+      "status": "pass",
+      "front_sha256": "7c1a09cc91f967f1c6868e028cc9c56a45a77fc160583c14ebc53233421922da",
+      "materialized_answer_sha256": "bb6d4942333387ea63b963b74736a5c4d68e98f5b1462288d2fb4eef7474863e",
+      "registered_semantic_hash": "f133f7890873c40189dbf632cbe80350ecc55a4130e6de02d484db67517294fa",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e4:q1",
+      "status": "pass",
+      "front_sha256": "7b43db7588199a7694652ab2b04ece4d0ddf3f78cd9a05a5b6b788398c949c3f",
+      "materialized_answer_sha256": "461bc8c67668d760618fb2e008d953159faf7d6b4ebf7dcf64b63c2ecddb23cd",
+      "registered_semantic_hash": "c72a1b6a443f4b447665aa612b1d314770531582269728085bd17f60c39970bf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e4:q2",
+      "status": "pass",
+      "front_sha256": "09ec7fa3cca85ad0b8df1c2302ee22d3a9a378b04c974f2a132d85fec5ca1094",
+      "materialized_answer_sha256": "31993fbfef3654aa4e38eaf54f89e337508591a082632e9445e06db5e3893cb0",
+      "registered_semantic_hash": "e0606c8a9492727fdb7a47700f2fc2362fc384a44959baec8104737d0b198e61",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e4:q3",
+      "status": "pass",
+      "front_sha256": "5806814829592e2259d1fc54342c7c69bfd8d7206c018fb9d95e50aff8838391",
+      "materialized_answer_sha256": "274007ea6ab097caa2701250117a352765e51faf731309d825f9429f9bedfb2d",
+      "registered_semantic_hash": "58c58d3ac70b90933cb742492392de9986c807725ffed158a7d32db08cd9ab4d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e4:q4",
+      "status": "pass",
+      "front_sha256": "7fafbba317fb56c1ae15ce54328ae18741ec1aa7c801ab6509e0bab7b216d0b6",
+      "materialized_answer_sha256": "7d88885c6541dd6d71cdcbe1841b19b4ad31f0beaacfcdf1f51305b500a27db8",
+      "registered_semantic_hash": "d48b9c468c1ed32128a88519fe096530e82f1b6330bb1d0f5571bb1490186f72",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e5",
+      "status": "pass",
+      "front_sha256": "89c08eeede77b6a7e53e17e8deebdd8eeea292aa074bdbbb04bd5ec37243b67f",
+      "materialized_answer_sha256": "367bd45061ae49f3cf9de678a2d17ee4517062d00d312aa164f66939788d69d0",
+      "registered_semantic_hash": "6f083abdb0f44ff48d7369e754e45964c7202d4e1c81dced43782879722d9b17",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e6",
+      "status": "pass",
+      "front_sha256": "3aa9af94d53f9240e1166054e194c0af1e8bcc650886e60efa01e6f093440fcb",
+      "materialized_answer_sha256": "6f6b32cd108e72852b0a7d1bfe51c6b4d3164c53a409f8fee2adf6185191f4d8",
+      "registered_semantic_hash": "39b146ce8d780481130935c483978fd7e6d54d6c34239a1b265483505701b4ca",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e7",
+      "status": "pass",
+      "front_sha256": "146443b5abf82dfa970e0e87f6982d0e2f16878373203b845ee4bac0247da4f7",
+      "materialized_answer_sha256": "919538e715c93f2f7dd5c977f8b1b3a9419d4e33d63b36e5fb8d8976a7fdb944",
+      "registered_semantic_hash": "f686e2eca50430bca2444794a958dcba4664b2c3861f1b62e39c5bbca46bb0e7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e8:q1",
+      "status": "pass",
+      "front_sha256": "bf911d9597f0ec28aee04523679af0f077e67996e96a31d12e17a89a70ec6c54",
+      "materialized_answer_sha256": "0aef56c55b9c5adfb5ce97bb645391cf7933dd846c53e3e7412fd08538f8aacf",
+      "registered_semantic_hash": "72ed4e5b760dc4101819815e515354bfa3bf0a7a0ebfa994700c5dca1608e25f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e8:q2",
+      "status": "pass",
+      "front_sha256": "ad604158c40884b0058336ff25752132f87815d7c5907d1ba6772c68ebab1b14",
+      "materialized_answer_sha256": "7c3b7222300d4d2e4cbf140cba322466d27ec59847f45a843f69a08f989f19e5",
+      "registered_semantic_hash": "dbb2c55edbf56c830a57f270a7c8082df0fbad810fb4946461f983e3d4395430",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e9",
+      "status": "pass",
+      "front_sha256": "07b12d3b5fcd5e1909d7b084a806d06bc4f73feab6f3566a901790b7bd73f9e5",
+      "materialized_answer_sha256": "2c0fd7d7b5ba42d8c1feb91bdc8aedec5e1da3ee0a626e898216b516db9eee3d",
+      "registered_semantic_hash": "ae2b487edf6c32036effcdd1370fa3a912aafb59c51dc22159cb9c6bc6401f37",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e10",
+      "status": "pass",
+      "front_sha256": "6a9b59b5582e524b641acf701a89bfa35f7edd0e134c9b358bef12acc211a407",
+      "materialized_answer_sha256": "5e593b3370ec6fecfe8b11c465fb1d4e5aaeefb7e8da98cbc7d7d55823bd5ad8",
+      "registered_semantic_hash": "c43732456901f03e15550ee1c732395280bff3606a0a7378c733cb53a59568f7",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e11",
+      "status": "pass",
+      "front_sha256": "c4e12d9329d82fd0fb40538513bc019ef718d950ed034e07b7e90c278c628f2d",
+      "materialized_answer_sha256": "29b739e2ef24644e4dcf7d37480370a78621a5ad4c0f42279c36a251233d3c4e",
+      "registered_semantic_hash": "d6ed0fefc55d885695553165515c7341f3b8833a246cfd203d3b458d04805555",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e12:q1",
+      "status": "pass",
+      "front_sha256": "e0d235b3235b8e5760b3d6cc5964fbd29ad7eb5a5b3cf2a6016d5c1e5feaf391",
+      "materialized_answer_sha256": "b5cbdb75aa92c5ab56558ece1f3b533addc9d00d1ef89782bbe39d0b7dcb72ff",
+      "registered_semantic_hash": "b5cd2feef4a138e3aa8193f835504c45ce96ae50d503a4ec5f4bbc9ffbd8c1af",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e12:q2",
+      "status": "pass",
+      "front_sha256": "828fdf5a0df39fd4c19a333948a7b4bf421fd6710a74a9e5fd52d68b922b2fc2",
+      "materialized_answer_sha256": "62d57e454782633623944784d42ae08904e26d92423924032348b2b6ce08851a",
+      "registered_semantic_hash": "b20b7dc6547934a4db2a79cd44668b3450fd86ddfaf1ddbb64a7afbf99162eb5",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e12:q3",
+      "status": "pass",
+      "front_sha256": "e455d1976dabefc0637eb4e05ef3cb2880308014a03c3e57c2b0dfadd62da5db",
+      "materialized_answer_sha256": "785d38c00d7d9a30d5eac8b7de492e5ac63bccfcfeeb8bcc59e964f328ca4fe8",
+      "registered_semantic_hash": "9893d4042189dbbd3303e220b2afa53d67aab304091e09dc004893acc175e3e0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td2:e12:q4",
+      "status": "pass",
+      "front_sha256": "d1c421f7ef8a0972d4f4b5c2ef02d5088f5fa4ddf11a2a8ea2b1549988db0835",
+      "materialized_answer_sha256": "bc7d5f47fa7c83a7eb6c3167c3680a8b11d6e964c0a2dcd985c0f05f9e90aa8e",
+      "registered_semantic_hash": "c282695db39577364e57b87f14080a4b7b9feb991b9af4ffc2b4f8b2e2ae237a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e1:q1",
+      "status": "pass",
+      "front_sha256": "1205e82ef02b773ea37fbffd14ab14a3cc6ab599c07e5546b267336b3af103f1",
+      "materialized_answer_sha256": "39a2b79fb8723d4a3c288b888b42ce77d142863cac6cf15f711a3306addba89d",
+      "registered_semantic_hash": "6ce151e93726b723232ab337d1f71fc083b0af1f03d7acecc8235374b9faacfe",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e1:q2",
+      "status": "pass",
+      "front_sha256": "44ff32c01cb58fe5c90dd8c705999378d982f694e87f3d88308ebca4e212a5e6",
+      "materialized_answer_sha256": "bcd9cb0c5955b93139d95a9adcb49c474643761695edd5f562d292c684241fd8",
+      "registered_semantic_hash": "93c1d0c7527212076b5f5262822741199232fd2dcd4772c7ff1955a5d946be3f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e1:q3",
+      "status": "pass",
+      "front_sha256": "13f62bf29e76d28e246e83266b49cee1db9dded1a4ef1e69fdbe6e4941496b04",
+      "materialized_answer_sha256": "04096dbb376e1e36df26628d2d88bb470c8dbcc944c5f8f1b19175fdc6f9085a",
+      "registered_semantic_hash": "4493d3e6a38a4a7ccda6d39b4c9c60bfe0a4f4d5d7fa4eb97245d79c2552a151",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e2",
+      "status": "pass",
+      "front_sha256": "a01cf3f1a76d36871568921c687244ac2a9f714f7dd9b0da878e6b750cb768a8",
+      "materialized_answer_sha256": "4f513daf899dd62ad55c2bf0675a1a9ba37cafc0f8362b265cf7a207a476eba4",
+      "registered_semantic_hash": "28c8691d33a31ebeff26e00cbdc83173633ef61d9fbdfd5f98166e14943195d4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e3",
+      "status": "pass",
+      "front_sha256": "7705495b1faa6f1a0752515cddc8683987f883ff0ceeb088ab5bdec2baf8d782",
+      "materialized_answer_sha256": "b9b6ab1d5ded5549a374e386fbd0767cd36e827fe56c412c7a2a0e73ed3c5e2f",
+      "registered_semantic_hash": "9799250ba789bf6480463902395910d4428045cb6464b6ec35bff7863398ad61",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e4",
+      "status": "pass",
+      "front_sha256": "818f7e96c68cfc16799cb9991b981c8404195d86cedd6a9c31bd762a8fcba7b8",
+      "materialized_answer_sha256": "3e6791bcea9b732c62093be04fc405bcc0cd60d37f7c76be971c365a0f98c11f",
+      "registered_semantic_hash": "e37b0cf5497b04cfdb5a796ce7464ab52b3968f9bd153dec65085ad39fba6c83",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e5:q1",
+      "status": "pass",
+      "front_sha256": "2410f862ace0c5c587e1e3014756b833a1809f21e7e08d5d8693497469f26d9d",
+      "materialized_answer_sha256": "21e301e069701d27db0bfedffec714270a9186dc5ed24caa99266b3690e84406",
+      "registered_semantic_hash": "5b3e7f9fc0a62af646fbbe2ff1fc38f80ce1bcb578e3cff948422165573136a3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e5:q2",
+      "status": "pass",
+      "front_sha256": "dd4899746f61759e1bb40fc32c2d932bb17ef745704922e5f6d38642e42d60b8",
+      "materialized_answer_sha256": "9a42d3cfc3330f496ba5d30e4dd10f709cfa899e4093e12b802d9aed7ff81489",
+      "registered_semantic_hash": "e08f6404d3e8ecf06cf712ce26cba0c57c10c47a2fe7b0f6f97fa90070d031a2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e6",
+      "status": "pass",
+      "front_sha256": "796d77741dab157cc1898cfc151e6fa1cbf1b3774e6fbd38dd6310a85c858a4c",
+      "materialized_answer_sha256": "9ad28d4e9644839346235a1f03dd0c652bb1b5c60c2707264590e6c13dfdec7f",
+      "registered_semantic_hash": "5dd9240b73b8bab6facbdda19ebf15762030fb2b4cb055698e0a1dd64308e983",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e7",
+      "status": "pass",
+      "front_sha256": "f25020e295b95042c0426efa6d40cb78d24f7e4314e39ac15d3996877b81ed40",
+      "materialized_answer_sha256": "5bbd99a7aaf391696b43d68fae1c5a69a24729831a0c194bafa82b45e0fbc31b",
+      "registered_semantic_hash": "692cbf9e1f32f806a475e21090e9d5b7f3cb80b31ae1087915564fe6953f7243",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e8",
+      "status": "pass",
+      "front_sha256": "fb98d647746d2e466a095519874addcd630d9b88f9cee6630d4d3a1f78bc83a9",
+      "materialized_answer_sha256": "cca67eeaae42ce303ccbe51d5e939b91b864fb2159318f48533b7ea37349f4a7",
+      "registered_semantic_hash": "23c4b231dad0d3e30205009a6947a662863efdc8f936eee07e0a218d631869ed",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e9",
+      "status": "pass",
+      "front_sha256": "c3ea3a0371286c9d59c9c6b7533819236a761960bf2cc149a9873b64df1c8fbb",
+      "materialized_answer_sha256": "b70826adcd45bdfd3c1a24ffd0781a800b92d2a5285ac2ce637dd8aca59ac2ea",
+      "registered_semantic_hash": "d5a6926e56424885369bca983ff1baed109a138ee296f8fd5519ff401cae13b0",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e10",
+      "status": "pass",
+      "front_sha256": "cbd52c45b8cb95c987de01526a7b747e24e2b6d2ccca984e6dbff381997db0fc",
+      "materialized_answer_sha256": "44543d8fc65e5e814c24769ffffa104c00775c4ad9dda8db3ff478dfb6fa72af",
+      "registered_semantic_hash": "0560d69b01b673703c00cd61e127fcd8131c0d8bf38227c2be128133e1383f9a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e11",
+      "status": "pass",
+      "front_sha256": "2dc33e7b3aa1427d7ed51bef531129b5971034da4fb2bd2ffb9a9e9aa69ed277",
+      "materialized_answer_sha256": "20a3879c6436a1ec2bc67bdf69e673abd09bf9b0930f4058f5791e0a5447c658",
+      "registered_semantic_hash": "14b893038abdaf8035c40dbd5bd8c23ea092da9883b8ac39fa7082385e0887cd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e12:q1",
+      "status": "pass",
+      "front_sha256": "9ab231097b2607a0103a22924fa487707bd1d43215be4c08e16e470381d9f0ce",
+      "materialized_answer_sha256": "92a7017243d3755af6aa7c2bdca333e09f18ce720f511cd14b8feedf81aa24d4",
+      "registered_semantic_hash": "f2bef1021de914dab0e3b854bd7b352849200d45e833261c9b665bc00ceaa7e3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e12:q2",
+      "status": "pass",
+      "front_sha256": "5dd3746005a0416046c98420623d32484cd316f127601085732809f6f8ee2db7",
+      "materialized_answer_sha256": "f7e775ed704d938a21d3bee9348a04a596a6232871c4560c8ad86ada44f43eeb",
+      "registered_semantic_hash": "cbf785fc3f7342811d442bb1318d6a4c5498b73929b05a070681f6f06b5c16b2",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e12:q3",
+      "status": "pass",
+      "front_sha256": "c2370ea20f42bd0627fd09f25326b2f96a373aaa40d9ed13fc14a5cdcd258f25",
+      "materialized_answer_sha256": "96203c15be0dc571c8a027eba70bdce9cab715a887d98ee726be3ce689ea7f9a",
+      "registered_semantic_hash": "d743e7528cbdb7bd9ee1c6d0976d45c6d9e399fbbea51a30d60e12c2407c127f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e12:q4",
+      "status": "pass",
+      "front_sha256": "a42e9ab072dc7e78ceea8e9854e3b0a28636a16c9fec7991878672de77d0cb7c",
+      "materialized_answer_sha256": "b55acaed390d049d63a387ad1ebfeea10a14e3f362285bdb5dca168b2e370c1a",
+      "registered_semantic_hash": "10af476d863c6efbbec9cfa9d764a7f9b94fa5962b2216152e961088676ad5ec",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e13",
+      "status": "pass",
+      "front_sha256": "f36cfd88766c625bf4d3912a44dacf2ed7c7b017e9edc1508119d3ed8dec6601",
+      "materialized_answer_sha256": "2badbfb38d377c7f8a3345e4495b7c2168ca5d395b4a420fa8b3cd7186a5b60d",
+      "registered_semantic_hash": "79ee63eac0b5d9b12c7928e78f9447502aea742f6658454f080dfb15dc0749c3",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e14",
+      "status": "pass",
+      "front_sha256": "cb1d6c3f7be9533db76c327a31ed069ec35065056acd86ec3ef37da2dbd0f021",
+      "materialized_answer_sha256": "d9709c56685bd974d19c33820e5535149d954419cdaa3f5dd638e385355d2eb3",
+      "registered_semantic_hash": "c46766890f2d12af265a1d8260c3186a981945465fbcb05cedd5b2a9f3f5e834",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q1",
+      "status": "pass",
+      "front_sha256": "b6ac22675b9d71a9df03d2a55b4c6b809eb1de9b1f56e2f4d1396e081d44eb46",
+      "materialized_answer_sha256": "2027cbef0bf1aa56d5d5b517c429f9e75269c147ecfe664f0dd629779da0c186",
+      "registered_semantic_hash": "b974db8af65d21df92e13fa5069d147215c4eb19cc99ae6bf1658fb763b2b3cd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q2",
+      "status": "pass",
+      "front_sha256": "23d7a2c4114d8a2c3e3893971e42d3c9fa0cc7afd3990ea9e7021e3227178c00",
+      "materialized_answer_sha256": "34e2181229ac66ff90d5619ba67977e3aa7c499a12dd3a5a8f53d015567f92e1",
+      "registered_semantic_hash": "34712580bc40140eed910bb5c36f1313c1c9bb54ad73f8672d168ff39ee2731c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q3",
+      "status": "pass",
+      "front_sha256": "7e81ad562aa58db037c674bd4af83a8c72f3bdab67ea7024e02678ea52d4d50d",
+      "materialized_answer_sha256": "f285d06fbc5d6068121753408d3d4a5fbf3d481b6b7da8091927aab1943110b9",
+      "registered_semantic_hash": "23b630ea480b1315f034789c0a2c0d1eb7605cc77e3bb3dc296f663edc588cb1",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q4",
+      "status": "pass",
+      "front_sha256": "f7f419eec28e591d7f1d5b7b2559277896d6a5383d89420df0bfb98a45d9e93f",
+      "materialized_answer_sha256": "6a49230ea56c50791188e06ddca835cd894a8cded610c63a5e29260afbf74346",
+      "registered_semantic_hash": "b5d4cad27c656a2e7a5495edae98b8183c4498b8f1f0c34f728f2e810b384813",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q5",
+      "status": "pass",
+      "front_sha256": "519f719d5b07064c69c7f7b9e524b6a35268181b192dd7966f36d2ab2abcfec3",
+      "materialized_answer_sha256": "c30485a3cae3f74c05e7dc082cbea63f5a8fd672c3b482ca36737e7bb7d32def",
+      "registered_semantic_hash": "3279c00bb2e7d727d6537c3f791e2b282cf16561243dc1839df509ce9d2c3f83",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q6",
+      "status": "pass",
+      "front_sha256": "d9f504deb11ab0a52553b4a86025fdb7d8829ee4c18b938028c722d843950ea6",
+      "materialized_answer_sha256": "a84989952d6a836d9ff74c655fa549feb2958a9e6278d74c466dc141e07e54d9",
+      "registered_semantic_hash": "1cbe6a76c96cf7ab32d0160ff135dd40aefab17cb0f148af29317ab7a0eb1150",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q7",
+      "status": "pass",
+      "front_sha256": "4e326acb0f3291723c958f8f6ed765a813a8b64e16e45138d666450a3e9d5746",
+      "materialized_answer_sha256": "9058e9a7c18d1ba7e840f9b5b0f5ead10f154a89ae52ad1958aa743feb7374de",
+      "registered_semantic_hash": "3ef607d91e1e8ffba63355a0fa7e7c0b346bf8943d087c8318c89bd2d77bbe6f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e15:q8",
+      "status": "pass",
+      "front_sha256": "8cc1aae1192a1df482b4f18496c717c5fcf1d22c4b370beb6fd6055d1fa017c2",
+      "materialized_answer_sha256": "aad3c0f77d838f7f16fc02332fff5b39ab0bf348b3c7c63d144e918861508f88",
+      "registered_semantic_hash": "ba9223f9196f55e589e39615a6fd901ebec18680f62bd0a6b1b79f8e6bba3ca4",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e16",
+      "status": "pass",
+      "front_sha256": "52d553eb5add5d5ef56b9005fce927e7beb922bfa86bbae220bbad68f7689d4d",
+      "materialized_answer_sha256": "1e13ac4bdbc58e70eec7bca53b86be0cdc411047786d936f9a13232e0c63e6b9",
+      "registered_semantic_hash": "776cd4759b9c190439aba5b85aa53fc34e8e5710985e1b439859168fa75cca3a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td3:e17",
+      "status": "pass",
+      "front_sha256": "2877f7f36156a913c9f2ff325afa3b7cce0c2f8aa45825d6511901fddf66e88b",
+      "materialized_answer_sha256": "7aa43f86c2148e1453a2b588616239f1d894cbdb4b6e43ec54c3217e8529a14f",
+      "registered_semantic_hash": "bcd7c01134d8bac25df41a8b9de19c0ecf2aa2933da68c60b7d9c3c3fb8ad305",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e1",
+      "status": "pass",
+      "front_sha256": "f78aca0d760d0711377a3dda0c32cdc61027e03f6444032e3be0e56333b90406",
+      "materialized_answer_sha256": "3cf043a90e1e3a904f48170848ff89f57764886c96475a0965ceb3a32b311103",
+      "registered_semantic_hash": "2936737f531942dea020c8eef52882e1d02f4389401072d226c88565e4109a97",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e2:q1",
+      "status": "pass",
+      "front_sha256": "4a7ccaa51a4c5f798ba354a72ec56f760f646b95de7187bc1414ab3d88326bc0",
+      "materialized_answer_sha256": "6759059f23ab8054fad3eeb8482db58bbe2c2295680a33eb109fbe8d3ee1787d",
+      "registered_semantic_hash": "61d1f0f8364c280dbbc0d70ab0b30af8a8940195e2a145c265372f55c71b657f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e2:q2",
+      "status": "pass",
+      "front_sha256": "36a2e7116537e948653ef20c23340e96c5d83407812ff952ad01ba6efa9a6862",
+      "materialized_answer_sha256": "8a855a15ab87e462023d193d7d84e68c509ae7ce85b0ef1228ab6e2767192950",
+      "registered_semantic_hash": "8ce0cbea2d285a2cb92c5e6dab7098e75d382a19af65083fa953aa7aa751b769",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e2:q3",
+      "status": "pass",
+      "front_sha256": "6f92cf1d621f78ea960378eea26c42c49a318ca1d6fe6f59815e2fb999660522",
+      "materialized_answer_sha256": "0fcca14271cb51d18f7af80d329af7c7cfe724a78ae6033515e7e9a08c768b8b",
+      "registered_semantic_hash": "c0ce66c68a07f22e77f6906df5215e3cf11c5bf6808c5408757c4226d23a5dda",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e2:q4",
+      "status": "pass",
+      "front_sha256": "1f39e29d1e7e75cfa94f5964fcfd890a3381eabfd3e4975a43e9c2572b0441cb",
+      "materialized_answer_sha256": "f2c0c0a83946809ce017102e120677ffd5679b81781e32eff2b4d9bf6c9c5a1b",
+      "registered_semantic_hash": "4aeb00ea4e46c76811da4a4382bbccffc0d44533e594554fce265451d2ed8a09",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e3:q1",
+      "status": "pass",
+      "front_sha256": "d82b06e60b66eb74ecd94c626642548d7323c3b480699aa477ac06db8b546947",
+      "materialized_answer_sha256": "c75289518fa3cc3df381e5704d709afbbcd7a36f341af457257ed24f76ccc22c",
+      "registered_semantic_hash": "9eeb7d1297c5f8c7e74afef7fe4c0b245c3f98cdca0b380edb8cdd1100f52c3a",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e3:q2",
+      "status": "pass",
+      "front_sha256": "82180c12957e586266fb742464cedba59712272de74089d7e2bd05b95e552aa6",
+      "materialized_answer_sha256": "d33678f1796ef115c119ceea651eb418965d3190c5c8d3b112509424bcdefc7c",
+      "registered_semantic_hash": "5b65e2f0cc63dff861ea36b43a019d400617400e266d35561c3812990929f306",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e3:q3",
+      "status": "pass",
+      "front_sha256": "dbae280ea34de77260e98c066f2428c864ef66f0e83a480221d02c2319a34b25",
+      "materialized_answer_sha256": "b6ac9f2564d262cd68e2fa01fe2ae94676c2139b32cffaf96a2b24100720fe4a",
+      "registered_semantic_hash": "a06bf496849c899eecc9e94cd29417098b1a00931751355887ade6b55ee1f698",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e3:q4",
+      "status": "pass",
+      "front_sha256": "3b33c51f221f4f4c03974a6298c4dd428711da3f6d2567260f5f77f5807e3029",
+      "materialized_answer_sha256": "728a1c0a54f06687fce037d4988ce91f463d6b295a4d40a04807aefcb7d17dbc",
+      "registered_semantic_hash": "80c9cd994d8eb6d402d3878b11256b8269ab50f8e6303638e426ce231c70b883",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e4:q1",
+      "status": "pass",
+      "front_sha256": "98937803ea29eb86f998ec38aefbca23cff68f2f61d96390c2a2e33b44de2dfb",
+      "materialized_answer_sha256": "f7cf632dd9fe38994d7e89dd3e3e6cd9829dec098d72b950460a7808e5b02256",
+      "registered_semantic_hash": "0042039aad01d3e07bead2c4e6e02cfe80009f30debcc3f3ad6296e6f1df8edd",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e4:q2",
+      "status": "pass",
+      "front_sha256": "b6ee044b60363c9fab25670c01d7ca33dfc5047cc1f9b3edeec845578644b6c3",
+      "materialized_answer_sha256": "8d034f3d2b3e0d12f8462fb598156423ba5e8a91d92d473323c0f06cf8e3a2a3",
+      "registered_semantic_hash": "8ab458529346df0196d1bba73c3ab703e899515ec5110539c3184b9878e8760d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e4:q3",
+      "status": "pass",
+      "front_sha256": "2464241d97e2be80ae47b9f67bc2d19305995167f06bb4d62036515cdde17be3",
+      "materialized_answer_sha256": "d0e1149c7f4fc24b37b77565725ac3d7ff406d10734e42953b36488beb6a94b2",
+      "registered_semantic_hash": "f22d2b64b92839927095c714ccd61935849d4322f4dd9c373b00048d439da3ad",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e4:q4",
+      "status": "pass",
+      "front_sha256": "e2c350588a6151e7098904cc572bc00c337f67fca367427afddd1bf2615bcf38",
+      "materialized_answer_sha256": "240ca6b59538816a17a6dd5e23687427b6aa223c60e9a6b30ee5f84e3441266c",
+      "registered_semantic_hash": "55f7d41e426aacb6953402375ca90ea61483d830f49e651a668cd720c0d3efe8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e4:q5",
+      "status": "pass",
+      "front_sha256": "a439204fdee730bd5843cc59be92ccab956ce86a8a1d1745991ed60da128390b",
+      "materialized_answer_sha256": "684990372f06da350a25a703bca848f061dc60a13440052f638993b50985d7d0",
+      "registered_semantic_hash": "711d0bacd8ed14ea756ce72dac0949aa8f724fc8e52ff08be20eb3afeda1f230",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e5:q1",
+      "status": "pass",
+      "front_sha256": "eaef707371d0d357f47db5d9e72f73e3df44e5510431565c8520898dbf2bce0d",
+      "materialized_answer_sha256": "430b43f37e6e7edcbbf06d7ba8ef83d886c587e7fba3e67dfacd5a258c4b6414",
+      "registered_semantic_hash": "201a1ce3987904fd52dfd93c75e15c553e7f3b751a7bd0ad7b485c174b4c345b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e5:q2",
+      "status": "pass",
+      "front_sha256": "74b8d8fe2bd226dc304e0e16e20fc5caae4e3ff0d3d60a9d9a8129916232e9b8",
+      "materialized_answer_sha256": "cee707e479982a1f0c5c7a7a8c9ade18a57810b876b6baa6499a53b9e864be40",
+      "registered_semantic_hash": "386adf9601eeafd16d8c9a2b768512d3f2a6419c840f26879a87df314918f61b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q1",
+      "status": "pass",
+      "front_sha256": "9ee420414ed664a9d4b0c15eabbf535cc54e44be1b7e170e7c3874bfa0033444",
+      "materialized_answer_sha256": "32b339c62898f2d7ec207fd21ec761cd448751772cdfed142154c6d56264dd22",
+      "registered_semantic_hash": "4723cfa3252caa3876f41f13ff19e813b738ec35f0226270bd830dd4aa602bae",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q2",
+      "status": "pass",
+      "front_sha256": "f06299db04651f17c5c4dbbc6726036b5d54a7d48697109669f5d8b328e531d8",
+      "materialized_answer_sha256": "d33c6a341906ded435bd078e01f67d96aa1bc19713dd2e21f6f0a41e9cf51902",
+      "registered_semantic_hash": "77e4cc4fea764956e0b643ec56607674d29b7856a3201fccd6b006e3527976ec",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q3",
+      "status": "pass",
+      "front_sha256": "5764cbd0ce25497c7cb4841ec7f02b5dcfa6fe7f15d1a331cd4dd030f566e649",
+      "materialized_answer_sha256": "608948a6b2b68d2f6f4f6f5f6110ec78cb131ea4684262a69600dbba4c7fd0c0",
+      "registered_semantic_hash": "521a996ca194bab44f35f0bab05c69c54893aea12fb07c9cd555bb31c1406dbf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q4",
+      "status": "pass",
+      "front_sha256": "dd577664e15ab53ba194e8bde9648c79a83a426e4f9543f3af745729300fc641",
+      "materialized_answer_sha256": "846930fe5d4c3629bac884c98679aa16cd6f080b6c19a9db59131a67920b85eb",
+      "registered_semantic_hash": "890189a099f8ea35f9117da3a157693839378db7106c0fe30ff25bf9ba01f0b9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q5",
+      "status": "pass",
+      "front_sha256": "c6aac88c8644c0d63d1011ad786194bdb08523553124ff330872fb81f9197863",
+      "materialized_answer_sha256": "c9649a6c09a288974ab73bb75e5673adc9bb94fa89f4224014c7840aa270cd84",
+      "registered_semantic_hash": "87fda686f8a401f7a3c65983e820f595d27553fb0aa62525025bc9ed7d78f5f9",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e6:q6",
+      "status": "pass",
+      "front_sha256": "0ee47384f8346b3682a9cbc8656c59e82bfe0b8caf7824bdad9ca555d7d60cab",
+      "materialized_answer_sha256": "3121fdfe78242123b58a4963c135dbb11f5a7b0b10e6fc66aebdd16a357b3c52",
+      "registered_semantic_hash": "afe8e4cfa483cf40fa5ac7e550d069d938f637c6e396332199de7679fb372a53",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e7:q1",
+      "status": "pass",
+      "front_sha256": "183c6db3e58985b05496e5f27dc31d3eaaeefcf9bff0480e30928d7258e5f96f",
+      "materialized_answer_sha256": "e1d74f0c62c5eb81f78e727a693f9ff00864549a31f83419b0e3fc4cbea76fc5",
+      "registered_semantic_hash": "54b8efc396b355a97a28136518b2e1603a6d66d88c07978778e6b46af46e7a69",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e7:q2",
+      "status": "pass",
+      "front_sha256": "89858e3c2748924d32c5e7cd5a002072024f61225ef78d93386d62c175455e9d",
+      "materialized_answer_sha256": "46e05b177421762f35943654538994922c71eeeb46199919602f511e026fa240",
+      "registered_semantic_hash": "1b23ba22f2f8458f14eb004551221e680d62dc2596dc37d55f7a8d047cf0738d",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e7:q3",
+      "status": "pass",
+      "front_sha256": "fe2d992dbe028ce2e3149d9290b154273bb050169710a01382a5e0c02f735292",
+      "materialized_answer_sha256": "b1a066ff4bf1d3c71521907536ebe9fea090ea91d89592456b443a0980ba56ef",
+      "registered_semantic_hash": "d5a5bc17bd16a914539dd4295a537d2e824514e598762938fa9018b45b5e0955",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e7:q4",
+      "status": "pass",
+      "front_sha256": "83f99f86fad552febac8dd515ffefec8a5999ff7f03bf2ef5cac303a99eb672b",
+      "materialized_answer_sha256": "da042d3209baea3867fea1dde2e27f9385432449df1e11fdf37bda5f78d51df4",
+      "registered_semantic_hash": "1072775ac5fe2fcfd9afd6c51c639aa6788a90568f65643174aca66c7d071230",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e8:q1",
+      "status": "pass",
+      "front_sha256": "906172f3de40c9b1d3537103be66fe5a31ffc4d8ae4200f64e51a2d0360af235",
+      "materialized_answer_sha256": "f66bd641ed07727fede227b237f76a7576314cedac35b07250edc3c7ab9f9812",
+      "registered_semantic_hash": "acc699e0c4121abd740b770f73b27903821815e832c1abccdd9e092445cf2894",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e8:q2",
+      "status": "pass",
+      "front_sha256": "c027fd757381d04381f22dea090dc8bd77b54ff2b43971d4dfbab24219a8c6a8",
+      "materialized_answer_sha256": "f1682b1ef0ccf2b72525db3f67cd1b7eca08953ac279fc8d84be26abf8aa3110",
+      "registered_semantic_hash": "e997e54d224d8bb0605a53ae8bfec0ce57d96ba0044afed96df1a20e357c7e98",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e8:q3",
+      "status": "pass",
+      "front_sha256": "b35154c8108c513a71d10f6198533c4136c81cdece452d1e7c31c42bfe0080e7",
+      "materialized_answer_sha256": "8fe10ab06dc932612bc5f0477b19fc67265b99b546d93960547fbffebd30ea6c",
+      "registered_semantic_hash": "8ac02081d7aab22f58d0ef2cb931d06a0e68bcc6e3cf5ababbd50e1f82c58e07",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e9",
+      "status": "pass",
+      "front_sha256": "cf2570c8222205f4621877dd2bf6431d3abbcabccc569a96b948d3530680f9be",
+      "materialized_answer_sha256": "22dd5570cd175b6d935ac7a832efb2e7f70eb83c0c58c5ef9c89d5e89afc1e6f",
+      "registered_semantic_hash": "1766ba6ade364bcd497099b9a7c5da8686d57905cbda34dd89812a62a8f83007",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e10",
+      "status": "pass",
+      "front_sha256": "6e758976fb67e74a6319427e63ae7765c369ce84689dda26e599fd6a801f9438",
+      "materialized_answer_sha256": "6eea633711dfae8ad22c204a31e53cff32e9814bd2ff0719a125f68155143d0e",
+      "registered_semantic_hash": "53e1105d5e253ac40c667768f6363c6b141b371f8bb30d420bff135db1aa449c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e11:q1",
+      "status": "pass",
+      "front_sha256": "2b593af683f516c44131cf4c9a9a10134b8fece7aba981c0da01b2e63b6a9eab",
+      "materialized_answer_sha256": "58a021141ab469ca76ab9ea94042105131933b83d8548be2e71a009223785925",
+      "registered_semantic_hash": "8b58a25c7522b59a752b9350db3345b39fd1e8aee2e7147453ef173256a5775c",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e11:q2",
+      "status": "pass",
+      "front_sha256": "afb539833b7ccf9b9322401895f9c07fcc202c584c2c17d027d4697b776ef82d",
+      "materialized_answer_sha256": "cbd24d5c734594c770647b9fd12ccd72886f13ce2c1e3d39d9ecb52d34fac148",
+      "registered_semantic_hash": "3fd033db16d1f503854409abcb7dd7f34dc0069b793eb1ac6d7cbd223a8e8e09",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q1",
+      "status": "pass",
+      "front_sha256": "14bdfbc27add516c711e4746c367dabbc05265ecab7cad8c2a4da72d739de37e",
+      "materialized_answer_sha256": "26dfbf939c1f65d9e43e3bf95acdf39d62614a93da325172eca5e6f8095c25ce",
+      "registered_semantic_hash": "7630ee19fd8bc4da489017e5d128cf59ed05042359999b0ef793a7553d114dc6",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q2",
+      "status": "pass",
+      "front_sha256": "660047a9069a69961fcbc8bd6bea5f79194ff3e17792dc30fa74b67096477802",
+      "materialized_answer_sha256": "adff9d3d6615f6b57bd7510dfe6f9534de207a1d966b81793210bc4eeb3bfa40",
+      "registered_semantic_hash": "68bcb829cb20f31f0542dd32b320a93557da2b93037260f03506df26f53e8bfe",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q3",
+      "status": "pass",
+      "front_sha256": "91e352f59909ba3d7feedd846e6461cb2e517cb7adbd0513480ea227945fd602",
+      "materialized_answer_sha256": "581cea597409edf517b5aedcf95fa823ba515a87d811ace5160295085a57cef6",
+      "registered_semantic_hash": "84e0d989c19ed0a8c926284df8aff312779f029201072307c97dc5f639cace7b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q4:a",
+      "status": "pass",
+      "front_sha256": "847cc273f7a6daaa7a25745eedfddca8f24c664aaf9266106cd7222ef85c9b41",
+      "materialized_answer_sha256": "54f378a82753695dfcdcb92cabb9f0f969c55dfde04e289d1823ad0f7dfe03e8",
+      "registered_semantic_hash": "2cc812acb1c15b7f71355e7d38f353a4f5dbc1275ccf66950862235e5fb75c69",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q4:b",
+      "status": "pass",
+      "front_sha256": "141bbaba05243dba04acf258db216a3406da66da95c59316790f2e509dc2e0e1",
+      "materialized_answer_sha256": "5ac29d6969a63ca6162b2f5bba960a033b4f1a8274a560cf8bbd9bc0157f3b28",
+      "registered_semantic_hash": "93949abb173f27a4d1e9c74d39327a2e969f060be5005a56a76d5540ecb99b98",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e12:q4:c",
+      "status": "pass",
+      "front_sha256": "7d9aa2f698db0fca637194f35d598c3c729878a622aeb475de443c0c26dc328f",
+      "materialized_answer_sha256": "1938e87b1580cbfc58e3df2816814b1ea8ca6df732dcabe27b0abe4ab4c3538d",
+      "registered_semantic_hash": "ac5c224c62abc80439b42479ad7a8665dcec02e4f1f00ebc910096b574837f0f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e13:q1",
+      "status": "pass",
+      "front_sha256": "f21b66efcfffa4e0be184c6d1441dd7c47e9497eca9d21ea99e27553dd6fbd09",
+      "materialized_answer_sha256": "d8cb59f4a60b0512acee929b9b76a1f471b935f5474c6745e550b87229edf20e",
+      "registered_semantic_hash": "64783765fb03ceaef132f54cee8e2e96f094d65048c71c858316eb5e99088b52",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td4:e13:q2",
+      "status": "pass",
+      "front_sha256": "87672a661520e0a738777a47ce0f63987b8bb92b515b6a4be6df7b1dd5b11380",
+      "materialized_answer_sha256": "0dd3a4e416c3bd82013edc259308fb43d8b623a4a8a0fa47e01f8ab83c379b41",
+      "registered_semantic_hash": "47ee3d36ed0ef19b65bf872b565c052877396078a548bb585a23446ccb86dd36",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e1:q1",
+      "status": "pass",
+      "front_sha256": "9a0e08207f1ccb0c7d0eff582b564c07fb948c0a8a1a9eacfe3f7c9c3a77b1aa",
+      "materialized_answer_sha256": "b7d375745e7677c44c01b409cf02c5ce896fe95ff0b93f3760adf733151a24f8",
+      "registered_semantic_hash": "cbe6fc9a8e41792615f9186b3eb2d248f79f1472696e0cc2df7ce2e7e42b7d52",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e1:q2",
+      "status": "pass",
+      "front_sha256": "9abbf79922d20c0ba149d812bfaa8927d1b937d39a1220f0e3379ddac90f915b",
+      "materialized_answer_sha256": "57c84ea0cdf36cd0e6d37cf3c0e74a21e058f1b171588ee5d3b7ab8453f5eaf0",
+      "registered_semantic_hash": "3dbfdb319089817fd3c47afedbf4b177deb49e8a289a8a3ecc3d8763fc101309",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q1",
+      "status": "pass",
+      "front_sha256": "803e587c9310df5b9a67edd34e138a1477d9f4112e55e271ed1ada854742da43",
+      "materialized_answer_sha256": "596b8f82784cd3b7ea7d25f82b35e4f60ecfd6a1c2cd73ca3a1bb63f2f045d38",
+      "registered_semantic_hash": "740030603906fde782acd54f6f155e356a2f5ac7f22f58a193902620babea402",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q2:a",
+      "status": "pass",
+      "front_sha256": "c8fa813d15373497a5a9b05225a360dcee617714dc455604f124f6fc37a1c007",
+      "materialized_answer_sha256": "3002244f0d39355a2cd82b24b044f80d6e148e3c90a627c871c0097239b4954d",
+      "registered_semantic_hash": "c5778a75270169d3d7330045e44e206ebdfda2bd13dd38bbca2bfc9d1838efbb",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q2:b",
+      "status": "pass",
+      "front_sha256": "132c157dd01635f4d3ea2d9a6aba82a4cc38004e91303a04c02077b57c1262a7",
+      "materialized_answer_sha256": "7b77d723f24759d8bda5ed6069f401402ea77d4f1c565778caedacb0e2e8b2c9",
+      "registered_semantic_hash": "7f9ba606947f3feb88235fd610a6b325bf75f0f0cdff0fdadc63fcb89d4ae128",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q2:c",
+      "status": "pass",
+      "front_sha256": "5bbfadf392e17ee80907ecd458e8fdb2ac878071995c030bc3d59c4cbd48d6d0",
+      "materialized_answer_sha256": "5fdd710494f94c870d2e9b195c7f54352a4e78a9391ce6253f4f34a29fd2ea22",
+      "registered_semantic_hash": "ab9738b72e0d279f2a4d2c919b5c1616eb0eb812cfde4529386a6ab0fa804954",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q2:d",
+      "status": "pass",
+      "front_sha256": "cd097e81c74d38e8843c1b9d5f55965fa42774f0c0d210e416f8a18fb0d75974",
+      "materialized_answer_sha256": "1a5504becebb2e1021b856d1fda9cfb51d011763351792dd590a92f2fc0e5838",
+      "registered_semantic_hash": "a864c7090a8b18b8341a9541a01c1ea3120665340156d2db220f2d5657fbcb01",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q3:a",
+      "status": "pass",
+      "front_sha256": "efb432c078bafc9ad386775e5efa4ec7d76a0e1f4ac3425d961161896d3a03f5",
+      "materialized_answer_sha256": "af570a7226b006eb234051d7a889200c365b8d25709ca1a2019496885ce1f7c9",
+      "registered_semantic_hash": "e45d31c70f730b46f2bd0c8bd160a13107d4e9efe5702bdde3210cfeddbcd2fc",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q3:b",
+      "status": "pass",
+      "front_sha256": "281557ec504a736997d9c21a6d16be2f20c9424dfa7e2d7c767d6beedd5531a6",
+      "materialized_answer_sha256": "c101f5d5235f481b81f8caab806a247c0a9b448142e762d8ecc907f0a992968e",
+      "registered_semantic_hash": "cc707ac59d9065f5e0145ce150ab351b682e9fe9031c1e8091aa8411a2050d63",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e2:q3:c",
+      "status": "pass",
+      "front_sha256": "5f2ae1b19271c1163f28ca0b70345541d2bc2b6d7136210c222b994bc8f8f039",
+      "materialized_answer_sha256": "8fc850fcd662e4d072097aefd7d65789536531ca9dcaa25117e5b686404dfc65",
+      "registered_semantic_hash": "bb08389eace23a0ff1c8796d74b269e654067d4b35c98d9849eb64ed96e97b3b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e3:q1",
+      "status": "pass",
+      "front_sha256": "208181e413ab3620d64d6fb801d22bba774464106708682561628797dad5d5ca",
+      "materialized_answer_sha256": "8578866fe50f1ea45e887f46b779633b419e52b07e1ceecf4b172280ce7f3c49",
+      "registered_semantic_hash": "b16e4526a0d4c2ef72d98a3c251259b39c5e0f2e861f7bd7126ddec91469cc0f",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e3:q2",
+      "status": "pass",
+      "front_sha256": "7444a18a84b544ae445561f1f6555abf9fc91a1f74228e62cf4514c59ba4c443",
+      "materialized_answer_sha256": "8b3150844708ed5e08a8dc023db99ec8a17720e814299e5cd1364b82f9b289c2",
+      "registered_semantic_hash": "dcc93b02ce67a503b0176fd125930aa9b02f83f71861f3c1a01e56b8c5de0bd8",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e3:q3",
+      "status": "pass",
+      "front_sha256": "15e46148f445eb2b82aa36c6e72e61d417faffe55e78649a62ba7e811cee36a9",
+      "materialized_answer_sha256": "4e0cbdd291e4482dacad5f94bdb77e9534b24a3f3bfdd0856dd01b7b68a296ce",
+      "registered_semantic_hash": "d7ba9a3dd6039067aebe5f8c89607f7b0ad30d50c86d3db6ba1d187b9dcc63ad",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e4:q1",
+      "status": "pass",
+      "front_sha256": "73a770ae7b8780a7d5fd8c9bd23020eef52afc13a135f5f97e38e81034b030f9",
+      "materialized_answer_sha256": "7a6cd0838491ea723a820c4a865f10dbf4198a9c6844c3348290d6dd47c4daf2",
+      "registered_semantic_hash": "3bdc26eb047570c3a6f8a774cdd43e454476dc5cfbff849e4ccae622007dc133",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e4:q2",
+      "status": "pass",
+      "front_sha256": "7b35048abe612681aaf388c219de0a57c71e2409ef3f21bc9613b630d13fb555",
+      "materialized_answer_sha256": "459be3db914ea94fd5abb1815541edc0cf586a0e876df32f6424e33b14ac20dd",
+      "registered_semantic_hash": "94ee933498560c9ca9ec07867ee3418283c873de41676b834472f8c99a73dfbf",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    },
+    {
+      "id": "td5:e4:q3",
+      "status": "pass",
+      "front_sha256": "3dfe4542c77a1bb0fd280cc03469364e0fbbb823aea9b7451777c8a165efb1c9",
+      "materialized_answer_sha256": "8c916e2e55fab6761cc9d39c17583b3829b823e20af5dfa0eb70d505d8b21a83",
+      "registered_semantic_hash": "0cbc5a8af4bbe57d7f71d29358b253495473df0c1aac460a938b98d5714a786b",
+      "reviewed_record_unchanged_except_semantic_hash": true
+    }
+  ]
+}

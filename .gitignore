@@ -1,0 +1,23 @@
+.venv/
+node_modules/
+build/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+backups/
+
+# Private reference material and local transfer artifacts are not published.
+/authoring/official-course.txt
+/docs/BACO_V2_TECHNICAL_PLAN_R2.md
+/docs/BACO_V2_PRO_IMPLEMENTATION_PROMPT_R2.md
+*.pdf
+*.zip
+.env
+.env.*
+credentials.json
+token.json
+tokens.json

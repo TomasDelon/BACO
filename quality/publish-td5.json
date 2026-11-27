@@ -1,0 +1,144 @@
+{
+  "status": "complete",
+  "source": "/mnt/data/baco-v11-work/BACO/content/td5.json",
+  "completedStages": [
+    "visual_coverage",
+    "editable_sources",
+    "doctor",
+    "build",
+    "browser_validate",
+    "content_reconcile"
+  ],
+  "htmlValidated": true,
+  "hostPreviewVerified": false,
+  "sourceReview": false,
+  "mathematicalReview": false,
+  "inputSHA256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+  "visualCoverage": {
+    "scope": "illustrated",
+    "concepts": 3,
+    "reviewed": 3,
+    "illustratedConcepts": 1,
+    "textOnlyConcepts": 2,
+    "figures": 1,
+    "pedagogicalReviewVerified": false,
+    "inputSHA256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b"
+  },
+  "execution": [
+    {
+      "stage": "doctor",
+      "command": [
+        "node",
+        "/mnt/data/baco-v11-work/runtime/authoring/cli.cjs",
+        "doctor"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"node\": \"v22.16.0\",\n  \"platform\": \"linux-x64\",\n  \"modules\": {\n    \"react\": true,\n    \"react-dom\": true,\n    \"esbuild\": true,\n    \"playwright\": true,\n    \"mathjax-full\": true,\n    \"@xmldom/xmldom\": true\n  },\n  \"fonts\": true,\n  \"python\": true,\n  \"tex\": true,\n  \"browser\": true,\n  \"ready\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "build",
+      "command": [
+        "node",
+        "/mnt/data/baco-v11-work/runtime/authoring/cli.cjs",
+        "build",
+        "/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.json",
+        "/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"output\":\"/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.html\",\"kitVersion\":\"0.7.1\",\"designHash\":\"101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f\",\"document\":\"baco-td5\",\"pages\":9,\"chapters\":0,\"calloutCounters\":{\"theorem\":2,\"proof\":4,\"definition\":1},\"illustrations\":0,\"images\":1,\"splits\":[{\"kind\":\"mr-callout mr-proof mr-semantic-note\",\"location\":\"document.blocks[31]\"},{\"kind\":\"mr-callout mr-proof mr-semantic-note\",\"location\":\"document.blocks[31]\"},{\"kind\":\"mr-callout mr-proof mr-semantic-note\",\"location\":\"document.blocks[39]\"}],\"validation\":{\"componentDesign\":[],\"pages\":9,\"overflow\":[],\"toc\":true,\"chapterStarts\":true,\"chapters\":0,\"duplicates\":[],\"geometry\":[],\"hydrationErrors\":[],\"brokenImages\":[],\"badgeGeometry\":[],\"automaticCalloutNumbers\":true,\"contentsPolicy\":true,\"calloutCounters\":{\"theorem\":2,\"proof\":4,\"definition\":1},\"contentsTitles\":1,\"figureChrome\":0},\"offline\":true,\"errors\":[]}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "browser_validate",
+      "command": [
+        "node",
+        "/mnt/data/baco-v11-work/runtime/authoring/cli.cjs",
+        "validate",
+        "/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"componentDesign\":[],\"pages\":9,\"overflow\":[],\"toc\":true,\"chapterStarts\":true,\"chapters\":0,\"duplicates\":[],\"geometry\":[],\"hydrationErrors\":[],\"brokenImages\":[],\"badgeGeometry\":[],\"automaticCalloutNumbers\":true,\"contentsPolicy\":true,\"calloutCounters\":{\"theorem\":2,\"proof\":4,\"definition\":1},\"contentsTitles\":1,\"figureChrome\":0,\"offline\":true,\"mobileWidth\":390,\"errors\":[]}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "content_reconcile",
+      "command": [
+        "node",
+        "/mnt/data/baco-v11-work/kit/mathreact-studio/skills/mathreact-documents/scripts/verify_delivery.cjs",
+        "/mnt/data/baco-v11-work/runtime",
+        "/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.json",
+        "/mnt/data/baco-v11-work/build/mathreact-publish-toah47_1/td5.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"status\":\"passed\",\"callouts\":7,\"displayEquations\":43,\"codeBlocks\":0,\"stableExplicitIds\":true,\"sourceReview\":false,\"mathematicalReview\":false}\n",
+      "stderr": ""
+    }
+  ],
+  "content": {
+    "status": "passed",
+    "callouts": 7,
+    "displayEquations": 43,
+    "codeBlocks": 0,
+    "stableExplicitIds": true,
+    "sourceReview": false,
+    "mathematicalReview": false
+  },
+  "build": {
+    "kitVersion": "0.7.1",
+    "designHash": "101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f",
+    "document": "baco-td5",
+    "pages": 9,
+    "chapters": 0,
+    "calloutCounters": {
+      "theorem": 2,
+      "proof": 4,
+      "definition": 1
+    },
+    "illustrations": 0,
+    "images": 1,
+    "splits": [
+      {
+        "kind": "mr-callout mr-proof mr-semantic-note",
+        "location": "document.blocks[31]"
+      },
+      {
+        "kind": "mr-callout mr-proof mr-semantic-note",
+        "location": "document.blocks[31]"
+      },
+      {
+        "kind": "mr-callout mr-proof mr-semantic-note",
+        "location": "document.blocks[39]"
+      }
+    ],
+    "validation": {
+      "componentDesign": [],
+      "pages": 9,
+      "overflow": [],
+      "toc": true,
+      "chapterStarts": true,
+      "chapters": 0,
+      "duplicates": [],
+      "geometry": [],
+      "hydrationErrors": [],
+      "brokenImages": [],
+      "badgeGeometry": [],
+      "automaticCalloutNumbers": true,
+      "contentsPolicy": true,
+      "calloutCounters": {
+        "theorem": 2,
+        "proof": 4,
+        "definition": 1
+      },
+      "contentsTitles": 1,
+      "figureChrome": 0
+    },
+    "offline": true,
+    "errors": []
+  },
+  "html": "/mnt/data/baco-v11-work/build/td5.html",
+  "markdown": "/mnt/data/baco-v11-work/build/td5.md",
+  "json": "/mnt/data/baco-v11-work/build/td5.json",
+  "visualPlan": "/mnt/data/baco-v11-work/build/td5.visual-plan.json",
+  "htmlSHA256": "f8fc052a1de9a5d1ba6f0cb492fdbbbe4e05f6048733264e666fd197cc6e7d35"
+}

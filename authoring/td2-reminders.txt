@@ -1,0 +1,34 @@
+[1] convex-set definition Ensemble convexe
+Soit $C\subset\mathbb R^n$.
+C\text{ convexe}\iff\forall x,y\in C,\ \forall t\in[0,1],\quad(1-t)x+ty\in C.
+
+[3] convex-proof method Vérifier la stabilité d’un segment
+Choisir deux points quelconques de l’ensemble et $t\in[0,1]$. Écrire leur combinaison $(1-t)x+ty$ puis vérifier chaque condition définissant l’ensemble.
+
+[20] convex-hull definition Enveloppe convexe
+Soit $S\subset\mathbb R^n$. Pour $S\ne\varnothing$,
+\operatorname{Conv}(S)=\left\{\sum_{i=1}^m\lambda_i s_i:\ m\geq1,\ s_i\in S,\ \lambda_i\geq0,\ \sum_{i=1}^m\lambda_i=1\right\}.
+On pose $\operatorname{Conv}(\varnothing)=\varnothing$.
+
+[21] minimal-hull theorem Plus petit convexe contenant un ensemble
+Pour $S\subset\mathbb R^n$, $\operatorname{Conv}(S)$ est convexe, contient $S$, et
+S\subset D,\quad D\text{ convexe}\quad\Longrightarrow\quad\operatorname{Conv}(S)\subset D.
+
+[35] distance-sets definition Distance entre deux ensembles
+Soient $A,B\subset\mathbb R^n$ non vides.
+d(A,B)=\inf\{\|x-y\|_2:x\in A,\ y\in B\}.
+Pour calculer cette distance, une minoration valable pour tous les couples puis un couple qui réalise la borne suffisent.
+
+[47] cone definition Cône
+Soit $K\subset\mathbb R^n$.
+K\text{ cône}\iff\forall x\in K,\ \forall\lambda\geq0,\quad\lambda x\in K.
+Un cône est convexe s’il est aussi stable par addition. La convention du cours autorise le cône vide.
+
+[48] closed-sequential theorem Fermeture et suites
+Soit $F\subset\mathbb R^n$.
+F\text{ fermé}\iff\left[x_k\in F,\quad x_k\to x\quad\Longrightarrow\quad x\in F\right].
+L’intersection d’une famille quelconque de fermés est fermée.
+
+[63] extreme-point definition Point extrémal
+Soient $C$ un ensemble convexe et $x\in C$.
+x\text{ extrémal}\iff\left[x=(1-t)u+tv,\ u,v\in C,\ 0<t<1\ \Longrightarrow\ u=v=x\right].

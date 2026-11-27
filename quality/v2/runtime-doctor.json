@@ -1,0 +1,17 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux-x64",
+  "modules": {
+    "react": true,
+    "react-dom": true,
+    "esbuild": true,
+    "playwright": true,
+    "mathjax-full": true,
+    "@xmldom/xmldom": true
+  },
+  "fonts": true,
+  "python": true,
+  "tex": true,
+  "browser": true,
+  "ready": true
+}

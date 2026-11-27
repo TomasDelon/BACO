@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "Reassembled permanent manually authored specs in an isolated copy, no question generation or source edits.",
+  "cards": 283,
+  "cards_equal_after_derived_semantic_hash_removal": true,
+  "catalog_byte_identical": true,
+  "sources_unchanged": true
+}

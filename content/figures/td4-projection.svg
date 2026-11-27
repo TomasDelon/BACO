@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="330" viewBox="0 0 700 330" role="img" aria-labelledby="title desc">
+<title id="title">Projection sur un disque fermé</title><desc id="desc">Le disque unité est à gauche de sa tangente en p. Le vecteur x moins p est horizontal vers la droite, tandis que toute direction de p vers un point y du disque pointe dans le demi-plan gauche.</desc>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#545B72"/></marker></defs>
+<circle cx="160" cy="165" r="110" fill="#edf5f0" stroke="#698879" stroke-width="1.5"/>
+<line x1="270" y1="27" x2="270" y2="302" stroke="#a2a8ae" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M270 165L405 165" stroke="#545B72" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M270 165L138 88" stroke="#545B72" stroke-width="2" marker-end="url(#arr)"/>
+<circle cx="270" cy="165" r="4" fill="#545B72"/><circle cx="138" cy="88" r="4" fill="#545B72"/><circle cx="405" cy="165" r="4" fill="#545B72"/>
+<g fill="#303540" font-family="serif" font-size="19"><text x="96" y="211">C</text><text x="120" y="74">y</text><text x="264" y="191">p</text><text x="410" y="161">x</text><text x="282" y="45">H</text><text x="328" y="150">x − p</text><text x="172" y="85">y − p</text></g>
+<g fill="#303540" font-family="serif" font-size="18"><text x="443" y="96">p = p<tspan baseline-shift="sub" font-size="13">C</tspan>(x)</text><text x="443" y="130">⟨x − p, y − p⟩ ≤ 0</text><text x="443" y="193">H : tangente en p</text><text x="443" y="222">C : disque unité fermé</text></g></svg>

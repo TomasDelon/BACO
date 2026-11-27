@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "td5-spectral",
+      "mode": "text-only",
+      "reason": "Les trois sommes diagonalisées expriment exactement les objets nécessaires ; une projection en dimension deux ne montrerait pas le calcul général."
+    },
+    {
+      "concept": "td5-rayleigh",
+      "mode": "text-only",
+      "reason": "L’encadrement est utilisé comme inégalité algébrique sur toutes les directions ; la lecture des deux bornes est immédiate."
+    },
+    {
+      "concept": "td5-condition",
+      "mode": "static",
+      "figures": [
+        "td5-zigzag"
+      ],
+      "reason": "La figure placée dans la correction de l’exercice 3 montre comment un spectre non isotrope produit des pas successifs en zigzag. Le placement caché évite de révéler la trajectoire demandée.",
+      "provenance": "Illustration originale exacte avec gamma=4, cas particulier du modèle de l’exercice 3."
+    }
+  ]
+}

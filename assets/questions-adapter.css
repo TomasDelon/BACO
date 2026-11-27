@@ -1,0 +1,13 @@
+/* BACO adapter only. questions.css is the unmodified supplied component.
+ * Existing learning dots extend into the left gutter. Keep that gutter
+ * reachable while rounding the two surfaces of the supplied shared box.
+ */
+.rs1-interactive .rs1-question-interaction-demo{overflow:visible}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row{border-radius:8px}
+.rs1-interactive .rs1-question-interaction-demo[data-open="true"] .rs1-question-row{border-radius:8px 8px 0 0}
+.rs1-interactive .rs1-question-interaction-demo .rs1-solution{border-radius:0 0 8px 8px;display:flow-root}
+.rs1-interactive .rs1-question-interaction-demo .mr-equation{max-width:100%;overflow-x:auto}
+.rs1-interactive .rs1-question-interaction-demo .mr-table-scroll{max-width:100%;overflow-x:auto}
+.rs1-interactive .rs1-question-interaction-demo .mark-slot-inline{width:0}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-body>.mr-paragraph:first-child>strong:first-of-type{font-weight:700}
+.baco-correction-anchor{display:block;scroll-margin-top:18px}

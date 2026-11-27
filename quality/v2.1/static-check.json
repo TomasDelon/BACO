@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "command": "python scripts/check.py",
+  "output": "PASS: 9 pages, 4 course chapters, 146 numbered course results, 126 closed question corrections across 52 exercises, local links and complete learning manifests.",
+  "exit_code": 0
+}

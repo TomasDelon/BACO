@@ -1,0 +1,14 @@
+BACO est prêt : http://127.0.0.1:18777/
+Données : /tmp/baco-browser-data-7jn_dwfh/study.sqlite3
+Ctrl+C pour arrêter.
+127.0.0.1 - - [27/Nov/2026 10:24:19] "GET /api/v1/bootstrap HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /flashcards.html HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /assets/learning.css HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /assets/adaptive.css HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /assets/learning/review-headers.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /assets/review.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /assets/adaptive.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /api/v1/bootstrap HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /api/v1/queue?kind=card&category=all&td=&mode=due&limit=500 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 10:24:20] "GET /api/v1/items/recall:cours-d1?side=front HTTP/1.1" 200 -

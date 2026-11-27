@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-26T21:21:58.247Z",
+  "scope": "Focused recheck of prior mobile formula and figure findings only",
+  "viewport": 390,
+  "td1HtmlSha256": "4489ab309cca89f956e71959d5852476c97a3948ef756752fe7750de6faab499",
+  "targets": [
+    {
+      "label": "differential",
+      "states": [
+        {
+          "end": "left",
+          "scrollLeft": 0,
+          "clientWidth": 328,
+          "scrollWidth": 453,
+          "overflowX": "auto",
+          "containerLeft": 31,
+          "containerRight": 359,
+          "contentLeft": 31,
+          "contentRight": 483.484375,
+          "renderedContentWidth": 452.484375,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-differential-left.png"
+        },
+        {
+          "end": "right",
+          "scrollLeft": 125,
+          "clientWidth": 328,
+          "scrollWidth": 453,
+          "overflowX": "auto",
+          "containerLeft": 31,
+          "containerRight": 359,
+          "contentLeft": -94,
+          "contentRight": 358.484375,
+          "renderedContentWidth": 452.484375,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-differential-right.png"
+        }
+      ]
+    },
+    {
+      "label": "quadratic",
+      "states": [
+        {
+          "end": "left",
+          "scrollLeft": 0,
+          "clientWidth": 328,
+          "scrollWidth": 406,
+          "overflowX": "auto",
+          "containerLeft": 31,
+          "containerRight": 359,
+          "contentLeft": 31,
+          "contentRight": 435.5625,
+          "renderedContentWidth": 404.5625,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-quadratic-left.png"
+        },
+        {
+          "end": "right",
+          "scrollLeft": 78,
+          "clientWidth": 328,
+          "scrollWidth": 406,
+          "overflowX": "auto",
+          "containerLeft": 31,
+          "containerRight": 359,
+          "contentLeft": -47,
+          "contentRight": 357.5625,
+          "renderedContentWidth": 404.5625,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-quadratic-right.png"
+        }
+      ]
+    },
+    {
+      "label": "sign-figure",
+      "states": [
+        {
+          "end": "left",
+          "scrollLeft": 0,
+          "clientWidth": 350,
+          "scrollWidth": 560,
+          "overflowX": "auto",
+          "containerLeft": 20,
+          "containerRight": 370,
+          "contentLeft": 20,
+          "contentRight": 580,
+          "renderedContentWidth": 560,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-sign-figure-left.png"
+        },
+        {
+          "end": "right",
+          "scrollLeft": 210,
+          "clientWidth": 350,
+          "scrollWidth": 560,
+          "overflowX": "auto",
+          "containerLeft": 20,
+          "containerRight": 370,
+          "contentLeft": -190,
+          "contentRight": 370,
+          "renderedContentWidth": 560,
+          "globalWidth": 390,
+          "bodyWidth": 390,
+          "screenshot": "audit/visual-td1-td2/td1-390-resolved-sign-figure-right.png"
+        }
+      ]
+    }
+  ],
+  "td1GlobalScrollX": 0,
+  "td2HtmlSha256": "485fa86680e69de25147e99eb5ccc62af60a9b3f7494b2e234a5d4fe288affe7",
+  "td2GlobalWidth": 390,
+  "td2GlobalScrollX": 0,
+  "td2Ex9Wording": "Si 𝑥 ∉ 𝐶 , 𝑁 𝐶 ( 𝑥 ) = ∅ , ensemble fermé, convexe et conique selon la convention du cours. Supposons 𝑥 ∈ 𝐶 . Alors 𝑁 𝐶 ( 𝑥 ) = ⋂ 𝑦 ∈ 𝐶 { 𝑧 : ⟨ 𝑧 , 𝑦 − 𝑥 ⟩ ≤ 0 } . Chaque ensemble de l’intersection est défini par une inégalité linéaire homogène et fermée : c’est donc un cône convexe fermé. Les trois propriétés se conservent par intersection. Donc 𝑁 𝐶 ( 𝑥 ) est un cône convexe fermé.",
+  "verdict": "pass",
+  "screenshots_visually_inspected": 6,
+  "resolution": "Intrinsic-size formulas and 560px figure are readable inside bounded horizontal scrollers. Both ends of each target were inspected. Global width stays 390px and window scrollX stays zero on both TD pages."
+}

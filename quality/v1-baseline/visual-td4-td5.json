@@ -1,0 +1,516 @@
+{
+  "reviewer": "independent agent /root/td4_page",
+  "scope": [
+    "site/td4.html",
+    "site/td5.html"
+  ],
+  "browser": "actual /tmp/chromium launched with recovered MathReact Playwright",
+  "timestamp_utc": "2026-11-26T21:19:38.795742+00:00",
+  "status": "PASS: both mobile readability findings repaired and focused followup verified",
+  "viewports": [
+    {
+      "width": 1100,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 1000
+    }
+  ],
+  "method": [
+    "Wait for html.dataset.tdReady === true and document.fonts.ready.",
+    "Capture collapsed landing state.",
+    "Open all corrections through the actual .td-all control.",
+    "Inspect desktop and mobile screenshots of corrections, figures, matrices, long formulas and question labels.",
+    "Check document width, visible element bounds, loaded SVG figures, bold label font weight and JavaScript page errors."
+  ],
+  "checks": [
+    {
+      "td": "td4",
+      "width": 1100,
+      "sha256": "eebebe316a79cbc0a24c4d3ebebfef315dbc70e4585812ce8aba148859053d73",
+      "documentWidth": 1100,
+      "bodyWidth": 1100,
+      "displayEquations": 67,
+      "corrections": 13,
+      "openCorrections": 13,
+      "boldNumericAndLetterLabels": 78,
+      "boldLabelFailures": [],
+      "pageErrors": [],
+      "globalOutliers": [],
+      "fonts": "loaded",
+      "imagesLoaded": true
+    },
+    {
+      "td": "td4",
+      "width": 390,
+      "sha256": "eebebe316a79cbc0a24c4d3ebebfef315dbc70e4585812ce8aba148859053d73",
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "displayEquations": 67,
+      "corrections": 13,
+      "openCorrections": 13,
+      "boldNumericAndLetterLabels": 78,
+      "boldLabelFailures": [],
+      "pageErrors": [],
+      "globalOutliers": [],
+      "fonts": "loaded",
+      "imagesLoaded": true
+    },
+    {
+      "td": "td5",
+      "width": 1100,
+      "sha256": "e3662d9b00460ef739c5dc4b22d42ae4c0543d8674fbd8346cf6be08624e5fd2",
+      "documentWidth": 1100,
+      "bodyWidth": 1100,
+      "displayEquations": 41,
+      "corrections": 4,
+      "openCorrections": 4,
+      "boldNumericAndLetterLabels": 37,
+      "boldLabelFailures": [],
+      "pageErrors": [],
+      "globalOutliers": [],
+      "fonts": "loaded",
+      "imagesLoaded": true
+    },
+    {
+      "td": "td5",
+      "width": 390,
+      "sha256": "e3662d9b00460ef739c5dc4b22d42ae4c0543d8674fbd8346cf6be08624e5fd2",
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "displayEquations": 41,
+      "corrections": 4,
+      "openCorrections": 4,
+      "boldNumericAndLetterLabels": 37,
+      "boldLabelFailures": [],
+      "pageErrors": [],
+      "globalOutliers": [],
+      "fonts": "loaded",
+      "imagesLoaded": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "V45-01",
+      "severity": "mobile-readability",
+      "status": "resolved-and-visually-verified",
+      "pages": [
+        "td4.html",
+        "td5.html"
+      ],
+      "issue": "Figures are proportionally reduced to 328 px on mobile, shrinking their embedded labels to roughly 7–8 px. Desktop versions are clear.",
+      "evidence": [
+        "audit/visual-td4-td5/td4-mobile-projection.png",
+        "audit/visual-td4-td5/td5-mobile-zigzag.png"
+      ],
+      "recommendation": "Use a bounded horizontal figure viewport preserving a useful minimum SVG width, or provide enlargement without global overflow.",
+      "resolution": "Both images preserve 560 px rendered width inside 328 px overflow-auto focusable viewports. Native ArrowRight scrolling reached the exact 232 px right edge; labels are readable and the document remains 390 px wide."
+    },
+    {
+      "id": "V45-02",
+      "severity": "mobile-formula-readability",
+      "status": "resolved-and-visually-verified",
+      "pages": [
+        "td4.html"
+      ],
+      "issue": "Correction 9 two-sum stationarity formula is reduced to 63.7% of intrinsic width at 390 px, producing roughly 8.5 px main math text. The formula is contained but unnecessarily small.",
+      "selector": ".mr-equation index 43, within #correction-9",
+      "nativeSvgWidth": "386.25pt",
+      "renderedWidthPx": 328,
+      "scale": 0.6368932038834951,
+      "evidence": [
+        "audit/visual-td4-td5/td4-mobile-longest-equation.png"
+      ],
+      "recommendation": "Preserve intrinsic SVG width inside a bounded horizontal formula scroller, or shorten the equation layout.",
+      "resolution": "The SVG preserves its native 515 px width inside a 328 px overflow-auto focusable viewport. Native ArrowRight scrolling reached the exact 188 px right edge. The accessible MathML is contained and document width remains 390 px."
+    }
+  ],
+  "positive_observations": [
+    "No document-wide overflow at either requested width.",
+    "All inspected numeric and letter labels render at font-weight 700.",
+    "No JavaScript page error was observed.",
+    "All 108 displayed equations across TD4 and TD5 render; matrices, aligned calculations and braces appear correctly in sampled screenshots.",
+    "Both exact figures load in their correction panels and remain inside page margins.",
+    "Long non-figure content remains readable; no cropped hypothesis, overlapping title or broken mathematical glyph was found in the inspected views."
+  ],
+  "screenshots": [
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "closed-top",
+      "path": "audit/visual-td4-td5/td4-desktop-closed-top.png",
+      "scrollY": 0
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "ex2-labels",
+      "path": "audit/visual-td4-td5/td4-desktop-ex2-labels.png",
+      "scrollY": 1385
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "ex4-hessian",
+      "path": "audit/visual-td4-td5/td4-desktop-ex4-hessian.png",
+      "scrollY": 3449
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "ex6-quadratic",
+      "path": "audit/visual-td4-td5/td4-desktop-ex6-quadratic.png",
+      "scrollY": 5042
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "projection",
+      "path": "audit/visual-td4-td5/td4-desktop-projection.png",
+      "scrollY": 9059
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "ex13-composite",
+      "path": "audit/visual-td4-td5/td4-desktop-ex13-composite.png",
+      "scrollY": 9872
+    },
+    {
+      "page": "td4",
+      "width": 1100,
+      "state": "widest-formula",
+      "equationIndex": 0,
+      "path": "audit/visual-td4-td5/td4-desktop-widest-formula.png",
+      "scrollY": 615
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "closed-top",
+      "path": "audit/visual-td4-td5/td4-mobile-closed-top.png",
+      "scrollY": 0
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "ex2-labels",
+      "path": "audit/visual-td4-td5/td4-mobile-ex2-labels.png",
+      "scrollY": 1705
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "ex4-hessian",
+      "path": "audit/visual-td4-td5/td4-mobile-ex4-hessian.png",
+      "scrollY": 4507
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "ex6-quadratic",
+      "path": "audit/visual-td4-td5/td4-mobile-ex6-quadratic.png",
+      "scrollY": 6456
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "projection",
+      "path": "audit/visual-td4-td5/td4-mobile-projection.png",
+      "scrollY": 11737
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "ex13-composite",
+      "path": "audit/visual-td4-td5/td4-mobile-ex13-composite.png",
+      "scrollY": 12825
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "widest-formula",
+      "equationIndex": 0,
+      "path": "audit/visual-td4-td5/td4-mobile-widest-formula.png",
+      "scrollY": 744
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "closed-top",
+      "path": "audit/visual-td4-td5/td5-desktop-closed-top.png",
+      "scrollY": 0
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "ex1-kantorovich",
+      "path": "audit/visual-td4-td5/td5-desktop-ex1-kantorovich.png",
+      "scrollY": 1010
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "ex2-exact-step",
+      "path": "audit/visual-td4-td5/td5-desktop-ex2-exact-step.png",
+      "scrollY": 2477
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "zigzag",
+      "path": "audit/visual-td4-td5/td5-desktop-zigzag.png",
+      "scrollY": 4445
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "ex4-spectral",
+      "path": "audit/visual-td4-td5/td5-desktop-ex4-spectral.png",
+      "scrollY": 5193
+    },
+    {
+      "page": "td5",
+      "width": 1100,
+      "state": "widest-formula",
+      "equationIndex": 0,
+      "path": "audit/visual-td4-td5/td5-desktop-widest-formula.png",
+      "scrollY": 452
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "closed-top",
+      "path": "audit/visual-td4-td5/td5-mobile-closed-top.png",
+      "scrollY": 0
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "ex1-kantorovich",
+      "path": "audit/visual-td4-td5/td5-mobile-ex1-kantorovich.png",
+      "scrollY": 1148
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "ex2-exact-step",
+      "path": "audit/visual-td4-td5/td5-mobile-ex2-exact-step.png",
+      "scrollY": 2896
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "zigzag",
+      "path": "audit/visual-td4-td5/td5-mobile-zigzag.png",
+      "scrollY": 5474
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "ex4-spectral",
+      "path": "audit/visual-td4-td5/td5-mobile-ex4-spectral.png",
+      "scrollY": 6433
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "widest-formula",
+      "equationIndex": 0,
+      "path": "audit/visual-td4-td5/td5-mobile-widest-formula.png",
+      "scrollY": 525
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "longest-equation-by-intrinsic-scale",
+      "path": "audit/visual-td4-td5/td4-mobile-longest-equation.png"
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "longest-equation-by-intrinsic-scale",
+      "path": "audit/visual-td4-td5/td5-mobile-longest-equation.png"
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "formula-fixed-left",
+      "path": "audit/visual-td4-td5/td4-mobile-formula-fixed-left.png"
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "formula-fixed-right",
+      "path": "audit/visual-td4-td5/td4-mobile-formula-fixed-right.png"
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "projection-fixed-left",
+      "path": "audit/visual-td4-td5/td4-mobile-projection-fixed-left.png"
+    },
+    {
+      "page": "td4",
+      "width": 390,
+      "state": "projection-fixed-right",
+      "path": "audit/visual-td4-td5/td4-mobile-projection-fixed-right.png"
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "zigzag-fixed-left",
+      "path": "audit/visual-td4-td5/td5-mobile-zigzag-fixed-left.png"
+    },
+    {
+      "page": "td5",
+      "width": 390,
+      "state": "zigzag-fixed-right",
+      "path": "audit/visual-td4-td5/td5-mobile-zigzag-fixed-right.png"
+    }
+  ],
+  "limitations": [
+    "This is visual content QA at 1100 and 390 CSS pixels, not an exhaustive accessibility audit.",
+    "Root performs shared navigation and control coverage separately.",
+    "Report records captured HTML hashes; any later change should receive a focused rerender of the affected finding."
+  ],
+  "site_or_source_edited": false,
+  "focused_followup": {
+    "timestamp": "2026-11-26T21:22:21.879Z",
+    "viewport": {
+      "width": 390,
+      "height": 1000
+    },
+    "browser": "/tmp/chromium",
+    "checks": [
+      {
+        "td": "td4",
+        "selector": "#correction-9 .mr-equation",
+        "name": "formula-fixed",
+        "sha256": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+        "before": {
+          "scrollLeft": 0,
+          "scrollWidth": 516,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "svgWidth": 515,
+          "nativeSvgWidth": "386.25pt"
+        },
+        "after": {
+          "scrollLeft": 188,
+          "scrollWidth": 516,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "svgWidth": 515,
+          "nativeSvgWidth": "386.25pt"
+        },
+        "keyboard": {
+          "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+          "reachedRightEdge": true
+        },
+        "noPageOverflow": true,
+        "screenshots": [
+          "audit/visual-td4-td5/td4-mobile-formula-fixed-left.png",
+          "audit/visual-td4-td5/td4-mobile-formula-fixed-right.png"
+        ],
+        "pageErrors": []
+      },
+      {
+        "td": "td4",
+        "selector": "#td4-projection-geometry",
+        "name": "projection-fixed",
+        "sha256": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+        "before": {
+          "scrollLeft": 0,
+          "scrollWidth": 560,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "imgWidth": 560
+        },
+        "after": {
+          "scrollLeft": 232,
+          "scrollWidth": 560,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "imgWidth": 560
+        },
+        "keyboard": {
+          "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+          "reachedRightEdge": true
+        },
+        "noPageOverflow": true,
+        "screenshots": [
+          "audit/visual-td4-td5/td4-mobile-projection-fixed-left.png",
+          "audit/visual-td4-td5/td4-mobile-projection-fixed-right.png"
+        ],
+        "pageErrors": []
+      },
+      {
+        "td": "td5",
+        "selector": "#td5-zigzag",
+        "name": "zigzag-fixed",
+        "sha256": "9506488ff479baf2958173f6d90965a929a741c0038423765c4038569fb1c6c3",
+        "before": {
+          "scrollLeft": 0,
+          "scrollWidth": 560,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "imgWidth": 560
+        },
+        "after": {
+          "scrollLeft": 232,
+          "scrollWidth": 560,
+          "clientWidth": 328,
+          "tabIndex": 0,
+          "overflowX": "auto",
+          "focused": true,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "viewport": 390,
+          "imgWidth": 560
+        },
+        "keyboard": {
+          "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+          "reachedRightEdge": true
+        },
+        "noPageOverflow": true,
+        "screenshots": [
+          "audit/visual-td4-td5/td5-mobile-zigzag-fixed-left.png",
+          "audit/visual-td4-td5/td5-mobile-zigzag-fixed-right.png"
+        ],
+        "pageErrors": []
+      }
+    ],
+    "status": "PASS"
+  },
+  "final_html_hashes": {
+    "td4.html": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+    "td5.html": "9506488ff479baf2958173f6d90965a929a741c0038423765c4038569fb1c6c3"
+  }
+}

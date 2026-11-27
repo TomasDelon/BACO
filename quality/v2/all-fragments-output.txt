@@ -1,0 +1,2 @@
+PASS all fragments at 1100px, 818 sides
+PASS all fragments at 390px, 818 sides

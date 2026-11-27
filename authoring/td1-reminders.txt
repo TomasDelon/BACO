@@ -1,0 +1,37 @@
+[2] diff definition Différentielle
+Soient $U\subset\mathbb R^n$ un ouvert, $f:U\to\mathbb R^p$ et $x\in U$.
+f\text{ différentiable en }x\iff\exists L\in\mathcal L(\mathbb R^n,\mathbb R^p),\quad f(x+h)=f(x)+Lh+o(\|h\|).
+La limite est prise lorsque $h\to0$. L’application linéaire $L$ est unique et se note $Df(x)$.
+
+[3] gradient definition Jacobienne et gradient
+Lorsque les dérivées partielles existent, $J_f(x)\in\mathbb R^{p\times n}$ est la matrice des dérivées partielles. Si $p=1$, le gradient est un vecteur colonne.
+J_f(x)=\left(\frac{\partial f_i}{\partial x_j}(x)\right)_{i,j},\qquad \nabla f(x)=J_f(x)^T\quad(p=1).
+
+[4] diff-gradient theorem Expression de la différentielle
+Si $f$ est différentiable en $x$, alors, pour tout $h\in\mathbb R^n$,
+Df(x)(h)=J_f(x)h,\qquad Df(x)(h)=\nabla f(x)^T h\quad(p=1).
+
+[5] method-linear method Identifier la partie linéaire
+Soit $h\in\mathbb R^n$. Développer $f(x+h)-f(x)$, isoler les termes linéaires en $h$ et montrer que le reste est $o(\|h\|)$. Pour une fonction scalaire, écrire cette partie sous la forme $v^Th$ : alors $\nabla f(x)=v$.
+
+[6] chain theorem Dérivation des fonctions composées
+Soient $U\subset\mathbb R^n$, $V\subset\mathbb R^m$ deux ouverts, $u:U\to V$ et $f:V\to\mathbb R^p$ de classe $C^1$. Alors $f\circ u$ est de classe $C^1$ et
+J_{f\circ u}(x)=J_f(u(x))J_u(x).
+
+[25] classification definition Classification des matrices symétriques
+Soit $A\in S^n=\{M\in\mathbb R^{n\times n}:M^T=M\}$.
+\begin{aligned}A\in S^n_+&\iff\forall x\in\mathbb R^n,\quad x^TAx\geq0,\\A\in S^n_{++}&\iff\forall x\ne0,\quad x^TAx>0,\\A\in S^n_-&\iff\forall x\in\mathbb R^n,\quad x^TAx\leq0,\\A\in S^n_{--}&\iff\forall x\ne0,\quad x^TAx<0,\\A\in S^n_{\pm}&\iff\exists x,y\in\mathbb R^n,\quad x^TAx<0<y^TAy.\end{aligned}
+Les classes semi-définies incluent les classes définies correspondantes.
+
+[27] spectrum theorem Critère spectral
+Soit $A\in S^n$, de plus petite valeur propre $\lambda_{\min}$ et de plus grande valeur propre $\lambda_{\max}$.
+\begin{aligned}A\in S^n_{++}&\iff\lambda_{\min}>0,\\A\in S^n_+&\iff\lambda_{\min}\geq0,\\A\in S^n_{--}&\iff\lambda_{\max}<0,\\A\in S^n_-&\iff\lambda_{\max}\leq0,\\A\in S^n_{\pm}&\iff\lambda_{\min}<0<\lambda_{\max}.\end{aligned}
+
+[40] spectral-decomposition theorem Décomposition spectrale
+Soit $M\in S^n$. Il existe une matrice orthogonale $Q$ et des réels $\lambda_1,\ldots,\lambda_n$ tels que
+M=Q\operatorname{diag}(\lambda_1,\ldots,\lambda_n)Q^T,\qquad Q^TQ=QQ^T=I_n.
+Le changement de coordonnées $y=Q^Tx$ conserve la norme euclidienne.
+
+[41] norm-axioms definition Norme
+Soit $N:\mathbb R^n\to[0,+\infty)$. On dit que $N$ est une norme lorsque, pour tous $x,y\in\mathbb R^n$ et $a\in\mathbb R$,
+\begin{aligned}N(x)=0&\iff x=0,\\N(ax)&=|a|N(x),\\N(x+y)&\leq N(x)+N(y).\end{aligned}

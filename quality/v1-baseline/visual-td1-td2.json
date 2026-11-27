@@ -1,0 +1,933 @@
+{
+  "reviewer": "Independent td3_page agent",
+  "browser": "158.0.8127.0",
+  "executable": "/tmp/chromium",
+  "generatedAt": "2026-11-26T21:15:56.675Z",
+  "pages": [
+    {
+      "page": "td1",
+      "viewport": {
+        "width": 1100,
+        "height": 850
+      },
+      "htmlSha256": "f8f97b9671252ac179c6d5dc90ee169d58c1ad9b9e6615924c73bc988b12850e",
+      "screenshots": [
+        {
+          "label": "entry",
+          "path": "audit/visual-td1-td2/td1-1100-entry.png",
+          "selector": "top"
+        },
+        {
+          "label": "definition",
+          "path": "audit/visual-td1-td2/td1-1100-definition.png",
+          "selector": "#diff"
+        },
+        {
+          "label": "correction1",
+          "path": "audit/visual-td1-td2/td1-1100-correction1.png",
+          "selector": "#correction-1"
+        },
+        {
+          "label": "matrices-statement",
+          "path": "audit/visual-td1-td2/td1-1100-matrices-statement.png",
+          "selector": "#exo-3"
+        },
+        {
+          "label": "matrices-correction",
+          "path": "audit/visual-td1-td2/td1-1100-matrices-correction.png",
+          "selector": "#correction-3"
+        },
+        {
+          "label": "sign-figure",
+          "path": "audit/visual-td1-td2/td1-1100-sign-figure.png",
+          "selector": "#sign-figure"
+        }
+      ],
+      "errors": [],
+      "initial": {
+        "tdReady": "true",
+        "viewport": 1100,
+        "documentWidth": 1100,
+        "bodyWidth": 1100,
+        "closed": 6,
+        "corrections": 6
+      },
+      "open": {
+        "viewport": 1100,
+        "documentWidth": 1100,
+        "bodyWidth": 1100,
+        "labels": [
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(5)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(6)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(7)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1) Application linéaire",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(2) Application affine",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(3) Fonction quadratique",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(4) Norme au carré",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(5) Norme euclidienne",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(6) Log-sum-exp",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(7) Logarithme du déterminant",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1) Contre-exemple",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(2) Diagonale positive",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(3) Diagonale négative et matrice indéfinie",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-6"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-6"
+          }
+        ],
+        "labelCount": 30,
+        "nonBoldLabels": [],
+        "formulaCount": 40,
+        "scrollingFormulas": [],
+        "globalOverflowContainers": [],
+        "clippedCandidates": [],
+        "images": [
+          {
+            "alt": "Sur le cercle unité, deux formes quadratiques donnent des signes différents : l’une est toujours positive, l’autre change de signe. Exemple ajouté.",
+            "complete": true,
+            "naturalWidth": 640,
+            "width": 560,
+            "height": 165,
+            "left": 270,
+            "right": 830
+          }
+        ]
+      }
+    },
+    {
+      "page": "td1",
+      "viewport": {
+        "width": 390,
+        "height": 850
+      },
+      "htmlSha256": "f8f97b9671252ac179c6d5dc90ee169d58c1ad9b9e6615924c73bc988b12850e",
+      "screenshots": [
+        {
+          "label": "entry",
+          "path": "audit/visual-td1-td2/td1-390-entry.png",
+          "selector": "top"
+        },
+        {
+          "label": "definition",
+          "path": "audit/visual-td1-td2/td1-390-definition.png",
+          "selector": "#diff"
+        },
+        {
+          "label": "correction1",
+          "path": "audit/visual-td1-td2/td1-390-correction1.png",
+          "selector": "#correction-1"
+        },
+        {
+          "label": "matrices-statement",
+          "path": "audit/visual-td1-td2/td1-390-matrices-statement.png",
+          "selector": "#exo-3"
+        },
+        {
+          "label": "matrices-correction",
+          "path": "audit/visual-td1-td2/td1-390-matrices-correction.png",
+          "selector": "#correction-3"
+        },
+        {
+          "label": "sign-figure",
+          "path": "audit/visual-td1-td2/td1-390-sign-figure.png",
+          "selector": "#sign-figure"
+        }
+      ],
+      "errors": [],
+      "initial": {
+        "tdReady": "true",
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "closed": 6,
+        "corrections": 6
+      },
+      "open": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "labels": [
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(5)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(6)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(7)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1) Application linéaire",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(2) Application affine",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(3) Fonction quadratique",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(4) Norme au carré",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(5) Norme euclidienne",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(6) Log-sum-exp",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(7) Logarithme du déterminant",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1) Contre-exemple",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(2) Diagonale positive",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(3) Diagonale négative et matrice indéfinie",
+            "weight": "700",
+            "correction": "correction-3"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-6"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-6"
+          }
+        ],
+        "labelCount": 30,
+        "nonBoldLabels": [],
+        "formulaCount": 40,
+        "scrollingFormulas": [],
+        "globalOverflowContainers": [],
+        "clippedCandidates": [],
+        "images": [
+          {
+            "alt": "Sur le cercle unité, deux formes quadratiques donnent des signes différents : l’une est toujours positive, l’autre change de signe. Exemple ajouté.",
+            "complete": true,
+            "naturalWidth": 640,
+            "width": 350,
+            "height": 103,
+            "left": 20,
+            "right": 370
+          }
+        ]
+      }
+    },
+    {
+      "page": "td2",
+      "viewport": {
+        "width": 1100,
+        "height": 850
+      },
+      "htmlSha256": "7ac5324905ba49233628b8cdc9898acc379c9304c01fe2a33c2212cf0bcb73f3",
+      "screenshots": [
+        {
+          "label": "entry",
+          "path": "audit/visual-td1-td2/td2-1100-entry.png",
+          "selector": "top"
+        },
+        {
+          "label": "definition",
+          "path": "audit/visual-td1-td2/td2-1100-definition.png",
+          "selector": "#convex-set"
+        },
+        {
+          "label": "correction1",
+          "path": "audit/visual-td1-td2/td2-1100-correction1.png",
+          "selector": "#correction-1"
+        },
+        {
+          "label": "gauge-correction",
+          "path": "audit/visual-td1-td2/td2-1100-gauge-correction.png",
+          "selector": "#correction-10"
+        },
+        {
+          "label": "diamond",
+          "path": "audit/visual-td1-td2/td2-1100-diamond.png",
+          "selector": "#td2-diamond"
+        }
+      ],
+      "errors": [],
+      "initial": {
+        "tdReady": "true",
+        "viewport": 1100,
+        "documentWidth": 1100,
+        "bodyWidth": 1100,
+        "closed": 12,
+        "corrections": 12
+      },
+      "open": {
+        "viewport": 1100,
+        "documentWidth": 1100,
+        "bodyWidth": 1100,
+        "labels": [
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-8"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-8"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-12"
+          }
+        ],
+        "labelCount": 28,
+        "nonBoldLabels": [],
+        "formulaCount": 48,
+        "scrollingFormulas": [],
+        "globalOverflowContainers": [],
+        "clippedCandidates": [],
+        "images": [
+          {
+            "alt": "Deux points d’une ellipse pleine et le segment qui les joint, entièrement contenu dans l’ellipse.",
+            "complete": true,
+            "naturalWidth": 300,
+            "width": 520,
+            "height": 230,
+            "left": 290,
+            "right": 810
+          },
+          {
+            "alt": "Boule unité de la norme 1 : losange aux sommets e1, e2, moins e1, moins e2.",
+            "complete": true,
+            "naturalWidth": 178,
+            "width": 440,
+            "height": 371,
+            "left": 330,
+            "right": 769.984375
+          }
+        ]
+      }
+    },
+    {
+      "page": "td2",
+      "viewport": {
+        "width": 390,
+        "height": 850
+      },
+      "htmlSha256": "7ac5324905ba49233628b8cdc9898acc379c9304c01fe2a33c2212cf0bcb73f3",
+      "screenshots": [
+        {
+          "label": "entry",
+          "path": "audit/visual-td1-td2/td2-390-entry.png",
+          "selector": "top"
+        },
+        {
+          "label": "definition",
+          "path": "audit/visual-td1-td2/td2-390-definition.png",
+          "selector": "#convex-set"
+        },
+        {
+          "label": "correction1",
+          "path": "audit/visual-td1-td2/td2-390-correction1.png",
+          "selector": "#correction-1"
+        },
+        {
+          "label": "gauge-correction",
+          "path": "audit/visual-td1-td2/td2-390-gauge-correction.png",
+          "selector": "#correction-10"
+        },
+        {
+          "label": "diamond",
+          "path": "audit/visual-td1-td2/td2-390-diamond.png",
+          "selector": "#td2-diamond"
+        }
+      ],
+      "errors": [],
+      "initial": {
+        "tdReady": "true",
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "closed": 12,
+        "corrections": 12
+      },
+      "open": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "labels": [
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-1"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-4"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-8"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-8"
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": null
+          },
+          {
+            "text": "(1)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(2)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(3)",
+            "weight": "700",
+            "correction": "correction-12"
+          },
+          {
+            "text": "(4)",
+            "weight": "700",
+            "correction": "correction-12"
+          }
+        ],
+        "labelCount": 28,
+        "nonBoldLabels": [],
+        "formulaCount": 48,
+        "scrollingFormulas": [],
+        "globalOverflowContainers": [],
+        "clippedCandidates": [],
+        "images": [
+          {
+            "alt": "Deux points d’une ellipse pleine et le segment qui les joint, entièrement contenu dans l’ellipse.",
+            "complete": true,
+            "naturalWidth": 300,
+            "width": 350,
+            "height": 155,
+            "left": 20.015625,
+            "right": 369.984375
+          },
+          {
+            "alt": "Boule unité de la norme 1 : losange aux sommets e1, e2, moins e1, moins e2.",
+            "complete": true,
+            "naturalWidth": 178,
+            "width": 328,
+            "height": 276,
+            "left": 31,
+            "right": 358.984375
+          }
+        ]
+      }
+    }
+  ],
+  "visual_review": {
+    "status": "pass, prior mobile readability finding resolved",
+    "screenshots_visually_inspected": 22,
+    "global_horizontal_overflow": false,
+    "overlapping_content_observed": false,
+    "clipped_content_observed": false,
+    "bold_question_labels": {
+      "td1": 30,
+      "td2": 28,
+      "computed_weight": 700
+    },
+    "findings": [
+      {
+        "id": "VIS-TD12-01",
+        "severity": "minor",
+        "scope": "Mobile long display equations",
+        "description": "The display SVG max-width:100% scales long equations down instead of creating bounded horizontal scrolling. TD1 first differential definition shrinks from intrinsic 452.49px to 328px, approximately 9.6px effective mathematical text. Similar compression appears in the first quadratic correction. No content is clipped, but the resulting size is harder to read.",
+        "evidence": [
+          "audit/visual-td1-td2/td1-390-definition.png",
+          "audit/visual-td1-td2/td1-390-correction1.png"
+        ],
+        "status": "resolved and independently verified in focused recheck",
+        "resolution": "Display SVGs retain intrinsic size in bounded horizontal scrollers. Both ends of the differential and aligned quadratic formula are reachable. Figure retains 560px width with bounded scrolling. All focused screenshots were visually inspected."
+      }
+    ],
+    "figure_observations": {
+      "td1-sign-figure": "Resolved mobile small-label observation: the graph now retains 560px width in a 350px bounded scroller. Left and right panels are each fully reachable and readable. Global width remains 390px.",
+      "td2-segment": "Geometrically correct, readable and fully contained on both widths.",
+      "td2-diamond": "All four vertex labels, centre and norm condition are clearly visible on both widths."
+    },
+    "limits": "Selected visual regions were inspected, not every vertical screenful. All correction bodies were opened for overflow and label measurements. Full control/navigation QA belongs to root."
+  },
+  "focused_followup": {
+    "receipt": "audit/visual-td1-td2-focused.json",
+    "screenshots_visually_inspected": 6,
+    "td1_final_html_sha256": "4489ab309cca89f956e71959d5852476c97a3948ef756752fe7750de6faab499",
+    "td2_final_html_sha256": "485fa86680e69de25147e99eb5ccc62af60a9b3f7494b2e234a5d4fe288affe7",
+    "no_global_overflow": true,
+    "horizontal_scrollers_checked_at_both_ends": [
+      "differential",
+      "quadratic",
+      "sign-figure"
+    ],
+    "fixed_intermediate_regression": "A transient accessible-MathML absolute-positioning overflow was reported and fixed by root before this final focused capture; final widths and actual window scrolling verified."
+  }
+}

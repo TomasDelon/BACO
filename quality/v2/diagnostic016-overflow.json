@@ -1,0 +1,92 @@
+{
+  "scrollWidth": 437,
+  "innerWidth": 390,
+  "offenders": [
+    {
+      "tag": "SPAN",
+      "id": "",
+      "fragment": "fragment-f6976e4c5d58c9ae6963",
+      "cls": "mr-inline-math",
+      "rect": {
+        "x": 22,
+        "width": 369.15625,
+        "right": 391.15625,
+        "y": 1365.203125
+      },
+      "scrollWidth": 0,
+      "clientWidth": 0,
+      "overflow": "visible",
+      "text": "\n  f\n  (\n  x\n  )\n  ≥\n  f\n  (\n  0\n  )\n  +\n  ⟨\n  ∇\n  f\n  (\n  0\n  )\n  ,\n  x\n  ⟩\n  +\n  \n    \n      μ\n      2\n    \n  \n  ‖\n  x\n  \n    ‖\n    2\n  \n  ≥\n  f\n  (\n  0\n  )\n  −\n  ‖\n  ∇\n  f\n  (\n  0\n  )\n  ‖\n  ‖\n  x\n  ‖\n  +\n  \n    \n      μ\n      2\n    \n  \n  ‖\n  x\n  \n    ‖\n    2\n  \n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>≥</mo>\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>0</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mo fence=\"false\" stretchy=\"false\">⟨</mo>\n  <mi mathvariant=\"normal\">∇</mi>\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>0</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo>,</mo>\n  <mi>x</m",
+      "latex": "f(x)\\geq f(0)+\\langle\\nabla f(0),x\\rangle+\\tfrac\\mu2\\|x\\|^2\\geq f(0)-\\|\\nabla f(0)\\|\\|x\\|+\\tfrac\\mu2\\|x\\|^2",
+      "parents": [
+        {
+          "tag": "P",
+          "id": "",
+          "cls": "mr-paragraph",
+          "overflow": "visible"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "mr-callout-content",
+          "overflow": "visible"
+        },
+        {
+          "tag": "ASIDE",
+          "id": "fragment-f6976e4c5d58c9ae6963",
+          "cls": "mr-callout mr-proof mr-semantic-note",
+          "overflow": "visible"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "mr-page-content",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "fragment": "fragment-f98a1efab1f492e1d2cb",
+      "cls": "mr-inline-math",
+      "rect": {
+        "x": 22,
+        "width": 415.28125,
+        "right": 437.28125,
+        "y": 2856.890625
+      },
+      "scrollWidth": 0,
+      "clientWidth": 0,
+      "overflow": "visible",
+      "text": "\n  f\n  (\n  y\n  )\n  ≤\n  f\n  (\n  x\n  )\n  −\n  ‖\n  ∇\n  f\n  (\n  x\n  )\n  \n    ‖\n    2\n  \n  \n    /\n  \n  L\n  +\n  ‖\n  ∇\n  f\n  (\n  x\n  )\n  \n    ‖\n    2\n  \n  \n    /\n  \n  (\n  2\n  L\n  )\n  =\n  f\n  (\n  x\n  )\n  −\n  ‖\n  ∇\n  f\n  (\n  x\n  )\n  \n    ‖\n    2\n  \n  \n    /\n  \n  (\n  2\n  L\n  )\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>≤</mo>\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>−</mo>\n  <mo data-mjx-texclass=\"ORD\" fence=\"false\" stretchy=\"false\">‖</mo>\n  <mi mathvariant=\"normal\">∇</mi>\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</m",
+      "latex": "f(y)\\leq f(x)-\\|\\nabla f(x)\\|^2/L+\\|\\nabla f(x)\\|^2/(2L)=f(x)-\\|\\nabla f(x)\\|^2/(2L)",
+      "parents": [
+        {
+          "tag": "P",
+          "id": "",
+          "cls": "mr-paragraph",
+          "overflow": "visible"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "mr-callout-content",
+          "overflow": "visible"
+        },
+        {
+          "tag": "ASIDE",
+          "id": "fragment-f98a1efab1f492e1d2cb",
+          "cls": "mr-callout mr-proof mr-semantic-note",
+          "overflow": "visible"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "mr-page-content",
+          "overflow": "visible"
+        }
+      ]
+    }
+  ]
+}

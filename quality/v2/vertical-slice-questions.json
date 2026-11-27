@@ -1,0 +1,1165 @@
+{
+  "schema_version": 1,
+  "content_version": "2.0.0",
+  "questions": [
+    {
+      "id": "td4:e12:q1",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(1)",
+      "starred": true,
+      "parent_id": "td4:e12",
+      "revision": "1",
+      "status": "active",
+      "complexity": 3,
+      "complexity_rationale": "Vérifier coercivité, continuité, stricte convexité et les propriétés du domaine avant d’appliquer existence et unicité.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-t48",
+        "cours:cours-t51"
+      ],
+      "prerequisites": [
+        "cours:cours-t48",
+        "cours:cours-t51"
+      ],
+      "chapter": 4,
+      "order": 103,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/85",
+          "sha256": "3b771c7b7a3fbb03127ca5370fee8ebb349dc20c93e2e14ef5aa60361a6a8215"
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/0",
+          "sha256": "0b756438fdb90ac805bfca267bec4131faf615c721c3db5aeb91c0a5975a01ed"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/85",
+          "sha256": "3b771c7b7a3fbb03127ca5370fee8ebb349dc20c93e2e14ef5aa60361a6a8215"
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/0",
+          "sha256": "0b756438fdb90ac805bfca267bec4131faf615c721c3db5aeb91c0a5975a01ed"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultats disponibles : une fonction continue et coercive atteint son minimum sur tout fermé non vide, exercice 2 (3) ; la stricte convexité assure au plus un minimiseur sur un convexe, exercice 3 (3)."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/11",
+              "sha256": "c55ab37c666d82c3395e6299984ac653f08b605b25c5cddc8917294ba167c21c"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/20",
+              "sha256": "d3ad2342d3524a33cb423ed46e80a5123a031a5b0724ec2cbb2f85b3e7df8bb0"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultats disponibles : une fonction continue et coercive atteint son minimum sur tout fermé non vide, exercice 2 (3) ; la stricte convexité assure au plus un minimiseur sur un convexe, exercice 3 (3)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $p_C(x)$ existe et est unique."
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} La fonction $y\\mapsto\\tfrac12\\|y-x\\|^2$ est continue, coercive et strictement convexe. Comme $C$ est fermé non vide, l’exercice 2 donne l’existence ; comme $C$ est convexe, l’exercice 3 donne l’unicité. La notation $p_C(x)$ désigne donc bien un seul point."
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/85",
+        "source_start": 0,
+        "source_label": "(1)",
+        "label_occurrence": 0,
+        "label": "(1)",
+        "sha256": "3b771c7b7a3fbb03127ca5370fee8ebb349dc20c93e2e14ef5aa60361a6a8215"
+      },
+      "depends_on_questions": [
+        "td4:e2:q3",
+        "td4:e3:q3"
+      ],
+      "leaf_ids": [
+        "td4:e12:q1"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "7630ee19fd8bc4da489017e5d128cf59ed05042359999b0ef793a7553d114dc6"
+    },
+    {
+      "id": "td4:e12:q2",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(2)",
+      "starred": true,
+      "parent_id": "td4:e12",
+      "revision": "1",
+      "status": "active",
+      "complexity": 3,
+      "complexity_rationale": "Appliquer le critère variationnel à la distance carrée et contrôler l’orientation du produit scalaire.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-t52",
+        "cours:cours-d14"
+      ],
+      "prerequisites": [
+        "cours:cours-t52",
+        "cours:cours-d14"
+      ],
+      "chapter": 4,
+      "order": 104,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/86",
+          "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/1",
+          "sha256": "33bd6e498f43c913b3df4b0194b9430f0a35f9d40c9b71b014618a8b759539aa"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/2",
+          "sha256": "9814a661aa255a347822ec805c98ba4db223426cce9f09dccdcaf1a21fab22a8"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/3",
+          "sha256": "efb78a21d6ecf72adb9a067e67e82c993eedec94ebfa19583fd758002bad7530"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/86",
+          "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/1",
+          "sha256": "33bd6e498f43c913b3df4b0194b9430f0a35f9d40c9b71b014618a8b759539aa"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/2",
+          "sha256": "9814a661aa255a347822ec805c98ba4db223426cce9f09dccdcaf1a21fab22a8"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/3",
+          "sha256": "efb78a21d6ecf72adb9a067e67e82c993eedec94ebfa19583fd758002bad7530"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 8 (2) : pour une fonction convexe différentiable et un convexe fermé non vide $C$, un point $p\\in C$ minimise la fonction si et seulement si $\\langle\\nabla f(p),y-p\\rangle\\geq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/59",
+              "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/60",
+              "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/62",
+              "sha256": "58e0ac212779310f24db1557ea777ae0b03767155a4188f87538395624e04d96"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultat disponible de l’exercice 8 (2) : pour une fonction convexe différentiable et un convexe fermé non vide $C$, un point $p\\in C$ minimise la fonction si et seulement si $\\langle\\nabla f(p),y-p\\rangle\\geq0$ pour tout $y\\in C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer que $p=p_C(x)$ ssi $p\\in C$ et $\\langle x-p,y-p\\rangle\\le0$ pour tout $y\\in C$."
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Pour $\\varphi(y)=\\tfrac12\\|y-x\\|^2$, on a $\\nabla\\varphi(p)=p-x$. Par l’exercice 8,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}p=p_C(x)&\\iff p\\in C\\text{ et }\\forall y\\in C,\\ \\langle p-x,y-p\\rangle\\ge0\\\\&\\iff p\\in C\\text{ et }\\forall y\\in C,\\ \\langle x-p,y-p\\rangle\\le0.\\end{aligned}"
+        },
+        {
+          "type": "image",
+          "id": "td4-projection-geometry",
+          "path": "figures/td4-projection.svg",
+          "description": "Exemple dans le disque unité fermé : p est la projection de x, et le vecteur x moins p forme un angle obtus avec toute direction y moins p vers le disque.",
+          "width": 470
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/86",
+        "source_start": 0,
+        "source_label": "(2)",
+        "label_occurrence": 0,
+        "label": "(2)",
+        "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+      },
+      "depends_on_questions": [
+        "td4:e8:q2"
+      ],
+      "leaf_ids": [
+        "td4:e12:q2"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "68bcb829cb20f31f0542dd32b320a93557da2b93037260f03506df26f53e8bfe"
+    },
+    {
+      "id": "td4:e12:q3",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(3)",
+      "starred": true,
+      "parent_id": "td4:e12",
+      "revision": "1",
+      "status": "active",
+      "complexity": 4,
+      "complexity_rationale": "Choisir deux points tests symétriques, additionner les inégalités puis appliquer Cauchy-Schwarz.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-t55",
+        "cours:cours-t2"
+      ],
+      "prerequisites": [
+        "cours:cours-t55",
+        "cours:cours-t2"
+      ],
+      "chapter": 4,
+      "order": 105,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/87",
+          "sha256": "a406e4d8c7a72841ba0f9315b458087b3f2a8902dfb558ccfe5a81d03e5a1c48"
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/4",
+          "sha256": "d98723820572ca4368a324b9eb86f8973a4d4346498632c1fdabf197d6bf3ae9"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/5",
+          "sha256": "01a796988f32b575535cf1e1b9ecc6b325d230767810f9f57369b26e6df54e73"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/6",
+          "sha256": "53d3b03f297ce99b455e94d202247f81268080c7e04c4c991f0eca5b71f8c781"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/7",
+          "sha256": "b32ef676198cfa4676c72d433472021323beafc44db6c975d88c6cc1fd57c5c8"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/8",
+          "sha256": "cb1475f52c4d8ab19f4f0f3b1e3914f641a41f40c7ac60271499c4fa2d021e72"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/87",
+          "sha256": "a406e4d8c7a72841ba0f9315b458087b3f2a8902dfb558ccfe5a81d03e5a1c48"
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/4",
+          "sha256": "d98723820572ca4368a324b9eb86f8973a4d4346498632c1fdabf197d6bf3ae9"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/5",
+          "sha256": "01a796988f32b575535cf1e1b9ecc6b325d230767810f9f57369b26e6df54e73"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/6",
+          "sha256": "53d3b03f297ce99b455e94d202247f81268080c7e04c4c991f0eca5b71f8c781"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/7",
+          "sha256": "b32ef676198cfa4676c72d433472021323beafc44db6c975d88c6cc1fd57c5c8"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/8",
+          "sha256": "cb1475f52c4d8ab19f4f0f3b1e3914f641a41f40c7ac60271499c4fa2d021e72"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Montrer que $p_C$ est $1$-lipschitzienne : $\\|p_C(x)-p_C(x^{\\prime})\\|\\le\\|x-x^{\\prime}\\|$."
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Notons $p=p_C(x)$ et $q=p_C(x^{\\prime})$. Pour faire apparaître $p-q$ et $x-x^{\\prime}$ dans une même inégalité, utilisons (2) en $p$ avec $y=q$, puis en $q$ avec $y=p$ :"
+        },
+        {
+          "type": "equation",
+          "tex": "\\text{(i)}:\\ \\langle x-p,q-p\\rangle\\leq0\\qquad\\text{et}\\qquad\\text{(ii)}:\\ \\langle x^{\\prime}-q,p-q\\rangle\\leq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "En additionnant (i) et (ii),"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}&\\langle x-p,q-p\\rangle+\\langle x^{\\prime}-q,p-q\\rangle\\leq0\\\\\\iff{}&\\langle x-x^{\\prime}-(p-q),p-q\\rangle\\geq0\\\\\\iff{}&\\|p-q\\|^2\\leq\\langle x-x^{\\prime},p-q\\rangle.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Par Cauchy-Schwarz, $\\|p-q\\|^2\\leq\\|x-x^{\\prime}\\|\\,\\|p-q\\|$. Si $p=q$, le résultat est immédiat. Sinon, on divise par $\\|p-q\\|>0$ : $\\|p_C(x)-p_C(x^{\\prime})\\|\\leq\\|x-x^{\\prime}\\|$."
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/87",
+        "source_start": 0,
+        "source_label": "(3)",
+        "label_occurrence": 0,
+        "label": "(3)",
+        "sha256": "a406e4d8c7a72841ba0f9315b458087b3f2a8902dfb558ccfe5a81d03e5a1c48"
+      },
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ],
+      "leaf_ids": [
+        "td4:e12:q3"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "84e0d989c19ed0a8c926284df8aff312779f029201072307c97dc5f639cace7b"
+    },
+    {
+      "id": "td4:e12:q4:a",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(4)(a)",
+      "starred": true,
+      "parent_id": "td4:e12:q4",
+      "revision": "1",
+      "status": "active",
+      "complexity": 3,
+      "complexity_rationale": "Séparer les contraintes coordonnées et résoudre la distance scalaire selon le signe de chaque coordonnée.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-d53"
+      ],
+      "prerequisites": [
+        "cours:cours-d53"
+      ],
+      "chapter": 4,
+      "order": 106,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            33,
+            66
+          ]
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/9",
+          "sha256": "0d884ae54968355bca6fdbf541669d41304fe363d1285e41c67ab5ccf501616f"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/10",
+          "sha256": "76146982df3c05976402dcc0570672d27aae435509e22b83851cac3a3587b43c"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            33,
+            66
+          ]
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/9",
+          "sha256": "0d884ae54968355bca6fdbf541669d41304fe363d1285e41c67ab5ccf501616f"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/10",
+          "sha256": "76146982df3c05976402dcc0570672d27aae435509e22b83851cac3a3587b43c"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Calculer $p_C$ pour "
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(a)} $C=\\mathbb R^n_+$ ; "
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4) (a) Orthant positif.} Comme $\\|y-x\\|^2=\\sum_i(y_i-x_i)^2$ et que les contraintes $y_i\\geq0$ sont indépendantes, il suffit de minimiser chaque terme sur $[0,+\\infty)$. Si $x_i\\geq0$, le carré s’annule en $y_i=x_i$. Si $x_i<0$, $y_i-x_i\\geq-x_i>0$, donc le minimum est atteint en $y_i=0$. Ainsi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\boxed{p_{\\mathbb R^n_+}(x)=\\bigl(\\max(x_i,0)\\bigr)_{i=1}^n.}"
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/88",
+        "source_start": 33,
+        "source_label": "(a)",
+        "label_occurrence": 0,
+        "label": "(4)(a)",
+        "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a"
+      },
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ],
+      "leaf_ids": [
+        "td4:e12:q4:a"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "2cc812acb1c15b7f71355e7d38f353a4f5dbc1275ccf66950862235e5fb75c69"
+    },
+    {
+      "id": "td4:e12:q4:b",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(4)(b)",
+      "starred": true,
+      "parent_id": "td4:e12:q4",
+      "revision": "1",
+      "status": "active",
+      "complexity": 4,
+      "complexity_rationale": "Minorer la distance par l’inégalité triangulaire puis construire le point radial réalisant la borne.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-d53",
+        "cours:cours-d1"
+      ],
+      "prerequisites": [
+        "cours:cours-d53",
+        "cours:cours-d1"
+      ],
+      "chapter": 4,
+      "order": 107,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            66,
+            109
+          ]
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/11",
+          "sha256": "448712ca78ec5a21ec307d63b33c0fb9ed824f5a862661fd6c71dd118e2b03ba"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/12",
+          "sha256": "ef2abaf7e0e1c65b26f8ee356d42bca214e5bdd06e11ab559b76855f893db06a"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/13",
+          "sha256": "553be542973960fd2b6f4b1e29713037388b12c9d626a570d42d811236574a9b"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/14",
+          "sha256": "66a02e7c997d57718520ee95d64796e74cf972e21be97605a962373b9a1f67df"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            66,
+            109
+          ]
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/11",
+          "sha256": "448712ca78ec5a21ec307d63b33c0fb9ed824f5a862661fd6c71dd118e2b03ba"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/12",
+          "sha256": "ef2abaf7e0e1c65b26f8ee356d42bca214e5bdd06e11ab559b76855f893db06a"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/13",
+          "sha256": "553be542973960fd2b6f4b1e29713037388b12c9d626a570d42d811236574a9b"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/14",
+          "sha256": "66a02e7c997d57718520ee95d64796e74cf972e21be97605a962373b9a1f67df"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Calculer $p_C$ pour "
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(b)} $C=\\overline B(0,r)$, $r>0$ ; "
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(b) Boule fermée.} Si $\\|x\\|\\leq r$, $x$ est admissible et donne une distance nulle. Supposons $\\|x\\|>r$. Pour tout $y\\in\\overline B(0,r)$, l’inégalité triangulaire donne"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x-y\\|\\geq\\|x\\|-\\|y\\|\\geq\\|x\\|-r."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour atteindre cette borne, cherchons $y$ sur le rayon dirigé par $x$, avec $\\|y\\|=r$. En écrivant $y=t x$ avec $t\\geq0$, on obtient $t\\|x\\|=r$, soit $t=r/\\|x\\|\\in(0,1)$. Pour ce choix, $\\|x-y\\|=(1-t)\\|x\\|=\\|x\\|-r$. Ainsi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\boxed{p_{\\overline B(0,r)}(x)=\\begin{cases}x,&\\|x\\|\\leq r,\\\\\\displaystyle r\\frac{x}{\\|x\\|},&\\|x\\|>r.\\end{cases}}"
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/88",
+        "source_start": 66,
+        "source_label": "(b)",
+        "label_occurrence": 0,
+        "label": "(4)(b)",
+        "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a"
+      },
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ],
+      "leaf_ids": [
+        "td4:e12:q4:b"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "93949abb173f27a4d1e9c74d39327a2e969f060be5005a56a76d5540ecb99b98"
+    },
+    {
+      "id": "td4:e12:q4:c",
+      "type": "exercise",
+      "td": "td4",
+      "exercise": "exo-12",
+      "exercise_number": 12,
+      "label": "(4)(c)",
+      "starred": true,
+      "parent_id": "td4:e12:q4",
+      "revision": "1",
+      "status": "active",
+      "complexity": 4,
+      "complexity_rationale": "Transformer la caractérisation variationnelle en orthogonalité puis déterminer le coefficient par la contrainte affine.",
+      "complexity_reviewed": true,
+      "competencies": [
+        "competency:projection"
+      ],
+      "knowledge_ids": [
+        "cours:cours-t55",
+        "cours:cours-t11"
+      ],
+      "prerequisites": [
+        "cours:cours-t55",
+        "cours:cours-t11"
+      ],
+      "chapter": 4,
+      "order": 108,
+      "source_refs": [
+        {
+          "path": "content/td4.json",
+          "anchor": "exo-12",
+          "pdf": "TD4.pdf",
+          "pdf_page": 4,
+          "source_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689"
+        }
+      ],
+      "statement_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            109,
+            162
+          ]
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "correction_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/15",
+          "sha256": "74c7973ce9a73d34b36902cb2246e70cdb3f12901462490205e0ad4e98e95d33"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/16",
+          "sha256": "bf108b97a927bfa68f9386a76af4c826fd7db3ee67d68d0a56b8c8bceaf126ed"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/17",
+          "sha256": "b486f3baee2a4e3ce8b1f97e77e4d0e18497882113d6cb89c860fd85480c44c6"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/18",
+          "sha256": "fc72f7c9ce89a199f7e8fcfd188dac86676ed8dce545e15563035d6be6367eae"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/19",
+          "sha256": "94949e4e791723b2cc0d16718423cecb08caff70a61113c63a4926595253db10"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/20",
+          "sha256": "959b23ca199aa4c59408a6efeefb487fcbd4e960bfb1ec3b3cdd15a907b76458"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/21",
+          "sha256": "9c884437fb9bd13786cb4ac3b5ee19b91c72d450fe62b43b159da0634e78286f"
+        }
+      ],
+      "back_context_spans": [],
+      "front_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            109,
+            162
+          ]
+        }
+      ],
+      "back_refs": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/15",
+          "sha256": "74c7973ce9a73d34b36902cb2246e70cdb3f12901462490205e0ad4e98e95d33"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/16",
+          "sha256": "bf108b97a927bfa68f9386a76af4c826fd7db3ee67d68d0a56b8c8bceaf126ed"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/17",
+          "sha256": "b486f3baee2a4e3ce8b1f97e77e4d0e18497882113d6cb89c860fd85480c44c6"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/18",
+          "sha256": "fc72f7c9ce89a199f7e8fcfd188dac86676ed8dce545e15563035d6be6367eae"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/19",
+          "sha256": "94949e4e791723b2cc0d16718423cecb08caff70a61113c63a4926595253db10"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/20",
+          "sha256": "959b23ca199aa4c59408a6efeefb487fcbd4e960bfb1ec3b3cdd15a907b76458"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/89/children/21",
+          "sha256": "9c884437fb9bd13786cb4ac3b5ee19b91c72d450fe62b43b159da0634e78286f"
+        }
+      ],
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe fermé non vide et $x\\in\\mathbb R^n$. On note $p_C(x)=\\operatorname{argmin}_{y\\in C}\\frac12\\|y-x\\|^2$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Calculer $p_C$ pour "
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(c)} $C=\\{y:\\langle a,y\\rangle=b\\}$, $a\\ne0$."
+        }
+      ],
+      "back_blocks": [
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(c) Hyperplan.} Notons $p=p_C(x)$. D’après (2), $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$. Or $C=p+\\ker a^T$ : les directions $v$ et $-v$ sont toutes deux admissibles pour $v\\in\\ker a^T$. On en déduit $\\langle x-p,v\\rangle=0$ pour tout $v\\in\\ker a^T$. Ainsi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\text{(i)}:\\ p\\in C\\qquad\\text{et}\\qquad\\text{(ii)}:\\ x-p\\in(\\ker a^T)^\\perp=\\operatorname{Vect}(a)."
+        },
+        {
+          "type": "paragraph",
+          "source": "D’après (ii), il existe $\\lambda\\in\\mathbb R$ tel que $p=x-\\lambda a$."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour déterminer $\\lambda$, utilisons (i) :"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}p\\in C&\\iff\\langle a,p\\rangle=b&&\\text{Déf. de }C\\\\&\\iff\\langle a,x-\\lambda a\\rangle=b&&\\text{Substitution}\\\\&\\iff\\langle a,x\\rangle-\\lambda\\|a\\|^2=b&&\\text{Linéarité}\\\\&\\iff\\lambda=\\frac{\\langle a,x\\rangle-b}{\\|a\\|^2}&&a\\ne0.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Ainsi,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\boxed{p_C(x)=x-\\frac{\\langle a,x\\rangle-b}{\\|a\\|^2}a.}"
+        }
+      ],
+      "mark_anchor": {
+        "pointer": "/blocks/88",
+        "source_start": 109,
+        "source_label": "(c)",
+        "label_occurrence": 0,
+        "label": "(4)(c)",
+        "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a"
+      },
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ],
+      "leaf_ids": [
+        "td4:e12:q4:c"
+      ],
+      "grouping_rationale": "Une question explicite de la feuille.",
+      "mathematical_review": {
+        "status": "reviewed",
+        "reviewer": "exercise_mapping",
+        "scope": "Prompt, exact original correction, source context, logical dependencies and intrinsic complexity."
+      },
+      "semantic_sha256": "ac5c224c62abc80439b42479ad7a8665dcec02e4f1f00ebc910096b574837f0f"
+    }
+  ]
+}

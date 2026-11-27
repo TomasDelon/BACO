@@ -1,0 +1,6275 @@
+{
+  "status": "passed",
+  "origin": "http://127.0.0.1:18776",
+  "checks": [
+    {
+      "name": "fresh-isolated-database-and-version",
+      "status": "passed"
+    },
+    {
+      "name": "optional-read-only-profile",
+      "status": "passed"
+    },
+    {
+      "name": "daily-resume-callout-in-place-keyboard-and-persistence",
+      "status": "passed"
+    },
+    {
+      "name": "progressive-hints-stale-tab-recovery-objective-scope-and-private-feedback",
+      "status": "passed"
+    },
+    {
+      "name": "assisted-answer-no-independent-credit-and-exactly-once-retry",
+      "status": "passed"
+    },
+    {
+      "name": "choice-check-and-independent-self-rating",
+      "status": "passed"
+    },
+    {
+      "name": "diagnostic-and-cumulative-use-real-authored-bank",
+      "status": "passed"
+    },
+    {
+      "name": "no-browser-progress-storage",
+      "status": "passed"
+    },
+    {
+      "name": "offline-no-runtime-errors-and-mobile-desktop-layout",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    "home-pathway-1100.png",
+    "home-pathway-390.png",
+    "daily-recall-expanded-1100.png",
+    "daily-recall-expanded-390.png",
+    "practice-hint-1100.png",
+    "practice-hint-390.png",
+    "numeric-checked-1100.png",
+    "numeric-checked-390.png",
+    "choice-checked-1100.png",
+    "choice-checked-390.png",
+    "diagnostic-front-1100.png",
+    "diagnostic-front-390.png",
+    "cumulative-front-1100.png",
+    "cumulative-front-390.png"
+  ],
+  "layouts": [
+    {
+      "name": "home-pathway",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0
+    },
+    {
+      "name": "home-pathway",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0
+    },
+    {
+      "name": "daily-recall-expanded",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "daily-recall-expanded",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    },
+    {
+      "name": "practice-hint",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "practice-hint",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    },
+    {
+      "name": "numeric-checked",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "numeric-checked",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    },
+    {
+      "name": "choice-checked",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "choice-checked",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    },
+    {
+      "name": "diagnostic-front",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "diagnostic-front",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    },
+    {
+      "name": "cumulative-front",
+      "width": 1100,
+      "scrollWidth": 1100,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 662,
+      "root": 662
+    },
+    {
+      "name": "cumulative-front",
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": 0,
+      "mathErrors": 0,
+      "overflow": 328,
+      "root": 328
+    }
+  ],
+  "externalRequests": [],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "expectedFailures": [
+    "409 stale session version from deliberate second tab",
+    "Lost answer acknowledgement injected after commit, exact UUID retry"
+  ],
+  "browser": "158.0.8127.36",
+  "after": {
+    "feedback": [
+      {
+        "happened_at": "2026-11-27T09:29:09.670319+00:00",
+        "item_id": "practice:norms:independent-1",
+        "kind": "unclear",
+        "note": "<script>window.unwanted=true</script> Indice à relire."
+      }
+    ],
+    "guided_or_viewed": 5,
+    "interpretation": "Données personnelles descriptives. Une auto-évaluation n'est pas une preuve vérifiée; un échec isolé ne diagnostique pas un défaut du contenu.",
+    "legacy_review_attempts": 1,
+    "machine_checked": 3,
+    "mixed_assessment": 3,
+    "modules": [
+      {
+        "available": false,
+        "competency_id": "competency:norms",
+        "evidence": {
+          "attempts": 3,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 2,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:matrix-operations"
+        ],
+        "id": "module:norms",
+        "next_due": "2026-11-28T09:29:09.752650+00:00",
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-t1",
+            "label": "Équivalence des normes",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t1",
+                "label": "Équivalence des normes"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t2",
+            "label": "Cauchy–Schwarz",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t2",
+                "label": "Cauchy–Schwarz"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-t1",
+          "cours:cours-d2",
+          "cours:cours-t2"
+        ],
+        "reason": "Une tentative indique un point à consolider.",
+        "status": "consolidate",
+        "title": "Comparer des normes"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:topology",
+        "evidence": {
+          "attempts": 4,
+          "baseline_ready": true,
+          "distinct_variants": 2,
+          "durable": false,
+          "guided_or_viewed": 2,
+          "independent_successes": 2,
+          "machine_checked": 2,
+          "mixed_assessment": 2,
+          "self_reported": 2,
+          "spaced_days": 1,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-order",
+          "external:real-limits"
+        ],
+        "id": "module:topology",
+        "next_due": "2026-11-29T09:29:10.535769+00:00",
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d27",
+            "label": "Lim inf et lim sup",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Lim inf et lim sup"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p1",
+            "label": "Fermeture et limites de suites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Fermeture et limites de suites"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p7",
+            "label": "Valeurs d’adhérence et convergence",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p7",
+                "label": "Valeurs d’adhérence et convergence"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d27",
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d7",
+          "cours:cours-d5",
+          "cours:cours-d9",
+          "cours:cours-p1",
+          "cours:cours-p7"
+        ],
+        "reason": "Deux tâches indépendantes distinctes ouvrent la suite; l'espacement et le transfert consolident ensuite.",
+        "status": "independent",
+        "title": "Fermeture, bornitude et limites"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:differentiate",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:linear-maps",
+          "external:real-limits",
+          "external:matrix-operations"
+        ],
+        "id": "module:differentiate",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t7",
+            "label": "Règle de la chaîne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t7",
+                "label": "Règle de la chaîne"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-t7"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Différentielle et gradient"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:matrix-calculus",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:linear-maps"
+        ],
+        "id": "module:matrix-calculus",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t7",
+            "label": "Règle de la chaîne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t7",
+                "label": "Règle de la chaîne"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d11",
+          "cours:cours-t7"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Composer des jacobiennes"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:quadratic-forms",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:matrix-operations",
+          "external:linear-maps",
+          "external:real-limits"
+        ],
+        "id": "module:quadratic-forms",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d26",
+            "label": "Matrices définies et semi-définies",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d26",
+                "label": "Matrices définies et semi-définies"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p16",
+            "label": "Critère du premier ordre pour la stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p16",
+                "label": "Critère du premier ordre pour la stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t33",
+            "label": "Critère de la hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t33",
+                "label": "Critère de la hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p17",
+            "label": "Hessienne définie positive et stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p17",
+                "label": "Hessienne définie positive et stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d25",
+            "label": "Valeur propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Valeur propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t15",
+            "label": "Décomposition spectrale",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t15",
+                "label": "Décomposition spectrale"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p4",
+            "label": "Quotient de Rayleigh",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p4",
+                "label": "Quotient de Rayleigh"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d2",
+          "cours:cours-d26",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-p2",
+          "cours:cours-t31",
+          "cours:cours-p16",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t33",
+          "cours:cours-p17",
+          "cours:cours-d25",
+          "cours:cours-t15",
+          "cours:cours-p4"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Lire une quadratique"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:spectral-sign",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:matrix-operations"
+        ],
+        "id": "module:spectral-sign",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d25",
+            "label": "Valeur propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Valeur propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t15",
+            "label": "Décomposition spectrale",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t15",
+                "label": "Décomposition spectrale"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d26",
+            "label": "Matrices définies et semi-définies",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d26",
+                "label": "Matrices définies et semi-définies"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t16",
+            "label": "Critère spectral",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t16",
+                "label": "Critère spectral"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t17",
+            "label": "Critère de Sylvester",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t17",
+                "label": "Critère de Sylvester"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d2",
+          "cours:cours-d25",
+          "cours:cours-t15",
+          "cours:cours-d26",
+          "cours:cours-t16",
+          "cours:cours-t17"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Déterminer le signe d’une matrice"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:affine-geometry",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:affine-geometry",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d22",
+            "label": "Combinaison affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d22",
+                "label": "Combinaison affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d30",
+            "label": "Combinaison convexe et simplexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d30",
+                "label": "Combinaison convexe et simplexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d31",
+            "label": "Enveloppe convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d31",
+                "label": "Enveloppe convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t11",
+            "label": "Direction d’un ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Direction d’un ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d23",
+            "label": "Enveloppe affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d23",
+                "label": "Enveloppe affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t14",
+            "label": "Calcul de l’enveloppe affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t14",
+                "label": "Calcul de l’enveloppe affine"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d22",
+          "cours:cours-d30",
+          "cours:cours-d31",
+          "cours:cours-t11",
+          "cours:cours-d23",
+          "cours:cours-t14"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Écrire un espace affine"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:convex-sets",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:convex-sets",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d6",
+            "label": "Somme de Minkowski",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d6",
+                "label": "Somme de Minkowski"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t18",
+            "label": "Intersection, somme, produit et applications affines",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t18",
+                "label": "Intersection, somme, produit et applications affines"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d6",
+          "cours:cours-t18"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Tester la convexité d’un ensemble"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:convex-hull",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:convex-hull",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d22",
+            "label": "Combinaison affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d22",
+                "label": "Combinaison affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d30",
+            "label": "Combinaison convexe et simplexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d30",
+                "label": "Combinaison convexe et simplexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d31",
+            "label": "Enveloppe convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d31",
+                "label": "Enveloppe convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t19",
+            "label": "Stabilité par combinaisons convexes finies",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t19",
+                "label": "Stabilité par combinaisons convexes finies"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t20",
+            "label": "Plus petit convexe contenant un ensemble",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t20",
+                "label": "Plus petit convexe contenant un ensemble"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t11",
+            "label": "Direction d’un ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Direction d’un ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d19",
+            "label": "Dimension affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d19",
+                "label": "Dimension affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d24",
+            "label": "Indépendance affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d24",
+                "label": "Indépendance affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d23",
+            "label": "Enveloppe affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d23",
+                "label": "Enveloppe affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t14",
+            "label": "Calcul de l’enveloppe affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t14",
+                "label": "Calcul de l’enveloppe affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p3",
+            "label": "Critères d’indépendance affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p3",
+                "label": "Critères d’indépendance affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t21",
+            "label": "Carathéodory",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t21",
+                "label": "Carathéodory"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d22",
+          "cours:cours-d30",
+          "cours:cours-d31",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-t19",
+          "cours:cours-t20",
+          "cours:cours-t11",
+          "cours:cours-d19",
+          "cours:cours-d24",
+          "cours:cours-d23",
+          "cours:cours-t14",
+          "cours:cours-p3",
+          "cours:cours-t21"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Construire une enveloppe convexe"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:cones",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:cones",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d32",
+            "label": "Cône",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d32",
+                "label": "Cône"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p11",
+            "label": "Caractérisation d’un cône convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p11",
+                "label": "Caractérisation d’un cône convexe"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d32",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-p11"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Reconnaître un cône convexe"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:extreme-points",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:extreme-points",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d34",
+            "label": "Point extrémal",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d34",
+                "label": "Point extrémal"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p12",
+            "label": "Outils pour reconnaître les points extrémaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p12",
+                "label": "Outils pour reconnaître les points extrémaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d22",
+            "label": "Combinaison affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d22",
+                "label": "Combinaison affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d30",
+            "label": "Combinaison convexe et simplexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d30",
+                "label": "Combinaison convexe et simplexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d31",
+            "label": "Enveloppe convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d31",
+                "label": "Enveloppe convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t25",
+            "label": "Représentation de Minkowski",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t25",
+                "label": "Représentation de Minkowski"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d34",
+          "cours:cours-d28",
+          "cours:cours-p12",
+          "cours:cours-d22",
+          "cours:cours-d30",
+          "cours:cours-d31",
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d5",
+          "cours:cours-d7",
+          "cours:cours-d9",
+          "cours:cours-t25"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Reconnaître un point extrémal"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:convex-functions",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:linear-maps",
+          "external:real-limits",
+          "external:matrix-operations"
+        ],
+        "id": "module:convex-functions",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p16",
+            "label": "Critère du premier ordre pour la stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p16",
+                "label": "Critère du premier ordre pour la stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t33",
+            "label": "Critère de la hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t33",
+                "label": "Critère de la hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p17",
+            "label": "Hessienne définie positive et stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p17",
+                "label": "Hessienne définie positive et stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d22",
+            "label": "Combinaison affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d22",
+                "label": "Combinaison affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d30",
+            "label": "Combinaison convexe et simplexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d30",
+                "label": "Combinaison convexe et simplexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t27",
+            "label": "Inégalité de Jensen",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t27",
+                "label": "Inégalité de Jensen"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t28",
+            "label": "Sommes positives, maximum et composition affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t28",
+                "label": "Sommes positives, maximum et composition affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t29",
+            "label": "Composition avec une fonction convexe croissante",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t29",
+                "label": "Composition avec une fonction convexe croissante"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-t31",
+          "cours:cours-p16",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t33",
+          "cours:cours-p17",
+          "cours:cours-d22",
+          "cours:cours-d30",
+          "cours:cours-t27",
+          "cours:cours-t28",
+          "cours:cours-t29"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Construire une fonction convexe"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:differential-convexity",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:linear-maps",
+          "external:real-limits",
+          "external:matrix-operations"
+        ],
+        "id": "module:differential-convexity",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p16",
+            "label": "Critère du premier ordre pour la stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p16",
+                "label": "Critère du premier ordre pour la stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t33",
+            "label": "Critère de la hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t33",
+                "label": "Critère de la hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p17",
+            "label": "Hessienne définie positive et stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p17",
+                "label": "Hessienne définie positive et stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d36",
+            "label": "Convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d36",
+                "label": "Convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p18",
+            "label": "Critères de convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p18",
+                "label": "Critères de convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t32",
+            "label": "Monotonie du gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t32",
+                "label": "Monotonie du gradient"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-t31",
+          "cours:cours-p16",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t33",
+          "cours:cours-p17",
+          "cours:cours-d36",
+          "cours:cours-p18",
+          "cours:cours-t32"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Choisir un critère différentiel"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:strict-strong-convexity",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:matrix-operations",
+          "external:linear-maps",
+          "external:real-limits"
+        ],
+        "id": "module:strict-strong-convexity",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d36",
+            "label": "Convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d36",
+                "label": "Convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p16",
+            "label": "Critère du premier ordre pour la stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p16",
+                "label": "Critère du premier ordre pour la stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t33",
+            "label": "Critère de la hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t33",
+                "label": "Critère de la hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p17",
+            "label": "Hessienne définie positive et stricte convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p17",
+                "label": "Hessienne définie positive et stricte convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p18",
+            "label": "Critères de convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p18",
+                "label": "Critères de convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t32",
+            "label": "Monotonie du gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t32",
+                "label": "Monotonie du gradient"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d2",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d36",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-p2",
+          "cours:cours-t31",
+          "cours:cours-p16",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t33",
+          "cours:cours-p17",
+          "cours:cours-p18",
+          "cours:cours-t32"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Distinguer trois convexités"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:quasiconvexity",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:quasiconvexity",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d37",
+            "label": "Sous-ensemble de niveau",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d37",
+                "label": "Sous-ensemble de niveau"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d38",
+            "label": "Quasi-convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d38",
+                "label": "Quasi-convexité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p19",
+            "label": "Critère de quasi-convexité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p19",
+                "label": "Critère de quasi-convexité"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d37",
+          "cours:cours-d38",
+          "cours:cours-p19"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Lire les sous-niveaux"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:extended-functions",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-order"
+        ],
+        "id": "module:extended-functions",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d39",
+            "label": "Domaine effectif",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d39",
+                "label": "Domaine effectif"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d40",
+            "label": "Fonction propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d40",
+                "label": "Fonction propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d41",
+            "label": "Épigraphe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d41",
+                "label": "Épigraphe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d27",
+            "label": "Lim inf et lim sup",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Lim inf et lim sup"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d43",
+            "label": "Semi-continuité inférieure",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d43",
+                "label": "Semi-continuité inférieure"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t38",
+            "label": "Convexité de l’épigraphe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t38",
+                "label": "Convexité de l’épigraphe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d37",
+            "label": "Sous-ensemble de niveau",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d37",
+                "label": "Sous-ensemble de niveau"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d42",
+            "label": "Fonction fermée",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d42",
+                "label": "Fonction fermée"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t40",
+            "label": "Trois critères équivalents de fermeture",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t40",
+                "label": "Trois critères équivalents de fermeture"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d39",
+          "cours:cours-d40",
+          "cours:cours-d41",
+          "cours:cours-d27",
+          "cours:cours-d43",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-t38",
+          "cours:cours-d37",
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d7",
+          "cours:cours-d42",
+          "cours:cours-t40"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Domaines et fonctions étendues"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:inequalities",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:inequalities",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d22",
+            "label": "Combinaison affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d22",
+                "label": "Combinaison affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d30",
+            "label": "Combinaison convexe et simplexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d30",
+                "label": "Combinaison convexe et simplexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t27",
+            "label": "Inégalité de Jensen",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t27",
+                "label": "Inégalité de Jensen"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p20",
+            "label": "Inégalité arithmético-géométrique",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p20",
+                "label": "Inégalité arithmético-géométrique"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p21",
+            "label": "Young",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p21",
+                "label": "Young"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p22",
+            "label": "Hölder",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p22",
+                "label": "Hölder"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d22",
+          "cours:cours-d30",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-t27",
+          "cours:cours-p20",
+          "cours:cours-p21",
+          "cours:cours-p22"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Construire une inégalité"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:existence-minima",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:real-order"
+        ],
+        "id": "module:existence-minima",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d49",
+            "label": "Coercivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d49",
+                "label": "Coercivité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t5",
+            "label": "Weierstrass",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t5",
+                "label": "Weierstrass"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t48",
+            "label": "Minimum d’une fonction continue et coercive",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t48",
+                "label": "Minimum d’une fonction continue et coercive"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d39",
+            "label": "Domaine effectif",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d39",
+                "label": "Domaine effectif"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d40",
+            "label": "Fonction propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d40",
+                "label": "Fonction propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d27",
+            "label": "Lim inf et lim sup",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Lim inf et lim sup"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d43",
+            "label": "Semi-continuité inférieure",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d43",
+                "label": "Semi-continuité inférieure"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t4",
+            "label": "Bolzano–Weierstrass",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t4",
+                "label": "Bolzano–Weierstrass"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t49",
+            "label": "Minimum d’une fonction propre, sci et coercive",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t49",
+                "label": "Minimum d’une fonction propre, sci et coercive"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d44",
+            "label": "Minimum et maximum globaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Minimum et maximum globaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d45",
+            "label": "Valeur optimale et minimiseurs",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d45",
+                "label": "Valeur optimale et minimiseurs"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t51",
+            "label": "Ensemble des minimiseurs et unicité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t51",
+                "label": "Ensemble des minimiseurs et unicité"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d5",
+          "cours:cours-d49",
+          "cours:cours-d7",
+          "cours:cours-d9",
+          "cours:cours-t5",
+          "cours:cours-t48",
+          "cours:cours-d39",
+          "cours:cours-d40",
+          "cours:cours-d27",
+          "cours:cours-d43",
+          "cours:cours-t4",
+          "cours:cours-t49",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d44",
+          "cours:cours-d45",
+          "cours:cours-t51"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Existence et unicité"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:optimality",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:real-order",
+          "external:matrix-operations",
+          "external:linear-maps",
+          "external:one-variable-calculus"
+        ],
+        "id": "module:optimality",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d44",
+            "label": "Minimum et maximum globaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Minimum et maximum globaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d46",
+            "label": "Extrema locaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d46",
+                "label": "Extrema locaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p24",
+            "label": "Règle de Fermat en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p24",
+                "label": "Règle de Fermat en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t43",
+            "label": "Condition nécessaire du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t43",
+                "label": "Condition nécessaire du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d26",
+            "label": "Matrices définies et semi-définies",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d26",
+                "label": "Matrices définies et semi-définies"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t7",
+            "label": "Règle de la chaîne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t7",
+                "label": "Règle de la chaîne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-c1",
+            "label": "Restriction à une droite",
+            "source_links": [
+              {
+                "href": "cours.html#cours-c1",
+                "label": "Restriction à une droite"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t10",
+            "label": "Taylor à l’ordre deux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t10",
+                "label": "Taylor à l’ordre deux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t44",
+            "label": "Conditions nécessaires du second ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t44",
+                "label": "Conditions nécessaires du second ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d47",
+            "label": "Point critique",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d47",
+                "label": "Point critique"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d25",
+            "label": "Valeur propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Valeur propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t15",
+            "label": "Décomposition spectrale",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t15",
+                "label": "Décomposition spectrale"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p4",
+            "label": "Quotient de Rayleigh",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p4",
+                "label": "Quotient de Rayleigh"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t45",
+            "label": "Conditions suffisantes du second ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t45",
+                "label": "Conditions suffisantes du second ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d50",
+            "label": "Problème convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d50",
+                "label": "Problème convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t50",
+            "label": "Un minimum local convexe est global",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t50",
+                "label": "Un minimum local convexe est global"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d51",
+            "label": "Stationnarité avec contrainte convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d51",
+                "label": "Stationnarité avec contrainte convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t52",
+            "label": "Optimalité sur un convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t52",
+                "label": "Optimalité sur un convexe"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:one-variable-calculus",
+            "label": "Dérivation usuelle, accroissements finis et intégration sur un segment",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t9",
+                "label": "Dérivation usuelle, accroissements finis et intégration sur un segment"
+              },
+              {
+                "href": "cours.html#cours-t10",
+                "label": "Dérivation usuelle, accroissements finis et intégration sur un segment"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d44",
+          "cours:cours-d46",
+          "cours:cours-p24",
+          "cours:cours-t43",
+          "cours:cours-d2",
+          "cours:cours-d26",
+          "cours:cours-d11",
+          "cours:cours-d14",
+          "cours:cours-p2",
+          "cours:cours-t7",
+          "cours:cours-c1",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t10",
+          "cours:cours-t44",
+          "cours:cours-d47",
+          "cours:cours-d25",
+          "cours:cours-t15",
+          "cours:cours-p4",
+          "cours:cours-t45",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d50",
+          "cours:cours-t50",
+          "cours:cours-d51",
+          "cours:cours-t31",
+          "cours:cours-t52"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Choisir la bonne condition d’optimalité"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:projection",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:real-order",
+          "external:linear-maps",
+          "external:matrix-operations",
+          "external:orthogonal-complements"
+        ],
+        "id": "module:projection",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d49",
+            "label": "Coercivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d49",
+                "label": "Coercivité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t5",
+            "label": "Weierstrass",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t5",
+                "label": "Weierstrass"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t48",
+            "label": "Minimum d’une fonction continue et coercive",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t48",
+                "label": "Minimum d’une fonction continue et coercive"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d44",
+            "label": "Minimum et maximum globaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Minimum et maximum globaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d45",
+            "label": "Valeur optimale et minimiseurs",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d45",
+                "label": "Valeur optimale et minimiseurs"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t51",
+            "label": "Ensemble des minimiseurs et unicité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t51",
+                "label": "Ensemble des minimiseurs et unicité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t54",
+            "label": "Existence et unicité de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t54",
+                "label": "Existence et unicité de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d53",
+            "label": "Projecteur orthogonal",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d53",
+                "label": "Projecteur orthogonal"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d51",
+            "label": "Stationnarité avec contrainte convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d51",
+                "label": "Stationnarité avec contrainte convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t52",
+            "label": "Optimalité sur un convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t52",
+                "label": "Optimalité sur un convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t55",
+            "label": "Caractérisation de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t55",
+                "label": "Caractérisation de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t2",
+            "label": "Cauchy–Schwarz",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t2",
+                "label": "Cauchy–Schwarz"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t56",
+            "label": "Cocoercivité et non-expansivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t56",
+                "label": "Cocoercivité et non-expansivité"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:orthogonal-complements",
+            "label": "Orthogonal d’un sous-espace et noyau d’une forme linéaire",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t55",
+                "label": "Orthogonal d’un sous-espace et noyau d’une forme linéaire"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d5",
+          "cours:cours-d49",
+          "cours:cours-d7",
+          "cours:cours-d9",
+          "cours:cours-t5",
+          "cours:cours-t48",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d44",
+          "cours:cours-d45",
+          "cours:cours-t51",
+          "cours:cours-t54",
+          "cours:cours-d53",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-d51",
+          "cours:cours-t31",
+          "cours:cours-t52",
+          "cours:cours-t55",
+          "cours:cours-t2",
+          "cours:cours-t56"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Calculer une projection"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:gradient-descent",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:matrix-operations",
+          "external:linear-maps",
+          "external:one-variable-calculus"
+        ],
+        "id": "module:gradient-descent",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d52",
+            "label": "Gradient lipschitzien et fonction L-régulière",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d52",
+                "label": "Gradient lipschitzien et fonction L-régulière"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t2",
+            "label": "Cauchy–Schwarz",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t2",
+                "label": "Cauchy–Schwarz"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t7",
+            "label": "Règle de la chaîne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t7",
+                "label": "Règle de la chaîne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-c1",
+            "label": "Restriction à une droite",
+            "source_links": [
+              {
+                "href": "cours.html#cours-c1",
+                "label": "Restriction à une droite"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t9",
+            "label": "Taylor à l’ordre un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t9",
+                "label": "Taylor à l’ordre un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-l3",
+            "label": "Lemme de descente",
+            "source_links": [
+              {
+                "href": "cours.html#cours-l3",
+                "label": "Lemme de descente"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d25",
+            "label": "Valeur propre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Valeur propre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t15",
+            "label": "Décomposition spectrale",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t15",
+                "label": "Décomposition spectrale"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-c7",
+            "label": "Un point critique d’une fonction convexe minimise",
+            "source_links": [
+              {
+                "href": "cours.html#cours-c7",
+                "label": "Un point critique d’une fonction convexe minimise"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d36",
+            "label": "Convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d36",
+                "label": "Convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d15",
+            "label": "Classe C1",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d15",
+                "label": "Classe C1"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d16",
+            "label": "Dérivées secondes et classe C2",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d16",
+                "label": "Dérivées secondes et classe C2"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d17",
+            "label": "Hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d17",
+                "label": "Hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t33",
+            "label": "Critère de la hessienne",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t33",
+                "label": "Critère de la hessienne"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p18",
+            "label": "Critères de convexité forte",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p18",
+                "label": "Critères de convexité forte"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t53",
+            "label": "Erreur en valeur, erreur en position et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t53",
+                "label": "Erreur en valeur, erreur en position et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d26",
+            "label": "Matrices définies et semi-définies",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d26",
+                "label": "Matrices définies et semi-définies"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t16",
+            "label": "Critère spectral",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t16",
+                "label": "Critère spectral"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "td5:td5-condition",
+            "label": "Conditionnement spectral",
+            "source_links": [
+              {
+                "href": "td5.html#td5-condition",
+                "label": "Conditionnement spectral"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p4",
+            "label": "Quotient de Rayleigh",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p4",
+                "label": "Quotient de Rayleigh"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-c4",
+            "label": "Conséquences de la positivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-c4",
+                "label": "Conséquences de la positivité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "td5:td5-spectral",
+            "label": "Décomposition dans une base propre",
+            "source_links": [
+              {
+                "href": "td5.html#td5-spectral",
+                "label": "Décomposition dans une base propre"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:one-variable-calculus",
+            "label": "Dérivation usuelle, accroissements finis et intégration sur un segment",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t9",
+                "label": "Dérivation usuelle, accroissements finis et intégration sur un segment"
+              },
+              {
+                "href": "cours.html#cours-t10",
+                "label": "Dérivation usuelle, accroissements finis et intégration sur un segment"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d52",
+          "cours:cours-d2",
+          "cours:cours-t2",
+          "cours:cours-d11",
+          "cours:cours-p2",
+          "cours:cours-t7",
+          "cours:cours-c1",
+          "cours:cours-t9",
+          "cours:cours-l3",
+          "cours:cours-d25",
+          "cours:cours-t15",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-t31",
+          "cours:cours-c7",
+          "cours:cours-d36",
+          "cours:cours-d15",
+          "cours:cours-d16",
+          "cours:cours-d17",
+          "cours:cours-t33",
+          "cours:cours-p18",
+          "cours:cours-t53",
+          "cours:cours-d26",
+          "cours:cours-t16",
+          "td5:td5-condition",
+          "cours:cours-p4",
+          "cours:cours-c4",
+          "td5:td5-spectral"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Analyser un pas de gradient"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:projected-gradient",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:linear-maps",
+          "external:real-limits",
+          "external:matrix-operations",
+          "external:real-order"
+        ],
+        "id": "module:projected-gradient",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d51",
+            "label": "Stationnarité avec contrainte convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d51",
+                "label": "Stationnarité avec contrainte convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t52",
+            "label": "Optimalité sur un convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t52",
+                "label": "Optimalité sur un convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d49",
+            "label": "Coercivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d49",
+                "label": "Coercivité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t5",
+            "label": "Weierstrass",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t5",
+                "label": "Weierstrass"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t48",
+            "label": "Minimum d’une fonction continue et coercive",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t48",
+                "label": "Minimum d’une fonction continue et coercive"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d44",
+            "label": "Minimum et maximum globaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Minimum et maximum globaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d45",
+            "label": "Valeur optimale et minimiseurs",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d45",
+                "label": "Valeur optimale et minimiseurs"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t51",
+            "label": "Ensemble des minimiseurs et unicité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t51",
+                "label": "Ensemble des minimiseurs et unicité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t54",
+            "label": "Existence et unicité de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t54",
+                "label": "Existence et unicité de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t55",
+            "label": "Caractérisation de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t55",
+                "label": "Caractérisation de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p26",
+            "label": "Stationnarité comme équation de point fixe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p26",
+                "label": "Stationnarité comme équation de point fixe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d53",
+            "label": "Projecteur orthogonal",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d53",
+                "label": "Projecteur orthogonal"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-projected-gradient",
+            "label": "Itération du gradient projeté",
+            "source_links": [
+              {
+                "href": "cours.html#cours-projected-gradient",
+                "label": "Itération du gradient projeté"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-d51",
+          "cours:cours-d35",
+          "cours:cours-t31",
+          "cours:cours-t52",
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d5",
+          "cours:cours-d49",
+          "cours:cours-d7",
+          "cours:cours-d9",
+          "cours:cours-t5",
+          "cours:cours-t48",
+          "cours:cours-d44",
+          "cours:cours-d45",
+          "cours:cours-t51",
+          "cours:cours-t54",
+          "cours:cours-t55",
+          "cours:cours-p26",
+          "cours:cours-d53",
+          "cours:cours-projected-gradient"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Revenir dans le domaine admissible"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:duality",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [],
+        "id": "module:duality",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d32",
+            "label": "Cône",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d32",
+                "label": "Cône"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p11",
+            "label": "Caractérisation d’un cône convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p11",
+                "label": "Caractérisation d’un cône convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d6",
+            "label": "Somme de Minkowski",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d6",
+                "label": "Somme de Minkowski"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t18",
+            "label": "Intersection, somme, produit et applications affines",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t18",
+                "label": "Intersection, somme, produit et applications affines"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d32",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-p11",
+          "cours:cours-d6",
+          "cours:cours-t18"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Tester un cône dual"
+      },
+      {
+        "available": false,
+        "competency_id": "competency:separation",
+        "evidence": {
+          "attempts": 0,
+          "baseline_ready": false,
+          "distinct_variants": 0,
+          "durable": false,
+          "guided_or_viewed": 0,
+          "independent_successes": 0,
+          "machine_checked": 0,
+          "mixed_assessment": 0,
+          "self_reported": 0,
+          "spaced_days": 0,
+          "transfer_success": false
+        },
+        "external_prerequisites": [
+          "external:real-limits",
+          "external:real-order",
+          "external:linear-maps",
+          "external:matrix-operations"
+        ],
+        "id": "module:separation",
+        "next_due": null,
+        "prerequisite_refs": [
+          {
+            "external": false,
+            "id": "cours:cours-d3",
+            "label": "Distance induite par une norme",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d3",
+                "label": "Distance induite par une norme"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d4",
+            "label": "Boules",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d4",
+                "label": "Boules"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d5",
+            "label": "Ensemble borné",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d5",
+                "label": "Ensemble borné"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d49",
+            "label": "Coercivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d49",
+                "label": "Coercivité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d7",
+            "label": "Ouvert et fermé",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d7",
+                "label": "Ouvert et fermé"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d9",
+            "label": "Compact de dimension finie",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d9",
+                "label": "Compact de dimension finie"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t5",
+            "label": "Weierstrass",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t5",
+                "label": "Weierstrass"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t48",
+            "label": "Minimum d’une fonction continue et coercive",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t48",
+                "label": "Minimum d’une fonction continue et coercive"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d18",
+            "label": "Ensemble affine",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d18",
+                "label": "Ensemble affine"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d20",
+            "label": "Droite passant par deux points",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d20",
+                "label": "Droite passant par deux points"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d21",
+            "label": "Segments",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d21",
+                "label": "Segments"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d28",
+            "label": "Ensemble convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d28",
+                "label": "Ensemble convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d35",
+            "label": "Fonction convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d35",
+                "label": "Fonction convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d44",
+            "label": "Minimum et maximum globaux",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Minimum et maximum globaux"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d45",
+            "label": "Valeur optimale et minimiseurs",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d45",
+                "label": "Valeur optimale et minimiseurs"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t51",
+            "label": "Ensemble des minimiseurs et unicité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t51",
+                "label": "Ensemble des minimiseurs et unicité"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t54",
+            "label": "Existence et unicité de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t54",
+                "label": "Existence et unicité de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d11",
+            "label": "Différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d10",
+            "label": "Dérivée en dimension un",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Dérivée en dimension un"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d12",
+            "label": "Dérivée partielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d12",
+                "label": "Dérivée partielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d14",
+            "label": "Jacobienne et gradient",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Jacobienne et gradient"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d2",
+            "label": "Produit scalaire euclidien",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d2",
+                "label": "Produit scalaire euclidien"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-p2",
+            "label": "Expression de la différentielle",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p2",
+                "label": "Expression de la différentielle"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-d51",
+            "label": "Stationnarité avec contrainte convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d51",
+                "label": "Stationnarité avec contrainte convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t31",
+            "label": "Critère du premier ordre",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t31",
+                "label": "Critère du premier ordre"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t52",
+            "label": "Optimalité sur un convexe",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t52",
+                "label": "Optimalité sur un convexe"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t55",
+            "label": "Caractérisation de la projection",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t55",
+                "label": "Caractérisation de la projection"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t2",
+            "label": "Cauchy–Schwarz",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t2",
+                "label": "Cauchy–Schwarz"
+              }
+            ]
+          },
+          {
+            "external": false,
+            "id": "cours:cours-t56",
+            "label": "Cocoercivité et non-expansivité",
+            "source_links": [
+              {
+                "href": "cours.html#cours-t56",
+                "label": "Cocoercivité et non-expansivité"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-limits",
+            "label": "Limites réelles, continuité et opérations sur les limites",
+            "source_links": [
+              {
+                "href": "cours.html#cours-p1",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              },
+              {
+                "href": "cours.html#cours-d10",
+                "label": "Limites réelles, continuité et opérations sur les limites"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:real-order",
+            "label": "Ordre réel, bornes supérieure et inférieure et complétude",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d27",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              },
+              {
+                "href": "cours.html#cours-d44",
+                "label": "Ordre réel, bornes supérieure et inférieure et complétude"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:linear-maps",
+            "label": "Applications linéaires, noyau, image et théorème du rang",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              },
+              {
+                "href": "cours.html#cours-t11",
+                "label": "Applications linéaires, noyau, image et théorème du rang"
+              }
+            ]
+          },
+          {
+            "external": true,
+            "id": "external:matrix-operations",
+            "label": "Produit matriciel, transposition, inverse, trace et déterminant",
+            "source_links": [
+              {
+                "href": "cours.html#cours-d14",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              },
+              {
+                "href": "cours.html#cours-d25",
+                "label": "Produit matriciel, transposition, inverse, trace et déterminant"
+              }
+            ]
+          }
+        ],
+        "prerequisites_to_review": [
+          "cours:cours-d3",
+          "cours:cours-d4",
+          "cours:cours-d5",
+          "cours:cours-d49",
+          "cours:cours-d7",
+          "cours:cours-d9",
+          "cours:cours-t5",
+          "cours:cours-t48",
+          "cours:cours-d18",
+          "cours:cours-d20",
+          "cours:cours-d21",
+          "cours:cours-d28",
+          "cours:cours-d35",
+          "cours:cours-d44",
+          "cours:cours-d45",
+          "cours:cours-t51",
+          "cours:cours-t54",
+          "cours:cours-d11",
+          "cours:cours-d10",
+          "cours:cours-d12",
+          "cours:cours-d14",
+          "cours:cours-d2",
+          "cours:cours-p2",
+          "cours:cours-d51",
+          "cours:cours-t31",
+          "cours:cours-t52",
+          "cours:cours-t55",
+          "cours:cours-t2",
+          "cours:cours-t56"
+        ],
+        "reason": "Commencer par le rappel et l'exemple du cours.",
+        "status": "new",
+        "title": "Séparer grâce à une projection"
+      }
+    ],
+    "ok": true,
+    "practice_attempts": 7,
+    "repeated_difficulty": [],
+    "self_reported": 5
+  }
+}

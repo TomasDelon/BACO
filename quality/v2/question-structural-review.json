@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "scope": "Source identity, exact span projection, original PDF leaf inventory, complete statement/correction coverage, stable mark anchors and resolved dependencies. Mathematical and visual quality require separate review.",
+  "status": "pass",
+  "checks": 3697,
+  "passed": 3697,
+  "failed": [],
+  "questions_sha256": "2d593605643905b20afdffb8b10a1b67497d9dafb58c37ce05ffff2a8c330d77",
+  "questions": 126,
+  "exercises": 52,
+  "exercise_coverage": [
+    {
+      "td": "td1",
+      "exercise": "exo-1",
+      "expected_ids": [
+        "td1:e1:q1",
+        "td1:e1:q2",
+        "td1:e1:q3",
+        "td1:e1:q4",
+        "td1:e1:q5",
+        "td1:e1:q6",
+        "td1:e1:q7"
+      ],
+      "statement_blocks": 8,
+      "correction_blocks": 36
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-2",
+      "expected_ids": [
+        "td1:e2"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 8
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-3",
+      "expected_ids": [
+        "td1:e3:q1",
+        "td1:e3:q2",
+        "td1:e3:q3"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 13
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-4",
+      "expected_ids": [
+        "td1:e4:q1",
+        "td1:e4:q2",
+        "td1:e4:q3"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 10
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-5",
+      "expected_ids": [
+        "td1:e5"
+      ],
+      "statement_blocks": 1,
+      "correction_blocks": 8
+    },
+    {
+      "td": "td1",
+      "exercise": "exo-6",
+      "expected_ids": [
+        "td1:e6:q1",
+        "td1:e6:q2"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-1",
+      "expected_ids": [
+        "td2:e1:q1",
+        "td2:e1:q2",
+        "td2:e1:q3",
+        "td2:e1:q4"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 12
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-2",
+      "expected_ids": [
+        "td2:e2"
+      ],
+      "statement_blocks": 1,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-3",
+      "expected_ids": [
+        "td2:e3"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 5
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-4",
+      "expected_ids": [
+        "td2:e4:q1",
+        "td2:e4:q2",
+        "td2:e4:q3",
+        "td2:e4:q4"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 11
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-5",
+      "expected_ids": [
+        "td2:e5"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-6",
+      "expected_ids": [
+        "td2:e6"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-7",
+      "expected_ids": [
+        "td2:e7"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 12
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-8",
+      "expected_ids": [
+        "td2:e8:q1",
+        "td2:e8:q2"
+      ],
+      "statement_blocks": 2,
+      "correction_blocks": 8
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-9",
+      "expected_ids": [
+        "td2:e9"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 3
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-10",
+      "expected_ids": [
+        "td2:e10"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 12
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-11",
+      "expected_ids": [
+        "td2:e11"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 8
+    },
+    {
+      "td": "td2",
+      "exercise": "exo-12",
+      "expected_ids": [
+        "td2:e12:q1",
+        "td2:e12:q2",
+        "td2:e12:q3",
+        "td2:e12:q4"
+      ],
+      "statement_blocks": 8,
+      "correction_blocks": 10
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-1",
+      "expected_ids": [
+        "td3:e1:q1",
+        "td3:e1:q2",
+        "td3:e1:q3"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 11
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-2",
+      "expected_ids": [
+        "td3:e2"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-3",
+      "expected_ids": [
+        "td3:e3"
+      ],
+      "statement_blocks": 1,
+      "correction_blocks": 5
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-4",
+      "expected_ids": [
+        "td3:e4"
+      ],
+      "statement_blocks": 2,
+      "correction_blocks": 4
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-5",
+      "expected_ids": [
+        "td3:e5:q1",
+        "td3:e5:q2"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 11
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-6",
+      "expected_ids": [
+        "td3:e6"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 5
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-7",
+      "expected_ids": [
+        "td3:e7"
+      ],
+      "statement_blocks": 2,
+      "correction_blocks": 10
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-8",
+      "expected_ids": [
+        "td3:e8"
+      ],
+      "statement_blocks": 2,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-9",
+      "expected_ids": [
+        "td3:e9"
+      ],
+      "statement_blocks": 1,
+      "correction_blocks": 3
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-10",
+      "expected_ids": [
+        "td3:e10"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-11",
+      "expected_ids": [
+        "td3:e11"
+      ],
+      "statement_blocks": 2,
+      "correction_blocks": 3
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-12",
+      "expected_ids": [
+        "td3:e12:q1",
+        "td3:e12:q2",
+        "td3:e12:q3",
+        "td3:e12:q4"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 11
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-13",
+      "expected_ids": [
+        "td3:e13"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-14",
+      "expected_ids": [
+        "td3:e14"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-15",
+      "expected_ids": [
+        "td3:e15:q1",
+        "td3:e15:q2",
+        "td3:e15:q3",
+        "td3:e15:q4",
+        "td3:e15:q5",
+        "td3:e15:q6",
+        "td3:e15:q7",
+        "td3:e15:q8"
+      ],
+      "statement_blocks": 14,
+      "correction_blocks": 41
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-16",
+      "expected_ids": [
+        "td3:e16"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 10
+    },
+    {
+      "td": "td3",
+      "exercise": "exo-17",
+      "expected_ids": [
+        "td3:e17"
+      ],
+      "statement_blocks": 3,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-1",
+      "expected_ids": [
+        "td4:e1"
+      ],
+      "statement_blocks": 1,
+      "correction_blocks": 6
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-2",
+      "expected_ids": [
+        "td4:e2:q1",
+        "td4:e2:q2",
+        "td4:e2:q3",
+        "td4:e2:q4"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 9
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-3",
+      "expected_ids": [
+        "td4:e3:q1",
+        "td4:e3:q2",
+        "td4:e3:q3",
+        "td4:e3:q4"
+      ],
+      "statement_blocks": 6,
+      "correction_blocks": 13
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-4",
+      "expected_ids": [
+        "td4:e4:q1",
+        "td4:e4:q2",
+        "td4:e4:q3",
+        "td4:e4:q4",
+        "td4:e4:q5"
+      ],
+      "statement_blocks": 6,
+      "correction_blocks": 20
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-5",
+      "expected_ids": [
+        "td4:e5:q1",
+        "td4:e5:q2"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 7
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-6",
+      "expected_ids": [
+        "td4:e6:q1",
+        "td4:e6:q2",
+        "td4:e6:q3",
+        "td4:e6:q4",
+        "td4:e6:q5",
+        "td4:e6:q6"
+      ],
+      "statement_blocks": 8,
+      "correction_blocks": 16
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-7",
+      "expected_ids": [
+        "td4:e7:q1",
+        "td4:e7:q2",
+        "td4:e7:q3",
+        "td4:e7:q4"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 17
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-8",
+      "expected_ids": [
+        "td4:e8:q1",
+        "td4:e8:q2",
+        "td4:e8:q3"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 10
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-9",
+      "expected_ids": [
+        "td4:e9"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 4
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-10",
+      "expected_ids": [
+        "td4:e10"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 3
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-11",
+      "expected_ids": [
+        "td4:e11:q1",
+        "td4:e11:q2"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 15
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-12",
+      "expected_ids": [
+        "td4:e12:q1",
+        "td4:e12:q2",
+        "td4:e12:q3",
+        "td4:e12:q4:a",
+        "td4:e12:q4:b",
+        "td4:e12:q4:c"
+      ],
+      "statement_blocks": 5,
+      "correction_blocks": 22
+    },
+    {
+      "td": "td4",
+      "exercise": "exo-13",
+      "expected_ids": [
+        "td4:e13:q1",
+        "td4:e13:q2"
+      ],
+      "statement_blocks": 7,
+      "correction_blocks": 13
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-1",
+      "expected_ids": [
+        "td5:e1:q1",
+        "td5:e1:q2"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 11
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-2",
+      "expected_ids": [
+        "td5:e2:q1",
+        "td5:e2:q2:a",
+        "td5:e2:q2:b",
+        "td5:e2:q2:c",
+        "td5:e2:q2:d",
+        "td5:e2:q3:a",
+        "td5:e2:q3:b",
+        "td5:e2:q3:c"
+      ],
+      "statement_blocks": 19,
+      "correction_blocks": 38
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-3",
+      "expected_ids": [
+        "td5:e3:q1",
+        "td5:e3:q2",
+        "td5:e3:q3"
+      ],
+      "statement_blocks": 6,
+      "correction_blocks": 18
+    },
+    {
+      "td": "td5",
+      "exercise": "exo-4",
+      "expected_ids": [
+        "td5:e4:q1",
+        "td5:e4:q2",
+        "td5:e4:q3"
+      ],
+      "statement_blocks": 4,
+      "correction_blocks": 19
+    }
+  ]
+}

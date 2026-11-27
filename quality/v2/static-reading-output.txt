@@ -1,0 +1,1 @@
+PASS actual static reading, no progress writes or external requests

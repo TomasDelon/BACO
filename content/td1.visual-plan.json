@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "diff",
+      "mode": "text-only",
+      "reason": "Le développement local distingue directement la partie linéaire et le reste."
+    },
+    {
+      "concept": "gradient",
+      "mode": "text-only",
+      "reason": "Les dimensions et les indices de la matrice sont exprimés entièrement par la formule."
+    },
+    {
+      "concept": "diff-gradient",
+      "mode": "text-only",
+      "reason": "Le produit matrice-vecteur est le résultat exact à identifier."
+    },
+    {
+      "concept": "method-linear",
+      "mode": "text-only",
+      "reason": "La procédure consiste à isoler les degrés en h dans les calculs qui suivent."
+    },
+    {
+      "concept": "chain",
+      "mode": "text-only",
+      "reason": "L’ordre des matrices et leurs dimensions sont mieux transmis par le produit écrit."
+    },
+    {
+      "concept": "classification",
+      "mode": "static",
+      "figures": [
+        "sign-figure"
+      ],
+      "reason": "Comparer une forme positive et une forme indéfinie sur le cercle unité.",
+      "provenance": "Modèle illustratif original approuvé dans la démo TD1."
+    },
+    {
+      "concept": "spectrum",
+      "mode": "static",
+      "figures": [
+        "sign-figure"
+      ],
+      "reason": "Comparer une forme positive et une forme indéfinie sur le cercle unité.",
+      "provenance": "Modèle illustratif original approuvé dans la démo TD1."
+    },
+    {
+      "concept": "spectral-decomposition",
+      "mode": "text-only",
+      "reason": "La factorisation et le changement orthogonal suffisent pour les preuves algébriques qui suivent."
+    },
+    {
+      "concept": "norm-axioms",
+      "mode": "text-only",
+      "reason": "Les trois axiomes sont des propriétés universelles, non les caractéristiques d’une courbe particulière."
+    }
+  ]
+}

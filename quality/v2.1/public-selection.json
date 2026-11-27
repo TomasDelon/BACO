@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "version": "2.1.0",
+  "public_files": 530,
+  "explicit_private_exclusions": [
+    "authoring/official-course.txt",
+    "docs/BACO_V2_PRO_IMPLEMENTATION_PROMPT_R2.md",
+    "docs/BACO_V2_TECHNICAL_PLAN_R2.md"
+  ],
+  "installation_claimed": false,
+  "publication_claimed": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "source": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-012.json",
+  "completedStages": [],
+  "htmlValidated": false,
+  "hostPreviewVerified": false,
+  "sourceReview": false,
+  "mathematicalReview": false,
+  "inputSHA256": "a10e7b18d2a6218f41d5cf94171867b1a34d110ca3725e29cba1968b820e1d4b",
+  "error": "'id'"
+}

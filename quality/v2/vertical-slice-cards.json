@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "content_version": "2.0.0",
+  "cards": [
+    {
+      "id": "recall:cours-d1",
+      "revision": "1",
+      "status": "active",
+      "category": "recall",
+      "complexity": 1,
+      "complexity_rationale": "Restituer séparation, homogénéité absolue et inégalité triangulaire.",
+      "prerequisites": [],
+      "competencies": [
+        "competency:norms"
+      ],
+      "knowledge_ids": [
+        "cours:cours-d1"
+      ],
+      "chapter": 1,
+      "order": 0,
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Quels sont les trois axiomes d’une norme $N:\\mathbb R^n\\to\\mathbb R_+$ ?"
+        }
+      ],
+      "answer_refs": [
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-d1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-d1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "grading_criteria": [
+        "Donner les trois axiomes avec leurs quantificateurs."
+      ]
+    },
+    {
+      "id": "understanding:norm-comparison",
+      "revision": "1",
+      "status": "active",
+      "category": "understanding",
+      "complexity": 2,
+      "complexity_rationale": "Calculer trois expressions et distinguer égalité de fonctions et comparaison uniforme.",
+      "prerequisites": [
+        "cours:cours-d1",
+        "cours:cours-t1"
+      ],
+      "competencies": [
+        "competency:norms"
+      ],
+      "knowledge_ids": [
+        "cours:cours-d1",
+        "cours:cours-t1"
+      ],
+      "chapter": 1,
+      "order": 1,
+      "front_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Pour $x=(1,-2)$, calculer $\\|x\\|_1$, $\\|x\\|_2$ et $\\|x\\|_\\infty$. Ces normes doivent-elles être égales pour être équivalentes ?"
+        }
+      ],
+      "answer_blocks": [
+        {
+          "type": "paragraph",
+          "source": "On obtient $3$, $\\sqrt5$ et $2$. Équivalentes ne signifie pas égales : il existe des constantes positives uniformes permettant de majorer chacune par l’autre."
+        }
+      ],
+      "source_refs": [
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-d1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-t1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "grading_criteria": [
+        "Calculer les trois normes et distinguer égalité et équivalence."
+      ],
+      "pedagogical_purpose": "Distinguer égalité de normes et comparaison uniforme.",
+      "expected_reasoning": "Calculer trois expressions et distinguer égalité de fonctions et comparaison uniforme."
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+[
+  {
+    "name": "Rigorous mathematical writing v2",
+    "path": "drive/skill_rigorous_mathematical_writing_v_2.md",
+    "sha256": "1e77919e38d259d37e59ae4b57b0770b6c0dfaf315d1a5703c991ead216fe913",
+    "bytes": 10450,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adopté",
+    "reason": "Introduction des objets, enchaînement linéaire, justifications et économie de rédaction."
+  },
+  {
+    "name": "Compact statement formalization v3",
+    "path": "drive/skill_compact_statement_formalization_v_3.md",
+    "sha256": "4639c04718a611e8af1df6dad3ccf23c1faba7b7164dd5261bb1e0df68e00894",
+    "bytes": 7687,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Adopté",
+    "reason": "Formalisation compacte des rappels et du cadre, pas réécriture de l’énoncé privé."
+  },
+  {
+    "name": "Rigorous mathematical writing (system edition)",
+    "path": "drive/skill_rigorous_mathematical_writing.md",
+    "sha256": "9cef129ccbc0dea2a479749da00e9666990e5ed4d9e160f9b75208c12092fe61",
+    "bytes": 10959,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Comparé",
+    "reason": "Version système : conserver les principes communs ; v2 prioritaire pour la rédaction."
+  },
+  {
+    "name": "Compact statement formalization (system edition)",
+    "path": "drive/skill_compact_statement_formalization.md",
+    "sha256": "c5f4450e856a4032b11f6c76b0edd89d4291eb23b51fb37cbca529def8442928",
+    "bytes": 8106,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Comparé",
+    "reason": "Version système : conserver les informations, limiter les notations nouvelles."
+  },
+  {
+    "name": "Principes de rédaction mathématique",
+    "path": "drive/principes_redaction_mathematique.md",
+    "sha256": "9d89675ade14496778614c760dd4ef5c777d309421a5fa923ae803bf3178515a",
+    "bytes": 9759,
+    "kind": "Guide",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Soit/Posons, quantificateurs et distinction entre implication formelle et prose."
+  },
+  {
+    "name": "LearnHarness: proof coach",
+    "path": "learnharness/learnharness-proof-coach.md",
+    "sha256": "ec6add6e89c3bfa8c96e849b6f27e8506d2b3036ea60e56d9d8e928af468c774",
+    "bytes": 2073,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Premier défaut réel et correction minimale d’une tentative."
+  },
+  {
+    "name": "Result verification",
+    "path": "drive/skill_result_verification.md",
+    "sha256": "951b2bbdad65d56c58b7ad99950751d0e876abe7522f65677a95f1acf9765f85",
+    "bytes": 9124,
+    "kind": "Skill",
+    "destination": [
+      "baco-quality-gates"
+    ],
+    "decision": "Adopté",
+    "reason": "Vérifications indépendantes des hypothèses, logique, cohérence et résultat."
+  },
+  {
+    "name": "Result verification (alternate edition)",
+    "path": "drive/variants/skill_result_verification.md",
+    "sha256": "a810a220219e7866bef02e54c21734dce58025d7b248aefda57568154ae10b81",
+    "bytes": 8729,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-quality-gates"
+    ],
+    "decision": "Comparé",
+    "reason": "Même distinction vérification/preuve ; pas de rubriques visibles systématiques."
+  },
+  {
+    "name": "Course generation, standard style",
+    "path": "drive/skill_course_generation_standard_style.md",
+    "sha256": "f106b610a04d691dadd55f5e11aa355068fc6bdf33b6a4d58209cd4b9680df6f",
+    "bytes": 18908,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Adapté",
+    "reason": "Rappels utiles aux exercices, ordre par prérequis ; ne pas créer un cours entier dans chaque TD."
+  },
+  {
+    "name": "Course generation, standard style (alternate edition)",
+    "path": "drive/variants/skill_course_generation_standard_style.md",
+    "sha256": "792f7973d5ef7eeffde321d734a1197a7c7c5ff458f759ed5349ae1beb0e8124",
+    "bytes": 16237,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Comparé",
+    "reason": "Version alternative : unités formelles compactes ; adaptation au format approuvé."
+  },
+  {
+    "name": "Definition & theorem extraction",
+    "path": "drive/skill_def_thm_extraction.md",
+    "sha256": "291d529540002171bf7251a44cba00de24b914a1df522653b95798c73290d8db",
+    "bytes": 14686,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Adopté",
+    "reason": "Atomicité des DEF/THM/MTH, titres fonctionnels et statut des résultats."
+  },
+  {
+    "name": "Rigorous mathematical course authoring",
+    "path": "mathreact/authoring-rigorous-math-courses/SKILL.md",
+    "sha256": "88540415afddfdcf654ce581f5ae3e9d601a2d77f470d755ec4b1e564f847ea5",
+    "bytes": 7835,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts",
+      "baco-quality-gates"
+    ],
+    "decision": "Adopté",
+    "reason": "Séparation des objets, hypothèses, registre et validation indépendante."
+  },
+  {
+    "name": "Editorial & notation conventions",
+    "path": "mathreact/authoring-rigorous-math-courses/references/editorial-and-notation.md",
+    "sha256": "2d0f61eb3161bfc43cea73ce4cd88b9fe166eaac9dd24e10d3a17bb78ab88939",
+    "bytes": 4190,
+    "kind": "Reference",
+    "destination": [
+      "baco-course-callouts",
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adapté",
+    "reason": "Énoncés, notations et compteurs ; ne pas reprendre les particularités PS1."
+  },
+  {
+    "name": "MathDocs authoring",
+    "path": "drive/mathdocs-author.md",
+    "sha256": "bb95afafacc64782df551891915550964e007b73170dee139a2d8b205ec4000e",
+    "bytes": 1877,
+    "kind": "Skill",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adapté",
+    "reason": "Composants existants et numéros de questions en gras ; pas de compilation PDF imposée."
+  },
+  {
+    "name": "MathDocs design & callouts",
+    "path": "mathreact/mathreact-documents/references/design.md",
+    "sha256": "18db330c1b31a0b7a7ea7b9163b9a026e349a466209b70ccdece83eea1e29ee8",
+    "bytes": 6531,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adopté",
+    "reason": "Composants, palette, badges, Powerline, sommaire, prose Exemple/Attention."
+  },
+  {
+    "name": "Mathematical callouts",
+    "path": "component-guides/math-callouts.md",
+    "sha256": "e235996d0dbdb308db2febef8674ae87ac15384660a707660c7ace575631d7cc",
+    "bytes": 766,
+    "kind": "Design / authoring extract",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adapté",
+    "reason": "Cohérence sémantique et visuelle ; pas de rendu natif chat à la place de React."
+  },
+  {
+    "name": "Theorem, proof & draft",
+    "path": "component-guides/theorem-proof-brouillon.md",
+    "sha256": "a83b93d89fae4351fc12f4b687971d7720bcc0ba42899f9beec774fee472c5ea",
+    "bytes": 919,
+    "kind": "Design / authoring extract",
+    "destination": [
+      "baco-mathreact-publishing",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Preuve cachée et séparation du brouillon ; pas de nouveau widget imposé."
+  },
+  {
+    "name": "Bertault-style pedagogy",
+    "path": "drive/skill_style_pedagogique_bertault_fr.md",
+    "sha256": "c80d2dad31ad1d94be85c2b76d051f1a817a5dcc5aa90d91595fb36e3a7146f3",
+    "bytes": 28658,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Cadre, intuition ciblée, première action et avertissement au point de danger."
+  },
+  {
+    "name": "Course compression",
+    "path": "drive/skill_course_compression.md",
+    "sha256": "27ddac95e6a8acd79e109d7967ce056b123c1f9ca52f27d6e6540ab1a9a550dc",
+    "bytes": 12920,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Adapté",
+    "reason": "Conserver la structure mathématique ; enlever seulement le bruit et les répétitions."
+  },
+  {
+    "name": "Course plan builder",
+    "path": "drive/skill_course_plan_builder.md",
+    "sha256": "6c572b12e81eb743036193ba2bcc233a21022e0f7aabe7efb04c71b26b97b0d4",
+    "bytes": 13277,
+    "kind": "Skill",
+    "destination": [
+      "baco-td-workflow",
+      "baco-course-callouts"
+    ],
+    "decision": "Adapté",
+    "reason": "Plan par thèmes de groupes consécutifs sans renuméroter les exercices."
+  },
+  {
+    "name": "Course quality audit",
+    "path": "drive/skill_course_quality_audit.md",
+    "sha256": "bdd67280ee0602555a7a8aec4a4d5f8066901516f0b617ba58f2d8176d4294a1",
+    "bytes": 18149,
+    "kind": "Skill",
+    "destination": [
+      "baco-quality-gates"
+    ],
+    "decision": "Adopté",
+    "reason": "Audit de fidélité, structure, rédaction et gravité des erreurs."
+  },
+  {
+    "name": "Course source audit",
+    "path": "drive/skill_course_source_audit.md",
+    "sha256": "f0275a9af8083de97ca5fc3a51a171ff826b81c71db5987f30f09f68d35263ea",
+    "bytes": 12971,
+    "kind": "Skill",
+    "destination": [
+      "baco-source-fidelity"
+    ],
+    "decision": "Adopté",
+    "reason": "Hiérarchie des sources et vérification des passages exacts."
+  },
+  {
+    "name": "Course validation gates",
+    "path": "mathreact/authoring-rigorous-math-courses/references/validation.md",
+    "sha256": "d8a30f80fce21b9dad22955b2df7d3708b03d37ed2e6e97168bbef031060fa03",
+    "bytes": 3026,
+    "kind": "Reference",
+    "destination": [
+      "baco-quality-gates"
+    ],
+    "decision": "Adopté",
+    "reason": "Gates distinctes de contenu, structure, rendu et usage."
+  },
+  {
+    "name": "Dependency graph construction",
+    "path": "drive/skill_dependency_graph_construction.md",
+    "sha256": "338b5076650f4ff9505202255ffdb93a20da85514788c6b13006aefa0781e07b",
+    "bytes": 12491,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Adopté",
+    "reason": "Prérequis réels, ordre d’introduction et absence de dépendance circulaire."
+  },
+  {
+    "name": "LearnHarness: course sources",
+    "path": "learnharness/learnharness-course-sources.md",
+    "sha256": "190f31ed69c42724308d189b07fc84f9b80329759aade92bd0777bc57d2e1ee0",
+    "bytes": 1273,
+    "kind": "Skill",
+    "destination": [
+      "baco-source-fidelity"
+    ],
+    "decision": "Adopté",
+    "reason": "Ancrage aux PDF réels, provenance et ambiguïtés signalées."
+  },
+  {
+    "name": "Mathematical audit",
+    "path": "mathreact/authoring-rigorous-math-courses/references/mathematical-audit.md",
+    "sha256": "d610d455644f3eab72a1418c271ee07d39c8b208fac801e2a51c6fe042d53267",
+    "bytes": 6281,
+    "kind": "Reference",
+    "destination": [
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Vérifier cadre, objets, conditions ; ne pas transposer les exemples PS1."
+  },
+  {
+    "name": "MathReact authoring API",
+    "path": "mathreact/mathreact-documents/references/authoring.md",
+    "sha256": "f0e2be140accb6c0969e9ae3dbb98ade147feecc6565acab5dde504e0ea8c62e",
+    "bytes": 4935,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adopté",
+    "reason": "API JSON v2 réelle, échappements, compteurs, images et contrôles."
+  },
+  {
+    "name": "PS1 mathematical writing profile",
+    "path": "mathreact/authoring-rigorous-math-courses/references/ps1-profile.md",
+    "sha256": "9deaf40e6e98d89e86e6edfdb170de2ea6b0f67b0535826914142f37c9fb313b",
+    "bytes": 4074,
+    "kind": "Reference",
+    "destination": [
+      "baco-course-callouts"
+    ],
+    "decision": "Hors domaine",
+    "reason": "Exemple PS1 ; conserver uniquement la distinction du profil spécifique."
+  },
+  {
+    "name": "Source fidelity",
+    "path": "mathreact/authoring-rigorous-math-courses/references/source-fidelity.md",
+    "sha256": "ccb61ba6f091ff868049d0f63775a4249e963bb73b62495b25fcd1d87fd591fe",
+    "bytes": 3362,
+    "kind": "Reference",
+    "destination": [
+      "baco-source-fidelity"
+    ],
+    "decision": "Adopté",
+    "reason": "Ledger et modifications traçables, sources vs ajouts."
+  },
+  {
+    "name": "TD correction generation",
+    "path": "drive/skill_td_correction_generation.md",
+    "sha256": "06e02e6da2ba18df08519ba9ee43c8d2b0bc6b3976c6b783f9fe27ab01c96f39",
+    "bytes": 13360,
+    "kind": "Skill",
+    "destination": [
+      "baco-td-workflow",
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Pipeline énoncé, analyse, correction, vérification, morale ; analyse non visible systématiquement."
+  },
+  {
+    "name": "TD correction generation (alternate edition)",
+    "path": "drive/variants/skill_td_correction_generation.md",
+    "sha256": "90a388ac6a71192b36e31de013cc795c5730c5a0f77500309cc998e9edf1537f",
+    "bytes": 11653,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-td-workflow",
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Comparé",
+    "reason": "Variante du pipeline ; pas de redondance d’énoncé dans la page."
+  },
+  {
+    "name": "Principes de correction mathématique",
+    "path": "drive/principes_corrections_mathematiques.md",
+    "sha256": "2ef6d552286c00175c72913ab5d31c7a2209ff2c2f74e4f0c51ca31069f07ca9",
+    "bytes": 17519,
+    "kind": "Guide",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Justifications latérales, cohérence, leçon transférable ; palette historique écartée."
+  },
+  {
+    "name": "Adaptive mathematical exercise",
+    "path": "component-guides/adaptive-markdown-math-exercise.md",
+    "sha256": "f6e41b6ea99e988d349b27f59a0abaf198cb5ab15494aa1cb026a141ca8b6c37",
+    "bytes": 1239,
+    "kind": "Design / authoring extract",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Éditeur de micro-exercices et confiance : pas de nouvelle fonctionnalité V1."
+  },
+  {
+    "name": "Classical method extraction",
+    "path": "drive/skill_classical_method_extraction.md",
+    "sha256": "94fd8e251c3888d9aa6911d14e7b6ba5561b50492874875a4d31452a88377818",
+    "bytes": 12590,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Signal, premier geste, méthode et vérification, sans banque autonome."
+  },
+  {
+    "name": "Corrected solution analysis",
+    "path": "drive/skill_corrected_solution_analysis.md",
+    "sha256": "3cda3cb2003ae1272740b04122d648e7692ca87857e035ba58aee44d33227088",
+    "bytes": 12399,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Décomposer et vérifier la solution existante, extraire la structure utile."
+  },
+  {
+    "name": "Exercise moral extraction",
+    "path": "drive/skill_exercise_moral_extraction.md",
+    "sha256": "8ef4b2c92179f3698f6af768f0a02736fe4c037c676d89237f65cd2dfe34171d",
+    "bytes": 6513,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Morale courte uniquement si vraiment transférable."
+  },
+  {
+    "name": "Exercise pattern extraction",
+    "path": "drive/skill_exercise_pattern_extraction.md",
+    "sha256": "3729980851fb34a0ecaaf414e924c7cc12d92ebc24e2d503c64824d3f3a6cbca",
+    "bytes": 11864,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Reconnaître les familles pour le choix des rappels ; pas de base de patterns V1."
+  },
+  {
+    "name": "Problem method analysis",
+    "path": "drive/skill_problem_method_analysis.md",
+    "sha256": "44319fb3594c29a07dbe2316c606905ebb5fc901881bcfdebd103e663d61f3bb",
+    "bytes": 11485,
+    "kind": "Skill",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adopté",
+    "reason": "Comparer les méthodes sans spoiler, choisir la plus naturelle et sûre."
+  },
+  {
+    "name": "Study exercise generation",
+    "path": "drive/skill_study_exercise_generation.md",
+    "sha256": "f67eb658dabc98bcfcaa0e740681bddf95df67f1eea6bb84ac61896aaa875ac1",
+    "bytes": 12548,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Exercices supplémentaires progressifs uniquement sur demande ultérieure."
+  },
+  {
+    "name": "Classical method extraction (alternate edition)",
+    "path": "drive/variants/skill_classical_method_extraction.md",
+    "sha256": "9bb5fdf670aec68a1139cd6add9972366b3d8d9131eab8e2c2f47ea12d1590c1",
+    "bytes": 7774,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Comparé",
+    "reason": "Variante méthode : premier geste et reconnaissance, pas de duplication."
+  },
+  {
+    "name": "Exercise moral extraction (alternate edition)",
+    "path": "drive/variants/skill_exercise_moral_extraction.md",
+    "sha256": "a9735ddffb6837cd0c03abe43ab1208d41e47f6f7078a08cd3e21b96fff84c93",
+    "bytes": 6004,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Comparé",
+    "reason": "Variante morale : pas de leçon artificielle."
+  },
+  {
+    "name": "Problem method analysis (alternate edition)",
+    "path": "drive/variants/skill_problem_method_analysis.md",
+    "sha256": "dd38e359c3b876dfd882ac37fb62b3df3efcb13979671ae3dfe04091fe331780",
+    "bytes": 10958,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Comparé",
+    "reason": "Variante analyse : distinguer aide et solution."
+  },
+  {
+    "name": "Super Pedagogy",
+    "path": "drive/super-pedagogy.md",
+    "sha256": "9241fe8d03e4c52ddc12b2eb21075bf81d8fc58ada5f67c669c02cacb8f47c50",
+    "bytes": 32057,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Exactitude, minimum suffisant, effort autonome, transfert et respect de l’intention."
+  },
+  {
+    "name": "LearnHarness: math tutor",
+    "path": "learnharness/learnharness-math-tutor.md",
+    "sha256": "4e6e583f15bfb9f06ba95cea44a122d0a7a152526adb290d1bc7e3ebb91f9ad5",
+    "bytes": 2773,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design",
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Distinguer indice, correction et pratique indépendante."
+  },
+  {
+    "name": "LearnHarness: prerequisite diagnosis",
+    "path": "learnharness/learnharness-prerequisite-diagnosis.md",
+    "sha256": "f73ea960fbdc21b319913d2642edc751f53a523b1646fbe4e20ab4f77038cc8b",
+    "bytes": 1396,
+    "kind": "Skill",
+    "destination": [
+      "baco-course-callouts",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Identifier les prérequis ; ne pas supposer maîtrise ou créer un graphe public."
+  },
+  {
+    "name": "LearnHarness: study setup",
+    "path": "learnharness/learnharness-study-setup.md",
+    "sha256": "a4163653e6d8a789bdfde56bd71219888b99c0b98a4184715f71da6267b2346d",
+    "bytes": 1158,
+    "kind": "Skill",
+    "destination": [
+      "baco-td-workflow"
+    ],
+    "decision": "Différé",
+    "reason": "Organisation du tutorat et stockage de progression non nécessaires au site."
+  },
+  {
+    "name": "Mathematics skill router",
+    "path": "drive/skill_math_router.md",
+    "sha256": "ca21b1d994666b2ebb9f8c315c9e7c03914d3fe013cb8a65591bd242b6de1db0",
+    "bytes": 17066,
+    "kind": "Skill",
+    "destination": [
+      "baco-td-workflow"
+    ],
+    "decision": "Adopté",
+    "reason": "Chaîne minimale de skills selon la demande."
+  },
+  {
+    "name": "Verified TL pedagogy v1.0",
+    "path": "drive/TL_PEDAGOGIE_SKILL.md",
+    "sha256": "2eb70cd98927bd351ef5663e5965bd8cf739da2220f4c875536f897f7f8ae573",
+    "bytes": 10011,
+    "kind": "Skill",
+    "destination": [
+      "baco-source-fidelity",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Vérification préalable et séparation de l’indice ; retirer les spécificités TL."
+  },
+  {
+    "name": "Verified TL pedagogy v1.1",
+    "path": "drive/TL_PEDAGOGIE_SKILL_v1.1 (copie de référence).txt",
+    "sha256": "f2731ac6f8af4e7506ed4b1434c3faf750754014a660f8d89bd8e8472c5d0bf6",
+    "bytes": 11851,
+    "kind": "Reference copy",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Chercher la contradiction de sa propre critique ; pas de tests inventés."
+  },
+  {
+    "name": "Authentic MathReact publishing",
+    "path": "mathreact/authoring-rigorous-math-courses/references/mathreact-publishing.md",
+    "sha256": "2d98506c2c98e2991eeccea1f4e54f426964e077eaf9cb06487dba4b029c0428",
+    "bytes": 4270,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adopté",
+    "reason": "Compiler via le publisher authentique et conserver les preuves de validation."
+  },
+  {
+    "name": "Extending the React library",
+    "path": "mathreact/mathreact-documents/references/extending.md",
+    "sha256": "7758c71f241dbbcc3486086b0b1c8f3294ca92af117b04265005f14022a65816",
+    "bytes": 3641,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Conditionnel",
+    "reason": "Scènes React nouvelles seulement si nécessaires ; réutiliser le moteur réel."
+  },
+  {
+    "name": "LearnHarness: visual math",
+    "path": "learnharness/learnharness-visual-math.md",
+    "sha256": "91db56759bd0fc7697bfca5ba6df103ea86a0cfe16d56bbd05c00b64fc6b87e0",
+    "bytes": 1055,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Figure au service d’une étape inférentielle, jamais décorative."
+  },
+  {
+    "name": "Manim storyboard generation",
+    "path": "drive/skill_manim_storyboard_generation.md",
+    "sha256": "f3869018a06e16122cdbe6e47e04ce2717ee9b9d8ea4fc69934ffcc29f3c1126",
+    "bytes": 15487,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Conditionnel",
+    "reason": "Scénariser une visualisation exacte si utile ; pas de vidéo obligatoire."
+  },
+  {
+    "name": "Markdown course to HTML/CSS",
+    "path": "drive/skill_md_course_to_html_css.md",
+    "sha256": "6a4edc123287abeb8511982afa5aa9c29e39dff320ea2c53cebce3d1a8069e07",
+    "bytes": 19437,
+    "kind": "Skill",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adapté",
+    "reason": "Préserver les maths et les liens ; ancien thème HTML remplacé par MathReact."
+  },
+  {
+    "name": "Mathematical figures",
+    "path": "mathreact/mathreact-documents/references/figures.md",
+    "sha256": "608dda91a743c623f553b39c0387a55c17792ac170db5c1052d355acd39cf50f",
+    "bytes": 3792,
+    "kind": "Reference",
+    "destination": [
+      "baco-pedagogical-design",
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Conditionnel",
+    "reason": "Utiliser les recettes uniquement quand elles correspondent au modèle réel."
+  },
+  {
+    "name": "Mathematical image prompts",
+    "path": "drive/skill_math_ai_image_prompt.md",
+    "sha256": "8bf97840ff191eaba8de8aa8825544dfad66278f2c5ce565856a17cdece7c086",
+    "bytes": 14037,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Exclure l’image générative pour les diagrammes qui exigent l’exactitude."
+  },
+  {
+    "name": "MathReact documents",
+    "path": "mathreact/mathreact-documents/SKILL.md",
+    "sha256": "a04f494f321be69e5cd064c0e707825835216cfc7bb2dcafb014cfb8e095f628",
+    "bytes": 13904,
+    "kind": "Skill",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adopté",
+    "reason": "Runtime vérifié, source v2, plan visuel et publisher authentique."
+  },
+  {
+    "name": "MathReact sandbox limits",
+    "path": "mathreact/mathreact-documents/references/sandbox.md",
+    "sha256": "64b2e148b73bd0d3cadb24a53c4c47ffdfc43a3b0c5547f163e8a9c6efe41721",
+    "bytes": 2313,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Adopté",
+    "reason": "Limites du sandbox et distinction exécution navigateur/aperçu chat."
+  },
+  {
+    "name": "MathWalk proof stages",
+    "path": "component-guides/mathwalk-production.md",
+    "sha256": "cab014b0bfef57394f48e419995afbf1913277fcfe149650dea20ee38eb75ecd",
+    "bytes": 733,
+    "kind": "Design / authoring extract",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Conditionnel",
+    "reason": "Progression de preuve comme principe ; pas de widget MathWalk ajouté en V1."
+  },
+  {
+    "name": "PS1 example guide",
+    "path": "mathreact/mathreact-documents/references/ps1.md",
+    "sha256": "6989bb5036f28058644ecffa5553dd9d959d1b567118f9b918c5fcf89db6a4f0",
+    "bytes": 1496,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing"
+    ],
+    "decision": "Hors domaine",
+    "reason": "PS1 seulement comme exemple de compilation, pas comme programme BACO."
+  },
+  {
+    "name": "Source conversion",
+    "path": "mathreact/mathreact-documents/references/conversion.md",
+    "sha256": "d6eef4afec257a863b0be7b603674c85ffd1afd948c401386420ddfb06ed7cd9",
+    "bytes": 1647,
+    "kind": "Reference",
+    "destination": [
+      "baco-mathreact-publishing",
+      "baco-source-fidelity"
+    ],
+    "decision": "Adapté",
+    "reason": "Conversion contrôlée, pas de récupération automatique de preuves."
+  },
+  {
+    "name": "Visual authoring",
+    "path": "mathreact/mathreact-documents/references/visual-authoring.md",
+    "sha256": "918b6a53c482d4779de6a6459bfee6e3e4487f74e8f4490dc0be9cd05ba15cb6",
+    "bytes": 5932,
+    "kind": "Reference",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Décision visuelle par concept avec justification et vérification."
+  },
+  {
+    "name": "Visual design consistency",
+    "path": "drive/skill_visual_design_consistency.md",
+    "sha256": "0cb3cc2b97df1fe5f297260d437a14465ab5d65e9e3981d9ed8e9c1ea2d49a1a",
+    "bytes": 12097,
+    "kind": "Skill",
+    "destination": [
+      "baco-mathreact-publishing",
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Audit visuel et cohérence ; palette BACO approuvée remplace le thème ancien."
+  },
+  {
+    "name": "Visualization router",
+    "path": "drive/skill_visualization_router.md",
+    "sha256": "1819fa330993fa0c86ee6655e9e5364835ae112122edf0bd03cda5061f9f75b3",
+    "bytes": 13817,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Choisir le média par utilité et exactitude, y compris absence de figure."
+  },
+  {
+    "name": "Anki card design",
+    "path": "drive/skill_anki_card_style_generation.md",
+    "sha256": "04f98ac81259b172aea0ee2ffecbd6d9406985c4ecf7a714031dd7b2d9a81ea8",
+    "bytes": 17032,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Flashcards et design Anki hors V1."
+  },
+  {
+    "name": "Assessment pattern analysis",
+    "path": "drive/skill_assessment_pattern_analysis.md",
+    "sha256": "c726361c230796a179f3d284bfb01321b3847209e6746e80419866300b81f296",
+    "bytes": 11538,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Analyse des fréquences d’examen uniquement sur demande ; pas de prédiction gratuite."
+  },
+  {
+    "name": "Error bank update",
+    "path": "drive/skill_error_bank_update.md",
+    "sha256": "fe4b4b0ad98ece428f4cb8bdb841731ebfa47fe4d7de47686372d4b2331959d5",
+    "bytes": 14108,
+    "kind": "Skill",
+    "destination": [
+      "baco-quality-gates",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Pièges concrets, cause et bon réflexe ; pas de banque persistante imposée."
+  },
+  {
+    "name": "LearnHarness: review and retention",
+    "path": "learnharness/learnharness-review-and-retention.md",
+    "sha256": "19279bebdf20011136cea8e45fb63e7700cce19826954a88505e6485abea4852",
+    "bytes": 1968,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Répétition espacée et suivi individuel hors V1."
+  },
+  {
+    "name": "Markdown to Anki flashcards",
+    "path": "drive/skill_md_to_anki_flashcards.md",
+    "sha256": "d17f227136c23868f4b8b5b38bf5687e3d0d665f01c0c64690b30dda20dc5944",
+    "bytes": 13057,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Conversion en flashcards ultérieurement."
+  },
+  {
+    "name": "Method bank update",
+    "path": "drive/skill_method_bank_update.md",
+    "sha256": "58ccd39a8087d5bc98a7bcbcfcf35056de1191bf35ec88e9e380260490df76fc",
+    "bytes": 12055,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Méthode transférable et contrôle ; pas de fichier de banque imposé."
+  },
+  {
+    "name": "Moral bank update",
+    "path": "drive/skill_moral_bank_update.md",
+    "sha256": "c108ee1925aa0f7256dfcbbfa4510e0c0af24c96f1c7ff642fb5bcde5425f011",
+    "bytes": 11035,
+    "kind": "Skill",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Leçon spécifique et réutilisable ; pas de stockage automatique."
+  },
+  {
+    "name": "Assessment pattern analysis (alternate edition)",
+    "path": "drive/variants/skill_assessment_pattern_analysis.md",
+    "sha256": "509586a0119b270287450ff54183113fb9766cfc7738a6fa6507352205e5af94",
+    "bytes": 8505,
+    "kind": "Alternate edition",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Différé",
+    "reason": "Variante d’analyse des examens ; même restriction."
+  },
+  {
+    "name": "Algebra notation conventions v2",
+    "path": "drive/references/systeme_notations_algebre_4_corrige_v2.md",
+    "sha256": "ff64e70d85159553f347f5477153ef225202d10fc6b3ef3b16dd29d21a602d8f",
+    "bytes": 19109,
+    "kind": "Reference",
+    "destination": [
+      "baco-course-callouts",
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Principes de cohérence de notation ; les conventions ALG4 non transférables ne sont pas importées."
+  },
+  {
+    "name": "Analysis of Bertault’s teaching style",
+    "path": "drive/references/analyse_definitive_style_pedagogique_christophe_bertault (1).md",
+    "sha256": "20e50d7414a00df27ecae991f123e417ed96b95b18e0f61515a9fb2ea3862569",
+    "bytes": 39629,
+    "kind": "Reference",
+    "destination": [
+      "baco-course-callouts",
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adopté",
+    "reason": "Rendre la rigueur lisible, cadre avant notion, exemples discriminants."
+  },
+  {
+    "name": "Halmos: mathematical writing",
+    "path": "drive/references/halmos_summary.md",
+    "sha256": "3a4655adebd09b694e3bb79d9427d2a097c85e00880744e34d1b6d5a58804e8a",
+    "bytes": 10051,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adapté",
+    "reason": "Organisation, notation utile, argument direct, élimination du bruit."
+  },
+  {
+    "name": "Knuth: mathematical writing",
+    "path": "drive/references/knuth_mathematical_writing_summary.md",
+    "sha256": "37989084b6ecdfddfd5357e99e4c985fdff2b54ea28eeebe2a868fb0d33de537",
+    "bytes": 8547,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-course-callouts"
+    ],
+    "decision": "Adapté",
+    "reason": "Théorèmes autonomes, lisibilité des phrases, formules structurées."
+  },
+  {
+    "name": "Lamport: structured proofs",
+    "path": "drive/references/lamport_summary.md",
+    "sha256": "18d79ec3b9958316ae8f9f73e91f7102cabc05ca27bee79d45d8c5662ecc7307",
+    "bytes": 8071,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Vérifier la hiérarchie logique et les chaînes annotées, sans numérotation de preuve excessive."
+  },
+  {
+    "name": "MIT: worked examples",
+    "path": "drive/references/mit_worked_examples_summary.md",
+    "sha256": "c10fe1f94bc485e790bcb68a7c1715fa2aac190bd2fd4c12cf3d18e979344d3e",
+    "bytes": 9758,
+    "kind": "Reference",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Exemples résolus, explication du pourquoi, retrait de l’aide par les corrections repliables."
+  },
+  {
+    "name": "Petit manuel de rédaction",
+    "path": "drive/references/Petit-manuel-redaction.md",
+    "sha256": "ca67bcb6c1c9e73f273ceb02b5c37adbc3bcb7a141e7bb10e0a0d2f5bc7b7912",
+    "bytes": 3041,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections"
+    ],
+    "decision": "Adopté",
+    "reason": "Introduire les objets, respecter les articulations et le français mathématique."
+  },
+  {
+    "name": "Poonen: mathematical writing",
+    "path": "drive/references/poonen_summary.md",
+    "sha256": "28b20e1a648d07b86ed64f64fadbb5eafa5122b16916d949953d7f9fce054b04",
+    "bytes": 7805,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-quality-gates"
+    ],
+    "decision": "Adopté",
+    "reason": "Justifier les étapes non triviales, rendre les hypothèses et quantificateurs visibles."
+  },
+  {
+    "name": "Rosenshine: instruction principles",
+    "path": "drive/references/rosenshine_summary.md",
+    "sha256": "1d6a68bc65b51e04c6c14dbf435ad207e1565ca07bf4045ebe8419b061453224",
+    "bytes": 7064,
+    "kind": "Reference",
+    "destination": [
+      "baco-pedagogical-design"
+    ],
+    "decision": "Adapté",
+    "reason": "Rappels courts, petits pas, exemples et tentative indépendante."
+  },
+  {
+    "name": "Stanford CS103: proofs",
+    "path": "drive/references/stanford_cs103_summary.md",
+    "sha256": "7b5c0642a3cd7b92da4f4684fbc1709ed4a51d1bdc26b93e80efa6cb606638aa",
+    "bytes": 9084,
+    "kind": "Reference",
+    "destination": [
+      "baco-rigorous-corrections",
+      "baco-quality-gates"
+    ],
+    "decision": "Adapté",
+    "reason": "Repères logiques, deux sens d’équivalence, détail proportionné et pas de fausse évidence."
+  }
+]

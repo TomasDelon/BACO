@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "completedStages": [
+    "visual_coverage",
+    "editable_sources",
+    "doctor",
+    "build",
+    "browser_validate",
+    "content_reconcile"
+  ],
+  "htmlValidated": true,
+  "inputSHA256": "04818baab3ac7613a677343d805f1d87bf6b9f21e5f0f76c79aea5423e02c73a",
+  "build": {
+    "kitVersion": "0.7.1",
+    "designHash": "101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f",
+    "document": "baco-td2",
+    "pages": 9,
+    "chapters": 0,
+    "calloutCounters": {
+      "definition": 5,
+      "method": 1,
+      "proof": 12,
+      "theorem": 2,
+      "warning": 1
+    },
+    "illustrations": 0,
+    "images": 2,
+    "splits": [],
+    "validation": {
+      "componentDesign": [],
+      "pages": 9,
+      "overflow": [],
+      "toc": true,
+      "chapterStarts": true,
+      "chapters": 0,
+      "duplicates": [],
+      "geometry": [],
+      "hydrationErrors": [],
+      "brokenImages": [],
+      "badgeGeometry": [],
+      "automaticCalloutNumbers": true,
+      "contentsPolicy": true,
+      "calloutCounters": {
+        "definition": 5,
+        "method": 1,
+        "proof": 12,
+        "theorem": 2,
+        "warning": 1
+      },
+      "contentsTitles": 1,
+      "figureChrome": 0
+    },
+    "offline": true,
+    "errors": []
+  },
+  "content": {
+    "status": "passed",
+    "callouts": 21,
+    "displayEquations": 48,
+    "codeBlocks": 0,
+    "stableExplicitIds": true,
+    "sourceReview": false,
+    "mathematicalReview": false
+  },
+  "scope": "Renderer/browser/source-conservation gates. Mathematical review is recorded separately."
+}

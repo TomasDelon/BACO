@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "reviewer": "exercise_mapping",
+  "scope": "Independent release-facing source review of documented launch/build/test commands and their actual implementation, against R2 sections 2, 7, 8 and gates A11-A15. Separate from execution of the full release gates.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3cbc59f964b4aff0bc12f56a078ea7306bfb29a54d8ba5be6403d17dd4afad53",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "setup-baco.sh",
+      "sha256": "59a369dbda542990e91ab8ccc550cd2cee2f3dd3cbf4492bd767bfe4ddabb87c",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "start-baco.sh",
+      "sha256": "8aaf46d9ec46eef4ac4824011546ef18aa124b8bd7ea19d567a455fa40206515",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "20c996cfe2935ecf760d5928748bce4d27b91085367fcb70b65ad9acf121eea0",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "package.json",
+      "sha256": "57819f91b01e31650e2959fde2d0dd563c98e2d37b80d390bc8c5664937b5f41",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "server/cli.py",
+      "sha256": "bfbef78302dad1939fb1b4a2321e61e5d6ffd708669d9e57ed2a6e5ebb1d60e6",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/build_site.py",
+      "sha256": "7ebd66e779fbfe7f24fc454a28e8dbb2c58db1d4aaa76a350852d4fd29da989e",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/build_index.py",
+      "sha256": "e3c8ae25157223d2b3679763b34be1dc5db3eb5181d6a31737e1aecf796b51ce",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/build_learning.py",
+      "sha256": "5719e546659b0787005e30123f64d5f63e9aa945c23df347b5ed65de08e1de67",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/enhance.cjs",
+      "sha256": "b2e56c6721e3f10ce2038baa27c5147f5cce45a02a2a8f2896bdd4e5230a8a04",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/integrate_learning.cjs",
+      "sha256": "940f3cc6664515b7d8207b575331734b47bb24ec3c5e7356f615da3ff33c8a71",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/extract_learning.cjs",
+      "sha256": "a7368e2b8ca40477fad7d7939b620ce7b979b11bd068a0567a890a5598a595ec",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/check.py",
+      "sha256": "fe259d54d09aab01385a031895fede12295a8d7553fc19ccd0458fbca6eab2ce",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "scripts/build.cjs",
+      "sha256": "d6b13f7571719dc6f85010ba4e4853390a8e4df590fbcddc6fd94bc19b4304e3",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/run_browser.py",
+      "sha256": "e2d0980357afd10a9b89c334583fa31b3498ac5062a456a23a6c3bceb6be741a",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/browser.cjs",
+      "sha256": "8287b649e96a39828e1a318bc7edeee64a3547ebb175727031eb9665410ffa02",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/static_reading.cjs",
+      "sha256": "718a3ff8a030d032c85b182da22c25acec63309618df9a0bdd95cdeb5a660fe1",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/all_fragments.cjs",
+      "sha256": "c7381b7fab8a2bcfbf2f157acc2d838c12eb1ce8a06a75424d068d227e6bd5f8",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/test_backend_launcher.py",
+      "sha256": "22073afe28c5bde775a02c56bc0e07053edaf6e3c96f2979013b34c3f34a555b",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/test_content.py",
+      "sha256": "79992de01f5d2dde8be38286aeb2ffa509cfa0826ab0224bc6aa23bfe9eb61f4",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/test_scheduling.py",
+      "sha256": "d0fe2d7eda7edf40af8116faf8d922ff7deb202dcf67d128bf2abc135e9eab22",
+      "review_scope": "Complete source reading"
+    },
+    {
+      "path": "tests/test_backend.py",
+      "sha256": "a9c542e3b2bc1e27b0160f40e3ab2e02a62584f91395a64b42fe05795a8a66db",
+      "review_scope": "Reviewed setup/fixture isolation and backup, restore, update, identity, interruption and content admission tests; method inventory for the remaining tests. Not a fresh complete backend-code audit."
+    },
+    {
+      "path": "tests/test_backend_queues.py",
+      "sha256": "4ed3dd4f44d68948c2fa7897b20bec39418211715328870ece6b7cfbe2305a5c",
+      "review_scope": "Method inventory inspected, detailed independent backend review is separate."
+    }
+  ],
+  "findings": [],
+  "observations": [
+    {
+      "id": "R01",
+      "status": "verified",
+      "observation": "README commands use the actual global --data-dir placement before the CLI subcommand. Launcher --port and --no-browser are passed after serve, where the parser expects them. BACO_DATA_DIR and BACO_PORT are read by the CLI."
+    },
+    {
+      "id": "R02",
+      "status": "verified",
+      "observation": "setup-baco.sh is executable, rejects Python older than 3.11, uses no-index local wheelhouse plus required hashes, and asserts the two contract pins. start-baco.sh runs in its own project directory and invokes setup only when its venv is missing."
+    },
+    {
+      "id": "R03",
+      "status": "verified by source reading",
+      "observation": "A clean build generates missing base pages, authentic publisher outputs, source-preserving enhancement, index, complete learning fragments and final integration. It ends with rendered source validation and static link/content checks. Python and Node commands are called without shell interpolation."
+    },
+    {
+      "id": "R04",
+      "status": "verified by source reading",
+      "observation": "build_learning materializes source refs, remaps fragment-local IDs, preserves image inputs, and refuses fragment publication after a publisher failure. extract_learning requires complete, HTML-validated authentic receipts; it does not claim mathematics from a fabricated compiler."
+    },
+    {
+      "id": "R05",
+      "status": "verified by source reading",
+      "observation": "Browser acceptance uses real loopback HTTP and a temporary data directory. It exercises all 126 dots through every color, all 52 correction controls, lost-response retry, stale tabs, new browser profiles, reveal/grade keyboard paths, source timing, two widths and external-request detection. Actual file-URL reading is a separate test."
+    },
+    {
+      "id": "R06",
+      "status": "verified by source reading",
+      "observation": "The exhaustive fragment test visits the actual HTTP front/back endpoints for all active items, resolves source and tree links, then places returned authentic compiled fragments in the production study containers at both widths. It is distinct from the full React interaction test."
+    },
+    {
+      "id": "R07",
+      "status": "verified by source reading",
+      "observation": "The scheduler tests exercise real FSRS, original returned due/log equivalence, all five complexity defaults, production fuzzing bounds, minute intervals, repeated early attempts, failures, exercise cap and local/DST cases. Update and launcher tests keep all fixture databases outside the project and use no personal learning state."
+    }
+  ],
+  "commands_executed": [
+    {
+      "command": "sh -n setup-baco.sh start-baco.sh",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -m server.cli --help",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/build_site.py --help",
+      "exit_code": 0
+    },
+    {
+      "command": "Python ast.parse on build_site.py, build_index.py, build_learning.py, server/cli.py and tests/run_browser.py",
+      "status": "pass"
+    },
+    {
+      "command": "node --check on enhance.cjs, integrate_learning.cjs, extract_learning.cjs, browser.cjs, static_reading.cjs and all_fragments.cjs",
+      "status": "pass"
+    }
+  ],
+  "registration_equivalence": "quality/v2/independent-registration-review.json",
+  "release_document_followup": {
+    "file": "VALIDATION.md",
+    "observation": "At this review time this was still the inherited V1.1 report. The coordinator must replace it with the actual V2 acceptance and installation results before packaging. This is already communicated to the coordinator, who owns release documents."
+  },
+  "limits": [
+    "This review did not run a second complete MathReact build while the coordinator was compiling the final corpus.",
+    "This review did not run a second complete browser, backend or clean-install test suite; actual executions and outputs belong in the coordinator/backend release reports.",
+    "The small command checks above are syntax and parser evidence, not proof of application acceptance.",
+    "No local user-device installation was attempted by this reviewer."
+  ]
+}

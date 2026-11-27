@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "command": ".venv/bin/python -m unittest discover -s tests -p 'test_*.py'",
+  "tests": 92,
+  "seconds": 22.186,
+  "date": "2026-11-27",
+  "scope": "Pre-release baseline before final compiled-bank validation changes; final suite must be rerun.",
+  "data": "Isolated test fixtures only; no personal data."
+}

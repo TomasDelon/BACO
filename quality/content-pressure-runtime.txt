@@ -1,0 +1,11 @@
+test_first_easy_each_complexity_and_production_fuzzing (tests.test_scheduling.SchedulingTests.test_first_easy_each_complexity_and_production_fuzzing) ... ok
+test_repeated_early_and_same_day_reviews_never_expand_tier (tests.test_scheduling.SchedulingTests.test_repeated_early_and_same_day_reviews_never_expand_tier) ... ok
+test_hard_is_correct_and_again_resets_after_mastery (tests.test_scheduling.SchedulingTests.test_hard_is_correct_and_again_resets_after_mastery) ... ok
+test_complexity_metadata_only_and_policy_update_preserve_until_next_rating (tests.test_backend.BackendTests.test_complexity_metadata_only_and_policy_update_preserve_until_next_rating) ... ok
+test_semantic_revision_preserves_logs_and_card_due_but_requires_fresh_review (tests.test_backend.BackendTests.test_semantic_revision_preserves_logs_and_card_due_but_requires_fresh_review) ... ok
+test_undocumented_semantic_or_incompatible_id_change_fails_before_writes (tests.test_backend.BackendTests.test_undocumented_semantic_or_incompatible_id_change_fails_before_writes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.084s
+
+OK

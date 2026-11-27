@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "Second complete integration of nine pages and React learning bundle from identical reviewed source and verified original MathReact HTML. Actual fragment compilation is evidenced separately by publisher receipts.",
+  "artifacts": {
+    "index.html": "e01939d422ccfe8f86931106111a7d6cd97ff9757dc95114eebe2f776ab35d0d",
+    "cours.html": "1d53d68d90c186455f4194703b0b9cb0c0e1974ebee2ba12f5fc3e47a6c8964f",
+    "td1.html": "303f57de7887bb4381e1231cf5e70b17618a6678c04d88e3c31fa064e5debcea",
+    "td2.html": "2884694a60872274e1880737ab825e5c54adf3729919019f3f7f4f3f06a76216",
+    "td3.html": "1d2c53f4724caf44ef42a6224f710a273d359be70895234006e37446466b52b1",
+    "td4.html": "255c3e810ea46b074507fe29561eaca457b0f2d0fb099bae1e093502e3bff9c7",
+    "td5.html": "e0b827c6657bbc27dd2aff201691a34f96e359b0be4d77b7be21346a30f9c24b",
+    "flashcards.html": "6b31c51ca6f125a26e231a68fdf3d352c8c76129884e37e561a4a8ba8fbc7b19",
+    "revision.html": "ea7d2e39bd3d2d0a064a2e981a161c53f6cd67176651c13938acf11e93c284da",
+    "assets/learning.js": "a11d5e4c5d54ac78a624c412fa938be643d418ee1e59f873032c95e4a60dba29"
+  },
+  "identical_on_rebuild": true,
+  "personal_database_opened": false
+}

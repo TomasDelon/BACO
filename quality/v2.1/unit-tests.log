@@ -1,0 +1,11 @@
+[2026-11-27 09:28:20,878] ERROR in app: BACO storage operation failed: OperationalError
+...................[2026-11-27 09:28:21,525] ERROR in app: BACO storage operation failed: OperationalError
+.................127.0.0.1 - - [27/Nov/2026 09:28:22] "GET /api/v1/bootstrap HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:28:22] "PUT /api/v1/exercises/td4:e12:q4:c/mark HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:28:22] "GET /api/v1/td/td4/marks HTTP/1.1" 200 -
+..[2026-11-27 09:28:22,113] ERROR in app: BACO storage operation failed: OperationalError
+..................................................................
+----------------------------------------------------------------------
+Ran 104 tests in 22.247s
+
+OK

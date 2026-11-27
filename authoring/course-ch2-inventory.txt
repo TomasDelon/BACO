@@ -1,0 +1,205 @@
+[83] cours-d28 definition Ensemble convexe
+Soit $C\subset\mathbb R^n$.
+C\text{ convexe}\iff\forall x,y\in C,\ \forall t\in[0,1],\quad(1-t)x+ty\in C.
+Autrement dit, $[x,y]\subset C$ pour tous $x,y\in C$. L’ensemble vide est convexe.
+
+[85] cours-example-convex-sets example 
+Les intervalles de $\mathbb R$, les boules de toute norme, les hyperplans et demi-espaces, les sous-espaces affines, $S^n_+$ et $S^n_{++}$ sont convexes. La sphère unité n’est pas convexe : $e_1$ et $-e_1$ y sont, mais leur milieu $0$ n’y est pas.
+
+[86] cours-d29 definition Ensemble affine et convexité
+Soit $A\subset\mathbb R^n$.
+A\text{ affine}\iff\forall x,y\in A,\ \forall t\in\mathbb R,\quad(1-t)x+ty\in A.
+Un ensemble affine est convexe. La réciproque est fausse : un segment non réduit à un point est convexe mais non affine.
+
+[88] cours-t18 theorem Intersection, somme, produit et applications affines
+Soient $(C_i)$ des ensembles convexes. Une intersection quelconque $\bigcap_iC_i$ est convexe. Pour une famille finie et des scalaires réels $\alpha_i$,
+\sum_{i=1}^m\alpha_i C_i\quad\text{et}\quad\prod_{i=1}^m C_i\quad\text{sont convexes}.
+Si $\Phi(x)=Ax+b$ est affine, alors l’image $\Phi(C)$ d’un convexe $C$ et l’image réciproque $\Phi^{-1}(D)$ d’un convexe $D$ sont convexes.
+
+[89] cours-proof-convex-operations proof 
+Pour l’intersection, deux points appartiennent à chaque $C_i$, donc leur segment aussi. Pour la somme, soient $x=\sum_i\alpha_i x_i$, $y=\sum_i\alpha_i y_i$ avec $x_i,y_i\in C_i$; alors
+(1-t)x+ty=\sum_i\alpha_i\bigl((1-t)x_i+ty_i\bigr)\in\sum_i\alpha_i C_i.
+Pour une application affine, utiliser $\Phi((1-t)x+ty)=(1-t)\Phi(x)+t\Phi(y)$. Le produit se traite coordonnée par coordonnée.
+
+[90] cours-warning-convex-union warning 
+Une réunion de convexes peut ne pas être convexe, comme $[0,1]\cup[2,3]$. En revanche, la réunion d’une suite croissante de convexes est convexe.
+
+[91] cours-example-polyhedra example 
+Un polyèdre $P=\{x\in\mathbb R^n:Ax\leq b\}$ est une intersection finie de demi-espaces, donc un convexe fermé. Un polyèdre borné est un polytope; les polytopes sont exactement les enveloppes convexes d’ensembles finis, résultat admis dans le cours.
+
+[92] cours-example-ellipsoids example 
+Soient $c\in\mathbb R^n$ et $P\succ0$. L’ellipsoïde
+E=\{x:(x-c)^TP^{-1}(x-c)\leq1\}=c+P^{1/2}B(0,1)
+est convexe, comme image affine d’une boule. La racine $P^{1/2}$ s’obtient en prenant les racines positives des valeurs propres.
+
+[94] cours-d30 definition Combinaison convexe et simplexe
+Soient $x_1,\ldots,x_m\in\mathbb R^n$. Une combinaison convexe est
+\sum_{i=1}^m\lambda_i x_i,\qquad\lambda\in\Delta_m:=\left\{\lambda\in\mathbb R^m:\lambda_i\geq0,\ \sum_i\lambda_i=1\right\}.
+Les coefficients sont des masses positives ou nulles, de masse totale $1$.
+
+[95] cours-t19 theorem Stabilité par combinaisons convexes finies
+Soit $C\subset\mathbb R^n$ convexe. Alors
+\forall m\geq1,\ \forall x_1,\ldots,x_m\in C,\ \forall\lambda\in\Delta_m,\quad\sum_i\lambda_i x_i\in C.
+
+[96] cours-proof-convex-combinations proof 
+On raisonne par récurrence sur $m$. Si le dernier coefficient vaut $1$, la somme est le dernier point. Sinon,
+\sum_{i=1}^{m+1}\lambda_i x_i=(1-\lambda_{m+1})\underbrace{\sum_{i=1}^m\frac{\lambda_i}{1-\lambda_{m+1}}x_i}_{y\in C}+\lambda_{m+1}x_{m+1}.
+Les coefficients de $y$ sont positifs ou nuls et de somme $1$. L’hypothèse de récurrence donne $y\in C$, puis la convexité conclut.
+
+[97] cours-d31 definition Enveloppe convexe
+Soit $S\subset\mathbb R^n$.
+\operatorname{Conv}(S)=\left\{\sum_{i=1}^m\lambda_i x_i:m\geq1,\ x_i\in S,\ \lambda\in\Delta_m\right\}.
+Par convention, $\operatorname{Conv}(\varnothing)=\varnothing$.
+
+[99] cours-t20 theorem Plus petit convexe contenant un ensemble
+Pour toute partie $S\subset\mathbb R^n$,
+\operatorname{Conv}(S)=\bigcap_{C\supset S,\ C\text{ convexe}}C,\qquad S\text{ convexe}\iff S=\operatorname{Conv}(S).
+
+[100] cours-proof-minimal-hull proof 
+Une combinaison convexe de deux combinaisons convexes reste une combinaison convexe, en multipliant leurs coefficients par $1-t$ et $t$. Donc $\operatorname{Conv}(S)$ est convexe et contient $S$. Tout convexe contenant $S$ contient ses combinaisons convexes finies, donc contient $\operatorname{Conv}(S)$.
+
+[101] cours-t21 theorem Carathéodory
+Soient $S\subset\mathbb R^n$ et $x\in\operatorname{Conv}(S)$.
+\exists m\leq n+1,\ \exists x_1,\ldots,x_m\in S,\quad x\in\operatorname{Conv}\{x_1,\ldots,x_m\}.
+On peut choisir les points affinement indépendants. Si $\dim\operatorname{aff}(S)=d$, la borne devient $d+1$.
+
+[102] cours-proof-caratheodory proof 
+Écrivons $x=\sum_{i=1}^k\lambda_i x_i$ avec tous les $\lambda_i>0$. Si les points sont affinement dépendants, choisissons $\mu\ne0$ tel que $\sum_i\mu_i x_i=0$ et $\sum_i\mu_i=0$. Il existe un indice avec $\mu_i<0$. Posons
+\varepsilon=\min_{\mu_i<0}\frac{\lambda_i}{-\mu_i}>0,\qquad\beta_i=\lambda_i+\varepsilon\mu_i.
+\beta_i\geq0,\qquad\sum_i\beta_i=1,\qquad\sum_i\beta_i x_i=x.
+Au moins un coefficient est nul. On supprime les poids nuls et on recommence jusqu’à obtenir une famille affinement indépendante, qui compte au plus $n+1$ points.
+
+[104] cours-p9 theorem Enveloppe convexe d’un compact
+Si $K\subset\mathbb R^n$ est compact, alors $\operatorname{Conv}(K)$ est compact.
+
+[105] cours-proof-compact-hull proof 
+Pour $K\ne\varnothing$, Carathéodory donne $\operatorname{Conv}(K)=F(\Delta_{n+1}\times K^{n+1})$, avec $F(\lambda,x_1,\ldots,x_{n+1})=\sum_i\lambda_i x_i$. Le domaine est compact et $F$ continue. Le cas vide est immédiat.
+
+[106] cours-warning-closed-hull warning 
+L’enveloppe convexe d’un fermé non borné peut ne pas être fermée. Par exemple, pour $S=\{(0,0)\}\cup\{(t,1):t\in\mathbb R\}$,
+\operatorname{Conv}(S)=\{(0,0)\}\cup\bigl(\mathbb R\times(0,1]\bigr).
+
+[108] cours-t22 theorem Adhérence d’un convexe
+Si $C\subset\mathbb R^n$ est convexe, alors $\overline C$ est convexe.
+
+[109] cours-proof-closure proof 
+Soient $x,y\in\overline C$ et $t\in[0,1]$. Prenons $x^k,y^k\in C$ convergeant vers $x,y$. Alors $(1-t)x^k+ty^k\in C$ et cette suite converge vers $(1-t)x+ty$, qui appartient donc à $\overline C$.
+
+[110] cours-l1 theorem Lemme du segment
+Soient $C\subset\mathbb R^n$ convexe, $x\in\operatorname{int}C$ et $y\in\overline C$.
+[x,y)\subset\operatorname{int}C.
+Le point $y$ peut appartenir seulement à l’adhérence, et l’extrémité $y$ est exclue de la conclusion.
+
+[111] cours-proof-segment proof 
+Choisissons $r>0$ tel que $B(x,r)\subset C$, puis $t\in(0,1)$ et $z=(1-t)x+ty$. Pour $\|w-z\|<(1-t)r$, choisissons $u\in C$ assez proche de $y$ pour que
+\|w-z\|+t\|y-u\|<(1-t)r.
+Posons $v=(w-tu)/(1-t)$. Alors $\|v-x\|<r$, donc $v\in C$. Comme $w=(1-t)v+tu$, la convexité donne $w\in C$. Une boule ouverte autour de $z$ est ainsi contenue dans $C$. Le cas $t=0$ est immédiat.
+
+[113] cours-t23 theorem Intérieur d’un convexe
+Si $C\subset\mathbb R^n$ est convexe, alors $\operatorname{int}C$ est convexe.
+
+[114] cours-p10 theorem Adhérence et intérieur d’un convexe
+Soit $C\subset\mathbb R^n$ convexe avec $\operatorname{int}C\ne\varnothing$.
+\overline{\operatorname{int}C}=\overline C,\qquad\operatorname{int}(\overline C)=\operatorname{int}C.
+
+[115] cours-proof-interior-closure proof 
+Fixons $a\in\operatorname{int}C$. Pour $y\in\overline C$, les points $(1-1/k)y+a/k$ appartiennent à $\operatorname{int}C$ et tendent vers $y$. Cela donne la première égalité. Si $z\in\operatorname{int}(\overline C)$, on prolonge légèrement le segment de $a$ vers $z$ jusqu’à un point $y\in\overline C$; alors $z\in[a,y)\subset\operatorname{int}C$.
+
+[116] cours-warning-relative-interior warning 
+Un segment de $\mathbb R^2$ a un intérieur vide. Pour un convexe de dimension inférieure à $n$, l’intérieur relatif est l’intérieur dans $\operatorname{aff}(C)$. Un convexe non vide a un intérieur relatif non vide. La somme de deux fermés convexes, ou l’image linéaire d’un fermé convexe, peut ne pas être fermée.
+
+[118] cours-d32 definition Cône
+Soit $K\subset\mathbb R^n$.
+K\text{ cône}\iff\forall x\in K,\ \forall\lambda\geq0,\quad\lambda x\in K.
+Tout cône non vide contient $0$. Un cône peut ne pas être convexe, comme la réunion de deux axes.
+
+[119] cours-p11 theorem Caractérisation d’un cône convexe
+Soit $K\subset\mathbb R^n$.
+K\text{ cône convexe}\iff\begin{cases}\lambda x\in K&\forall x\in K,\ \lambda\geq0,\\x+y\in K&\forall x,y\in K.\end{cases}
+
+[120] cours-proof-cone proof 
+La stabilité par somme et multiplication positive donne les combinaisons convexes. Réciproquement, si $K$ est un cône convexe, $x+y=2\bigl((x+y)/2\bigr)\in K$.
+
+[121] cours-d33 definition Enveloppe conique
+Soit $S\subset\mathbb R^n$ non vide.
+\operatorname{cone}(S)=\left\{\sum_{i=1}^m\lambda_i x_i:m\geq1,\ x_i\in S,\ \lambda_i\geq0\right\}.
+C’est le plus petit cône convexe contenant $S$. Le cours fixe séparément la convention $\operatorname{cone}(\varnothing)=\{0\}$.
+
+[122] cours-example-cones example 
+\operatorname{cone}\{e_1,\ldots,e_n\}=\mathbb R_+^n,\qquad\operatorname{cone}\{a_1,\ldots,a_m\}=\{A\lambda:\lambda\in\mathbb R_+^m\},
+où les $a_i$ sont les colonnes de $A$. Les ensembles $\{x:Ax\leq0\}$, $S^n_+$ et le cône de Lorentz $\{(x,t):\|x\|\leq t\}$ sont des cônes convexes.
+
+[124] cours-d34 definition Point extrémal
+Soient $S\subset\mathbb R^n$ et $x\in S$. On dit que $x\in\operatorname{ext}(S)$ lorsque, pour tous $y,z\in S$ et $t\in(0,1)$,
+x=(1-t)y+tz\Longrightarrow y=z=x.
+Un point extrémal n’appartient à aucun segment ouvert non trivial joignant deux points de $S$.
+
+[125] cours-p12 theorem Outils pour reconnaître les points extrémaux
+Soient $C\subset\mathbb R^n$ convexe et $x\in C$.
+x\notin\operatorname{ext}(C)\iff\exists d\ne0,\quad x-d\in C,\quad x+d\in C.
+Un point intérieur n’est pas extrémal. Si $C\subset C^{\prime}$ avec $C^{\prime}$ convexe, alors $\operatorname{ext}(C^{\prime})\cap C\subset\operatorname{ext}(C)$. Pour une bijection affine $\Phi$,
+\operatorname{ext}(\Phi(C))=\Phi(\operatorname{ext}(C)).
+Si $x$ est l’unique maximiseur sur $C$ d’une forme linéaire $w\mapsto\langle c,w\rangle$, alors $x$ est extrémal; on dit qu’il est exposé.
+
+[126] cours-proof-extreme-tools proof 
+Dans un convexe, tout point d’un segment ouvert est le milieu d’un sous-segment non trivial : choisir deux petits déplacements opposés le long du segment. Cela donne le premier critère. Un point intérieur admet ces déplacements. Les inclusions et bijections affines transportent les segments. Enfin, si un maximiseur unique était milieu de deux points distincts, la linéarité forcerait ces deux points à être aussi maximisateurs.
+
+[128] cours-example-extreme-examples example 
+\begin{aligned}\operatorname{ext}([-1,1]^n)&=\{-1,1\}^n,\\\operatorname{ext}(B_{\|\cdot\|_1}(0,1))&=\{\pm e_1,\ldots,\pm e_n\},\\\operatorname{ext}(\Delta_m)&=\{e_1,\ldots,e_m\},\\\operatorname{ext}(B_{\|\cdot\|_p}(0,1))&=\{x:\|x\|_p=1\}\quad(1<p<\infty).\end{aligned}
+Un ouvert non vide et un espace affine de dimension au moins $1$ n’ont aucun point extrémal. Le seul point extrémal de $\mathbb R_+^n$ est $0$.
+
+[129] cours-p13 theorem Segments plats sur une sphère
+Soient $N$ une norme, $B=\{x:N(x)\leq1\}$ et $N(x)=1$. Alors
+x\notin\operatorname{ext}(B)\iff\exists y\ne z,\quad x=\tfrac12(y+z),\quad[y,z]\subset\{w:N(w)=1\}.
+Pour $1<p<\infty$, la sphère de la norme $\ell^p$ ne contient pas de segment non trivial. Cela ne signifie pas que la fonction norme est strictement convexe sur tout l’espace.
+
+[130] cours-example-exposed example 
+Dans le stade $C=[(-1,0),(1,0)]+B(0,1)$, les quatre points $(\pm1,\pm1)$ sont extrémaux sans être exposés. La droite d’appui horizontale touche tout un segment. Ainsi « exposé » est plus fort que « extrémal ».
+
+[131] cours-example-matrix-extreme example 
+Le cours admet les exemples suivants : les points extrémaux de la boule de norme spectrale dans $\mathbb R^{n\times n}$ sont les matrices orthogonales; ceux de $\{A\succeq0:\operatorname{tr}A=1\}$ sont les $uu^T$ avec $\|u\|=1$; ceux du polytope des matrices bistochastiques sont les matrices de permutation, théorème de Birkhoff–von Neumann. Une matrice bistochastique $P\in\mathbb R^{n\times n}$ vérifie
+P_{ij}\geq0,\qquad\sum_j P_{ij}=1\quad\forall i,\qquad\sum_i P_{ij}=1\quad\forall j.
+
+[132] cours-p14 theorem Existence de points extrémaux
+Soient $C\subset\mathbb R^n$ convexe compact non vide et $a\in\mathbb R^n$. Tout maximiseur sur $C$ de $x\mapsto\|x-a\|$ est extrémal. Donc $\operatorname{ext}(C)\ne\varnothing$.
+
+[133] cours-proof-farthest proof 
+Weierstrass assure l’existence d’un point le plus éloigné $x$. S’il était le milieu de $y\ne z$ dans $C$, alors
+\|x-a\|^2=\tfrac12\|y-a\|^2+\tfrac12\|z-a\|^2-\tfrac14\|y-z\|^2<\max\{\|y-a\|^2,\|z-a\|^2\},
+ce qui contredit sa maximalité.
+
+[134] cours-t24 theorem Points indispensables à une enveloppe convexe
+Soient $S\subset\mathbb R^n$, $C=\operatorname{Conv}(S)$ et $x\in C$.
+x\in\operatorname{ext}(C)\iff x\notin\operatorname{Conv}(S\setminus\{x\}).
+
+[135] cours-proof-indispensable proof 
+Si $x$ est combinaison convexe de points distincts de lui, on regroupe un point et les autres pour écrire $x$ à l’intérieur d’un segment de $C$. Réciproquement, si $x=(y+z)/2$ avec $y\ne z$ dans $C$, on développe $y,z$ comme combinaisons de points de $S$. Le coefficient total de $x$ est strictement inférieur à $1$. On le transfère à gauche et on normalise les autres poids, ce qui écrit $x$ dans $\operatorname{Conv}(S\setminus\{x\})$.
+
+[136] cours-c5 theorem Les points extrémaux font partie des générateurs
+Si $C=\operatorname{Conv}(S)$, alors
+\operatorname{ext}(C)\subset S.
+
+[137] cours-p15 theorem Un polytope est engendré par ses sommets
+Soit $S\subset\mathbb R^n$ fini et $C=\operatorname{Conv}(S)$. Alors $\operatorname{ext}(C)$ est fini et
+C=\operatorname{Conv}(\operatorname{ext}(C)).
+
+[138] cours-proof-polytope proof 
+Choisissons une partie $S^{\prime}\subset S$ minimale telle que $\operatorname{Conv}(S^{\prime})=C$. Un point non extrémal de $S^{\prime}$ pourrait être supprimé sans modifier l’enveloppe, contradiction. Donc $S^{\prime}\subset\operatorname{ext}(C)$; l’inclusion inverse vient du corollaire précédent.
+
+[139] cours-t25 theorem Représentation de Minkowski
+Soit $C\subset\mathbb R^n$ convexe compact. Alors
+C=\operatorname{Conv}(\operatorname{ext}(C)).
+Ce résultat est admis dans le cours. La compacité est essentielle; aucune adhérence supplémentaire n’est nécessaire en dimension finie.
+
+[140] cours-warning-extreme-compactness warning 
+Le cône $\mathbb R_+^n$ n’est pas l’enveloppe convexe de son seul point extrémal $0$. La boule ouverte n’a aucun point extrémal. Même lorsque $C$ est compact, $\operatorname{ext}(C)$ peut ne pas être fermé en dimension $3$.
+
+[142] cours-t26 theorem Optimisation linéaire sur un convexe compact
+Soient $C\subset\mathbb R^n$ convexe compact non vide et $c\in\mathbb R^n$.
+\begin{aligned}\max_{x\in C}\langle c,x\rangle&=\max_{x\in\operatorname{ext}(C)}\langle c,x\rangle,\\\min_{x\in C}\langle c,x\rangle&=\min_{x\in\operatorname{ext}(C)}\langle c,x\rangle.\end{aligned}
+
+[143] cours-proof-linear-maximum proof 
+Un maximiseur $x$ existe par Weierstrass. Minkowski l’écrit $x=\sum_i\lambda_i v_i$ avec $v_i$ extrémaux et $\lambda_i>0$ de somme $1$. La moyenne $\sum_i\lambda_i\langle c,v_i\rangle$ vaut le maximum; chaque terme utilisé atteint donc lui aussi le maximum. Pour le minimum, remplacer $c$ par $-c$.
+
+[144] cours-example-linear-square example 
+Sur $[0,1]^2$, la fonction $2x_1+x_2$ prend aux sommets les valeurs $0,2,1,3$. Son maximum vaut donc $3$, atteint en $(1,1)$. Un optimum linéaire peut aussi être atteint sur une arête entière.

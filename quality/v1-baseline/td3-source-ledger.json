@@ -1,0 +1,1796 @@
+{
+  "version": 1,
+  "page": "td3.html",
+  "source_sha256": "d09aae70d178f70e4268a4bfc8ac91bebbf3273ad6080fc856e712418727023f",
+  "exercise_count": 17,
+  "logical_task_count": 33,
+  "numbered_subquestion_count": 17,
+  "source_pages_visually_inspected": [
+    1,
+    2,
+    3
+  ],
+  "course_pdf_pages_visually_inspected": [
+    44,
+    45,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    58,
+    64,
+    65
+  ],
+  "questions": [
+    {
+      "id": "td3-ex01-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 1,
+        "question": 1
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_1(x)=\\langle a,x\\rangle+b$, pour $x\\in\\mathbb R^n$, avec $a\\in\\mathbb R^n$ et $b\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_2(x)=\\|x\\|$, $x\\in\\mathbb R^n$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_6(x)=\\max_{i=1,\\ldots,n}x_i$ avec $x\\in\\mathbb R^n$."
+        }
+      ],
+      "target": "Convexité de f1(x)=<a,x>+b par égalité affine.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; exemples40, PDF45/print42"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-1"
+    },
+    {
+      "id": "td3-ex01-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 1,
+        "question": 2
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_1(x)=\\langle a,x\\rangle+b$, pour $x\\in\\mathbb R^n$, avec $a\\in\\mathbb R^n$ et $b\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_2(x)=\\|x\\|$, $x\\in\\mathbb R^n$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_6(x)=\\max_{i=1,\\ldots,n}x_i$ avec $x\\in\\mathbb R^n$."
+        }
+      ],
+      "target": "Convexité de toute norme par homogénéité et inégalité triangulaire.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; exemples40, PDF45/print42"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-1"
+    },
+    {
+      "id": "td3-ex01-q3",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 1,
+        "question": 3
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_1(x)=\\langle a,x\\rangle+b$, pour $x\\in\\mathbb R^n$, avec $a\\in\\mathbb R^n$ et $b\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_2(x)=\\|x\\|$, $x\\in\\mathbb R^n$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_6(x)=\\max_{i=1,\\ldots,n}x_i$ avec $x\\in\\mathbb R^n$."
+        }
+      ],
+      "target": "Convexité de f6(x)=max_i x_i par majoration coordonnée.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; exemples40, PDF45/print42"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-1"
+    },
+    {
+      "id": "td3-ex02-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 2,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$ avec $C\\subset\\mathbb R^n$ convexe. On rappelle que l’épigraphe de $f$ est l’ensemble"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{epi}(f):=\\{(x,t)\\in C\\times\\mathbb R:f(x)\\leq t\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Montrer que $f$ est convexe si et seulement si $\\operatorname{epi}(f)$ est un sous-ensemble convexe de $\\mathbb R^n\\times\\mathbb R$."
+        }
+      ],
+      "target": "Équivalence convexité de f et convexité de son épigraphe.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; définition d’épigraphe dans TD3ex2"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-2"
+    },
+    {
+      "id": "td3-ex03-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 3,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R$ une fonction convexe bornée supérieurement. Montrer que $f$ est constante."
+        }
+      ],
+      "target": "Constance de toute fonction convexe sur R^n majorée.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-3"
+    },
+    {
+      "id": "td3-ex04-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 4,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$ avec $C\\subset\\mathbb R$ convexe. Montrer que $f$ est quasi-convexe ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\max\\{f(x),f(y)\\},\\qquad\\forall x,y\\in C,\\ \\lambda\\in[0,1]."
+        }
+      ],
+      "target": "Équivalence quasi-convexité et majoration par max(f(x),f(y)).",
+      "depends_on": [],
+      "course_refs": [
+        "Définition38 et proposition19, PDF58/print55"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-4"
+    },
+    {
+      "id": "td3-ex05-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 5,
+        "question": 1
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R\\to\\mathbb R$ une fonction convexe et $a<b$ deux réels."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)\\leq\\frac{b-x}{b-a}f(a)+\\frac{x-a}{b-a}f(b),\\qquad\\forall x\\in[a,b]."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac{f(x)-f(a)}{x-a}\\leq\\frac{f(b)-f(a)}{b-a}\\leq\\frac{f(b)-f(x)}{b-x},\\qquad\\forall x\\in(a,b)."
+        }
+      ],
+      "target": "Majoration par la corde sur [a,b].",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-5"
+    },
+    {
+      "id": "td3-ex05-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 5,
+        "question": 2
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R\\to\\mathbb R$ une fonction convexe et $a<b$ deux réels."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)\\leq\\frac{b-x}{b-a}f(a)+\\frac{x-a}{b-a}f(b),\\qquad\\forall x\\in[a,b]."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac{f(x)-f(a)}{x-a}\\leq\\frac{f(b)-f(a)}{b-a}\\leq\\frac{f(b)-f(x)}{b-x},\\qquad\\forall x\\in(a,b)."
+        }
+      ],
+      "target": "Encadrement des trois pentes sur (a,b).",
+      "depends_on": [
+        "td3-ex05-q1"
+      ],
+      "course_refs": [
+        "Définition35, PDF44/print41"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-5"
+    },
+    {
+      "id": "td3-ex06-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 6,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer qu’une fonction $f:\\mathbb R\\to\\mathbb R$ est convexe si et seulement si"
+        },
+        {
+          "type": "equation",
+          "tex": "\\Delta:=\\begin{vmatrix}1&1&1\\\\x&y&z\\\\f(x)&f(y)&f(z)\\end{vmatrix}\\geq0"
+        },
+        {
+          "type": "paragraph",
+          "source": "pour tout $x,y,z$ tels que $x<y<z$."
+        }
+      ],
+      "target": "Équivalence déterminant non négatif et convexité.",
+      "depends_on": [
+        "td3-ex05-q1"
+      ],
+      "course_refs": [
+        "Définition35, PDF44/print41"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-6"
+    },
+    {
+      "id": "td3-ex07-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 1,
+        "printed_page": 1,
+        "exercise": 7,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer qu’une fonction continue $f:\\mathbb R^n\\to\\mathbb R$ est convexe ssi pour tout $x,y\\in\\mathbb R^n$"
+        },
+        {
+          "type": "equation",
+          "tex": "\\int_0^1f(x+t(y-x))\\,dt\\leq\\frac{f(x)+f(y)}2.\\tag{1}"
+        }
+      ],
+      "target": "Équivalence convexité et inégalité intégrale trapézoïdale pour f continue.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; continuité et intégration élémentaires"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-7"
+    },
+    {
+      "id": "td3-ex08-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 8,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer qu’une fonction $f:C\\to\\mathbb R$ est convexe, avec $C$ convexe, si et seulement si pour tout $x,y\\in C$ et $\\alpha\\geq0$ tel que $y+\\alpha(y-x)\\in C$ on a"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y+\\alpha(y-x))\\geq f(y)+\\alpha\\bigl(f(y)-f(x)\\bigr).\\tag{2}"
+        }
+      ],
+      "target": "Équivalence convexité et minoration au-delà du segment.",
+      "depends_on": [],
+      "course_refs": [
+        "Lemme2, PDF49/print46"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-8"
+    },
+    {
+      "id": "td3-ex09-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 9,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$ convexe, avec $C\\subset\\mathbb R^n$ convexe, et soit $g:I\\to\\mathbb R$ convexe et croissante sur un intervalle $I$ contenant $f(C)$. Montrer que $g\\circ f$ est convexe sur $C$."
+        }
+      ],
+      "target": "Convexité de g∘f pour f convexe, g convexe croissante.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition35, PDF44/print41 ; opérations préservant convexité, §3.2"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-9"
+    },
+    {
+      "id": "td3-ex10-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 10,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_1,\\ldots,x_n\\geq0$ et $\\lambda\\in\\Delta_n$. Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^n\\lambda_i x_i\\geq\\prod_{i=1}^n x_i^{\\lambda_i}."
+        },
+        {
+          "type": "paragraph",
+          "source": "En déduire que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac1n\\sum_{i=1}^n x_i\\geq\\sqrt[n]{\\prod_{i=1}^n x_i}."
+        }
+      ],
+      "target": "Inégalité arithmético-géométrique pondérée pour xi≥0.",
+      "depends_on": [],
+      "course_refs": [
+        "Jensen, théorème27, PDF45/print42 ; -log convexe, exemple40, même page ; proposition20, PDF64/print61"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": "La feuille omet la convention 0^0=1 indiquée dans le cours PDF64/print61. La correction omet explicitement les facteurs de poids nul, convention équivalente.",
+      "correction_id": "correction-10"
+    },
+    {
+      "id": "td3-ex10-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 10,
+        "question": "sans numéro, objectif2"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_1,\\ldots,x_n\\geq0$ et $\\lambda\\in\\Delta_n$. Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^n\\lambda_i x_i\\geq\\prod_{i=1}^n x_i^{\\lambda_i}."
+        },
+        {
+          "type": "paragraph",
+          "source": "En déduire que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac1n\\sum_{i=1}^n x_i\\geq\\sqrt[n]{\\prod_{i=1}^n x_i}."
+        }
+      ],
+      "target": "Cas uniforme, à déduire de la question précédente.",
+      "depends_on": [
+        "td3-ex10-q1"
+      ],
+      "course_refs": [
+        "Jensen, théorème27, PDF45/print42 ; -log convexe, exemple40, même page ; proposition20, PDF64/print61"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-10"
+    },
+    {
+      "id": "td3-ex11-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 11,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soient $a,b\\geq0$ et $p,q>1$ avec $1/p+1/q=1$. Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "ab\\leq\\frac{a^p}{p}+\\frac{b^q}{q}."
+        }
+      ],
+      "target": "Inégalité de Young par les poids conjugués 1/p et 1/q.",
+      "depends_on": [
+        "td3-ex10-q1"
+      ],
+      "course_refs": [
+        "Proposition21, PDF65/print62"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-11"
+    },
+    {
+      "id": "td3-ex12-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 12,
+        "question": 1
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer, en utilisant une caractérisation différentielle de la convexité, que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_3(x)=x^p$, pour $x\\in\\mathbb R^+$ avec $p\\geq1$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_4(x)=x\\ln(x)$, pour $x>0$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_5(x)=e^{\\alpha x}$, $x\\in\\mathbb R$ et $\\alpha\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} $f_7(x,y)=x^2/y$ avec $(x,y)\\in\\mathbb R\\times\\mathbb R_+^*$."
+        }
+      ],
+      "target": "Convexité de x^p sur [0,+∞), p≥1, y compris le bord0.",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème33, PDF52/print49 ; proposition17, PDF53/print50 ; exemple47, PDF54/print51"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-12"
+    },
+    {
+      "id": "td3-ex12-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 12,
+        "question": 2
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer, en utilisant une caractérisation différentielle de la convexité, que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_3(x)=x^p$, pour $x\\in\\mathbb R^+$ avec $p\\geq1$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_4(x)=x\\ln(x)$, pour $x>0$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_5(x)=e^{\\alpha x}$, $x\\in\\mathbb R$ et $\\alpha\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} $f_7(x,y)=x^2/y$ avec $(x,y)\\in\\mathbb R\\times\\mathbb R_+^*$."
+        }
+      ],
+      "target": "Convexité de x log x sur (0,+∞).",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème33, PDF52/print49 ; proposition17, PDF53/print50 ; exemple47, PDF54/print51"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-12"
+    },
+    {
+      "id": "td3-ex12-q3",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 12,
+        "question": 3
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer, en utilisant une caractérisation différentielle de la convexité, que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_3(x)=x^p$, pour $x\\in\\mathbb R^+$ avec $p\\geq1$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_4(x)=x\\ln(x)$, pour $x>0$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_5(x)=e^{\\alpha x}$, $x\\in\\mathbb R$ et $\\alpha\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} $f_7(x,y)=x^2/y$ avec $(x,y)\\in\\mathbb R\\times\\mathbb R_+^*$."
+        }
+      ],
+      "target": "Convexité de exp(αx) pour α réel.",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème33, PDF52/print49 ; proposition17, PDF53/print50 ; exemple47, PDF54/print51"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-12"
+    },
+    {
+      "id": "td3-ex12-q4",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 12,
+        "question": 4
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Montrer, en utilisant une caractérisation différentielle de la convexité, que les fonctions suivantes sont convexes :"
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} $f_3(x)=x^p$, pour $x\\in\\mathbb R^+$ avec $p\\geq1$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} $f_4(x)=x\\ln(x)$, pour $x>0$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} $f_5(x)=e^{\\alpha x}$, $x\\in\\mathbb R$ et $\\alpha\\in\\mathbb R$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} $f_7(x,y)=x^2/y$ avec $(x,y)\\in\\mathbb R\\times\\mathbb R_+^*$."
+        }
+      ],
+      "target": "Convexité de x²/y sur R×(0,+∞).",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème33, PDF52/print49 ; proposition17, PDF53/print50 ; exemple47, PDF54/print51"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-12"
+    },
+    {
+      "id": "td3-ex13-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 13,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R\\to\\mathbb R$ une fonction convexe et $a<b$ deux réels, et reprenons les notations de l’exercice 5. Supposons que $f$ est différentiable. En utilisant l’exercice 5, montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "f^\\prime(a)\\leq\\frac{f(b)-f(a)}{b-a}\\leq f^\\prime(b)."
+        },
+        {
+          "type": "paragraph",
+          "source": "En déduire que si $f$ est deux fois différentiable, on a $f^{\\prime\\prime}(a)\\geq0$ et $f^{\\prime\\prime}(b)\\geq0$."
+        }
+      ],
+      "target": "Encadrement de la pente par f′(a),f′(b), en utilisant exercice5.",
+      "depends_on": [
+        "td3-ex05-q2"
+      ],
+      "course_refs": [
+        "TD3ex5 ; monotonie du gradient, remarque45, PDF51/print48"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-13"
+    },
+    {
+      "id": "td3-ex13-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 13,
+        "question": "sans numéro, objectif2"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R\\to\\mathbb R$ une fonction convexe et $a<b$ deux réels, et reprenons les notations de l’exercice 5. Supposons que $f$ est différentiable. En utilisant l’exercice 5, montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "f^\\prime(a)\\leq\\frac{f(b)-f(a)}{b-a}\\leq f^\\prime(b)."
+        },
+        {
+          "type": "paragraph",
+          "source": "En déduire que si $f$ est deux fois différentiable, on a $f^{\\prime\\prime}(a)\\geq0$ et $f^{\\prime\\prime}(b)\\geq0$."
+        }
+      ],
+      "target": "En déduire f″≥0 lorsque f est deux fois différentiable.",
+      "depends_on": [
+        "td3-ex13-q1"
+      ],
+      "course_refs": [
+        "TD3ex5 ; monotonie du gradient, remarque45, PDF51/print48"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-13"
+    },
+    {
+      "id": "td3-ex14-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 2,
+        "printed_page": 2,
+        "exercise": 14,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R\\to\\mathbb R$ une fonction convexe différentiable. On définit, pour $x>0$,"
+        },
+        {
+          "type": "equation",
+          "tex": "F(x)=\\frac1x\\int_0^x f(t)\\,dt."
+        },
+        {
+          "type": "paragraph",
+          "source": "Montrer que $F$ est convexe."
+        }
+      ],
+      "target": "Convexité de F(x)=x⁻¹∫₀ˣf(t)dt sur (0,+∞).",
+      "depends_on": [
+        "td3-ex13-q1"
+      ],
+      "course_refs": [
+        "Critère premier ordre, théorème31, PDF50/print47 ; TD3ex13"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-14"
+    },
+    {
+      "id": "td3-ex15-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 1
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Caractérisation segmentaire de la μ-forte convexité.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 2
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Forte convexité implique stricte convexité.",
+      "depends_on": [
+        "td3-ex15-q1"
+      ],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q3",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 3
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Caractérisation du premier ordre.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": "Le cadre ouvert convexe de la section3.3 du cours est explicitement rappelé pour les questions différentielles. Les énoncés originaux ne sont pas réécrits.",
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q4",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 4
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Caractérisation par forte monotonie du gradient.",
+      "depends_on": [
+        "td3-ex15-q3"
+      ],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q5",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 5
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Caractérisation hessienne, avec domaine ouvert explicite.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": "La nécessité d’une borne hessienne ambiante est fausse sur un convexe de dimension inférieure. Domaine ouvert du cours rappelé ; contre-exemple fourni et critère démontré sous cette hypothèse.",
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q6",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 6
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Stabilité de forte convexité par ajout d’une fonction convexe.",
+      "depends_on": [],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q7",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 7
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "sqrt(1+||x||²) strictement mais non fortement convexe sur R^n.",
+      "depends_on": [
+        "td3-ex15-q5"
+      ],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex15-q8",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 15,
+        "question": 8
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ un convexe et $\\mu>0$. On rappelle qu’une fonction $f:C\\to\\mathbb R$ est dite $\\mu$-fortement convexe, ou fortement convexe de module $\\mu$, si $g(x):=f(x)-\\frac\\mu2\\|x\\|^2$ est convexe sur $C$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(1)} Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)-\\frac\\mu2\\lambda(1-\\lambda)\\|x-y\\|^2,"
+        },
+        {
+          "type": "paragraph",
+          "source": "$\\forall x,y\\in C$ et $\\lambda\\in[0,1]$."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(2)} Montrer si $f$ est fortement convexe alors $f$ est strictement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(3)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\frac\\mu2\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(4)} Supposons que $f$ est $C^1$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq\\mu\\|x-y\\|^2,\\qquad\\forall x,y\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(5)} Supposons que $f$ est $C^2$. Montrer que $f$ est $\\mu$-fortement convexe sur $C$ ssi"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)\\succeq\\mu I,\\qquad\\forall x\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(6)} Soit $h=f+g$ avec $f$ fortement convexe et $g$ convexe. Montrer que $h$ est fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(7)} Montrer que $f(x)=\\sqrt{1+\\|x\\|^2}$ est strictement convexe mais pas fortement convexe."
+        },
+        {
+          "type": "paragraph",
+          "source": "\\textbf{(8)} Soit $f(x)=x^TAx+2b^Tx+c$ avec $A\\in S^n$, $b\\in\\mathbb R^n$ et $c\\in\\mathbb R$. Montrer que $f$ est $\\mu$-fortement convexe ssi $A\\in S^n_{++}$. Dans ce cas le module de forte convexité est $\\mu=2\\lambda_{\\min}(A)$."
+        }
+      ],
+      "target": "Condition quadratique pour μ fixé et module maximal.",
+      "depends_on": [
+        "td3-ex15-q5"
+      ],
+      "course_refs": [
+        "Définition36 et proposition18, PDF54/print51 ; théorèmes31–33, PDF50–52/print47–49 ; remarque47, PDF53/print50 ; remarque49, PDF55/print52"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": "Pour μ fixé, la condition exacte est 2A⪰μI ; A≻0 équivaut à existence d’un μ>0. La correction distingue existence, tous les modules admissibles et plus grand module2λmin(A).",
+      "correction_id": "correction-15"
+    },
+    {
+      "id": "td3-ex16-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 16,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "On rappelle qu’une application $F:\\mathbb R^n\\to\\mathbb R^n$ est monotone si"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle F(x)-F(y),x-y\\rangle\\geq0,\\qquad\\forall x,y\\in\\mathbb R^n."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R$ une fonction convexe. Montrer que $\\nabla f$ est monotone. Peut-on dire que toute application monotone est le gradient d’une fonction convexe ?"
+        }
+      ],
+      "target": "Monotonie du gradient, sous différentiabilité explicitée.",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème32, PDF51/print48 ; Schwarz, théorème8, §1.3.6"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": "Différentiabilité manquante : |x| fournit un contre-exemple à l’existence du gradient. L’hypothèse est ajoutée explicitement avant la démonstration.",
+      "correction_id": "correction-16"
+    },
+    {
+      "id": "td3-ex16-q2",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 16,
+        "question": "sans numéro, objectif2"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "On rappelle qu’une application $F:\\mathbb R^n\\to\\mathbb R^n$ est monotone si"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle F(x)-F(y),x-y\\rangle\\geq0,\\qquad\\forall x,y\\in\\mathbb R^n."
+        },
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R$ une fonction convexe. Montrer que $\\nabla f$ est monotone. Peut-on dire que toute application monotone est le gradient d’une fonction convexe ?"
+        }
+      ],
+      "target": "Contre-exemple : une application monotone n’est pas nécessairement un gradient.",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème32, PDF51/print48 ; Schwarz, théorème8, §1.3.6"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-16"
+    },
+    {
+      "id": "td3-ex17-q1",
+      "source": {
+        "file": "TD3.pdf",
+        "pdf_page": 3,
+        "printed_page": 3,
+        "exercise": 17,
+        "question": "sans numéro, objectif1"
+      },
+      "statement_status": "exact-privé, normalisation typographique",
+      "givens": "Voir la transcription intégrale source_blocks pour les objets, paramètres, domaines et hypothèses ; aucune condition source supprimée.",
+      "source_blocks": [
+        {
+          "type": "paragraph",
+          "source": "Soient $A\\in\\mathbb R^{m\\times n}$, $b\\in\\mathbb R^m$, $c\\in\\mathbb R^n\\setminus\\{0\\}$ et $d\\in\\mathbb R$. Montrer que"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)=\\frac{\\|Ax+b\\|^2}{c^Tx+d}"
+        },
+        {
+          "type": "paragraph",
+          "source": "est convexe sur $C=\\{x:c^Tx+d>0\\}$."
+        }
+      ],
+      "target": "Convexité de ||Ax+b||²/(cᵀx+d) sur le demi-espace strictement positif.",
+      "depends_on": [],
+      "course_refs": [
+        "Théorème33, PDF52/print49 ; quotient quadratique, exemple47, PDF54/print51"
+      ],
+      "provenance": "SOURCE pour l’énoncé ; DERIVED pour la correction rédigée",
+      "status": "vérifié par l’auteur, audit indépendant à suivre",
+      "rights": "usage privé, diffusion publique non autorisée par cette préparation",
+      "source_note": null,
+      "correction_id": "correction-17"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "td3-convexite",
+      "source": "lectures_temp.pdf, Définition35, PDF44/print41",
+      "statement": {
+        "type": "callout",
+        "id": "td3-convexite",
+        "kind": "definition",
+        "title": "Fonction convexe",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C\\subset\\mathbb R^n$ un convexe et $f:C\\to\\mathbb R$."
+          },
+          {
+            "type": "equation",
+            "tex": "f\\text{ convexe}\\iff\\forall x,y\\in C,\\ \\forall\\lambda\\in[0,1],\\quad f(\\lambda x+(1-\\lambda)y)\\leq\\lambda f(x)+(1-\\lambda)f(y)."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-quasiconvexite",
+      "source": "lectures_temp.pdf, Définition38, PDF58/print55",
+      "statement": {
+        "type": "callout",
+        "id": "td3-quasiconvexite",
+        "kind": "definition",
+        "title": "Fonction quasi-convexe",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C\\subset\\mathbb R^n$ un convexe et $f:C\\to\\mathbb R$. Pour $\\alpha\\in\\mathbb R$, posons $\\operatorname{Lev}(f,\\alpha)=\\{x\\in C:f(x)\\leq\\alpha\\}$."
+          },
+          {
+            "type": "equation",
+            "tex": "f\\text{ quasi-convexe}\\iff\\forall\\alpha\\in\\mathbb R,\\quad\\operatorname{Lev}(f,\\alpha)\\text{ est convexe}."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-simplexe",
+      "source": "lectures_temp.pdf, Notation Δn, chapitre2, §2.3.1 ; Jensen, PDF45/print42",
+      "statement": {
+        "type": "callout",
+        "id": "td3-simplexe",
+        "kind": "notation",
+        "title": "Poids d’une combinaison convexe",
+        "children": [
+          {
+            "type": "equation",
+            "tex": "\\Delta_n=\\left\\{\\lambda\\in\\mathbb R^n:\\lambda_i\\geq0\\ \\forall i,\\quad\\sum_{i=1}^n\\lambda_i=1\\right\\}."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-jensen",
+      "source": "lectures_temp.pdf, Théorème27, PDF45/print42",
+      "statement": {
+        "type": "callout",
+        "id": "td3-jensen",
+        "kind": "theorem",
+        "title": "Inégalité de Jensen",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C$ un convexe, $\\varphi:C\\to\\mathbb R$ convexe, $x_1,\\ldots,x_n\\in C$ et $\\lambda\\in\\Delta_n$."
+          },
+          {
+            "type": "equation",
+            "tex": "\\varphi\\!\\left(\\sum_{i=1}^n\\lambda_i x_i\\right)\\leq\\sum_{i=1}^n\\lambda_i\\varphi(x_i)."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-ordre-un",
+      "source": "lectures_temp.pdf, Théorème31, PDF50/print47 ; domaine ouvert, PDF49/print46",
+      "statement": {
+        "type": "callout",
+        "id": "td3-ordre-un",
+        "kind": "theorem",
+        "title": "Critère du premier ordre",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C\\subset\\mathbb R^n$ un ouvert convexe et $f\\in C^1(C;\\mathbb R)$."
+          },
+          {
+            "type": "equation",
+            "tex": "f\\text{ convexe}\\iff\\forall x,y\\in C,\\quad f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-ordre-deux",
+      "source": "lectures_temp.pdf, Théorème33, PDF52/print49 ; proposition17, PDF53/print50",
+      "statement": {
+        "type": "callout",
+        "id": "td3-ordre-deux",
+        "kind": "theorem",
+        "title": "Critère du second ordre",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C\\subset\\mathbb R^n$ un ouvert convexe et $f\\in C^2(C;\\mathbb R)$. La notation $H\\succeq0$ signifie $v^THv\\geq0$ pour tout $v\\in\\mathbb R^n$."
+          },
+          {
+            "type": "equation",
+            "tex": "f\\text{ convexe}\\iff\\forall x\\in C,\\quad\\nabla^2f(x)\\succeq0."
+          },
+          {
+            "type": "paragraph",
+            "source": "Si $\\nabla^2f(x)\\succ0$ en tout point, alors $f$ est strictement convexe. En dimension $1$, le critère de convexité s’écrit $f^{\\prime\\prime}\\geq0$."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    },
+    {
+      "id": "td3-stricte",
+      "source": "lectures_temp.pdf, Définition35, PDF44/print41",
+      "statement": {
+        "type": "callout",
+        "id": "td3-stricte",
+        "kind": "definition",
+        "title": "Convexité stricte",
+        "children": [
+          {
+            "type": "paragraph",
+            "source": "Soient $C\\subset\\mathbb R^n$ un convexe et $f:C\\to\\mathbb R$."
+          },
+          {
+            "type": "equation",
+            "tex": "f\\text{ strictement convexe}\\iff\\forall x\\ne y\\in C,\\ \\forall\\lambda\\in(0,1),\\quad f(\\lambda x+(1-\\lambda)y)<\\lambda f(x)+(1-\\lambda)f(y)."
+          }
+        ]
+      },
+      "provenance": "SOURCE, reformulation compacte",
+      "status": "comparé au cours",
+      "rights": "reformulation pédagogique originale"
+    }
+  ],
+  "issues": {
+    "td3-ex10-q1": "La feuille omet la convention 0^0=1 indiquée dans le cours PDF64/print61. La correction omet explicitement les facteurs de poids nul, convention équivalente.",
+    "td3-ex15-q3": "Le cadre ouvert convexe de la section3.3 du cours est explicitement rappelé pour les questions différentielles. Les énoncés originaux ne sont pas réécrits.",
+    "td3-ex15-q5": "La nécessité d’une borne hessienne ambiante est fausse sur un convexe de dimension inférieure. Domaine ouvert du cours rappelé ; contre-exemple fourni et critère démontré sous cette hypothèse.",
+    "td3-ex15-q8": "Pour μ fixé, la condition exacte est 2A⪰μI ; A≻0 équivaut à existence d’un μ>0. La correction distingue existence, tous les modules admissibles et plus grand module2λmin(A).",
+    "td3-ex16-q1": "Différentiabilité manquante : |x| fournit un contre-exemple à l’existence du gradient. L’hypothèse est ajoutée explicitement avant la démonstration."
+  }
+}

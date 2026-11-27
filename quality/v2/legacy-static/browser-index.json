@@ -1,0 +1,29 @@
+{
+  "page": "index",
+  "checks": [
+    "French, semantic headings, nine nav targets, current page, unique IDs, resolved anchors, loaded images, no math errors, bold labels, corrections closed initially",
+    "Desktop and mobile, closed and open states, no global overflow, no browser errors, zero network dependencies"
+  ],
+  "layouts": [
+    {
+      "opened": false,
+      "width": 1100,
+      "documentWidth": 1100,
+      "paragraphOverflow": [],
+      "imageOverflow": [],
+      "formulaScale": []
+    },
+    {
+      "opened": false,
+      "width": 390,
+      "documentWidth": 390,
+      "paragraphOverflow": [],
+      "imageOverflow": [],
+      "formulaScale": []
+    }
+  ],
+  "errors": [],
+  "questionLabels": 0,
+  "navigationMode": "file URL",
+  "status": "passed"
+}

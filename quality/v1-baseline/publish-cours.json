@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "completedStages": [
+    "visual_coverage",
+    "editable_sources",
+    "doctor",
+    "build",
+    "browser_validate",
+    "content_reconcile"
+  ],
+  "htmlValidated": true,
+  "inputSHA256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+  "build": {
+    "kitVersion": "0.7.1",
+    "designHash": "101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f",
+    "document": "baco-cours",
+    "pages": 40,
+    "chapters": 4,
+    "calloutCounters": {
+      "definition": 53,
+      "example": 39,
+      "theorem": 93,
+      "proof": 56,
+      "warning": 18,
+      "algorithm": 1
+    },
+    "illustrations": 0,
+    "images": 12,
+    "splits": [],
+    "validation": {
+      "componentDesign": [],
+      "pages": 40,
+      "overflow": [],
+      "toc": true,
+      "chapterStarts": true,
+      "chapters": 4,
+      "duplicates": [],
+      "geometry": [],
+      "hydrationErrors": [],
+      "brokenImages": [],
+      "badgeGeometry": [],
+      "automaticCalloutNumbers": true,
+      "contentsPolicy": true,
+      "calloutCounters": {
+        "definition": 53,
+        "example": 39,
+        "theorem": 93,
+        "proof": 56,
+        "warning": 18,
+        "algorithm": 1
+      },
+      "contentsTitles": 1,
+      "figureChrome": 0
+    },
+    "offline": true,
+    "errors": []
+  },
+  "content": {
+    "status": "passed",
+    "callouts": 260,
+    "displayEquations": 203,
+    "codeBlocks": 0,
+    "stableExplicitIds": true,
+    "sourceReview": false,
+    "mathematicalReview": false
+  },
+  "scope": "Renderer/browser/source-conservation gates. Mathematical review is recorded separately."
+}

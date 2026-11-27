@@ -1,0 +1,27 @@
+/* Navigation shell. Mathematical documents use the verified MathReact renderer. */
+:root{color-scheme:light;--baco-ink:#1f2328;--baco-steel:#527786;--baco-line:#dce1e2;--baco-paper:#fff;--baco-bg:#f3f4f4}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;background:var(--baco-bg);color:var(--baco-ink);font:16px/1.5 Cabin,system-ui,sans-serif}
+.site-header{background:#fff;border-bottom:1px solid var(--baco-line)}
+.site-nav{max-width:820px;margin:auto;display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;padding:9px 18px}
+.site-nav a{white-space:nowrap;text-decoration:none;color:#525b62;font-size:14px;padding:7px 11px;border-radius:4px;font-weight:600}
+.site-nav a:hover{background:#f1f4f5;color:var(--baco-steel)}
+.site-nav a[aria-current=page]{color:var(--baco-steel);background:#eaf0f2}
+a:focus-visible,button:focus-visible{outline:2px solid var(--baco-steel);outline-offset:3px}
+.site-document{width:min(820px,100% - 32px);margin:24px auto;padding:44px 64px 48px;background:var(--baco-paper);box-shadow:0 2px 12px #1f23280b;min-height:280px}
+.document-links{display:grid;gap:0}
+.document-link{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;color:var(--baco-ink);text-decoration:none;border-bottom:1px solid var(--baco-line);font-weight:600}
+.document-link:hover{color:var(--baco-steel)}
+.document-link>.document-arrow{color:var(--baco-steel);font-size:22px;line-height:1}
+.document-link:last-child{border-bottom:0}
+.document-label{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.document-name{font-weight:700}
+.document-description{font-size:14px;font-weight:400;color:#626f75;line-height:1.4}
+.document-count{font-size:12px;font-weight:400;color:#626f75;white-space:nowrap;margin:0 18px}
+.document-link{padding:17px 4px;gap:8px}
+.site-intro{font-size:15px;color:#525b62;max-width:580px;margin:0 0 24px}
+.site-skip{position:absolute;left:-9999px}.site-skip:focus{left:12px;top:12px;z-index:10;background:white;padding:12px}
+@media(max-width:440px){.document-count{margin:0 2px;font-size:11px}.document-description{font-size:13px}.document-link{gap:8px}}
+@media(max-width:600px){.site-nav{padding:8px 10px;gap:2px}.site-nav a{padding:6px 8px}.site-document{width:100%;margin:0;padding:26px 20px 34px;box-shadow:none}}
+@media print{.site-header{display:none}.site-document{width:100%;margin:0;padding:0;box-shadow:none}}

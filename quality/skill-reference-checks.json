@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "scope": "All Markdown relative links, Markdown filename references and interface icon assets in both skill copies; the explicit course PDF citation is checked against its actual project source rather than mislabeled as a bundled skill dependency.",
+  "commit": "155f8f872aa4bdbb66a7242ef7259760562ccc0a",
+  "all_files_match": true,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "31e6cb69721049843cd56b4c582f9d76a8b3938c1a3728dd6588bc9b718a360a"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "1520c2cde2cf3cfbd080bf5843b54f43ee1cea610161d3858ba390cdddb5de62"
+    },
+    {
+      "path": "assets/icon.svg",
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "path": "references/editorial-standard.md",
+      "sha256": "56125094dee1996c7e254f59f18a30dcf4d0bb418a05e1e3defbcdbeae523821"
+    },
+    {
+      "path": "references/pedagogical-foundations.md",
+      "sha256": "5a1d07272c66c82f3f16687c384a09e915d822931772bebf819fcb7c902e848e"
+    },
+    {
+      "path": "references/pressure-cases.md",
+      "sha256": "1028de901580a1bdc74c1a68fd98c05c039c44b9fdf9fee745031f8afc6955ee"
+    }
+  ],
+  "checks": [
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "SKILL.md",
+      "reference": "references/editorial-standard.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "SKILL.md",
+      "reference": "references/pedagogical-foundations.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "SKILL.md",
+      "reference": "references/pressure-cases.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "references/editorial-standard.md",
+      "reference": "pedagogical-foundations.md",
+      "kind": "relative-markdown-link",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "references/pedagogical-foundations.md",
+      "reference": "Cours/lectures_temp.pdf",
+      "kind": "external-course-source-citation",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "references/pedagogical-foundations.md",
+      "reference": "editorial-standard.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "agents/openai.yaml",
+      "reference": "assets/icon.svg",
+      "kind": "interface-asset",
+      "resolved": true
+    },
+    {
+      "copy": "skill-6b08c467483881919e5733670ec97362",
+      "document": "agents/openai.yaml",
+      "reference": "assets/icon.svg",
+      "kind": "interface-asset",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "SKILL.md",
+      "reference": "references/editorial-standard.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "SKILL.md",
+      "reference": "references/pedagogical-foundations.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "SKILL.md",
+      "reference": "references/pressure-cases.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "references/editorial-standard.md",
+      "reference": "pedagogical-foundations.md",
+      "kind": "relative-markdown-link",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "references/pedagogical-foundations.md",
+      "reference": "Cours/lectures_temp.pdf",
+      "kind": "external-course-source-citation",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "references/pedagogical-foundations.md",
+      "reference": "editorial-standard.md",
+      "kind": "document-reference",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "agents/openai.yaml",
+      "reference": "assets/icon.svg",
+      "kind": "interface-asset",
+      "resolved": true
+    },
+    {
+      "copy": "baco-learning-content",
+      "document": "agents/openai.yaml",
+      "reference": "assets/icon.svg",
+      "kind": "interface-asset",
+      "resolved": true
+    }
+  ]
+}

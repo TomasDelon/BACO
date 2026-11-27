@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-11-26T21:22:21.879Z",
+  "viewport": {
+    "width": 390,
+    "height": 1000
+  },
+  "browser": "/tmp/chromium",
+  "checks": [
+    {
+      "td": "td4",
+      "selector": "#correction-9 .mr-equation",
+      "name": "formula-fixed",
+      "sha256": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+      "before": {
+        "scrollLeft": 0,
+        "scrollWidth": 516,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "svgWidth": 515,
+        "nativeSvgWidth": "386.25pt"
+      },
+      "after": {
+        "scrollLeft": 188,
+        "scrollWidth": 516,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "svgWidth": 515,
+        "nativeSvgWidth": "386.25pt"
+      },
+      "keyboard": {
+        "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+        "reachedRightEdge": true
+      },
+      "noPageOverflow": true,
+      "screenshots": [
+        "audit/visual-td4-td5/td4-mobile-formula-fixed-left.png",
+        "audit/visual-td4-td5/td4-mobile-formula-fixed-right.png"
+      ],
+      "pageErrors": []
+    },
+    {
+      "td": "td4",
+      "selector": "#td4-projection-geometry",
+      "name": "projection-fixed",
+      "sha256": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+      "before": {
+        "scrollLeft": 0,
+        "scrollWidth": 560,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "imgWidth": 560
+      },
+      "after": {
+        "scrollLeft": 232,
+        "scrollWidth": 560,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "imgWidth": 560
+      },
+      "keyboard": {
+        "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+        "reachedRightEdge": true
+      },
+      "noPageOverflow": true,
+      "screenshots": [
+        "audit/visual-td4-td5/td4-mobile-projection-fixed-left.png",
+        "audit/visual-td4-td5/td4-mobile-projection-fixed-right.png"
+      ],
+      "pageErrors": []
+    },
+    {
+      "td": "td5",
+      "selector": "#td5-zigzag",
+      "name": "zigzag-fixed",
+      "sha256": "9506488ff479baf2958173f6d90965a929a741c0038423765c4038569fb1c6c3",
+      "before": {
+        "scrollLeft": 0,
+        "scrollWidth": 560,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "imgWidth": 560
+      },
+      "after": {
+        "scrollLeft": 232,
+        "scrollWidth": 560,
+        "clientWidth": 328,
+        "tabIndex": 0,
+        "overflowX": "auto",
+        "focused": true,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "viewport": 390,
+        "imgWidth": 560
+      },
+      "keyboard": {
+        "method": "Focus actual tabindex=0 element and send native ArrowRight keys",
+        "reachedRightEdge": true
+      },
+      "noPageOverflow": true,
+      "screenshots": [
+        "audit/visual-td4-td5/td5-mobile-zigzag-fixed-left.png",
+        "audit/visual-td4-td5/td5-mobile-zigzag-fixed-right.png"
+      ],
+      "pageErrors": []
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+[1] td4-minimum definition Minimum et minimiseur
+Soient $C\subset\mathbb R^n$, $f:C\to\mathbb R$ et $x^*\in C$.
+\begin{aligned}x^*\in\operatorname{argmin}_C f&\iff\forall x\in C,\ f(x^*)\le f(x),\\x^*\text{ minimum local}&\iff\exists r>0,\ \forall x\in C\cap B(x^*,r),\ f(x^*)\le f(x).\end{aligned}
+Le minimiseur est un point ; le minimum est la valeur $f(x^*)$. L’infimum existe dans $\overline{\mathbb R}$, mais peut ne pas être atteint.
+
+[2] td4-compact theorem Compacité séquentielle
+Soit $K\subset\mathbb R^n$ fermé et borné. Toute suite de points de $K$ possède une sous-suite convergeant vers un point de $K$.
+
+[6] td4-level notation Domaine et sous-niveau
+Pour $f:\mathbb R^n\to\overline{\mathbb R}$ et $\alpha\in\mathbb R$,
+\operatorname{dom}f=\{x:f(x)<+\infty\},\qquad \operatorname{Lev}(f,\alpha)=\{x:f(x)\le\alpha\}.
+
+[15] td4-convex-gradient theorem Inégalité du gradient
+Soit $f:\mathbb R^n\to\mathbb R$ convexe et différentiable. Pour tous $x,y\in\mathbb R^n$,
+f(y)\ge f(x)+\langle\nabla f(x),y-x\rangle.
+
+[24] td4-hessian-test theorem Classer un point critique
+Soit $f\in C^2(U)$, où $U\subset\mathbb R^n$ est ouvert, et soit $x^*\in U$ tel que $\nabla f(x^*)=0$. Alors
+\begin{aligned}\nabla^2f(x^*)\succ0&\implies x^*\text{ minimum local strict},\\\nabla^2f(x^*)\prec0&\implies x^*\text{ maximum local strict},\\\nabla^2f(x^*)\text{ indéfinie}&\implies x^*\text{ point selle}.\end{aligned}
+Une hessienne semi-définie singulière ne permet pas, à elle seule, de conclure. Pour $H=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$, $H\succ0\iff a>0$ et $\det H>0$ ; $\det H<0$ implique que $H$ est indéfinie.
+
+[57] td4-direction theorem Dérivée le long d’un segment
+Soit $f:\mathbb R^n\to\mathbb R$ différentiable, $x,d\in\mathbb R^n$. Alors
+\lim_{t\to0}\frac{f(x+td)-f(x)}t=\langle\nabla f(x),d\rangle.
+Si $C$ est convexe et $x,y\in C$, la direction $d=y-x$ reste admissible pour les pas $t\in[0,1]$.

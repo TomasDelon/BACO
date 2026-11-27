@@ -1,0 +1,33 @@
+/* Additive study controls. Original MathReact typography is inherited. */
+.baco-pathway{font:400 10pt/1.5 Cabin,sans-serif;margin:12px 0 20px;color:#414b54}
+.baco-pathway>summary{color:#3973b7;font-weight:700;cursor:pointer;padding:5px 0}
+.pathway-body{padding-top:8px}.pathway-actions{display:flex;flex-wrap:wrap;gap:8px 20px}
+.pathway-actions a,.pathway-list a{color:#356374;text-underline-offset:3px}
+.pathway-help{font-size:9pt;color:#68737b;margin:8px 0}
+.pathway-list{list-style:none;margin:12px 0;padding:0;display:grid;gap:1px}
+.pathway-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:6px 0}
+.pathway-row>a,.pathway-row>span:first-child{min-width:0}.pathway-status{flex:none;font-size:8.5pt;color:#68737b}
+.pathway-status.status-independent{color:#287644}.pathway-status.status-consolidate{color:#a35a20}
+.pathway-evidence{font-size:9pt;color:#68737b}.pathway-evidence summary{cursor:pointer}
+#baco-review .study-answer-form{margin:12px auto 0;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:8px}
+#baco-review .study-number-fields{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:100%}
+#baco-review .study-number-input{font:400 11pt/1.4 Cabin,sans-serif;border:1px solid #cbd3d9;border-radius:6px;padding:8px 10px;width:150px;max-width:100%;box-sizing:border-box;color:inherit;background:white}
+#baco-review .study-choice-fields{margin:0;padding:0;border:0;min-width:0;width:100%;display:grid;gap:4px}
+#baco-review .study-choice{display:flex;align-items:baseline;gap:9px;padding:6px 9px;border-radius:6px;cursor:pointer;min-width:0}
+#baco-review .study-choice:hover,#baco-review .study-choice:focus-within{background:#f2f3f5}
+#baco-review .study-choice>span{min-width:0;max-width:100%;overflow-x:auto}
+#baco-review .study-choice input{flex:none;accent-color:#3973b7}
+#baco-review .study-choice .mr-paragraph{margin:0}
+#baco-review .study-check{margin:0}
+#baco-review .study-hints{margin-top:8px}
+#baco-review .study-hints .review-hint{color:#414b54;font:inherit;padding:4px 0}
+#baco-review .study-hints .review-hint+.review-hint{margin-top:3px}
+#baco-review .study-hints .mr-equation,#baco-review .study-hints .mr-table-scroll{max-width:100%;overflow-x:auto}
+#baco-review .study-checked{font:400 9.5pt/1.4 Cabin,sans-serif;margin:5px 0 10px}
+#baco-review .is-correct{color:#287644}#baco-review .is-incorrect{color:#a34435}
+#baco-review .study-feedback select{font:inherit;max-width:100%;margin:6px 0;border:1px solid #d4dadd;border-radius:5px;padding:5px;background:#fff;color:inherit}
+#baco-review .study-feedback-saved{font-size:9pt;color:#287644;margin-left:8px}
+#baco-review .study-extra .review-extra ul{padding-left:20px;margin:6px 0}
+#baco-review :is(button,input,select,textarea,a):focus-visible,.baco-pathway :is(a,summary):focus-visible{outline:2px solid #3973b7;outline-offset:3px}
+@media(max-width:420px){.pathway-row{gap:8px}.pathway-status{font-size:8pt}#baco-review .study-number-input{width:125px}#baco-review .review-actions button,#baco-review .review-ratings button{min-height:36px}}
+@media print{.baco-pathway,#baco-review .study-answer-form,#baco-review .study-extra{display:none!important}}

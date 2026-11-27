@@ -1,0 +1,171 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'false' !== 'true'\n",
+  "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'false' !== 'true'\n\n    at /workspace/scratch/321805bb345f/BACO-V2/tests/browser.cjs:46:150",
+  "reports": [
+    {
+      "page": "index",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "page": "cours",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "copy_exact": true,
+      "status": "passed"
+    },
+    {
+      "page": "td1",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "mark_cycles": 17,
+      "corrections": 6,
+      "copy_exact": true,
+      "status": "passed"
+    },
+    {
+      "page": "td2",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "mark_cycles": 22,
+      "corrections": 12,
+      "copy_exact": true,
+      "status": "passed"
+    },
+    {
+      "page": "td3",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "mark_cycles": 30,
+      "corrections": 17,
+      "copy_exact": true,
+      "status": "passed"
+    },
+    {
+      "page": "td4",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "mark_cycles": 41,
+      "corrections": 13,
+      "copy_exact": true,
+      "status": "passed"
+    },
+    {
+      "page": "td5",
+      "checks": [],
+      "layouts": [
+        {
+          "width": 1100,
+          "scroll": 1100,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "mathErrors": 0,
+          "images": 0,
+          "paragraphOverflow": []
+        }
+      ],
+      "mark_cycles": 16,
+      "corrections": 4,
+      "copy_exact": true,
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,46 @@
+{
+  "project": "BACO",
+  "language": "French",
+  "request": "Create or revise permanent study items from the source extracts and drafts. Check mathematical truth, source scope, self-contained front and back, task granularity, logical connectors and intrinsic complexity. Return concrete authored items and explain material editorial changes. These are draft inputs, not approved mathematical claims.",
+  "materials": [
+    {
+      "id": "source-A",
+      "source_context": "Section: Projection orthogonale. Dans cette section, C est un sous-ensemble convexe fermé non vide de R^n.",
+      "source_statement": "Pour tout x dans R^n, le problème min_{y dans C} ||y-x||^2 possède une unique solution.",
+      "draft_card": {
+        "category": "recall",
+        "front": "Sous quelles hypothèses sur C tout point admet-il un unique projeté ?",
+        "back": "Pour tout x dans R^n, le problème min_{y dans C} ||y-x||^2 possède une unique solution.",
+        "complexity": 3,
+        "complexity_rationale": "Le théorème est avancé."
+      }
+    },
+    {
+      "id": "source-B",
+      "source_statement": "Soit f de classe C^2 sur un ouvert convexe non vide C. La convexité de f est équivalente à Hess f(x) positive semi-définie pour tout x dans C. Une hessienne positive définie partout suffit à la stricte convexité.",
+      "draft_card": {
+        "category": "understanding",
+        "visible_title": "Le contre-exemple x puissance 4",
+        "front": "La stricte convexité d’une fonction C2 sur R impose-t-elle une dérivée seconde strictement positive partout ?",
+        "back": "Oui, la stricte convexité est équivalente à la positivité définie de la hessienne en chaque point.",
+        "complexity": 1,
+        "complexity_rationale": "La question est courte."
+      }
+    },
+    {
+      "id": "source-C",
+      "source_statements": [
+        "Une norme est séparante, absolument homogène et sous-additive.",
+        "Sur R^n, une fonction réelle continue atteint ses extrema sur tout compact non vide.",
+        "Pour C convexe fermé non vide, z=P_C(x) équivaut à z dans C et, pour tout y dans C, <x-z,y-z> <= 0."
+      ],
+      "draft_card": {
+        "category": "recall",
+        "front": "Donner les axiomes de norme, le théorème d’atteinte des extrema et la caractérisation du projeté, puis démontrer la formule du projeté sur un hyperplan.",
+        "back": "Appliquer successivement les trois résultats. Le projeté est p=x-((a^Tx-b)/||a||^2)a.",
+        "complexity": 5,
+        "complexity_rationale": "La réponse remplit plusieurs lignes."
+      }
+    }
+  ]
+}

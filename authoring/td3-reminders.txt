@@ -1,0 +1,27 @@
+[1] td3-convexite definition Fonction convexe
+Soient $C\subset\mathbb R^n$ un convexe et $f:C\to\mathbb R$.
+f\text{ convexe}\iff\forall x,y\in C,\ \forall\lambda\in[0,1],\quad f(\lambda x+(1-\lambda)y)\leq\lambda f(x)+(1-\lambda)f(y).
+
+[17] td3-quasiconvexite definition Fonction quasi-convexe
+Soient $C\subset\mathbb R^n$ un convexe et $f:C\to\mathbb R$. Pour $\alpha\in\mathbb R$, posons $\operatorname{Lev}(f,\alpha)=\{x\in C:f(x)\leq\alpha\}$.
+f\text{ quasi-convexe}\iff\forall\alpha\in\mathbb R,\quad\operatorname{Lev}(f,\alpha)\text{ est convexe}.
+
+[45] td3-simplexe notation Poids d’une combinaison convexe
+\Delta_n=\left\{\lambda\in\mathbb R^n:\lambda_i\geq0\ \forall i,\quad\sum_{i=1}^n\lambda_i=1\right\}.
+
+[46] td3-jensen theorem Inégalité de Jensen
+Soient $C$ un convexe, $\varphi:C\to\mathbb R$ convexe, $x_1,\ldots,x_n\in C$ et $\lambda\in\Delta_n$.
+\varphi\!\left(\sum_{i=1}^n\lambda_i x_i\right)\leq\sum_{i=1}^n\lambda_i\varphi(x_i).
+
+[58] td3-ordre-un theorem Critère du premier ordre
+Soient $C\subset\mathbb R^n$ un ouvert convexe et $f\in C^1(C;\mathbb R)$.
+f\text{ convexe}\iff\forall x,y\in C,\quad f(y)\geq f(x)+\langle\nabla f(x),y-x\rangle.
+
+[59] td3-ordre-deux theorem Critère du second ordre
+Soient $C\subset\mathbb R^n$ un ouvert convexe et $f\in C^2(C;\mathbb R)$. La notation $H\succeq0$ signifie $v^THv\geq0$ pour tout $v\in\mathbb R^n$.
+f\text{ convexe}\iff\forall x\in C,\quad\nabla^2f(x)\succeq0.
+Si $\nabla^2f(x)\succ0$ en tout point, alors $f$ est strictement convexe. En dimension $1$, le critère de convexité s’écrit $f^{\prime\prime}\geq0$.
+
+[77] td3-stricte definition Convexité stricte
+Soient $C\subset\mathbb R^n$ un convexe et $f:C\to\mathbb R$.
+f\text{ strictement convexe}\iff\forall x\ne y\in C,\ \forall\lambda\in(0,1),\quad f(\lambda x+(1-\lambda)y)<\lambda f(x)+(1-\lambda)f(y).

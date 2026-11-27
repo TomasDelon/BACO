@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "convex-set",
+      "mode": "static",
+      "figures": [
+        "td2-segment"
+      ],
+      "reason": "Le segment montre la combinaison convexe et l’inclusion dans l’ensemble.",
+      "provenance": "Illustration originale générique."
+    },
+    {
+      "concept": "convex-proof",
+      "mode": "static",
+      "figures": [
+        "td2-segment"
+      ],
+      "reason": "Le segment montre la combinaison convexe et l’inclusion dans l’ensemble.",
+      "provenance": "Illustration originale générique."
+    },
+    {
+      "concept": "convex-hull",
+      "mode": "text-only",
+      "reason": "Une combinaison finie et ses poids sont entièrement caractérisés par la formule. Le losange traité ensuite donne une réalisation explicite sans dévoiler l’exercice."
+    },
+    {
+      "concept": "minimal-hull",
+      "mode": "text-only",
+      "reason": "La minimalité est une propriété d’inclusion universelle, formulée directement."
+    },
+    {
+      "concept": "distance-sets",
+      "mode": "text-only",
+      "reason": "La définition est un infimum sur tous les couples, sans présupposer l’atteinte."
+    },
+    {
+      "concept": "cone",
+      "mode": "text-only",
+      "reason": "L’invariance d’échelle est exprimée par le quantificateur; les cônes du TD sont de dimensions différentes."
+    },
+    {
+      "concept": "closed-sequential",
+      "mode": "text-only",
+      "reason": "La condition porte sur toutes les suites; la formulation séquentielle est la donnée utile."
+    },
+    {
+      "concept": "extreme-point",
+      "mode": "static",
+      "figures": [
+        "td2-diamond"
+      ],
+      "reason": "Le losange, placé dans la correction pour préserver la recherche, distingue sommets et arêtes.",
+      "provenance": "Figure exacte du modèle de l’exercice 11, dans sa correction."
+    }
+  ]
+}

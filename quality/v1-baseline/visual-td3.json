@@ -1,0 +1,29 @@
+{
+  "page": "td3",
+  "reviewer": "root, separate from original author",
+  "status": "passed",
+  "viewports": [
+    1100,
+    390
+  ],
+  "screenshots": [
+    "audit/visual-td3/desktop-hessian.png",
+    "audit/visual-td3/desktop-strict.png",
+    "audit/visual-td3/desktop-top.png",
+    "audit/visual-td3/mobile-definition.png",
+    "audit/visual-td3/mobile-hermite.png",
+    "audit/visual-td3/mobile-perspective.png",
+    "audit/visual-td3/mobile-strong.png"
+  ],
+  "inspected": [
+    "Desktop entry/contents and definition",
+    "Hessian matrices and aligned calculations in exercise12",
+    "Strict-convexity callout and complete exercise15 statement",
+    "Mobile definition, convex-chord figure and bold labels",
+    "Hermite-Hadamard converse and equation references",
+    "Strong-convexity correction and precise C1 domain convention",
+    "Concise perspective proof in exercise17"
+  ],
+  "findings": [],
+  "boundedScroll": "Long formulas and figures preserve readable size and use local horizontal scrolling; global viewport remains390px. Separate browser gate exercises all17 correction controls."
+}

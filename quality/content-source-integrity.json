@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "scope": "Six authoritative mathematical JSON documents are byte-for-byte unchanged from recovered V1.1.",
+  "sources": [
+    {
+      "path": "content/cours.json",
+      "sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+      "baseline_equal": true
+    },
+    {
+      "path": "content/td1.json",
+      "sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "baseline_equal": true
+    },
+    {
+      "path": "content/td2.json",
+      "sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "baseline_equal": true
+    },
+    {
+      "path": "content/td3.json",
+      "sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "baseline_equal": true
+    },
+    {
+      "path": "content/td4.json",
+      "sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "baseline_equal": true
+    },
+    {
+      "path": "content/td5.json",
+      "sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "baseline_equal": true
+    }
+  ]
+}

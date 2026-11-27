@@ -1,0 +1,2666 @@
+{
+  "source_file": "lectures_temp.pdf",
+  "pdf_pages": 85,
+  "source_version": "2026-11-16",
+  "source_chapters": 4,
+  "expected_numbered_results": 146,
+  "covered_numbered_results": 146,
+  "entries": [
+    {
+      "id": "cours-d1",
+      "source_refs": [
+        "D1"
+      ],
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        2
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t1",
+      "source_refs": [
+        "T1"
+      ],
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        2
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d2",
+      "source_refs": [
+        "D2"
+      ],
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "printed_pages": [
+        2,
+        3
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t2",
+      "source_refs": [
+        "T2"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        3
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d3",
+      "source_refs": [
+        "D3"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        3
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d4",
+      "source_refs": [
+        "D4"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        3
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d5",
+      "source_refs": [
+        "D5"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        3
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d6",
+      "source_refs": [
+        "D6"
+      ],
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "printed_pages": [
+        3,
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d7",
+      "source_refs": [
+        "D7"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t3",
+      "source_refs": [
+        "T3"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p1",
+      "source_refs": [
+        "P1"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d8",
+      "source_refs": [
+        "D8"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d9",
+      "source_refs": [
+        "D9"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t4",
+      "source_refs": [
+        "T4"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        4
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t5",
+      "source_refs": [
+        "T5"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        5
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d10",
+      "source_refs": [
+        "D10"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        5
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d11",
+      "source_refs": [
+        "D11"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "printed_pages": [
+        5
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d12",
+      "source_refs": [
+        "D12"
+      ],
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "printed_pages": [
+        5,
+        6
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d13",
+      "source_refs": [
+        "D13"
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        6
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d14",
+      "source_refs": [
+        "D14"
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        6
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p2",
+      "source_refs": [
+        "P2"
+      ],
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "printed_pages": [
+        6,
+        7
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d15",
+      "source_refs": [
+        "D15"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "printed_pages": [
+        7
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t6",
+      "source_refs": [
+        "T6"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "printed_pages": [
+        7
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t7",
+      "source_refs": [
+        "T7"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "printed_pages": [
+        7
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c1",
+      "source_refs": [
+        "C1"
+      ],
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "printed_pages": [
+        7,
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d16",
+      "source_refs": [
+        "D16"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d17",
+      "source_refs": [
+        "D17"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t8",
+      "source_refs": [
+        "T8"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c2",
+      "source_refs": [
+        "C2"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t9",
+      "source_refs": [
+        "T9"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t10",
+      "source_refs": [
+        "T10"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "printed_pages": [
+        9
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d18",
+      "source_refs": [
+        "D18"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "printed_pages": [
+        9
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t11",
+      "source_refs": [
+        "T11"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "printed_pages": [
+        9
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d19",
+      "source_refs": [
+        "D19"
+      ],
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d20",
+      "source_refs": [
+        "D20"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d21",
+      "source_refs": [
+        "D21"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d22",
+      "source_refs": [
+        "D22"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t12",
+      "source_refs": [
+        "T12"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t13",
+      "source_refs": [
+        "T13"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d23",
+      "source_refs": [
+        "D23"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t14",
+      "source_refs": [
+        "T14"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d24",
+      "source_refs": [
+        "D24"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p3",
+      "source_refs": [
+        "P3"
+      ],
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "printed_pages": [
+        11,
+        12
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d25",
+      "source_refs": [
+        "D25"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        12
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t15",
+      "source_refs": [
+        "T15"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        12
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c3",
+      "source_refs": [
+        "C3"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "printed_pages": [
+        12
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p4",
+      "source_refs": [
+        "P4"
+      ],
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "printed_pages": [
+        12,
+        13
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d26",
+      "source_refs": [
+        "D26"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "printed_pages": [
+        13
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p5",
+      "source_refs": [
+        "P5"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "printed_pages": [
+        13
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p6",
+      "source_refs": [
+        "P6"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "printed_pages": [
+        13
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t16",
+      "source_refs": [
+        "T16"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "printed_pages": [
+        14
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c4",
+      "source_refs": [
+        "C4"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "printed_pages": [
+        14
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t17",
+      "source_refs": [
+        "T17"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "printed_pages": [
+        14
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d27",
+      "source_refs": [
+        "D27"
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        15
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p7",
+      "source_refs": [
+        "P7"
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "printed_pages": [
+        15
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p8",
+      "source_refs": [
+        "P8"
+      ],
+      "pdf_pages": [
+        19
+      ],
+      "printed_pages": [
+        16
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d28",
+      "source_refs": [
+        "D28"
+      ],
+      "pdf_pages": [
+        20
+      ],
+      "printed_pages": [
+        17
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d29",
+      "source_refs": [
+        "D29"
+      ],
+      "pdf_pages": [
+        21
+      ],
+      "printed_pages": [
+        18
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t18",
+      "source_refs": [
+        "T18"
+      ],
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "printed_pages": [
+        18,
+        19
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d30",
+      "source_refs": [
+        "D30"
+      ],
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        20
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t19",
+      "source_refs": [
+        "T19"
+      ],
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "printed_pages": [
+        20,
+        21
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d31",
+      "source_refs": [
+        "D31"
+      ],
+      "pdf_pages": [
+        24
+      ],
+      "printed_pages": [
+        21
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t20",
+      "source_refs": [
+        "T20"
+      ],
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "printed_pages": [
+        21,
+        22
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t21",
+      "source_refs": [
+        "T21"
+      ],
+      "pdf_pages": [
+        26
+      ],
+      "printed_pages": [
+        23
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p9",
+      "source_refs": [
+        "P9"
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "printed_pages": [
+        26
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t22",
+      "source_refs": [
+        "T22"
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "printed_pages": [
+        26
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-l1",
+      "source_refs": [
+        "L1"
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "printed_pages": [
+        27
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t23",
+      "source_refs": [
+        "T23"
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "printed_pages": [
+        27
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p10",
+      "source_refs": [
+        "P10"
+      ],
+      "pdf_pages": [
+        30,
+        31
+      ],
+      "printed_pages": [
+        27,
+        28
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d32",
+      "source_refs": [
+        "D32"
+      ],
+      "pdf_pages": [
+        31
+      ],
+      "printed_pages": [
+        28
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p11",
+      "source_refs": [
+        "P11"
+      ],
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "printed_pages": [
+        28,
+        29
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d33",
+      "source_refs": [
+        "D33"
+      ],
+      "pdf_pages": [
+        32
+      ],
+      "printed_pages": [
+        29
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d34",
+      "source_refs": [
+        "D34"
+      ],
+      "pdf_pages": [
+        32
+      ],
+      "printed_pages": [
+        29
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p12",
+      "source_refs": [
+        "P12"
+      ],
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "printed_pages": [
+        30,
+        31
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p13",
+      "source_refs": [
+        "P13"
+      ],
+      "pdf_pages": [
+        37
+      ],
+      "printed_pages": [
+        34
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p14",
+      "source_refs": [
+        "P14"
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t24",
+      "source_refs": [
+        "T24"
+      ],
+      "pdf_pages": [
+        40,
+        41
+      ],
+      "printed_pages": [
+        37,
+        38
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c5",
+      "source_refs": [
+        "C5"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "printed_pages": [
+        38
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p15",
+      "source_refs": [
+        "P15"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "printed_pages": [
+        38
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t25",
+      "source_refs": [
+        "T25"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "printed_pages": [
+        38
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t26",
+      "source_refs": [
+        "T26"
+      ],
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "printed_pages": [
+        39,
+        40
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d35",
+      "source_refs": [
+        "D35"
+      ],
+      "pdf_pages": [
+        44
+      ],
+      "printed_pages": [
+        41
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t27",
+      "source_refs": [
+        "T27"
+      ],
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "printed_pages": [
+        42,
+        43
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c6",
+      "source_refs": [
+        "C6"
+      ],
+      "pdf_pages": [
+        46
+      ],
+      "printed_pages": [
+        43
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t28",
+      "source_refs": [
+        "T28"
+      ],
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "printed_pages": [
+        43,
+        44
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t29",
+      "source_refs": [
+        "T29"
+      ],
+      "pdf_pages": [
+        47,
+        48
+      ],
+      "printed_pages": [
+        44,
+        45
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t30",
+      "source_refs": [
+        "T30"
+      ],
+      "pdf_pages": [
+        48
+      ],
+      "printed_pages": [
+        45
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-l2",
+      "source_refs": [
+        "L2"
+      ],
+      "pdf_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t31",
+      "source_refs": [
+        "T31"
+      ],
+      "pdf_pages": [
+        50
+      ],
+      "printed_pages": [
+        47
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c7",
+      "source_refs": [
+        "C7"
+      ],
+      "pdf_pages": [
+        50
+      ],
+      "printed_pages": [
+        47
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p16",
+      "source_refs": [
+        "P16"
+      ],
+      "pdf_pages": [
+        50,
+        51
+      ],
+      "printed_pages": [
+        47,
+        48
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t32",
+      "source_refs": [
+        "T32"
+      ],
+      "pdf_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t33",
+      "source_refs": [
+        "T33"
+      ],
+      "pdf_pages": [
+        52,
+        53
+      ],
+      "printed_pages": [
+        49,
+        50
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p17",
+      "source_refs": [
+        "P17"
+      ],
+      "pdf_pages": [
+        53
+      ],
+      "printed_pages": [
+        50
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d36",
+      "source_refs": [
+        "D36"
+      ],
+      "pdf_pages": [
+        54
+      ],
+      "printed_pages": [
+        51
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p18",
+      "source_refs": [
+        "P18"
+      ],
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "printed_pages": [
+        51,
+        52
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t34",
+      "source_refs": [
+        "T34"
+      ],
+      "pdf_pages": [
+        55
+      ],
+      "printed_pages": [
+        52
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t35",
+      "source_refs": [
+        "T35"
+      ],
+      "pdf_pages": [
+        56
+      ],
+      "printed_pages": [
+        53
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t36",
+      "source_refs": [
+        "T36"
+      ],
+      "pdf_pages": [
+        56,
+        57
+      ],
+      "printed_pages": [
+        53,
+        54
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d37",
+      "source_refs": [
+        "D37"
+      ],
+      "pdf_pages": [
+        57
+      ],
+      "printed_pages": [
+        54
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t37",
+      "source_refs": [
+        "T37"
+      ],
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "printed_pages": [
+        54,
+        55
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d38",
+      "source_refs": [
+        "D38"
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "printed_pages": [
+        55
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p19",
+      "source_refs": [
+        "P19"
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "printed_pages": [
+        55
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d39",
+      "source_refs": [
+        "D39"
+      ],
+      "pdf_pages": [
+        59
+      ],
+      "printed_pages": [
+        56
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d40",
+      "source_refs": [
+        "D40"
+      ],
+      "pdf_pages": [
+        60
+      ],
+      "printed_pages": [
+        57
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d41",
+      "source_refs": [
+        "D41"
+      ],
+      "pdf_pages": [
+        60
+      ],
+      "printed_pages": [
+        57
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t38",
+      "source_refs": [
+        "T38"
+      ],
+      "pdf_pages": [
+        60,
+        61
+      ],
+      "printed_pages": [
+        57,
+        58
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t39",
+      "source_refs": [
+        "T39"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "printed_pages": [
+        58
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d42",
+      "source_refs": [
+        "D42"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "printed_pages": [
+        58
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d43",
+      "source_refs": [
+        "D43"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "printed_pages": [
+        58
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t40",
+      "source_refs": [
+        "T40"
+      ],
+      "pdf_pages": [
+        62
+      ],
+      "printed_pages": [
+        59
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t41",
+      "source_refs": [
+        "T41"
+      ],
+      "pdf_pages": [
+        62,
+        63
+      ],
+      "printed_pages": [
+        59,
+        60
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t42",
+      "source_refs": [
+        "T42"
+      ],
+      "pdf_pages": [
+        63
+      ],
+      "printed_pages": [
+        60
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p20",
+      "source_refs": [
+        "P20"
+      ],
+      "pdf_pages": [
+        64,
+        65
+      ],
+      "printed_pages": [
+        61,
+        62
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p21",
+      "source_refs": [
+        "P21"
+      ],
+      "pdf_pages": [
+        65
+      ],
+      "printed_pages": [
+        62
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p22",
+      "source_refs": [
+        "P22"
+      ],
+      "pdf_pages": [
+        65
+      ],
+      "printed_pages": [
+        62
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p23",
+      "source_refs": [
+        "P23"
+      ],
+      "pdf_pages": [
+        65,
+        66
+      ],
+      "printed_pages": [
+        62,
+        63
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d44",
+      "source_refs": [
+        "D44"
+      ],
+      "pdf_pages": [
+        67
+      ],
+      "printed_pages": [
+        64
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d45",
+      "source_refs": [
+        "D45"
+      ],
+      "pdf_pages": [
+        67
+      ],
+      "printed_pages": [
+        64
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d46",
+      "source_refs": [
+        "D46"
+      ],
+      "pdf_pages": [
+        68
+      ],
+      "printed_pages": [
+        65
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p24",
+      "source_refs": [
+        "P24"
+      ],
+      "pdf_pages": [
+        68,
+        69
+      ],
+      "printed_pages": [
+        65,
+        66
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t43",
+      "source_refs": [
+        "T43"
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "printed_pages": [
+        66
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d47",
+      "source_refs": [
+        "D47"
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "printed_pages": [
+        66
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t44",
+      "source_refs": [
+        "T44"
+      ],
+      "pdf_pages": [
+        69,
+        70
+      ],
+      "printed_pages": [
+        66,
+        67
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t45",
+      "source_refs": [
+        "T45"
+      ],
+      "pdf_pages": [
+        70
+      ],
+      "printed_pages": [
+        67
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t46",
+      "source_refs": [
+        "T46"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "printed_pages": [
+        68
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d48",
+      "source_refs": [
+        "D48"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "printed_pages": [
+        68
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t47",
+      "source_refs": [
+        "T47"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "printed_pages": [
+        68
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d49",
+      "source_refs": [
+        "D49"
+      ],
+      "pdf_pages": [
+        73
+      ],
+      "printed_pages": [
+        70
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t48",
+      "source_refs": [
+        "T48"
+      ],
+      "pdf_pages": [
+        73
+      ],
+      "printed_pages": [
+        70
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t49",
+      "source_refs": [
+        "T49"
+      ],
+      "pdf_pages": [
+        73,
+        74
+      ],
+      "printed_pages": [
+        70,
+        71
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d50",
+      "source_refs": [
+        "D50"
+      ],
+      "pdf_pages": [
+        74
+      ],
+      "printed_pages": [
+        71
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t50",
+      "source_refs": [
+        "T50"
+      ],
+      "pdf_pages": [
+        74,
+        75
+      ],
+      "printed_pages": [
+        71,
+        72
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t51",
+      "source_refs": [
+        "T51"
+      ],
+      "pdf_pages": [
+        75
+      ],
+      "printed_pages": [
+        72
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-c8",
+      "source_refs": [
+        "C8"
+      ],
+      "pdf_pages": [
+        75
+      ],
+      "printed_pages": [
+        72
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d51",
+      "source_refs": [
+        "D51"
+      ],
+      "pdf_pages": [
+        76
+      ],
+      "printed_pages": [
+        73
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t52",
+      "source_refs": [
+        "T52"
+      ],
+      "pdf_pages": [
+        76,
+        77
+      ],
+      "printed_pages": [
+        73,
+        74
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d52",
+      "source_refs": [
+        "D52"
+      ],
+      "pdf_pages": [
+        78
+      ],
+      "printed_pages": [
+        75
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-l3",
+      "source_refs": [
+        "L3"
+      ],
+      "pdf_pages": [
+        78
+      ],
+      "printed_pages": [
+        75
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t53",
+      "source_refs": [
+        "T53"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "printed_pages": [
+        76
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p25",
+      "source_refs": [
+        "P25"
+      ],
+      "pdf_pages": [
+        80
+      ],
+      "printed_pages": [
+        77
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t54",
+      "source_refs": [
+        "T54"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "printed_pages": [
+        78
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-d53",
+      "source_refs": [
+        "D53"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "printed_pages": [
+        78
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t55",
+      "source_refs": [
+        "T55"
+      ],
+      "pdf_pages": [
+        81,
+        82
+      ],
+      "printed_pages": [
+        78,
+        79
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-t56",
+      "source_refs": [
+        "T56"
+      ],
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "printed_pages": [
+        79,
+        80
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-p26",
+      "source_refs": [
+        "P26"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "printed_pages": [
+        80
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    },
+    {
+      "id": "cours-projected-gradient",
+      "source_refs": [
+        "Texte final §4.4.1"
+      ],
+      "pdf_pages": [
+        83,
+        84
+      ],
+      "printed_pages": [
+        80,
+        81
+      ],
+      "source": "lectures_temp.pdf, 16 novembre 2026",
+      "provenance": "SOURCE",
+      "statement_status": "reformulation pédagogique fidèle",
+      "status": "rédigé et relu",
+      "editorial_decision": "Hypothèses conservées; formulation originale compacte; numérotation du rendu autonome."
+    }
+  ],
+  "editorial_adjustments": [
+    {
+      "id": "cours-d33",
+      "source_pages": [
+        31,
+        32
+      ],
+      "type": "source-convention-ambiguity",
+      "decision": "La formule et la minimalité de cone(S) sont énoncées pour S non vide. La convention cone(vide)={0} est conservée séparément. Le cône vide est autorisé par la définition 32, donc {0} ne serait pas le plus petit cône contenant le vide."
+    },
+    {
+      "id": "cours-example-quadratic-convexity",
+      "source_pages": [
+        54
+      ],
+      "type": "source-proof-correction",
+      "decision": "L’exemple 47 déduit à tort de A non définie positive l’existence d’une direction non nulle de forme quadratique nulle. Le texte distingue A non semi-définie positive, qui détruit la convexité, de A semi-définie positive singulière, qui fournit une direction affine par son noyau."
+    },
+    {
+      "id": "cours-t39",
+      "source_pages": [
+        61
+      ],
+      "type": "explicit-edge-case",
+      "decision": "La famille d’indices reste quelconque, comme dans la source. Si elle est vide, sup(vide)=-infini et la convexité est comprise au sens de l’épigraphe. Pour une famille non vide, le supremum reste à valeurs dans R union {+infini}."
+    },
+    {
+      "ids": [
+        "cours-t16",
+        "cours-p18",
+        "cours-t33",
+        "cours-p17"
+      ],
+      "source_pages": [
+        17,
+        52,
+        53,
+        54,
+        55
+      ],
+      "type": "hypothesis-and-notation-preservation",
+      "decision": "S^n explicite avant les critères spectraux; ordre décroissant des valeurs propres conservé et noms lambda_min/lambda_max utilisés. Les critères différentiels gardent C ouvert convexe. Toutes les équivalences de convexité forte emploient le même mu>0 fixé."
+    },
+    {
+      "ids": [
+        "cours-t28",
+        "cours-p26",
+        "cours-example-matrix-extreme"
+      ],
+      "source_pages": [
+        38,
+        39,
+        46,
+        47,
+        83
+      ],
+      "type": "independent-review-precision",
+      "decision": "Famille finie i=1,...,m explicitée; hypothèses C convexe fermé non vide répétées après le changement de section; matrices bistochastiques définies par entrées positives ou nulles et sommes de lignes/colonnes égales à 1."
+    }
+  ],
+  "figure_provenance": {
+    "ids": [
+      "cours-fig-norms",
+      "cours-fig-affine",
+      "cours-fig-convexity",
+      "cours-fig-hull",
+      "cours-fig-carath",
+      "cours-fig-segment",
+      "cours-fig-extreme",
+      "cours-fig-convex-function",
+      "cours-fig-levels",
+      "cours-fig-epigraph",
+      "cours-fig-projection",
+      "cours-fig-projected-step"
+    ],
+    "type": "author-added-exact-models",
+    "method": "Construction déterministe par Matplotlib; équations et coordonnées explicites dans authoring/figures_cours.py. Les dessins ne sont pas des reproductions de la source."
+  },
+  "scope_notes": [
+    "Les 146 résultats numérotés sont tous représentés. Les exemples, remarques et preuves redondantes ne sont pas transcrits intégralement.",
+    "La structure du chapitre 4 est regroupée en sept sections pour séparer critères, existence, stationnarité, estimations et projection.",
+    "La source se termine par la récurrence du gradient projeté. Aucun chapitre de convergence ni méthode de Newton n’est fourni."
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "gate": "A14",
+  "status": "pass",
+  "test": "actual frozen full-corpus replacement and policy upgrade",
+  "script_sha256": "b0610b6ec6d66607e5c9911fe04034aa387f1048d3d0a06232850a60f576704c",
+  "source_sha256": {
+    "content/cours.json": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+    "content/cours.md": "9036235843d39327bf870edd2f9c3675502b38f56d184058c4fee71cba2bfec3",
+    "content/cours.visual-plan.json": "2a2be29b967cae1fa46f61297109183b6efd38c48352fd185306ecaf2c0aa6de",
+    "content/figures/cours-affine.svg": "6ca0f001caa538895f4a609dcae41b27fb0220361ea245493f04c8f82e36c3d0",
+    "content/figures/cours-carath.svg": "36f24c698337dd3050631ef42e1481df51c3b85f5ee8970ea592026aaa03b063",
+    "content/figures/cours-convex-function.svg": "b2e6c9237a0cbe1b42f5d4e7737281e4f1ef09c606745ffd86d748d815c36ee3",
+    "content/figures/cours-convexity.svg": "33d7e3f3aec7baa2b63e6a3e357fcd6fdf54584d70654076b964e80fd7f51f90",
+    "content/figures/cours-epigraph.svg": "58307d72dc294cf4ce88a243146de0c30867513803e8691963a8ecf4b7b2b4f3",
+    "content/figures/cours-extreme.svg": "3a62d4475e01fa4d1d9ef68250d829324e9233bae3ca5a8fbadd9f285691dc12",
+    "content/figures/cours-hull.svg": "10be400d141475ccd1b8c767436136ce5d0812dc5225808b61d6491ed3e13a08",
+    "content/figures/cours-levels.svg": "8724589a273d0214559a3c6cc9f08e19ee2f16eee9097c576fff7141330994f5",
+    "content/figures/cours-norms.svg": "d1596120abdb2de15bb56b5cc1b52b76e8aeb73d690a76f8d7f75abb63c26607",
+    "content/figures/cours-projected-step.svg": "015cc433d09f77167775506a168d2068acab5649ce850569314e0dda4a8a6f2b",
+    "content/figures/cours-projection.svg": "48673b7a3bb303e3caa8ace5156e9164f449aa83ceb770c044d488c1e76dcff3",
+    "content/figures/cours-segment.svg": "e45506941641af6830eaefcb07f2917423c3dfb018fd878f9a2ba63eea4681e1",
+    "content/figures/td1-signs.svg": "f9cd7736742e82192a765931c618f55b514afe577d3dd0a38be837ed92cb457e",
+    "content/figures/td2-diamond.svg": "ed8a0b18e81b0d7a50d2b965435cff455f194a18642237c96fef4a4565e82dab",
+    "content/figures/td2-segment.svg": "40299f005b67768b9c575dc8b741605251463207ed1d409e5e3bdddf3d079c36",
+    "content/figures/td3-corde.svg": "f24228632d88894b9f3bdaafcbf74f91a181f4cc58d75f54c464079caff4951a",
+    "content/figures/td4-projection.svg": "93fb0f430c3e4ba1c71b5bfc13246743221eefddbc7dd667577bb455820dd04d",
+    "content/figures/td5-zigzag.svg": "84e2b9fa63d2c6850ba8039ae291d6493cf8734eeb6ada5d18ae72d288105682",
+    "content/learning/cards.json": "95da2f6a8109c7da7e8e287c3530ce588be33a5ef67b044783075bacb212cf70",
+    "content/learning/catalog.json": "06d8280bc10ee086a56c5c5c263e12d717107f9421ab6199798d9b04f1b3844a",
+    "content/learning/hints.json": "9400b6cb3dd3efc522fad5f5cc7b6b86a9cf2c0174a7627a26b3205b0ccb31ab",
+    "content/learning/id-registry.json": "569d6678d0cfe3aa0a3698fa44ea21be772b956c38c7e2db82dc84bb2b53606a",
+    "content/learning/paths.json": "88f9d268964fae1fa33eec55f87f6da0b4e103fb8e5be7cf5423c61f942a3833",
+    "content/learning/questions.json": "94c92b9333a59592979120b4973f1c020e6b7be4da30602f3db24adbb2fa5c65",
+    "content/td1.json": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+    "content/td1.md": "89dd7a2c74bbd32d1e218c33a038a4b4192c0b92c2e3db40503a08d0ee660ef7",
+    "content/td1.visual-plan.json": "1aff11420700d64a7e99ae31056bff61f907aeb458ea8333a08659de9542a3e3",
+    "content/td2.json": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+    "content/td2.md": "4df8ad57f42fa0ac92444d9abce497d9620ee1d3a4ce5d6d56377f133ed9af69",
+    "content/td2.visual-plan.json": "d98671fe0f7a87b164585c3fbdaaf7b21149ba2ca5b8c03769c2db524853ddb3",
+    "content/td3.json": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+    "content/td3.md": "a45e8e98b280a69bfd09976972b79229de53f5bcab0066701ab0339c20ff2f18",
+    "content/td3.visual-plan.json": "839bdb7a6270a37972a4626d043387dbb5d63c33f95730854e6c07b346205a7d",
+    "content/td4.json": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+    "content/td4.md": "70c0fd7186afeb2bff999480b42d796028f799b05c4577270e0d781063fecbc8",
+    "content/td4.visual-plan.json": "e2bd122015f1a44974ac76f498daef1f0e2073f2b2cb053a74a7b65715f71d6d",
+    "content/td5.json": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+    "content/td5.md": "ccf1de23187659e404d77e2c07bf3a062d26dda9a187225775bda4e7a705dd85",
+    "content/td5.visual-plan.json": "4e7b9b129f5f0a0deea312f09c7e6f6fb7d2b00f88776ac13fc6cbb140c25e30",
+    "migrations/001_initial.sql": "4098a215c380f62b57ea3bbd274b9d5be1b111ab6e51d2799ebc48ac73f54c0b",
+    "migrations/002_adaptive_study.sql": "b44ca06cb64fabb4501a8cd9af579afd8e8f5bfee76d0dd760e93f07ccddcff7"
+  },
+  "scope": "Production persistence/content services, real FSRS and a separate fresh Python process. Not a second MathReact rebuild or HTTP/browser test.",
+  "stages": [
+    {
+      "name": "seed_actual_corpus",
+      "status": "pass",
+      "tables": {
+        "catalog_items": {
+          "rows": 409,
+          "sha256": "4fcbbf99ec65ee68ebb606834ef65292e3f12576f423b4e31d3c0c0dd1f78480"
+        },
+        "exercise_state": {
+          "rows": 5,
+          "sha256": "d40d7e61ae2d00571d87701411c5a0f41009f64f49822bec0c75a293370e1eed"
+        },
+        "card_state": {
+          "rows": 4,
+          "sha256": "4cb8da22d3ac1758dfc84591366ae9b696c842ca5a721e74deedd7490fd5e76e"
+        },
+        "mark_events": {
+          "rows": 5,
+          "sha256": "deef1106c91eb8900ea6193a1121fb2f4c294d281f8b685fdb9b6261468dbd26"
+        },
+        "review_attempts": {
+          "rows": 11,
+          "sha256": "25d5e4655695374f14b10c42e7df2056c563594e574c41f4ed837ef22b60b026"
+        },
+        "mutation_receipts": {
+          "rows": 16,
+          "sha256": "96ad855030593c881cbc70fe69a480d6968f862f58090a8a553080660df9e88c"
+        },
+        "settings": {
+          "rows": 3,
+          "sha256": "e98fa368be273711c18a93f6437bfbeb54749e6bb13498b14f381593f747048f"
+        },
+        "settings_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "content_events": {
+          "rows": 1,
+          "sha256": "be342c6807e8be5f63c4090b35ee75e852fe5c6ca5649288310de8d93123c945"
+        },
+        "practice_catalog": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_state": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "content_feedback": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "adaptive_meta": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "remediation_targets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "queue_counts": {
+        "introduced_today": 1,
+        "card": {
+          "due": 2,
+          "new": 14,
+          "total": 16,
+          "new_remaining_today": 14
+        },
+        "exercise": {
+          "due": 4,
+          "new": 0,
+          "total": 4,
+          "new_remaining_today": 14
+        }
+      },
+      "seeded_items": [
+        "recall:cours-t54",
+        "understanding:projection-sign",
+        "recall:cours-d1",
+        "understanding:descent-step",
+        "td1:e1:q1",
+        "td2:e1:q1",
+        "td3:e1:q1",
+        "td4:e12:q4:c",
+        "td5:e1:q1"
+      ]
+    },
+    {
+      "name": "backup_restore_every_table",
+      "status": "pass",
+      "tables": {
+        "catalog_items": {
+          "rows": 409,
+          "sha256": "4fcbbf99ec65ee68ebb606834ef65292e3f12576f423b4e31d3c0c0dd1f78480"
+        },
+        "exercise_state": {
+          "rows": 5,
+          "sha256": "d40d7e61ae2d00571d87701411c5a0f41009f64f49822bec0c75a293370e1eed"
+        },
+        "card_state": {
+          "rows": 4,
+          "sha256": "4cb8da22d3ac1758dfc84591366ae9b696c842ca5a721e74deedd7490fd5e76e"
+        },
+        "mark_events": {
+          "rows": 5,
+          "sha256": "deef1106c91eb8900ea6193a1121fb2f4c294d281f8b685fdb9b6261468dbd26"
+        },
+        "review_attempts": {
+          "rows": 11,
+          "sha256": "25d5e4655695374f14b10c42e7df2056c563594e574c41f4ed837ef22b60b026"
+        },
+        "mutation_receipts": {
+          "rows": 16,
+          "sha256": "96ad855030593c881cbc70fe69a480d6968f862f58090a8a553080660df9e88c"
+        },
+        "settings": {
+          "rows": 3,
+          "sha256": "e98fa368be273711c18a93f6437bfbeb54749e6bb13498b14f381593f747048f"
+        },
+        "settings_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "content_events": {
+          "rows": 1,
+          "sha256": "be342c6807e8be5f63c4090b35ee75e852fe5c6ca5649288310de8d93123c945"
+        },
+        "practice_catalog": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_state": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "content_feedback": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "adaptive_meta": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "remediation_targets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "integrity": {
+        "integrity_check": "ok",
+        "foreign_key_errors": [],
+        "schema_version": 2
+      },
+      "overwrite_refused": true
+    },
+    {
+      "name": "replacement_and_fresh_process",
+      "status": "pass",
+      "new_process_exit_code": 0,
+      "all_tables_exact": true,
+      "queue_counts": {
+        "introduced_today": 1,
+        "card": {
+          "due": 2,
+          "new": 14,
+          "total": 16,
+          "new_remaining_today": 14
+        },
+        "exercise": {
+          "due": 4,
+          "new": 0,
+          "total": 4,
+          "new_remaining_today": 14
+        }
+      },
+      "replacement_source_tree_sha256": "044b215947142b25e61e19dfe6a1240fea1038d24d8d55881d4412aa2813ad81"
+    },
+    {
+      "name": "interrupted_full_corpus_reconciliation",
+      "status": "pass",
+      "writes_before_interrupt": 23,
+      "all_tables_rolled_back": true,
+      "backup_preserved": true
+    },
+    {
+      "name": "metadata_and_content_version_upgrade",
+      "status": "pass",
+      "version_before": "2.0.0",
+      "version_after": "2.0.1-a14-test",
+      "metadata_changes": {
+        "recall:cours-t54": {
+          "before": 2,
+          "after": 1,
+          "semantic_hash": "519df359df11cb716e436bcdba18c6f50516155c8a86872cd9885d88f5c64d5e",
+          "revision": "1"
+        },
+        "td4:e12:q4:c": {
+          "before": 4,
+          "after": 5,
+          "semantic_hash": "ac5c224c62abc80439b42479ad7a8665dcec02e4f1f00ebc910096b574837f0f",
+          "revision": "1"
+        }
+      },
+      "progress_tables_exact": [
+        "card_state",
+        "exercise_state",
+        "review_attempts",
+        "mark_events",
+        "mutation_receipts"
+      ],
+      "progress_sha256": "2aa0d1fb4be3409b4903ec22143d133b9a4c48bdef659dc173880e875baacb4c",
+      "queue_counts": {
+        "introduced_today": 1,
+        "card": {
+          "due": 2,
+          "new": 14,
+          "total": 16,
+          "new_remaining_today": 14
+        },
+        "exercise": {
+          "due": 4,
+          "new": 0,
+          "total": 4,
+          "new_remaining_today": 14
+        }
+      }
+    },
+    {
+      "name": "policy_upgrade_and_old_receipt_replay",
+      "status": "pass",
+      "policy_before": {
+        "base_days": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 1
+        },
+        "card_max_days": 365,
+        "card_version": "fsrs-6.3.3-complexity-1",
+        "exercise_max_days": 90,
+        "exercise_version": "exercise-v2-complexity-1",
+        "new_limit": 15,
+        "retention": {
+          "1": 0.9,
+          "2": 0.93,
+          "3": 0.95,
+          "4": 0.95,
+          "5": 0.95
+        },
+        "timezone": "Europe/Paris",
+        "version": "complexity-1"
+      },
+      "policy_after": {
+        "base_days": {
+          "1": 4,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 1
+        },
+        "card_max_days": 365,
+        "card_version": "fsrs-6.3.3-a14-policy-2",
+        "exercise_max_days": 90,
+        "exercise_version": "exercise-v2-a14-policy-2",
+        "new_limit": 15,
+        "retention": {
+          "1": 0.91,
+          "2": 0.93,
+          "3": 0.95,
+          "4": 0.95,
+          "5": 0.95
+        },
+        "timezone": "Europe/Paris",
+        "version": "a14-policy-2"
+      },
+      "progress_tables_exact": [
+        "card_state",
+        "exercise_state",
+        "review_attempts",
+        "mark_events",
+        "mutation_receipts"
+      ],
+      "queue_counts": {
+        "introduced_today": 1,
+        "card": {
+          "due": 2,
+          "new": 14,
+          "total": 16,
+          "new_remaining_today": 14
+        },
+        "exercise": {
+          "due": 4,
+          "new": 0,
+          "total": 4,
+          "new_remaining_today": 14
+        }
+      },
+      "old_receipt_exactly_once": true
+    },
+    {
+      "name": "next_explicit_ratings_apply_new_policy",
+      "status": "pass",
+      "review_datetime": "2026-12-07T12:00:00+00:00",
+      "card_response": {
+        "ok": true,
+        "id": "recall:cours-t54",
+        "type": "card",
+        "due": "2026-12-23T12:00:00+00:00",
+        "version": 3,
+        "qualifying_count": 3,
+        "content_revision": "1",
+        "qualification_reason": "due_and_later_local_date"
+      },
+      "exercise_response": {
+        "ok": true,
+        "id": "td4:e12:q4:c",
+        "type": "exercise",
+        "due": "2026-12-11",
+        "version": 4,
+        "qualifying_count": 3,
+        "content_revision": "1",
+        "qualification_reason": "due_and_later_local_date",
+        "status": "green"
+      },
+      "recorded_card_config": {
+        "cap_days": 16,
+        "complexity": 1,
+        "fsrs_version": "6.3.3",
+        "policy_version": "fsrs-6.3.3-a14-policy-2",
+        "scheduler": {
+          "desired_retention": 0.91,
+          "enable_fuzzing": false,
+          "learning_steps": [
+            60,
+            600
+          ],
+          "maximum_interval": 16,
+          "parameters": [
+            0.212,
+            1.2931,
+            2.3065,
+            8.2956,
+            6.4133,
+            0.8334,
+            3.0194,
+            0.001,
+            1.8722,
+            0.1666,
+            0.796,
+            1.4835,
+            0.0614,
+            0.2629,
+            1.6483,
+            0.6014,
+            1.8729,
+            0.5425,
+            0.0912,
+            0.0658,
+            0.1542
+          ],
+          "relearning_steps": [
+            600
+          ]
+        }
+      },
+      "recorded_exercise_config": {
+        "base_days": 1,
+        "complexity": 5,
+        "interval_days": 4,
+        "maximum_interval": 90,
+        "policy_version": "exercise-v2-a14-policy-2",
+        "timezone": "Europe/Paris"
+      },
+      "prior_history_and_receipts_preserved": true,
+      "unrated_states_exact": true,
+      "actual_fsrs_due_and_log_match": true
+    },
+    {
+      "name": "final_backup_restore_every_table",
+      "status": "pass",
+      "tables": {
+        "catalog_items": {
+          "rows": 409,
+          "sha256": "3583431ea221e28a724abc74960ceba583e0758be8e033ca2b81f99c3df31492"
+        },
+        "exercise_state": {
+          "rows": 5,
+          "sha256": "4ecb54b0b9f5bbaf4561c2700ea586c3fafc2be594d68ca1f9a792cd6fb22ff6"
+        },
+        "card_state": {
+          "rows": 4,
+          "sha256": "8ed24979ee7f85b3741d5922b492436cab273042534ed77da8546ad10b4035e3"
+        },
+        "mark_events": {
+          "rows": 5,
+          "sha256": "deef1106c91eb8900ea6193a1121fb2f4c294d281f8b685fdb9b6261468dbd26"
+        },
+        "review_attempts": {
+          "rows": 13,
+          "sha256": "aa50840ba44e81eefee87f0e1a79c10d46e365cbd95c0c80f142c3ec2ab400d7"
+        },
+        "mutation_receipts": {
+          "rows": 18,
+          "sha256": "d4d72b29b0fa7c64ba79f0694b911fbfea7aa32328fe264281ab7079ed624a45"
+        },
+        "settings": {
+          "rows": 3,
+          "sha256": "2b98bd2c3e1757dd758141de77e190c412c6c9ceeebb7cc0601c8fac5a2e6c3d"
+        },
+        "settings_events": {
+          "rows": 1,
+          "sha256": "88e1a52ec93b1f1777c293364e28006498938ab408ad71ac0313d0120df88a1e"
+        },
+        "content_events": {
+          "rows": 2,
+          "sha256": "d36584f3822e0173025e649066204b299db71fe1a40b9f9ebc87d0cb20b50a22"
+        },
+        "practice_catalog": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_state": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "practice_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "study_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "content_feedback": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "adaptive_meta": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "remediation_targets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "integrity": {
+        "integrity_check": "ok",
+        "foreign_key_errors": [],
+        "schema_version": 2
+      }
+    }
+  ],
+  "corpus": {
+    "items": 409,
+    "cards": 283,
+    "exercise_units": 126,
+    "exercises": 52,
+    "callouts": 345,
+    "content_fingerprint": "4eaeb2687edde53c6a063a0dc4824749b2a41664765d4b94e4591cb7a7fd9850"
+  },
+  "final_counts": {
+    "catalog_items": 409,
+    "exercise_state": 5,
+    "card_state": 4,
+    "mark_events": 5,
+    "review_attempts": 13,
+    "mutation_receipts": 18,
+    "settings": 3,
+    "settings_events": 1,
+    "content_events": 2,
+    "practice_catalog": 0,
+    "practice_state": 0,
+    "practice_attempts": 0,
+    "study_sessions": 0,
+    "study_events": 0,
+    "content_feedback": 0,
+    "adaptive_meta": 0,
+    "remediation_targets": 0
+  },
+  "temporary_database_outside_project": true,
+  "temporary_data_removed": true
+}

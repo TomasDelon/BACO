@@ -1,0 +1,696 @@
+{
+  "method": "Restore only 113 generic titles and the Minkowski theorem title in current JSON, serialize identically, and match exact previously-reviewed SHA256.",
+  "restored_previous_sha256": "97bd28e07a45425d20bd241abf2b2f96583d50e0fd1a45b9f9763e1894642936",
+  "final_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+  "mathematical_children_unchanged": true,
+  "counts": {
+    "example": 39,
+    "proof": 56,
+    "warning": 18
+  },
+  "changes": [
+    {
+      "id": "cours-example-norms",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-cauchy",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-infinite-intersection",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-existence",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-directional",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-gradient-direction",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-usual-gradients",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-linear-system",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-rayleigh",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-operator-norm",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-sylvester",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-two-by-two",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-liminf",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-convex-sets",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-convex-operations",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-convex-union",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-polyhedra",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-ellipsoids",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-convex-combinations",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-minimal-hull",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-caratheodory",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-compact-hull",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-closed-hull",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-closure",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-segment",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-interior-closure",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-relative-interior",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-cone",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-cones",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-extreme-tools",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-extreme-examples",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-exposed",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-matrix-extreme",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-farthest",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-indispensable",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-polytope",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-t25",
+      "before": "Théorème de Minkowski",
+      "after": "Représentation de Minkowski"
+    },
+    {
+      "id": "cours-warning-extreme-compactness",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-linear-maximum",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-linear-square",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-convex-functions",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-norm-strict",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-jensen",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-maximum-convex",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-min-product",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-composition",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-power-exp",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-partial-min",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-distance-convex",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-beyond-chord",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-first-order",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-strict-first-order",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-monotone-gradient",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-hessian",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-hessian-strict",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-quadratic-convexity",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-quadratic-over-linear",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-logsumexp",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-strong",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-strong-vs-strict",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-continuity",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-boundary-continuity",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-directional-convex",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-nondiff-convex",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-sublevel",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-quasiconvex",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-quasiconvex",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-indicator",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-epigraph",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-indicator-epi",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-support-spectral",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-lsc",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-gamma-zero",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-interior-maximum",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-convex-maximum",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-maximum-applications",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-entropy",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-ag",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-young",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-holder",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-minkowski",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-p-less-one",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-fermat-one",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-fermat-many",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-stationary",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-necessary-second",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-sufficient-second",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-saddle",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-singular-hessian",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-critical-example",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-coercivity",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-coercive-existence",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-lsc-existence",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-constraints",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-local-global",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-uniqueness",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-uniqueness-existence",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-strong-existence",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-least-squares",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-stationarity",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-boundary-optimum",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-example-smooth-classes",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-descent",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-condition-number",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-quantitative",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-stopping",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-optimal-face",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-example-optimal-face",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-projection-existence",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-projection-characterization",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-warning-projection-hypotheses",
+      "kind": "warning",
+      "before": "Attention",
+      "after": ""
+    },
+    {
+      "id": "cours-example-projection-formulas",
+      "kind": "example",
+      "before": "Exemple",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-nonexpansive",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    },
+    {
+      "id": "cours-proof-fixed-point",
+      "kind": "proof",
+      "before": "Démonstration",
+      "after": ""
+    }
+  ]
+}

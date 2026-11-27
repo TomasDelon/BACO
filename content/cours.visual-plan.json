@@ -1,0 +1,828 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "cours-d1",
+      "mode": "static",
+      "reason": "Comparer les trois boules unités montre ce que change la norme, sans changer la dimension ni le centre.",
+      "figures": [
+        "cours-fig-norms"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t1",
+      "mode": "text-only",
+      "reason": "Le critère « Équivalence des normes » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d2",
+      "mode": "text-only",
+      "reason": "Le critère « Produit scalaire euclidien » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t2",
+      "mode": "text-only",
+      "reason": "Le critère « Cauchy–Schwarz » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d3",
+      "mode": "text-only",
+      "reason": "Le critère « Distance induite par une norme » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d4",
+      "mode": "static",
+      "reason": "Les boules pour les normes 1, 2 et infini rendent visibles les différences de distance.",
+      "figures": [
+        "cours-fig-norms"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-d5",
+      "mode": "text-only",
+      "reason": "Le critère « Ensemble borné » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d6",
+      "mode": "text-only",
+      "reason": "Le critère « Somme de Minkowski » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d7",
+      "mode": "text-only",
+      "reason": "Le critère « Ouvert et fermé » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t3",
+      "mode": "text-only",
+      "reason": "Le critère « Opérations topologiques » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p1",
+      "mode": "text-only",
+      "reason": "Le critère « Fermeture et limites de suites » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d8",
+      "mode": "text-only",
+      "reason": "Le critère « Intérieur, adhérence et bord » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d9",
+      "mode": "text-only",
+      "reason": "Le critère « Compact de dimension finie » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t4",
+      "mode": "text-only",
+      "reason": "Le critère « Bolzano–Weierstrass » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t5",
+      "mode": "text-only",
+      "reason": "Le critère « Weierstrass » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d10",
+      "mode": "text-only",
+      "reason": "Le critère « Dérivée en dimension un » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d11",
+      "mode": "text-only",
+      "reason": "Le critère « Différentielle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d12",
+      "mode": "text-only",
+      "reason": "Le critère « Dérivée partielle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d13",
+      "mode": "text-only",
+      "reason": "Le critère « Dérivée directionnelle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d14",
+      "mode": "text-only",
+      "reason": "Le critère « Jacobienne et gradient » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p2",
+      "mode": "text-only",
+      "reason": "Le critère « Expression de la différentielle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d15",
+      "mode": "text-only",
+      "reason": "Le critère « Classe C1 » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t6",
+      "mode": "text-only",
+      "reason": "Le critère « Une fonction C1 est différentiable » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t7",
+      "mode": "text-only",
+      "reason": "Le critère « Règle de la chaîne » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c1",
+      "mode": "text-only",
+      "reason": "Le critère « Restriction à une droite » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d16",
+      "mode": "text-only",
+      "reason": "Le critère « Dérivées secondes et classe C2 » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d17",
+      "mode": "text-only",
+      "reason": "Le critère « Hessienne » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t8",
+      "mode": "text-only",
+      "reason": "Le critère « Schwarz » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c2",
+      "mode": "text-only",
+      "reason": "Le critère « Symétrie de la hessienne » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t9",
+      "mode": "text-only",
+      "reason": "Le critère « Taylor à l’ordre un » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t10",
+      "mode": "text-only",
+      "reason": "Le critère « Taylor à l’ordre deux » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d18",
+      "mode": "static",
+      "reason": "Une droite affine translatée et son segment illustrent la différence entre paramètre réel et paramètre dans [0,1].",
+      "figures": [
+        "cours-fig-affine"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t11",
+      "mode": "text-only",
+      "reason": "Le critère « Direction d’un ensemble affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d19",
+      "mode": "text-only",
+      "reason": "Le critère « Dimension affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d20",
+      "mode": "static",
+      "reason": "Le dessin compare la droite entière au segment reliant les deux points.",
+      "figures": [
+        "cours-fig-affine"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-d21",
+      "mode": "static",
+      "reason": "Les extrémités et le paramètre du segment sont directement visibles.",
+      "figures": [
+        "cours-fig-affine"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-d22",
+      "mode": "text-only",
+      "reason": "Le critère « Combinaison affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t12",
+      "mode": "text-only",
+      "reason": "Le critère « Stabilité par droites » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t13",
+      "mode": "text-only",
+      "reason": "Le critère « Stabilité par combinaisons affines » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d23",
+      "mode": "text-only",
+      "reason": "Le critère « Enveloppe affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t14",
+      "mode": "text-only",
+      "reason": "Le critère « Calcul de l’enveloppe affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d24",
+      "mode": "text-only",
+      "reason": "Le critère « Indépendance affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p3",
+      "mode": "text-only",
+      "reason": "Le critère « Critères d’indépendance affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d25",
+      "mode": "text-only",
+      "reason": "Le critère « Valeur propre » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t15",
+      "mode": "text-only",
+      "reason": "Le critère « Décomposition spectrale » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c3",
+      "mode": "text-only",
+      "reason": "Le critère « Trace et déterminant » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p4",
+      "mode": "text-only",
+      "reason": "Le critère « Quotient de Rayleigh » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d26",
+      "mode": "text-only",
+      "reason": "Le critère « Matrices définies et semi-définies » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p5",
+      "mode": "text-only",
+      "reason": "Le critère « Signe de la diagonale » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p6",
+      "mode": "text-only",
+      "reason": "Le critère « Deux signes diagonaux opposés » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t16",
+      "mode": "text-only",
+      "reason": "Le critère « Critère spectral » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c4",
+      "mode": "text-only",
+      "reason": "Le critère « Conséquences de la positivité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t17",
+      "mode": "text-only",
+      "reason": "Le critère « Critère de Sylvester » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d27",
+      "mode": "text-only",
+      "reason": "Le critère « Lim inf et lim sup » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p7",
+      "mode": "text-only",
+      "reason": "Le critère « Valeurs d’adhérence et convergence » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p8",
+      "mode": "text-only",
+      "reason": "Le critère « Calcul avec les limites inférieure et supérieure » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d28",
+      "mode": "static",
+      "reason": "Un segment contenu dans un disque et un segment sortant d’un anneau distinguent le critère et son échec.",
+      "figures": [
+        "cours-fig-convexity"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-d29",
+      "mode": "text-only",
+      "reason": "Le critère « Ensemble affine et convexité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t18",
+      "mode": "text-only",
+      "reason": "Le critère « Intersection, somme, produit et applications affines » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d30",
+      "mode": "static",
+      "reason": "Le barycentre d’un triangle distingue somme des poids égale à 1 et simple combinaison linéaire.",
+      "figures": [
+        "cours-fig-hull"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t19",
+      "mode": "text-only",
+      "reason": "Le critère « Stabilité par combinaisons convexes finies » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d31",
+      "mode": "static",
+      "reason": "Le triangle plein montre la plus petite région convexe contenant trois points, avec un barycentre identifié.",
+      "figures": [
+        "cours-fig-hull"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t20",
+      "mode": "text-only",
+      "reason": "Le critère « Plus petit convexe contenant un ensemble » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t21",
+      "mode": "static",
+      "reason": "Une réduction exacte des coefficients d’un carré montre comment conserver le barycentre en annulant deux poids.",
+      "figures": [
+        "cours-fig-carath"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-p9",
+      "mode": "text-only",
+      "reason": "Le critère « Enveloppe convexe d’un compact » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t22",
+      "mode": "text-only",
+      "reason": "Le critère « Adhérence d’un convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-l1",
+      "mode": "static",
+      "reason": "Les boules de rayon (1-t)r le long du segment expliquent pourquoi l’extrémité située au bord est exclue.",
+      "figures": [
+        "cours-fig-segment"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t23",
+      "mode": "text-only",
+      "reason": "Le critère « Intérieur d’un convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p10",
+      "mode": "text-only",
+      "reason": "Le critère « Adhérence et intérieur d’un convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d32",
+      "mode": "text-only",
+      "reason": "Le critère « Cône » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p11",
+      "mode": "text-only",
+      "reason": "Le critère « Caractérisation d’un cône convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d33",
+      "mode": "text-only",
+      "reason": "Le critère « Enveloppe conique » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d34",
+      "mode": "static",
+      "reason": "Dans un carré et un disque, les segments témoins distinguent les sommets ou points du cercle des points non extrémaux.",
+      "figures": [
+        "cours-fig-extreme"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-p12",
+      "mode": "static",
+      "reason": "Un déplacement non nul dans les deux sens constitue un témoin directement visible de non-extrémalité.",
+      "figures": [
+        "cours-fig-extreme"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-p13",
+      "mode": "text-only",
+      "reason": "Le critère « Segments plats sur une sphère » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p14",
+      "mode": "text-only",
+      "reason": "Le critère « Existence de points extrémaux » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t24",
+      "mode": "text-only",
+      "reason": "Le critère « Points indispensables à une enveloppe convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c5",
+      "mode": "text-only",
+      "reason": "Le critère « Les points extrémaux font partie des générateurs » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p15",
+      "mode": "text-only",
+      "reason": "Le critère « Un polytope est engendré par ses sommets » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t25",
+      "mode": "text-only",
+      "reason": "Le critère « Représentation de Minkowski » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t26",
+      "mode": "text-only",
+      "reason": "Le critère « Optimisation linéaire sur un convexe compact » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d35",
+      "mode": "static",
+      "reason": "Le graphe, une corde et une tangente montrent les trois niveaux de l’inégalité de convexité dans un exemple exact.",
+      "figures": [
+        "cours-fig-convex-function"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t27",
+      "mode": "text-only",
+      "reason": "Le critère « Inégalité de Jensen » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c6",
+      "mode": "text-only",
+      "reason": "Le critère « Majoration par les valeurs aux générateurs » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t28",
+      "mode": "text-only",
+      "reason": "Le critère « Sommes positives, maximum et composition affine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t29",
+      "mode": "text-only",
+      "reason": "Le critère « Composition avec une fonction convexe croissante » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t30",
+      "mode": "text-only",
+      "reason": "Le critère « Minimisation partielle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-l2",
+      "mode": "text-only",
+      "reason": "Le critère « Au-delà d’une corde » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t31",
+      "mode": "static",
+      "reason": "La tangente de la parabole est une minoration globale, visible à côté de la corde.",
+      "figures": [
+        "cours-fig-convex-function"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-c7",
+      "mode": "text-only",
+      "reason": "Le critère « Un point critique d’une fonction convexe minimise » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p16",
+      "mode": "text-only",
+      "reason": "Le critère « Critère du premier ordre pour la stricte convexité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t32",
+      "mode": "text-only",
+      "reason": "Le critère « Monotonie du gradient » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t33",
+      "mode": "text-only",
+      "reason": "Le critère « Critère de la hessienne » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p17",
+      "mode": "text-only",
+      "reason": "Le critère « Hessienne définie positive et stricte convexité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d36",
+      "mode": "text-only",
+      "reason": "Le critère « Convexité forte » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p18",
+      "mode": "text-only",
+      "reason": "Le critère « Critères de convexité forte » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t34",
+      "mode": "text-only",
+      "reason": "Le critère « Une fonction convexe finie est continue » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t35",
+      "mode": "text-only",
+      "reason": "Le critère « Régularité à l’intérieur du domaine » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t36",
+      "mode": "text-only",
+      "reason": "Le critère « Dérivée directionnelle d’une fonction convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d37",
+      "mode": "static",
+      "reason": "Des ellipses emboîtées distinguent une ligne de niveau de la région pleine définie par une inégalité.",
+      "figures": [
+        "cours-fig-levels"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t37",
+      "mode": "static",
+      "reason": "Pour une quadratique positive, les sous-niveaux sont des ellipses pleines convexes.",
+      "figures": [
+        "cours-fig-levels"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-d38",
+      "mode": "text-only",
+      "reason": "Le critère « Quasi-convexité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p19",
+      "mode": "text-only",
+      "reason": "Le critère « Critère de quasi-convexité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d39",
+      "mode": "text-only",
+      "reason": "Le critère « Domaine effectif » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d40",
+      "mode": "text-only",
+      "reason": "Le critère « Fonction propre » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d41",
+      "mode": "static",
+      "reason": "La région au-dessus d’une parabole matérialise la variable supplémentaire t et l’inégalité f(x)≤t.",
+      "figures": [
+        "cours-fig-epigraph"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t38",
+      "mode": "static",
+      "reason": "Le segment entre deux points de l’épigraphe reste au-dessus du graphe, ce qui exprime la convexité.",
+      "figures": [
+        "cours-fig-epigraph"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t39",
+      "mode": "text-only",
+      "reason": "Le critère « Supremum de fonctions convexes » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d42",
+      "mode": "text-only",
+      "reason": "Le critère « Fonction fermée » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d43",
+      "mode": "text-only",
+      "reason": "Le critère « Semi-continuité inférieure » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t40",
+      "mode": "text-only",
+      "reason": "Le critère « Trois critères équivalents de fermeture » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t41",
+      "mode": "text-only",
+      "reason": "Le critère « Maximum atteint à l’intérieur » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t42",
+      "mode": "text-only",
+      "reason": "Le critère « Un maximum convexe se trouve en un point extrémal » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p20",
+      "mode": "text-only",
+      "reason": "Le critère « Inégalité arithmético-géométrique » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p21",
+      "mode": "text-only",
+      "reason": "Le critère « Young » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p22",
+      "mode": "text-only",
+      "reason": "Le critère « Hölder » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p23",
+      "mode": "text-only",
+      "reason": "Le critère « Minkowski » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d44",
+      "mode": "text-only",
+      "reason": "Le critère « Minimum et maximum globaux » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d45",
+      "mode": "text-only",
+      "reason": "Le critère « Valeur optimale et minimiseurs » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d46",
+      "mode": "text-only",
+      "reason": "Le critère « Extrema locaux » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p24",
+      "mode": "text-only",
+      "reason": "Le critère « Règle de Fermat en dimension un » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t43",
+      "mode": "text-only",
+      "reason": "Le critère « Condition nécessaire du premier ordre » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d47",
+      "mode": "text-only",
+      "reason": "Le critère « Point critique » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t44",
+      "mode": "text-only",
+      "reason": "Le critère « Conditions nécessaires du second ordre » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t45",
+      "mode": "text-only",
+      "reason": "Le critère « Conditions suffisantes du second ordre » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t46",
+      "mode": "text-only",
+      "reason": "Le critère « Optimalité globale par une hessienne positive » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d48",
+      "mode": "text-only",
+      "reason": "Le critère « Point selle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t47",
+      "mode": "text-only",
+      "reason": "Le critère « Hessienne indéfinie et point selle » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d49",
+      "mode": "text-only",
+      "reason": "Le critère « Coercivité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t48",
+      "mode": "text-only",
+      "reason": "Le critère « Minimum d’une fonction continue et coercive » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t49",
+      "mode": "text-only",
+      "reason": "Le critère « Minimum d’une fonction propre, sci et coercive » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d50",
+      "mode": "text-only",
+      "reason": "Le critère « Problème convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t50",
+      "mode": "text-only",
+      "reason": "Le critère « Un minimum local convexe est global » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t51",
+      "mode": "text-only",
+      "reason": "Le critère « Ensemble des minimiseurs et unicité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-c8",
+      "mode": "text-only",
+      "reason": "Le critère « Existence et unicité sous convexité forte » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d51",
+      "mode": "static",
+      "reason": "Dans un problème de distance, le gradient de descente est dirigé hors de l’ensemble au point optimal.",
+      "figures": [
+        "cours-fig-projection"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t52",
+      "mode": "text-only",
+      "reason": "Le critère « Optimalité sur un convexe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d52",
+      "mode": "text-only",
+      "reason": "Le critère « Gradient lipschitzien et fonction L-régulière » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-l3",
+      "mode": "text-only",
+      "reason": "Le critère « Lemme de descente » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t53",
+      "mode": "text-only",
+      "reason": "Le critère « Erreur en valeur, erreur en position et gradient » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p25",
+      "mode": "text-only",
+      "reason": "Le critère « La face des solutions optimales » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-t54",
+      "mode": "text-only",
+      "reason": "Le critère « Existence et unicité de la projection » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-d53",
+      "mode": "static",
+      "reason": "Le dessin rend visibles le point le plus proche et l’angle obtus avec les directions admissibles.",
+      "figures": [
+        "cours-fig-projection"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t55",
+      "mode": "static",
+      "reason": "La condition scalaire correspond à l’angle entre le rayon extérieur et tout segment admissible.",
+      "figures": [
+        "cours-fig-projection"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    },
+    {
+      "concept": "cours-t56",
+      "mode": "text-only",
+      "reason": "Le critère « Cocoercivité et non-expansivité » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-p26",
+      "mode": "text-only",
+      "reason": "Le critère « Stationnarité comme équation de point fixe » se lit directement dans les formules et les quantificateurs; un dessin particulier ne couvrirait pas ses cas généraux."
+    },
+    {
+      "concept": "cours-projected-gradient",
+      "mode": "static",
+      "reason": "Un pas exact puis sa projection sur un intervalle montrent les deux opérations et le maintien de l’admissibilité.",
+      "figures": [
+        "cours-fig-projected-step"
+      ],
+      "provenance": "Modèle géométrique exact ajouté pour cette fiche, non reproduit du polycopié."
+    }
+  ]
+}

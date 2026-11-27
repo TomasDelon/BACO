@@ -1,0 +1,2756 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-27",
+  "reviewer": "independent question-component agent",
+  "authorship_separation": "The practice and hint author is a separate agent. This reviewer independently reconstructed all answers and compared every hint with the exact canonical question and solution.",
+  "status": "passed after corrections",
+  "files_reviewed": {
+    "content/learning/paths.json": "88f9d268964fae1fa33eec55f87f6da0b4e103fb8e5be7cf5423c61f942a3833",
+    "content/learning/hints.json": "9400b6cb3dd3efc522fad5f5cc7b6b86a9cf2c0174a7627a26b3205b0ccb31ab",
+    "authoring/adaptive/modules.py": "e58965a8461287528525a077a85f9032c2f96174e28d586f6a8248b367c391bf",
+    "authoring/adaptive/hints.py": "1c5165693c973c128e4eff84662f2c837550722e735e1cd6b967a781d496c8c8",
+    "authoring/adaptive/metadata.py": "74b981c6ac22b00fd94579de084589526a472c1bbfc3128343d0df6952404df9",
+    "authoring/adaptive/build.py": "3bd4e146e7b1177f29ed591ea2e1cdcedf0c70c59e0f432beebf3c4bd8191973"
+  },
+  "scope": {
+    "practice_activities": 120,
+    "modules": 24,
+    "question_hint_packs": 126,
+    "individual_hints": 378,
+    "independently_checked_numeric_vectors": 29,
+    "independently_checked_choice_keys": 23,
+    "exact_source_refs_verified": 243,
+    "unique_complexity_rationales": 120,
+    "numeric_input_targets": 29,
+    "answer_only_figures_visually_inspected": 3
+  },
+  "method": [
+    "Read every activity front, correction, rubric, answer specification and prerequisites.",
+    "Reconstructed each mathematical result independently, including boundary cases and counterexamples.",
+    "Recomputed every numerical key and independently selected every multiple-choice key.",
+    "Read all 126 canonical front/back block sets and compared their 378 hint stages for direction, hypotheses and stopping cases.",
+    "Reread every repaired passage and checked exact source references, digests and unchanged baseline content.",
+    "Visually inspected the three reused SVGs after rendering; checked that they occur only in answers."
+  ],
+  "limitations": [
+    "Numeric checks verify only requested final numerical entries. They do not verify a learner proof or derivation.",
+    "Choice checks verify the selected option only. Reasoning remains a separate learner assessment.",
+    "Intrinsic complexity classes and study durations are authored pedagogical judgments, not experimentally calibrated constants.",
+    "This report establishes a review against the hashes listed here. Later substantive source changes require renewed review.",
+    "Browser rendering and behavioral validation are separate evidence; the parent reports an actual remote Chrome pass for the question component."
+  ],
+  "preserved_canonical_content": [
+    {
+      "path": "content/cours.json",
+      "sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/td1.json",
+      "sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/td2.json",
+      "sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/td3.json",
+      "sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/td4.json",
+      "sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/td5.json",
+      "sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/learning/catalog.json",
+      "sha256": "06d8280bc10ee086a56c5c5c263e12d717107f9421ab6199798d9b04f1b3844a",
+      "comparison": "byte-identical to installed baseline"
+    },
+    {
+      "path": "content/learning/questions.json",
+      "sha256": "94c92b9333a59592979120b4973f1c020e6b7be4da30602f3db24adbb2fa5c65",
+      "comparison": "byte-identical to installed baseline"
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "A01",
+      "area": "French learner text",
+      "finding": "Four matrix-calculus rubrics were in English.",
+      "verified_resolution": "Translate the learner-visible rubrics into French.",
+      "status": "resolved"
+    },
+    {
+      "id": "A02",
+      "area": "Standalone dual convention",
+      "finding": "Four dual exercises relied on an omitted or relative sign convention.",
+      "verified_resolution": "State the >=0 convention in every independently presented front.",
+      "status": "resolved"
+    },
+    {
+      "id": "A03",
+      "area": "Dual source fidelity",
+      "finding": "General cone course anchors did not contain the actual dual definition.",
+      "verified_resolution": "Add the exact TD2 exercise 12 definition and relevant correction references.",
+      "status": "resolved"
+    },
+    {
+      "id": "A04",
+      "area": "Step optimization objective",
+      "finding": "The best constant step did not specify the minimized contraction quantity.",
+      "verified_resolution": "Explicitly minimize the worst-case spectral contraction factor and cite TD5 exercise 4.",
+      "status": "resolved"
+    },
+    {
+      "id": "A05",
+      "area": "Ambient spaces",
+      "finding": "The affine-system and abstract separation tasks omitted dimensions in standalone form.",
+      "verified_resolution": "Supply A, b, p dimensions and C subset of R^n where required.",
+      "status": "resolved"
+    },
+    {
+      "id": "A06",
+      "area": "Prerequisite order",
+      "finding": "An early convex-set example invoked a later Hessian/epigraph criterion.",
+      "verified_resolution": "Replace it with the direct reciprocal convex-combination identity.",
+      "status": "resolved"
+    },
+    {
+      "id": "A07",
+      "area": "Exact theorem support",
+      "finding": "Several derivative, strictness, extended-value and lower-limit arguments needed more precise theorem anchors.",
+      "verified_resolution": "Add exact course/TD source refs and module prerequisite dependencies without modifying the original catalog.",
+      "status": "resolved"
+    },
+    {
+      "id": "A08",
+      "area": "Affine-image logical strength",
+      "finding": "The explanation could be read as claiming affine maps are necessary to preserve convexity.",
+      "verified_resolution": "State the theorem guarantees preservation for affine maps and does not apply to arbitrary maps.",
+      "status": "resolved"
+    },
+    {
+      "id": "A09",
+      "area": "Student mathematical typography",
+      "finding": "Early hint packs contained raw mathematical notation outside math delimiters.",
+      "verified_resolution": "Render nontrivial notation as standard inline LaTeX without changing its meaning.",
+      "status": "resolved"
+    },
+    {
+      "id": "H01",
+      "area": "Rank wording",
+      "finding": "A warning conflated column rank with full column rank.",
+      "verified_resolution": "Name the actual mistaken dimension k versus the required row rank n.",
+      "status": "resolved"
+    },
+    {
+      "id": "H02",
+      "area": "Ball boundary",
+      "finding": "The Apollonius hint spoke of ball interior/exterior without the retained equality boundary.",
+      "verified_resolution": "Name a closed ball or the exterior of an open ball, with boundary included.",
+      "status": "resolved"
+    },
+    {
+      "id": "H03",
+      "area": "Scalar restriction",
+      "finding": "The n-dimensional integral hint wrote h=f-ell but then used one-dimensional intervals.",
+      "verified_resolution": "Define the scalar restriction phi(s)=f(u+s(v-u)), then h=phi-ell.",
+      "status": "resolved"
+    },
+    {
+      "id": "H04",
+      "area": "Compactness conclusion",
+      "finding": "A hint said a minimizing sequence has a limit.",
+      "verified_resolution": "Use a convergent subsequence and the lower-semicontinuity inequality.",
+      "status": "resolved"
+    },
+    {
+      "id": "H05",
+      "area": "Exercise notation",
+      "finding": "The polynomial p was called f in its second hint pack.",
+      "verified_resolution": "Use the same symbol p as the canonical exercise.",
+      "status": "resolved"
+    },
+    {
+      "id": "H06",
+      "area": "Efficient proof guidance",
+      "finding": "The final composite-optimality hint named an unclear alternative to the mean-value theorem.",
+      "verified_resolution": "Give the mean-value theorem on the scalar segment restriction directly.",
+      "status": "resolved"
+    }
+  ],
+  "open_findings": [],
+  "activities": [
+    {
+      "activity_id": "practice:norms:worked",
+      "semantic_sha256": "712273a1e8dce58dbd8cb280b3db34b4dca7267d8feaef256d417daafeb72301",
+      "result": "pass",
+      "independent_reconstruction": "The map T=diag(2,1) is linear and injective, so composing its image with the Euclidean norm gives separation, absolute homogeneity and the triangle inequality.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:norms:guided",
+      "semantic_sha256": "0e2e0ee3a00618e12d3d65ff357605f0d70cb6fe8f405d729a2b7b1cf2cdcbfa",
+      "result": "pass",
+      "independent_reconstruction": "Positive lambda gives an injective weighted Euclidean map; lambda=0 fails separation and lambda<0 produces a negative radicand at (0,1). Thus exactly lambda>0 works.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:norms:independent-1",
+      "semantic_sha256": "ac354c77ac60a4302d54a0354b0ceebb0ac312f405eed4ea14e4e4a458fc01dd",
+      "result": "pass",
+      "independent_reconstruction": "At (-3,4), sqrt(9+16)=5 and max(3,4)=4. The general infinity-to-Euclidean inequality follows because each coordinate square is bounded by the sum of squares.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:norms:independent-2",
+      "semantic_sha256": "dd2433b2a41e8eef3f7af5a499758a9c41b4da55b9ee8ce97926233cd230ed5a",
+      "result": "pass",
+      "independent_reconstruction": "For diag(2,3), the squared image norm is 4x^2+9y^2, at most 9(x^2+y^2), and e2 attains equality. The Euclidean operator norm is 3.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:norms:transfer",
+      "semantic_sha256": "2edfeda959242f6c972b1bdb8471f72d4e5a208a84aa15b26861569c8a5e5db2",
+      "result": "pass",
+      "independent_reconstruction": "Q(2z)=4Q(z) for Q=x^2+y^2, whereas a norm must give 2Q(z). Any nonzero z disproves degree-one homogeneity.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:topology:worked",
+      "semantic_sha256": "0cd862a2e24a6b2517d61d8da5cc7343cd8a3d1da570d69177291152fd26e5c1",
+      "result": "pass",
+      "independent_reconstruction": "The ellipse sublevel is the inverse image of a closed ray under a continuous polynomial; x^2+y^2 is bounded by 4 on it. Finite-dimensional closed and bounded implies compact.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:topology:guided",
+      "semantic_sha256": "0182589fb6226632f0bfbb2d02ba92f71e0b07b33fa79b9b03827c7e5c6322c8",
+      "result": "pass",
+      "independent_reconstruction": "The points (1-1/k,0), for k>=2, belong to the open unit ball and approach the excluded boundary point (1,0). This proves nonclosure and hence noncompactness.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:topology:independent-1",
+      "semantic_sha256": "fb2e17e27ad24a545673ba58a6134a31feab3d0e4ad82573b8ec4336f4d70c9b",
+      "result": "pass",
+      "independent_reconstruction": "The even subsequence of (-1)^k+1/k tends to 1 and the odd subsequence tends to -1; all sufficiently late terms lie above -1. The lower limit is -1.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:topology:independent-2",
+      "semantic_sha256": "8830840e8a854cb99a268b2e039804ceb4ce161c1a297a86a3c5857f2285d759",
+      "result": "pass",
+      "independent_reconstruction": "The set xy=1 is a closed polynomial level set. The points (k,1/k) prove unboundedness, so it is not compact.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:topology:transfer",
+      "semantic_sha256": "e67fda9407065c0ed793b5ad818b94b1004859618380f41d53ace137bcd13868",
+      "result": "pass",
+      "independent_reconstruction": "The first-coordinate projection of xy=1 is R without 0. The sequence 1/k converges to the excluded 0, disproving preservation of closedness by arbitrary continuous maps.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:differentiate:worked",
+      "semantic_sha256": "c5a6deb85f3d1c9b7f6dfab9b09e8e5654d193bc1a34e0c88004cc0156ed3bf7",
+      "result": "pass",
+      "independent_reconstruction": "For x^2+3xy+2y^2, the linear part of the increment is (2x+3y)h+(3x+4y)k and the remainder is h^2+3hk+2k^2, which is little-o of the increment norm.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:differentiate:guided",
+      "semantic_sha256": "6d52c2d6621fbcf12c030bac47ca40d4a13ce881a2ce2136dfa22de510b7ae7d",
+      "result": "pass",
+      "independent_reconstruction": "Differentiating (2x-1)^2+(y+1)^2 gives (8x-4,2y+2), hence (4,2) at (1,0). The chain factor 2 in the first coordinate is necessary.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:differentiate:independent-1",
+      "semantic_sha256": "eda389efbd33c4907f72a7402a503d286c43a6f7a879815c15809c519c88d3b2",
+      "result": "pass",
+      "independent_reconstruction": "For x^2+xy+3y^2, the gradient is (2x+y,x+6y), giving (1,-5) at (1,-1).",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:differentiate:independent-2",
+      "semantic_sha256": "31c374a8821160ccdad0d06b5045897ded50c098b5ac59b114441f502c5d63d6",
+      "result": "pass",
+      "independent_reconstruction": "The derivative of exp(2x-y) is exp(2x-y)(2,-1); at the origin it is (2,-1).",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:differentiate:transfer",
+      "semantic_sha256": "ddac96a892ea0bd45c2599400fffc94fbea7bb6a885b2da5d3d433a0180510ef",
+      "result": "pass",
+      "independent_reconstruction": "At zero, the difference quotient of absolute value has right limit 1 and left limit -1. Continuity and minimality do not establish differentiability.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:worked",
+      "semantic_sha256": "69aeb3648d1feda3ec7da8b5678606cc6c007eb0e4c249b8507d058da6656a07",
+      "result": "pass",
+      "independent_reconstruction": "For F=(x+y,x^2+y), F(1,2)=(3,3), JF=[[1,1],[2,1]] and Jg(F(1,2))=(6,1), so the chain product is (8,7).",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:guided",
+      "semantic_sha256": "ee2522b1a1b1af674621ba4ea966e3ef79c66bcede47698335ae75b294fd6c32",
+      "result": "pass",
+      "independent_reconstruction": "F:R^3 to R^2 has a 2 by 3 Jacobian; G:R^2 to R^4 has a 4 by 2 Jacobian. The composition therefore has a 4 by 3 Jacobian in the order JG(F(x)) JF(x).",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:independent-1",
+      "semantic_sha256": "4eda3c3927bcbb31ef66313c07722c0f1f2d9b4d2e1ed2a9cbd02af116a388aa",
+      "result": "pass",
+      "independent_reconstruction": "With F=(x-y,xy) and g=u+2v, the composition is x-y+2xy, whose gradient at (2,1) is (1+2, -1+4)=(3,3). This also verifies the matrix-chain computation.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:independent-2",
+      "semantic_sha256": "47d65df7c2a9df1fd464b72ea21b14d2bd1aa81388a8b279a350b31d57aeddd7",
+      "result": "pass",
+      "independent_reconstruction": "For t^2 exp(t), the product rule gives exp(t)(2t+t^2). At t=1 the derivative is 3e, so the requested coefficient is 3.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:transfer",
+      "semantic_sha256": "9f785fa7fbc22bf20360175ad5a5ec17b664a976e242d97632a78c5cf38c8689",
+      "result": "pass",
+      "independent_reconstruction": "Only JG(F(x)) JF(x) uses the correct image point and dimension-compatible order. The other choices fail one or both requirements.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:worked",
+      "semantic_sha256": "f252ddff861a3bf31bc791660b8d1f175134e287c50064cdb60a5a18ff894d67",
+      "result": "pass",
+      "independent_reconstruction": "For a nonsymmetric matrix, the derivative of x^T A x is (A+A^T)x. With A=[[1,2],[0,3]], the value at (1,1) is (4,8); replacing this by 2Ax would be wrong.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:guided",
+      "semantic_sha256": "32df3ccfa20620059f2f262a76bfd7bee32afd15a7392be725cf5800e3f8a41e",
+      "result": "pass",
+      "independent_reconstruction": "Half of (x-1)^2+(2x-3)^2 has derivative 5x-7 and positive second derivative 5. Its unique minimizer is 7/5.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:independent-1",
+      "semantic_sha256": "a92fb52547d10e46f54d95f6cf68382e7a5f64c08e4676f160720e0581815e7b",
+      "result": "pass",
+      "independent_reconstruction": "For 2x^2+4xy+5y^2, the gradient at (1,-1) is (0,-6). The Hessian [[4,4],[4,10]] has quadratic form 4(u+v)^2+6v^2, strictly positive off zero.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:independent-2",
+      "semantic_sha256": "19f41701b666d12cccd9741edb024652b17795427d05121f641a7cdc05a7713c",
+      "result": "pass",
+      "independent_reconstruction": "The expression 2y^2-8y equals 2(y-2)^2-8. Every (x,2) minimizes it and the minimum is -8; no restriction on x should be inferred.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:transfer",
+      "semantic_sha256": "dbf692d717e11426b530dfcd6e58898acfcc40b0afc4ac6502367e0ade12a59e",
+      "result": "pass",
+      "independent_reconstruction": "For y^2+x, the Hessian is positive semidefinite, but f(-k,0)=-k. Convexity alone does not imply lower boundedness, coercivity or a minimizer.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:spectral-sign:worked",
+      "semantic_sha256": "0968e0587b6ca42b4be49623396a9e36eca5fe5fae703fae99125a5d7678ff9a",
+      "result": "pass",
+      "independent_reconstruction": "The symmetric matrix [[2,-1],[-1,2]] has eigenvalues 1 and 3 and is positive definite despite negative off-diagonal entries.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:spectral-sign:guided",
+      "semantic_sha256": "29223c79252f18110baf7934a706c1046eeceb15b352cf69d39efb51a11933dd",
+      "result": "pass",
+      "independent_reconstruction": "For [[a,1],[1,2]], positive definiteness is equivalent to a>0 and 2a-1>0, hence exactly a>1/2.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:spectral-sign:independent-1",
+      "semantic_sha256": "4e335752f9be2cbf295f6d434359b3c18fefc0486cda45dfa4717f0d4ecffdac",
+      "result": "pass",
+      "independent_reconstruction": "The characteristic polynomial of [[3,1],[1,3]] is (3-lambda)^2-1, giving eigenvalues 2 and 4.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:spectral-sign:independent-2",
+      "semantic_sha256": "a74c45bfaf7c5bef52dfffad7819e7d1682b241160562a3dac3c93088c291262",
+      "result": "pass",
+      "independent_reconstruction": "For diag(-1,0,2), e1 and e3 give strictly negative and positive quadratic values respectively. A zero eigenvalue does not prevent indefiniteness.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:spectral-sign:transfer",
+      "semantic_sha256": "eb3983b52f1fba1cabfc000e0ab198197a13ab2e2a2cd61b4fbc85461a96d627",
+      "result": "pass",
+      "independent_reconstruction": "The matrix diag(0,-1) has nonnegative leading principal determinants 0 and 0, yet e2 has negative quadratic value. Nonnegative leading minors do not characterize positive semidefiniteness.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:affine-geometry:worked",
+      "semantic_sha256": "278fb424ae3100de4643989975318bf5f5ddd24ef2853b76553145b5f050babd",
+      "result": "pass",
+      "independent_reconstruction": "The point (3,0) satisfies x+2y=3 and the null direction is (-2,1). Every solution is uniquely of the displayed affine-line form.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:affine-geometry:guided",
+      "semantic_sha256": "e1f032cd0799dd363f264b19913c1abd21e02e018447a1ba2f66156617f3c08a",
+      "result": "pass",
+      "independent_reconstruction": "Assuming Ap=b with A in R^(m by n), subtracting Ap from Ax proves Ax=b iff A(x-p)=0 iff x-p belongs to ker A. Existence of p is essential.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:affine-geometry:independent-1",
+      "semantic_sha256": "9912f6405109fb77656ce8517fee8f6aa0f32962a55a06887b53c00fa1ec9651",
+      "result": "pass",
+      "independent_reconstruction": "The vector (2,0,-1) solves x-y=2 and x+z=1. The common kernel is spanned by (1,1,-1), so the third proposed parametrization is the correct one.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:affine-geometry:independent-2",
+      "semantic_sha256": "c8ff77e0b56268b48f2005ac9a3516a0d5e82d20daff924c8975e951d7451415",
+      "result": "pass",
+      "independent_reconstruction": "The affine hull of (1,0) and (0,1) is the entire line x+y=1; the convex hull imposes weights in [0,1], hence gives only its segment.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:affine-geometry:transfer",
+      "semantic_sha256": "f3aea944e5b139fc06a98f6b94dc94eb92288785c025b3c20fbe97458d2feaf9",
+      "result": "pass",
+      "independent_reconstruction": "The system with A=0 and b nonzero is inconsistent, so no particular point p exists. A translate p+ker A is always nonempty and cannot describe this solution set.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:convex-sets:worked",
+      "semantic_sha256": "423898ee2a76ac3733dabb63e09657a4903e0cae9d6172c6b9ae371418f779ce",
+      "result": "pass",
+      "independent_reconstruction": "Nonnegative coordinates and the upper bound on their sum are preserved by each convex combination. This directly proves the triangle is convex.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:convex-sets:guided",
+      "semantic_sha256": "4999cd511ef52bf70faaf1d80dea47f44c04999bc7807aafca3c3acc50ab8832",
+      "result": "pass",
+      "independent_reconstruction": "Both e1 and -e1 belong to the exterior-of-unit-ball example, while their midpoint is zero and does not. The midpoint test is sufficient to disprove convexity.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-sets:independent-1",
+      "semantic_sha256": "fc3ab02130fa25af9aee562986c9bcee1c19aaf44613d5b4e641d1f96ba09668",
+      "result": "pass",
+      "independent_reconstruction": "For the epigraph of absolute value, the triangle inequality and positive homogeneity give |(1-t)x+ty| <= (1-t)|x|+t|y|, which is at most the interpolated height.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-sets:independent-2",
+      "semantic_sha256": "f614d4d1a36a4d5aea156017b02444c52496a2e3baaf6dff4f416e913f20a826",
+      "result": "pass",
+      "independent_reconstruction": "For a,b>0 and s=(1-t)a+tb, (1-t)/a+t/b-1/s=t(1-t)(a-b)^2/(abs)>=0. This proves convexity of y>=1/x on x>0 directly from the definition, without a forward Hessian dependency.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-sets:transfer",
+      "semantic_sha256": "207b2f3507995b2a04707fd825e23df50ad7db1317b46c7084de59c0d7f605c1",
+      "result": "pass",
+      "independent_reconstruction": "The parabola image of the convex set R contains (-1,1) and (1,1), but not their midpoint (0,1). The affine-image theorem cannot be extended to arbitrary maps.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-hull:worked",
+      "semantic_sha256": "ddd3fd2ef25eaffc739e5ad67b2596a749d01003677b769e726445e0054b3cbb",
+      "result": "pass",
+      "independent_reconstruction": "For the triangle with vertices (0,0),(2,0),(0,2), the barycentric weights are 1-(x+y)/2, x/2 and y/2. They are nonnegative exactly on x>=0,y>=0,x+y<=2.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:convex-hull:guided",
+      "semantic_sha256": "863fe7c353c669881885e3d33b6520a2b13782f9e5ee0e4c4ca526d579dbc732",
+      "result": "pass",
+      "independent_reconstruction": "At (1/2,1), the weights in the given vertex order are 1/4,1/4,1/2; they sum to one and reproduce both coordinates.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:convex-hull:independent-1",
+      "semantic_sha256": "520cc8c68632b74be252d6254f31fd64e0ffb370e78eba1a86dd50625ebc4848",
+      "result": "pass",
+      "independent_reconstruction": "For the rectangle with corners (+/-1,+/-2), products of the one-dimensional interval weights are nonnegative, sum to one and reproduce (x,y). The converse follows from the coordinate bounds.",
+      "complexity": 4,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-hull:independent-2",
+      "semantic_sha256": "a79bb8d18b054ec201982ab9e67512d6b30ba1e067cb250c60fa7ab02fc37197",
+      "result": "pass",
+      "independent_reconstruction": "The point (1,1) in the triangle with axis intercepts 3 has the three barycentric weights 1/3,1/3,1/3.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:convex-hull:transfer",
+      "semantic_sha256": "5316adc48c635bc64e06e475cba7a22189e46d8e706964ced2818bc978bfc021",
+      "result": "pass",
+      "independent_reconstruction": "With S={-1} and T={1}, Conv(S union T) is [-1,1], whereas Conv(S) union Conv(T) has only the endpoints. This disproves distribution over union.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:cones:worked",
+      "semantic_sha256": "9c6226015d2eb9dbd60868e5e93dfaad073586089d8cadcf51177dfc783b9a19",
+      "result": "pass",
+      "independent_reconstruction": "The nonnegative quadrant is stable under nonnegative scaling and convex combinations; it is closed as an intersection of two closed half-spaces.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:cones:guided",
+      "semantic_sha256": "9851f5d80c6630165e93a5b5d3451145fa7d28c90f7a9a3683253fc079f226f8",
+      "result": "pass",
+      "independent_reconstruction": "A point with x>=0,y>=x decomposes as x(1,1)+(y-x)(0,1), with both coefficients nonnegative. The reverse inclusion follows by reading coordinates.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:cones:independent-1",
+      "semantic_sha256": "49e832a730d775067e949eb4e949122c99b7afe89b91b966688bdc10b377dfbb",
+      "result": "pass",
+      "independent_reconstruction": "The inequality x+2y>=0 is homogeneous and linear, so its half-space is a closed convex cone containing zero.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:cones:independent-2",
+      "semantic_sha256": "3da50d6678a9976732a028f75c2eb95a889ae01470da53f3d9e94a602d53300a",
+      "result": "pass",
+      "independent_reconstruction": "Under the stated convention allowing scaling by zero, the strictly positive quadrant is not a cone because zero is missing. It is nevertheless convex.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:cones:transfer",
+      "semantic_sha256": "839563e5b10fce91ae4cbd6b7210cd2bea7ec7a279cdd138d9a09aa58d110fda",
+      "result": "pass",
+      "independent_reconstruction": "The union of the two nonnegative coordinate rays is stable under nonnegative scaling, but the midpoint of (1,0) and (0,1) lies on neither ray.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:extreme-points:worked",
+      "semantic_sha256": "cf1a427f76948eb9133b65c52fb54b4b571a06c8b27db50f88d2c26a889a198c",
+      "result": "pass",
+      "independent_reconstruction": "If the corner (1,1) of [-1,1]^2 is a strict convex combination, each coordinate upper bound forces both endpoints to have both coordinates 1. This proves extremality.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:extreme-points:guided",
+      "semantic_sha256": "98fc40b5893bfea101732237e351bf1ee74b99927fc10abad9ef4773f89cb3ff",
+      "result": "pass",
+      "independent_reconstruction": "The point (0,1) is the midpoint of (-1,1) and (1,1), two distinct points of the square, so it is not extreme.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extreme-points:independent-1",
+      "semantic_sha256": "437681d076ef26c3d50154a6612ef80c93bb60230bf50108faf5073721e6f34f",
+      "result": "pass",
+      "independent_reconstruction": "The triangle has exactly its three vertices as extreme points. A nonvertex has at least two positive barycentric weights, which can be perturbed oppositely to construct a nontrivial segment.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:extreme-points:independent-2",
+      "semantic_sha256": "62e3e2efa4b1be00286a7eedaf0f6734f1ef6a07da1f3223e24e23c8b912a445",
+      "result": "pass",
+      "independent_reconstruction": "If (1,0) is a strict convex combination in the unit disk, the bound on the first coordinate forces each first coordinate to be 1, and the disk bound forces each second coordinate to be 0.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extreme-points:transfer",
+      "semantic_sha256": "1b797ae57bc6a736883840c7bc8162df39504c653500d696c6efad6d1b68bee8",
+      "result": "pass",
+      "independent_reconstruction": "A midpoint of a square side is a boundary point with a nontrivial segment decomposition. Boundary membership does not imply extremality.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:convex-functions:worked",
+      "semantic_sha256": "03b187f24e93000f956d8c641517b8120d21a29eb53856a46ec3ae1bf51564f6",
+      "result": "pass",
+      "independent_reconstruction": "Absolute value equals max(x,-x), the pointwise maximum of two affine convex functions, so it is convex.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:convex-functions:guided",
+      "semantic_sha256": "c40973ce12997f181d029890b117c374b7df674f600db976e2a3690a704fd5e5",
+      "result": "pass",
+      "independent_reconstruction": "Both exp(x) and x^2 are known convex functions, so the sum theorem establishes convexity first. The requested confirmation exp(x)+2>0 then uses the explicitly added Hessian and strict-convexity prerequisites.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-functions:independent-1",
+      "semantic_sha256": "a402b983037424d4d5480f5d7c876dfbe098b17863f6b232350967a18ad00d65",
+      "result": "pass",
+      "independent_reconstruction": "The affine pieces 2x+1 and -x+2 meet at x=1/3. The active slope changes from -1 to 2, so the maximum is convex and nondifferentiable at the joining point.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-functions:independent-2",
+      "semantic_sha256": "e0802778247d29ca1b6ddfa4fbe58a1223faae260555dbdbb1e7b3f59c3f3999",
+      "result": "pass",
+      "independent_reconstruction": "For log(1+exp(x)), the first derivative is exp(x)/(1+exp(x)), and the second is exp(x)/(1+exp(x))^2>0. The global real domain is open and convex.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:convex-functions:transfer",
+      "semantic_sha256": "0d3c30c118b650b8876c8c513c3d2f4889e5f90f1d1913c68be2fea74f4c90e8",
+      "result": "pass",
+      "independent_reconstruction": "The convex inner function x^2 and convex decreasing affine outer function -t compose to -x^2, which is nonconvex. Monotonicity of the outer function matters.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:differential-convexity:worked",
+      "semantic_sha256": "ae8abbdb0f07394367d6e23b0e75b2e0e98dce19e5ec27c1472951aba35b6452",
+      "result": "pass",
+      "independent_reconstruction": "The Hessian of x^2+2xy+2y^2 is [[2,2],[2,4]], with quadratic form 2(u+v)^2+2v^2. It is positive definite on the open convex domain R^2.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:differential-convexity:guided",
+      "semantic_sha256": "8d75ca04414ef611da021a6925b111bbc23bd50e54a4f18dd741dc9101ae952f",
+      "result": "pass",
+      "independent_reconstruction": "The second derivative of x^4 is 12x^2, so it is convex even though curvature vanishes at zero. The strictly increasing derivative 4x^3 supplies the separate strict-convexity argument.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:differential-convexity:independent-1",
+      "semantic_sha256": "3e9042477986b0049b4fcb268065f8eecb3c8fc27bfe87badafc3614f06718aa",
+      "result": "pass",
+      "independent_reconstruction": "The function (x-y)^2 has a positive-semidefinite Hessian, but is constant on the diagonal. This gives convexity and an explicit failure of strict convexity.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:differential-convexity:independent-2",
+      "semantic_sha256": "8d725615140701a2290b5658418238908ff7429fa8fa6325790104c9e912f8c1",
+      "result": "pass",
+      "independent_reconstruction": "For exp(x)+y^2, diag(exp(x),2) is positive definite at each point. No positive uniform lower bound exists because exp(x) tends to zero as x tends to minus infinity.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:differential-convexity:transfer",
+      "semantic_sha256": "e1a8b700883036f33c46399dd4385c919e7e2e76ed179dc846b0ce45ada8985e",
+      "result": "pass",
+      "independent_reconstruction": "The standard Hessian equivalence being used is for a C^2 function on an open convex domain. Arbitrary or merely bounded domains do not satisfy that theorem.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:worked",
+      "semantic_sha256": "fc567e1058b096947fc48b55f389f0db88e370a526ff484008d1d472f0e6285c",
+      "result": "pass",
+      "independent_reconstruction": "The derivative 4x^3 is strictly increasing, hence x^4 is strictly convex. Its Hessian is zero at zero, excluding every positive global strong-convexity modulus.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:guided",
+      "semantic_sha256": "9ad0a5866b7b0232ad807ba1fca55b556e58d22264bf80c1179b3ffb402ef104",
+      "result": "pass",
+      "independent_reconstruction": "For half x^T diag(2,5) x, the Hessian is diag(2,5). Its smallest eigenvalue is 2, which is the largest possible strong-convexity modulus.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:independent-1",
+      "semantic_sha256": "9f61faa4acb5a5c8ef4cf34d7f4eb054150b8396ec18041ef25bd849606fae93",
+      "result": "pass",
+      "independent_reconstruction": "The curvature of x^2+exp(x) is 2+exp(x)>2 with infimum 2 as x tends to minus infinity. Thus modulus 2 is valid and no larger uniform modulus is.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:independent-2",
+      "semantic_sha256": "8b0516e9ef794d9c99f5a40e24232c333b21a561c0ebee00dab61a41fc2afaaf",
+      "result": "pass",
+      "independent_reconstruction": "The second derivative of sqrt(1+x^2) is (1+x^2)^(-3/2), positive everywhere and tending to zero at infinity. It is strictly convex but not strongly convex globally.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:transfer",
+      "semantic_sha256": "80d3a86a05c877432e1e4b2e8afa4550f72629903aec3efb14df64f7cfe44585",
+      "result": "pass",
+      "independent_reconstruction": "The strictly convex function exp(x) has infimum zero but no real minimizer. Strict convexity guarantees at most one minimizer, not existence.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:quasiconvexity:worked",
+      "semantic_sha256": "1aa5569ff04269a73a9a758c31e084623e00a34e0b479c60d61a4660179976b1",
+      "result": "pass",
+      "independent_reconstruction": "The increasing function x^3 has interval sublevels, proving quasiconvexity. Its second derivative 6x is negative for x<0, so it is not convex on R.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:quasiconvexity:guided",
+      "semantic_sha256": "7b1a1158577ede6fa361473c25efa715972106e595583d58e8057370de1be8a5",
+      "result": "pass",
+      "independent_reconstruction": "For -x^2, the sublevel at -1 is (-infinity,-1] union [1,infinity). Its midpoint counterexample disproves quasiconvexity.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:quasiconvexity:independent-1",
+      "semantic_sha256": "b76dc307f6f23f2ba7e1d7b1407b8d27887fbbc9941a4b1c0066b16645f0281c",
+      "result": "pass",
+      "independent_reconstruction": "The sublevel of |x| is empty for a<0 and [-a,a] for a>=0. Both are convex, including the boundary case a=0.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:quasiconvexity:independent-2",
+      "semantic_sha256": "98d2e780232bf4e8278afc8b18fb5da7e492b1def449f3eaf0834e4cbfc8577e",
+      "result": "pass",
+      "independent_reconstruction": "On its domain x>0, the sublevels of log(x) are (0,exp(a)], which are intervals. Its negative second derivative excludes convexity.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:quasiconvexity:transfer",
+      "semantic_sha256": "8f3c2b55e2ba6968fc5f843f5fccbe23812995205f49f417453822a585c3437d",
+      "result": "pass",
+      "independent_reconstruction": "The sum x^3-(x+1)^3 equals -3x^2-3x-1. It takes value -1 at -1 and 0, but -1/4 at their midpoint, which disproves quasiconvexity of the sum.",
+      "complexity": 4,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extended-functions:worked",
+      "semantic_sha256": "fece1b68bfd0e1ae527877561ef9b5e9a74d125a0af73d57908af910abbd7ac0",
+      "result": "pass",
+      "independent_reconstruction": "The indicator of [0,1] is proper, convex and lower semicontinuous. Its epigraph is the closed convex product [0,1] times [0,infinity).",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:extended-functions:guided",
+      "semantic_sha256": "b98ddf70c2e93b2286209820e92299a79ba8bc8c27e8f8bf23fc26f48d226ef2",
+      "result": "pass",
+      "independent_reconstruction": "For the indicator of (0,1), the sequence 1/k for k>=2 has value zero and converges to zero, where the value is infinity. This violates lower semicontinuity.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extended-functions:independent-1",
+      "semantic_sha256": "a48254ce4b598e2bbc85335089c374e4326cfdabc92f974ff3cb3d527258e548",
+      "result": "pass",
+      "independent_reconstruction": "The extension of x^2 by infinity outside x>=0 has epigraph {(x,t): x>=0,t>=x^2}, a closed convex set; it is finite at zero and never minus infinity.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extended-functions:independent-2",
+      "semantic_sha256": "71e79f48a61208061791727c268a249ce45345050a68a2459b964d056f718dda",
+      "result": "pass",
+      "independent_reconstruction": "The extension of 1/x on x>0 by infinity elsewhere is lower semicontinuous, including at zero because values from the right tend to infinity. Its effective domain is not closed.",
+      "complexity": 4,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:extended-functions:transfer",
+      "semantic_sha256": "10ed0c3ae10267c962fe24e0bef758019952c7f950dd2a9a444224244645d67f",
+      "result": "pass",
+      "independent_reconstruction": "The indicator of {0} is finite at one point and never minus infinity, hence proper. The constant plus-infinity and minus-infinity functions fail different parts of properness.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:inequalities:worked",
+      "semantic_sha256": "ce21b352530c3d7f7c8d65db4b83bbf4715442e2b8563ca2a97fcb74af25f753",
+      "result": "pass",
+      "independent_reconstruction": "Applying Jensen to the square function with three weights 1/3 yields the stated mean-square inequality; all weights are nonnegative and sum to one.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:inequalities:guided",
+      "semantic_sha256": "95834ea1ad0f50076e20dd763c9669e8df10bb25d5030d45745facb7ad236671",
+      "result": "pass",
+      "independent_reconstruction": "Weighted arithmetic-geometric mean with weights 1/3,2/3 and numbers a^3,b^(3/2) yields ab<=a^3/3+2b^(3/2)/3, including zero inputs.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:inequalities:independent-1",
+      "semantic_sha256": "2797c3bd8cd66f85ccfe2abf1f2d4baeabf848f3de971a49818290ab6d4a69b8",
+      "result": "pass",
+      "independent_reconstruction": "When three real numbers have sum 6, Jensen or Cauchy-Schwarz gives sum of squares at least 36/3=12; equality is attained at (2,2,2).",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:inequalities:independent-2",
+      "semantic_sha256": "10e73f240ac687fd035e59c4ad30e62c45287ac248b47bce9129e2ced1d28881",
+      "result": "pass",
+      "independent_reconstruction": "For the numbers 1 and 9, the geometric mean is sqrt(9)=3 and arithmetic mean is (1+9)/2=5.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:inequalities:transfer",
+      "semantic_sha256": "b0be84c6b3262ee5fe5e349799c88a050d32e6515b0403dd5fdde79f295e87d7",
+      "result": "pass",
+      "independent_reconstruction": "Weights 2 and -1 sum to one but are not both nonnegative. For the square function and points 0,1, the proposed Jensen inequality would read 1<=-1.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:existence-minima:worked",
+      "semantic_sha256": "350102b8a9c3eb3da8bc20cc199d2ae8a00c8d68e04498239234b623ea5dcb56",
+      "result": "pass",
+      "independent_reconstruction": "The function x^2+exp(x) is continuous and coercive because it is bounded below by x^2. Its positive second derivative gives strict convexity, hence the existing minimizer is unique.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:existence-minima:guided",
+      "semantic_sha256": "6feb1be56ef93cf8edbf9563af7d7aa604d7bf3fa97ffb2d2b45993c27f94507",
+      "result": "pass",
+      "independent_reconstruction": "The positive function exp(x) tends to zero as x tends to minus infinity, so its infimum is zero and is not attained. It is not coercive on R.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:existence-minima:independent-1",
+      "semantic_sha256": "a5490650298db5f4a4e7c8c8f6ef0de1f52946786951737578563626bbc216f9",
+      "result": "pass",
+      "independent_reconstruction": "The sum (x-1)^2+(y+2)^2 is nonnegative and vanishes at (1,-2), which satisfies x+y<=0. The constrained minimum is therefore zero at that point.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:existence-minima:independent-2",
+      "semantic_sha256": "bc3c1b1ffb64f2c045ab79e791ec252e41a39d3076ea4188619ab5d088978ce8",
+      "result": "pass",
+      "independent_reconstruction": "For x^2 on (0,1), values tend to zero along 1/k but no admissible point has value zero. Boundedness of the open domain is insufficient for attainment.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:existence-minima:transfer",
+      "semantic_sha256": "236c23262ad356d398cddbbe450cbf8b13a03304e7ae337a89bb644d19d089f5",
+      "result": "pass",
+      "independent_reconstruction": "The function equal to x^2 away from zero and equal to 1 at zero is coercive, but its infimum zero is not attained. It fails lower semicontinuity at zero.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:optimality:worked",
+      "semantic_sha256": "93faf8d983e56ca689498923705af9f8df9aec3df68c2464a11af956fbb78c33",
+      "result": "pass",
+      "independent_reconstruction": "For half(x-2)^2 on [3,infinity), the constrained minimizer is 3. Its derivative there is 1, and 1*(y-3)>=0 for every feasible y, as required by the variational inequality.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:optimality:guided",
+      "semantic_sha256": "1f861366b609184f32039845bff1ebb56b440b004da7ba9ad323d494a3e00608",
+      "result": "pass",
+      "independent_reconstruction": "The derivative of x^3 vanishes at zero, yet the function has both positive and negative values in every neighborhood. A critical point need not be a minimum.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:optimality:independent-1",
+      "semantic_sha256": "16c4c6f8cd60b3be4659aadc9367e88fcca1cc12b2e6f5c0f58c01c0a606fa5f",
+      "result": "pass",
+      "independent_reconstruction": "Solving (2x-2,4y+8)=0 gives (1,-2). The Hessian diag(2,4) is positive definite, so this is the unique global minimum, with value -9.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:optimality:independent-2",
+      "semantic_sha256": "7f8e2448745cc9b38b9c134dd9a7d71e189ff4cc45fe4f82800e2cd8d6a8cb43",
+      "result": "pass",
+      "independent_reconstruction": "For (x+1)^2 on the nonnegative half-line, the minimum is at zero, where the derivative is 2. The boundary permits only nonnegative feasible directions.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:optimality:transfer",
+      "semantic_sha256": "f77f9ddc82b60d89c48b0c0abb5481be5787d1ab0c1f52deb4ee12f06da0547e",
+      "result": "pass",
+      "independent_reconstruction": "The functions x^4 and -x^4 have the same zero derivative and zero Hessian at zero, but opposite local extremum types. A zero Hessian does not classify a critical point.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:projection:worked",
+      "semantic_sha256": "7e45979839a55580045a8d078a665def461d90ebbb0a2420e7965d822850eaa2",
+      "result": "pass",
+      "independent_reconstruction": "For x=(4,1), a=(1,2),b=3, the hyperplane correction coefficient is (6-3)/5=3/5, giving p=(17/5,-1/5). It satisfies the constraint and the residual is parallel to a.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:projection:guided",
+      "semantic_sha256": "a87e9eb9e845edc524f3ce904c1a7a6640d26d2e5c668a8e882f351db453bdd1",
+      "result": "pass",
+      "independent_reconstruction": "Coordinatewise minimization on the nonnegative quadrant truncates the negative first coordinate of (-2,3), yielding (0,3).",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:projection:independent-1",
+      "semantic_sha256": "6c98400594ab3f326852ec40f9fefe59c36118fc37bb83ea105fe5f4307f76db",
+      "result": "pass",
+      "independent_reconstruction": "For x=(0,3), a=(1,-1),b=1, the correction coefficient is (-3-1)/2=-2, giving p=(2,1). The point satisfies x-y=1.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:projection:independent-2",
+      "semantic_sha256": "7130ab6f79f0def12647b71090cde0565a465806199c3ce49c40b6d54bd45e3b",
+      "result": "pass",
+      "independent_reconstruction": "The vector (3,4) has norm 5. Its projection on the radius-2 closed ball is (2/5)(3,4)=(6/5,8/5), attaining the reverse-triangle lower distance bound 3.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:projection:transfer",
+      "semantic_sha256": "2db11a707a7f3de8cc507b3b7c4e35043ff72c2b6ae8ae73c020c850c8c2bcfa",
+      "result": "pass",
+      "independent_reconstruction": "For C=[0,1], x=2,p=1 and y=0, (x-p)(y-p)=-1. The projection characterization is an inequality, which need not be an equality on a general convex set.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:gradient-descent:worked",
+      "semantic_sha256": "bcec8045cc9799ffb65ca462d971b255ac4e28a389149c8351ef520d9fc5cd28",
+      "result": "pass",
+      "independent_reconstruction": "For half(x^2+4y^2), the gradient at (1,1) is (1,4). Step 1/4 gives (3/4,0); the value decreases from 5/2 to 9/32.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:gradient-descent:guided",
+      "semantic_sha256": "38cc2d687d40bd9f8e74e867281dcec3ba7b564614410d7a46b80ed7552f2f8d",
+      "result": "pass",
+      "independent_reconstruction": "With Hessian diag(2,6), every eigenmode contracts exactly for 0<t<1/3. Minimizing the worst-case factor max(|1-2t|,|1-6t|) gives t=1/4 and factor 1/2.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:gradient-descent:independent-1",
+      "semantic_sha256": "d253ff2615af5d39069686997a856294553b80a7683a170999424468ec271503",
+      "result": "pass",
+      "independent_reconstruction": "For half(2x^2+8y^2), the gradient at (4,1) is (8,8). Step 1/8 gives (3,0).",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:gradient-descent:independent-2",
+      "semantic_sha256": "29f9d3b2102484d29fdc4627c62e1a88c186313a7fa8d91fb9cbf20e0ef9b346",
+      "result": "pass",
+      "independent_reconstruction": "For half(x^2+3y^2) at (1,1), g=(1,3), g^Tg=10 and g^TAg=28. Exact line minimization therefore gives step 5/14.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:gradient-descent:transfer",
+      "semantic_sha256": "f02de92ef67a4f3981974c3e63c16ac993163e4700dadb7f6460f49d240e950f",
+      "result": "pass",
+      "independent_reconstruction": "At t=2/L, the eigendirection for eigenvalue L has iteration factor -1. A nonzero initial component in that direction oscillates and does not decay.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:projected-gradient:worked",
+      "semantic_sha256": "e4f7f0ca6e97638639b236adfd897bd9944d6c06790bc9aec149467d9f1b6b2b",
+      "result": "pass",
+      "independent_reconstruction": "For half(x+1)^2 on the nonnegative half-line, x=1 with step 1/2 produces projected iterate 0. Zero remains fixed, although its gradient is 1, because of the active boundary.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:projected-gradient:guided",
+      "semantic_sha256": "9ac5b261a93aed1480cc2fe5b52147ad728444a86f2ca5088d8e6a4442376b58",
+      "result": "pass",
+      "independent_reconstruction": "For half||x-z||^2, the gradient is x-z. A step of length one gives z before projection, hence exactly its projection onto the closed convex feasible set.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:projected-gradient:independent-1",
+      "semantic_sha256": "1773837ae24e9f563d5464826250d739e68e02f2043b0d2e18b3bd82b2111835",
+      "result": "pass",
+      "independent_reconstruction": "For half(x-3)^2 on [0,2], starting at zero with step 1/2 gives 3/2 and then the unconstrained value 9/4, which projects to 2.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:projected-gradient:independent-2",
+      "semantic_sha256": "8aa66aa9aa4b2650cce866c33343ef02c6572d0b86b64666550067fe076f4bca",
+      "result": "pass",
+      "independent_reconstruction": "For half(x+2)^2 on the nonnegative half-line, zero is fixed for every positive step because the unprojected point is negative. The gradient 2 satisfies the boundary variational inequality.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:projected-gradient:transfer",
+      "semantic_sha256": "383680e5c5b3b00b4ddcca5713f6b495f9047aca31e533d6060e98b4534428e0",
+      "result": "pass",
+      "independent_reconstruction": "For -x^2 on [-1,1], zero has gradient zero and is a projected-gradient fixed point, yet its value exceeds the values at both endpoints. Convexity of the objective is essential for sufficiency.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:duality:worked",
+      "semantic_sha256": "1d2d381c69267e48e935783910264a6a25b46decffa261c267fb253cca3a730f",
+      "result": "pass",
+      "independent_reconstruction": "Under the explicit >=0 dual convention, tests on each positive coordinate ray force both dual coordinates nonnegative, and that condition is sufficient. The quadrant is self-dual.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:duality:guided",
+      "semantic_sha256": "0e2a3025122fd80edacb8449c9005686229bda1106f1c2475ff7009d654feeae",
+      "result": "pass",
+      "independent_reconstruction": "The span of (1,2) contains both a vector and its negative. The two dual inequalities force the product with (1,2) to be zero, so the dual is its orthogonal line.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:duality:independent-1",
+      "semantic_sha256": "f560b826b97e96f82cc89828ab898da42417776774bde6b45591a94f71c657f2",
+      "result": "pass",
+      "independent_reconstruction": "For the cone generated by (1,0) and (1,1), testing the generators yields u>=0 and u+v>=0. These inequalities also suffice for every nonnegative linear combination.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:duality:independent-2",
+      "semantic_sha256": "4d6789fa3ff1ce3d99b974a08a8c4b2be3dc9ffd1370c79b2368515dadbdc778",
+      "result": "pass",
+      "independent_reconstruction": "For the upper half-space y>=0, arbitrary positive and negative x coordinates force dual first coordinate zero; positive y then forces dual second coordinate nonnegative.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:duality:transfer",
+      "semantic_sha256": "165fbf8e7ee45c2d357687b8db113fc5a7ae5423041c7222ed9a8b8f0fa90e8f",
+      "result": "pass",
+      "independent_reconstruction": "If K1 is included in K2, nonnegativity on all of K2 implies nonnegativity on K1. Thus the dual inclusion reverses under the specified sign convention.",
+      "complexity": 2,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "selected-answer-only"
+    },
+    {
+      "activity_id": "practice:separation:worked",
+      "semantic_sha256": "f6c44b276933a3fa6052130ba805e61d3d0384bdc66540b590f101db589c8c54",
+      "result": "pass",
+      "independent_reconstruction": "The projection of (2,0) on the unit closed ball is (1,0). The normal (1,0) gives first coordinate at most 1 on the ball and value 2 at the point, so threshold 3/2 strictly separates.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "none"
+    },
+    {
+      "activity_id": "practice:separation:guided",
+      "semantic_sha256": "a966af118fb80b3d966466ffee52a7ed874f25590c0b51cb7e10c0d477f526e3",
+      "result": "pass",
+      "independent_reconstruction": "For a nonempty closed convex C in R^n and z outside C, p=projection_C(z) exists and a=z-p is nonzero. The projection inequality gives a dot y<=a dot p while a dot z-a dot p=||a||^2>0.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:separation:independent-1",
+      "semantic_sha256": "3c84cded756d7300cb5e2633f39e191b26401d264e22972363aeb187f68c6f54",
+      "result": "pass",
+      "independent_reconstruction": "Projecting (2,2) onto x+y<=1 gives (1/2,1/2): subtract (3/2)(1,1). The coordinate sum is at most 1 on C and equals 4 at z.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "final-answer-only"
+    },
+    {
+      "activity_id": "practice:separation:independent-2",
+      "semantic_sha256": "52db99908c697adcef90636858d40922dca08f9667f15447e2c11d47c2f81f54",
+      "result": "pass",
+      "independent_reconstruction": "The radius-2 ball centered at (1,0) has rightmost point (3,0). The projection of (4,0) is therefore (3,0), and first-coordinate thresholds between 3 and 4 strictly separate.",
+      "complexity": 3,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    },
+    {
+      "activity_id": "practice:separation:transfer",
+      "semantic_sha256": "342ea4ef10fcff9dd51e8470b4253474d7f98dcbf1a74549a1f8efb3bf9d4150",
+      "result": "pass",
+      "independent_reconstruction": "At a boundary point z of the open unit ball, distance is zero and the projection is not attained. Pointwise strict inequalities may hold, but no positive uniform separation margin exists.",
+      "complexity": 4,
+      "complexity_rationale_reviewed": true,
+      "verification_scope": "learner-reported-reasoning"
+    }
+  ],
+  "objective_checks": [
+    {
+      "activity_id": "practice:norms:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "5.0",
+        "4"
+      ],
+      "derivation": "Euclidean and infinity norms at (-3,4).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:norms:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "3"
+      ],
+      "derivation": "The singular values of the positive diagonal matrix are its diagonal entries.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:topology:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "-1"
+      ],
+      "derivation": "Odd subsequence tends to -1, even subsequence to 1, with no lower accumulation value.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:differentiate:guided",
+      "kind": "number",
+      "independently_derived": [
+        "4",
+        "2"
+      ],
+      "derivation": "Gradient of (2x-1)^2+(y+1)^2 at (1,0).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:differentiate:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "1",
+        "-5"
+      ],
+      "derivation": "Gradient of x^2+xy+3y^2 at (1,-1).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:differentiate:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "2",
+        "-1"
+      ],
+      "derivation": "Affine-exponential chain factor at zero.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "3",
+        "3"
+      ],
+      "derivation": "Differentiate the expanded scalar composition x-y+2xy at (2,1).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "3"
+      ],
+      "derivation": "Coefficient of e in the derivative of t^2 exp(t) at t=1.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:guided",
+      "kind": "number",
+      "independently_derived": [
+        "7/5"
+      ],
+      "derivation": "Solve derivative (x-1)+2(2x-3)=0.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "0",
+        "-6"
+      ],
+      "derivation": "Gradient of 2x^2+4xy+5y^2 at (1,-1).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "-8",
+        "2"
+      ],
+      "derivation": "Complete the square in 2y^2-8y; return minimum then minimizing y.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:spectral-sign:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "2.0",
+        "4.0"
+      ],
+      "derivation": "Solve (3-lambda)^2-1=0 in ascending order.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:convex-hull:guided",
+      "kind": "number",
+      "independently_derived": [
+        "1/4",
+        "1/4",
+        "1/2"
+      ],
+      "derivation": "Axis-intercept triangle weights for (1/2,1) with intercepts 2.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:convex-hull:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "derivation": "Axis-intercept triangle weights for (1,1) with intercepts 3.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:extreme-points:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "3"
+      ],
+      "derivation": "The three noncollinear vertices are exactly the triangle extreme points.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:guided",
+      "kind": "number",
+      "independently_derived": [
+        "2"
+      ],
+      "derivation": "Smallest Hessian eigenvalue of half x^T diag(2,5)x.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "2"
+      ],
+      "derivation": "The infimum of 2+exp(x) over R is 2.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:inequalities:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "12"
+      ],
+      "derivation": "Cauchy-Schwarz or Jensen bound for three numbers with sum 6, attained when equal.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:inequalities:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "3.0",
+        "5"
+      ],
+      "derivation": "Geometric and arithmetic means of 1 and 9.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:existence-minima:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "1",
+        "-2",
+        "0"
+      ],
+      "derivation": "The unconstrained zero of the sum of squares satisfies 1-2<=0.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:optimality:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "1",
+        "-2"
+      ],
+      "derivation": "Solve the diagonal gradient equations 2x-2=0 and 4y+8=0.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:optimality:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "0"
+      ],
+      "derivation": "Project the unconstrained center -1 onto the nonnegative half-line.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projection:guided",
+      "kind": "number",
+      "independently_derived": [
+        "0",
+        "3"
+      ],
+      "derivation": "Coordinatewise projection of (-2,3) onto the nonnegative quadrant.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projection:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "2",
+        "1"
+      ],
+      "derivation": "Normal correction for the hyperplane x-y=1.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projection:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "6/5",
+        "8/5"
+      ],
+      "derivation": "Scale (3,4), whose norm is 5, to the radius-2 boundary.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:gradient-descent:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "3",
+        "0"
+      ],
+      "derivation": "Apply (I-tA) to (4,1) for A=diag(2,8), t=1/8.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:gradient-descent:independent-2",
+      "kind": "number",
+      "independently_derived": [
+        "5/14"
+      ],
+      "derivation": "Exact quadratic line-search quotient g^Tg/(g^TAg), g=(1,3), A=diag(1,3).",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projected-gradient:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "3/2",
+        "2"
+      ],
+      "derivation": "Two projected half-gradient steps for half(x-3)^2 on [0,2].",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:separation:independent-1",
+      "kind": "number",
+      "independently_derived": [
+        "1/2",
+        "1/2"
+      ],
+      "derivation": "The exterior point projects onto the boundary of x+y<=1.",
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:norms:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:topology:independent-2",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:differentiate:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:matrix-calculus:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:quadratic-forms:transfer",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:spectral-sign:independent-2",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:spectral-sign:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:affine-geometry:independent-1",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:affine-geometry:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:convex-hull:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:cones:independent-2",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:cones:transfer",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:extreme-points:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:convex-functions:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:differential-convexity:transfer",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:strict-strong-convexity:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:extended-functions:transfer",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:inequalities:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:existence-minima:independent-2",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projection:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:gradient-descent:transfer",
+      "kind": "choice",
+      "independently_selected": "b",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:projected-gradient:transfer",
+      "kind": "choice",
+      "independently_selected": "c",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    },
+    {
+      "activity_id": "practice:duality:transfer",
+      "kind": "choice",
+      "independently_selected": "a",
+      "reason_recorded_in_activity_review": true,
+      "result": "pass"
+    }
+  ],
+  "hint_packs": [
+    {
+      "question_id": "td1:e1:q1",
+      "hint_semantic_sha256": "05516e87d8b4db7ab81a165d05a56cef589ae00d0529b13cc5a065c491986883",
+      "original_question_semantic_sha256": "bbd31d31bbae8344cfd30244ea439e273f5da43f0d6236897dfd69ecd23c5c30",
+      "result": "pass",
+      "source_matching_review": "Linear increment and gradient identification use the same fixed u and R^n domain.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q2",
+      "hint_semantic_sha256": "cdd3fa190fb16bdec2e0b305f17888ec1d5fec66da99a6f9e2d4222e563a30e4",
+      "original_question_semantic_sha256": "1c09ab25763799eb4f0cc3d2aa1d2c1d42b092c670e21bcbc69c4e47e5b0c333",
+      "result": "pass",
+      "source_matching_review": "The affine constant cancels and the m by n Jacobian dimensions match.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q3",
+      "hint_semantic_sha256": "ff9163085c024bbb2699e3cebf2c4fab36adc7b8767f1447d428b221277e65fd",
+      "original_question_semantic_sha256": "4e4ce497d11a249db1d6b21a52a92cd4878376b78c27a2ab882178789ae4c73a",
+      "result": "pass",
+      "source_matching_review": "The nonsymmetric quadratic is expanded before imposing symmetry; the remainder is quadratic.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q4",
+      "hint_semantic_sha256": "44c2ca375a2ce20a8a6bfde0d95ab89f8f9b0f803789793d2708b489337972ae",
+      "original_question_semantic_sha256": "f68a7b8af6581f804385c7a38ecdf2bc835ac6ea0a85f5fd6d45e60d87482dd6",
+      "result": "pass",
+      "source_matching_review": "The full squared norm produces factor 2 and the transpose by the chain product.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q5",
+      "hint_semantic_sha256": "162d8812b48c3ba946fdc8bb1620c693952b9523c562a5c7acdb75b101f135e6",
+      "original_question_semantic_sha256": "8358619a1531d196889ac9f2c76fa7147f48588ef850991401ddb5fd11743f38",
+      "result": "pass",
+      "source_matching_review": "The nonzero norm derivative is separated from the nondifferentiable origin.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q6",
+      "hint_semantic_sha256": "461655ebcbf83ad95e6ea3b5a5b376b1382075f315245d985b37627fd0f14c92",
+      "original_question_semantic_sha256": "6d236462660d2237aa9d3b09dbb0b17744b97efce8dbdd99a44d87af6b0de018",
+      "result": "pass",
+      "source_matching_review": "The logarithm is differentiated after a positive exponential sum, so no zero denominator occurs.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e1:q7",
+      "hint_semantic_sha256": "b1183645546f3101d78335c83dce0c616d62ea694c37a86f5c415ac4dcc5c6d1",
+      "original_question_semantic_sha256": "2231f6b7398e692412904c1dfc06c9f0032232a648257d1b369e9e9f1095514e",
+      "result": "pass",
+      "source_matching_review": "The determinant first variation and Frobenius product use the positive-definite symmetric domain.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e2",
+      "hint_semantic_sha256": "0df987a74553e36e773300c54181e34e62401d9cc55199f71c4487e7504fe95b",
+      "original_question_semantic_sha256": "d84dbcaa2094f7607564dfbf101d4f15a10f8b0e01d5623e60c6db9a743cb7ff",
+      "result": "pass",
+      "source_matching_review": "The outer derivative is evaluated at the image of (1,2), rather than the original point.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e3:q1",
+      "hint_semantic_sha256": "29b2849616780564c6accc3383215ba6912dba6c5a3954445afdce6b9d105e4f",
+      "original_question_semantic_sha256": "439b891603797e6c0e2a62a09209b591063addd60a837fc078504a176267f0bd",
+      "result": "pass",
+      "source_matching_review": "A 2 by 2 positive-definite form with negative cross term disproves entrywise positivity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e3:q2",
+      "hint_semantic_sha256": "16346f20bb8baa038299954f24a0cfe704fd70607da6eba884c54d2879b23dc9",
+      "original_question_semantic_sha256": "a55a4f824867a7a3afad1304aed1c2f4501eff8b6c3f66617fdb77cdd72e1c2a",
+      "result": "pass",
+      "source_matching_review": "Testing canonical basis vectors isolates the diagonal entries and distinguishes weak from strict positivity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e3:q3",
+      "hint_semantic_sha256": "aff04a3fabb1c0795e616f50ce21ec7bf54e142ec71524b4eb7361dfec6b7c16",
+      "original_question_semantic_sha256": "9494e76a095c2d7a8887162ddf95f102ca6a9e1ad831794ad00f715fd40e715b",
+      "result": "pass",
+      "source_matching_review": "Opposite diagonal signs give opposite signs of the form on two basis directions.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e4:q1",
+      "hint_semantic_sha256": "b10fe9b4616cc8ef965e1e5421234ab883583c1503ea9f77e2db8e253f3152e9",
+      "original_question_semantic_sha256": "281a9dbeb1d85597f4e43c782caac62311f6882b025e7f44409b0dab44b68542",
+      "result": "pass",
+      "source_matching_review": "Symmetry and positivity of the sum are both checked.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e4:q2",
+      "hint_semantic_sha256": "65eab30030b03eb07e4aaa0b73fa703543735cba8734844b895c02e5fc748be7",
+      "original_question_semantic_sha256": "97f09a8be9fd0c9846afc5c7f06b84d04625d52df5093469abbf62087cba42b4",
+      "result": "pass",
+      "source_matching_review": "AA^T is tested through ||A^T x||^2; full row rank n is the exact condition.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e4:q3",
+      "hint_semantic_sha256": "8cde1034a54a2ac89e3163b6cf812d57bf3abce4aec40b3a9a3dcea4bf2d2ba3",
+      "original_question_semantic_sha256": "81874b8a3aad756b217b17319623a4c1846e04ecf223ce352af8e33ce4439d6e",
+      "result": "pass",
+      "source_matching_review": "Block positivity is tested in both directions using (x,0) and (0,y).",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e5",
+      "hint_semantic_sha256": "db4ad5e69861188dbe2a75b8e29df5465225f060f351e5acd90d1d421f49b180",
+      "original_question_semantic_sha256": "c23319b4146eea89b9002b668ce4722e6be61f65472c56f37f5cb3edb2142160",
+      "result": "pass",
+      "source_matching_review": "The positive square root constructed by orthogonal diagonalization converts the expression to an ordinary norm.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e6:q1",
+      "hint_semantic_sha256": "e5bdb771e103ac3c4d901bc240ead20750539b8ab5c397d8f4612e274ee41026",
+      "original_question_semantic_sha256": "10de9807a429222e84bf0827e34eafc18ab0c8c8d960deff60447b5d38bf290e",
+      "result": "pass",
+      "source_matching_review": "Orthogonality of the eigenbasis preserves the Euclidean norm in Rayleigh bounds.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td1:e6:q2",
+      "hint_semantic_sha256": "94f4906b26fa21c2e8e2cf73656d35b562a41804da31c3a20529a29c3e6ad929",
+      "original_question_semantic_sha256": "509a8c09b79a06a5af6142970690348f7d17aa4f5792faab708684386f9332fe",
+      "result": "pass",
+      "source_matching_review": "The lower eigenvalue is strictly positive before division to bound the sublevel radius.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e1:q1",
+      "hint_semantic_sha256": "698accbd6d77e78cd2d60ff553abb96e89e72868570a23be9dfef40f83628adc",
+      "original_question_semantic_sha256": "9f522a4736f6f317aefb9a76af2254494b8dcfbd34318a7682fc60b19037e45d",
+      "result": "pass",
+      "source_matching_review": "The linear-combination parameter of two points remains real, preserving the affine line.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e1:q2",
+      "hint_semantic_sha256": "383c317038324f3151114a04861b82f5e988eb38f99c14861a7bc9590f273e5e",
+      "original_question_semantic_sha256": "b02e7dab9871773551a5496f4b7e90b74ba8634655239ef461a830535187260d",
+      "result": "pass",
+      "source_matching_review": "Triangle and homogeneity prove ball convexity; strict interior and endpoint cases are distinguished.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e1:q3",
+      "hint_semantic_sha256": "2c9b89611a79998bbe3431947cedec46e29b09da076b06727f845f18247f86ef",
+      "original_question_semantic_sha256": "2c44337bf5e5245d879347ff4ea41fb06829ca913bf28986c8760ffcc55eb8ed",
+      "result": "pass",
+      "source_matching_review": "Linearity and weights summing to one preserve the exact hyperplane equation.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e1:q4",
+      "hint_semantic_sha256": "98ca29033b575e696a4884a07734f4b7756cd1d7825b01d1dc4806b9fb3b8c92",
+      "original_question_semantic_sha256": "d7e88885047343fd54ddd99a56cba979223ba901cf2151195cac51e88d530985",
+      "result": "pass",
+      "source_matching_review": "Nonnegative weights preserve the half-space inequalities.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e2",
+      "hint_semantic_sha256": "0fc7e09ca014c68c798beb1ecce9bd5057d460c19f8df5837fa918ec2887d31b",
+      "original_question_semantic_sha256": "599445824f6522f337b6cc9416afd184c2579ef92d41613949fcead6a1b693ec",
+      "result": "pass",
+      "source_matching_review": "Intersection, Minkowski sum and product are handled through their own membership decompositions.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e3",
+      "hint_semantic_sha256": "99085955f3ba4e5ce1cbf83bc4c52bcc782883d89648bfc7ad7dbea7bb0d46f2",
+      "original_question_semantic_sha256": "f133f7890873c40189dbf632cbe80350ecc55a4130e6de02d484db67517294fa",
+      "result": "pass",
+      "source_matching_review": "The two partial-sum decompositions retain the same first coordinate after interpolation.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e4:q1",
+      "hint_semantic_sha256": "5dc42d2a413798399e61ccbf9c21728fd2f1a2bb9271d113714abede231b3154",
+      "original_question_semantic_sha256": "c72a1b6a443f4b447665aa612b1d314770531582269728085bd17f60c39970bf",
+      "result": "pass",
+      "source_matching_review": "The same nonnegative weights remain admissible under inclusion of the generating sets.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e4:q2",
+      "hint_semantic_sha256": "0e05643efdc8c5c522b587e62b169b158f053a01252b91ecc0777537f3fc6f4f",
+      "original_question_semantic_sha256": "e0606c8a9492727fdb7a47700f2fc2362fc384a44959baec8104737d0b198e61",
+      "result": "pass",
+      "source_matching_review": "Product weights alpha_i beta_j reconcile two convex combinations in the reverse inclusion.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e4:q3",
+      "hint_semantic_sha256": "dba57f66b71510d875ac30a5d5211fe5dd5166b9e87ce2b9f539c1694db00f4d",
+      "original_question_semantic_sha256": "58c58d3ac70b90933cb742492392de9986c807725ffed158a7d32db08cd9ab4d",
+      "result": "pass",
+      "source_matching_review": "Idempotence uses both minimality and the universal inclusion in a convex hull.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e4:q4",
+      "hint_semantic_sha256": "ba148e53635471224aabce0b42a7fadcc0bf2e90bd84bd30b4c2be2c1a646cb7",
+      "original_question_semantic_sha256": "d48b9c468c1ed32128a88519fe096530e82f1b6330bb1d0f5571bb1490186f72",
+      "result": "pass",
+      "source_matching_review": "Cartesian-product convex hulls again require product weights, rather than assuming equal initial families.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e5",
+      "hint_semantic_sha256": "c04512e7ea1642a70331891e56e7c1024b80522bef9cad126b8a8be9d4078678",
+      "original_question_semantic_sha256": "6f083abdb0f44ff48d7369e754e45964c7202d4e1c81dced43782879722d9b17",
+      "result": "pass",
+      "source_matching_review": "Dyadic midpoint induction is completed by closedness; rationals show why closure matters.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e6",
+      "hint_semantic_sha256": "3030431aa518f0c80a68e5bd9eff5c27e17453cbf01a878d4618f738922cac11",
+      "original_question_semantic_sha256": "39b146ce8d780481130935c483978fd7e6d54d6c34239a1b265483505701b4ca",
+      "result": "pass",
+      "source_matching_review": "Cauchy-Schwarz yields a lower distance bound and the normal direction realizes it; a=0 is isolated.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e7",
+      "hint_semantic_sha256": "99a2f1429f7fd926d535fb74fe1189f0ac6381190d8db5524b4de52e239782e2",
+      "original_question_semantic_sha256": "f686e2eca50430bca2444794a958dcba4664b2c3861f1b62e39c5bbca46bb0e7",
+      "result": "pass",
+      "source_matching_review": "Squaring nonnegative norms is reversible; the three theta regimes retain the boundary in closed balls or their appropriate exteriors.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e8:q1",
+      "hint_semantic_sha256": "b63043163e176b5bc9ad4cfd9089bfb8b258508f844bf49b4bfb750f598f0b93",
+      "original_question_semantic_sha256": "72ed4e5b760dc4101819815e515354bfa3bf0a7a0ebfa994700c5dca1608e25f",
+      "result": "pass",
+      "source_matching_review": "Convexity of positive-semidefinite and positive-definite matrices is distinguished from scaling by zero.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e8:q2",
+      "hint_semantic_sha256": "44eb0b7074055bbcb4218dfe04c482f6525f662d6cccb0da8c329538bc4db054",
+      "original_question_semantic_sha256": "dbb2c55edbf56c830a57f270a7c8082df0fbad810fb4946461f983e3d4395430",
+      "result": "pass",
+      "source_matching_review": "Pointwise quadratic limits prove closure; A+epsilon I gives the positive-definite approximation.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e9",
+      "hint_semantic_sha256": "b51bce9b6147027aea76989f8e71c9174ab7763e0e519edabba7c782da3ae08c",
+      "original_question_semantic_sha256": "ae2b487edf6c32036effcdd1370fa3a912aafb59c51dc22159cb9c6bc6401f37",
+      "result": "pass",
+      "source_matching_review": "Every normal-cone constraint is a closed half-space through zero, and the exterior-point convention is preserved.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e10",
+      "hint_semantic_sha256": "7736090e7103a58b3155948072997fe903695454b34e5d277b32c44839845360",
+      "original_question_semantic_sha256": "c43732456901f03e15550ee1c732395280bff3606a0a7378c733cb53a59568f7",
+      "result": "pass",
+      "source_matching_review": "Near-optimal positive scales respect the gauge infimum; a minimum is never assumed without proof.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e11",
+      "hint_semantic_sha256": "629183203194de66cc751381d33746d4af1982badf91b8c1cb620363bd5b852a",
+      "original_question_semantic_sha256": "d6ed0fefc55d885695553165515c7341f3b8833a246cfd203d3b458d04805555",
+      "result": "pass",
+      "source_matching_review": "The l1 ball uses the four signed vertices; leftover weight goes to zero, itself a vertex combination.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e12:q1",
+      "hint_semantic_sha256": "30ebe742e8b578a5ee32174b7b8795cd661146dbd52f5da28a9b3760ae069cc6",
+      "original_question_semantic_sha256": "b5cd2feef4a138e3aa8193f835504c45ce96ae50d503a4ec5f4bbc9ffbd8c1af",
+      "result": "pass",
+      "source_matching_review": "The >=0 dual is an intersection of closed conic half-spaces without requiring the primal set to be convex.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e12:q2",
+      "hint_semantic_sha256": "3b9ebb7c918828bae3c11042e5e84393bf1cf5ff643945f71c95f30269dc2c21",
+      "original_question_semantic_sha256": "b20b7dc6547934a4db2a79cd44668b3450fd86ddfaf1ddbb64a7afbf99162eb5",
+      "result": "pass",
+      "source_matching_review": "More primal test vectors impose more dual constraints, so inclusion reverses.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e12:q3",
+      "hint_semantic_sha256": "87db9b7a1e5983e9a6fb820ca5326f8cc19e92b039c62912089f2e21b6e1cace",
+      "original_question_semantic_sha256": "9893d4042189dbbd3303e220b2afa53d67aab304091e09dc004893acc175e3e0",
+      "result": "pass",
+      "source_matching_review": "Cauchy-Schwarz and the opposite unit direction identify the Lorentz-cone dual; y=0 is treated separately.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td2:e12:q4",
+      "hint_semantic_sha256": "f215b4176ba72f7eef4edec6d150632b3ac47567d878c028a75586a255fe4c5d",
+      "original_question_semantic_sha256": "c282695db39577364e57b87f14080a4b7b9feb991b9af4ffc2b4f8b2e2ae237a",
+      "result": "pass",
+      "source_matching_review": "The l1/infinity pairing and both signed basis tests produce the correct dual inequalities.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e1:q1",
+      "hint_semantic_sha256": "461811d49a40aa497642e46ad777f99828ceca5085c434f0b098741692faa56e",
+      "original_question_semantic_sha256": "6ce151e93726b723232ab337d1f71fc083b0af1f03d7acecc8235374b9faacfe",
+      "result": "pass",
+      "source_matching_review": "The affine expression yields equality in the convexity inequality.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e1:q2",
+      "hint_semantic_sha256": "d81053fdffacbba1e5d6422ef5a2fdd5bf03cdc0784a67cf06ff1f6ba4ab41f5",
+      "original_question_semantic_sha256": "93c1d0c7527212076b5f5262822741199232fd2dcd4772c7ff1955a5d946be3f",
+      "result": "pass",
+      "source_matching_review": "Triangle and absolute homogeneity apply to nonnegative convex weights.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e1:q3",
+      "hint_semantic_sha256": "80efd01d511759f0db1bf27996f42566586f902049badf113f7d8cd084af8de4",
+      "original_question_semantic_sha256": "4493d3e6a38a4a7ccda6d39b4c9c60bfe0a4f4d5d7fa4eb97245d79c2552a151",
+      "result": "pass",
+      "source_matching_review": "Each coordinate is bounded by the same combination of separate maxima; a shared maximizing index is not assumed.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e2",
+      "hint_semantic_sha256": "96e93e2e30dd296522d7cfc5bbaaaffb2baa947dacd2e121a2cde535e602b1f1",
+      "original_question_semantic_sha256": "28c8691d33a31ebeff26e00cbdc83173633ef61d9fbdfd5f98166e14943195d4",
+      "result": "pass",
+      "source_matching_review": "Both epigraph directions use admissible heights, with exact graph heights in the converse.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e3",
+      "hint_semantic_sha256": "2a0e27cb5312d809206549507bcaaabb1c6c83ac67c9c954bfa84735b625d8d2",
+      "original_question_semantic_sha256": "9799250ba789bf6480463902395910d4428045cb6464b6ec35bff7863398ad61",
+      "result": "pass",
+      "source_matching_review": "Global boundedness permits an extrapolated point depending on t, and the coefficient of the global bound tends to zero.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e4",
+      "hint_semantic_sha256": "6a569ef92df988e08e5c9eeacb7f9422cb0ff819dd19d1fff3385ddc44c5244e",
+      "original_question_semantic_sha256": "e37b0cf5497b04cfdb5a796ce7464ab52b3968f9bd153dec65085ad39fba6c83",
+      "result": "pass",
+      "source_matching_review": "The common level max(f(x),f(y)) gives one direction; arbitrary sublevels give the converse.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e5:q1",
+      "hint_semantic_sha256": "952991038eb9aeb0fe97d16b9c674ce02d32e38d76617e589f72fb42e45063b1",
+      "original_question_semantic_sha256": "5b3e7f9fc0a62af646fbbe2ff1fc38f80ce1bcb578e3cff948422165573136a3",
+      "result": "pass",
+      "source_matching_review": "Solving the affine combination yields the chord weights with positive denominator b-a.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e5:q2",
+      "hint_semantic_sha256": "f0a572674432a78f8d9b3c27914325ad8e533582427f4279b961a508e77a53db",
+      "original_question_semantic_sha256": "e08f6404d3e8ecf06cf712ce26cba0c57c10c47a2fe7b0f6f97fa90070d031a2",
+      "result": "pass",
+      "source_matching_review": "Subtracting from f(b) and dividing by positive lengths yields both slope comparisons.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e6",
+      "hint_semantic_sha256": "b891edcae922bff4fdf39d7e4064e5f379d9a4862ebeeedb2e350ba6a08d492b",
+      "original_question_semantic_sha256": "5dd9240b73b8bab6facbdda19ebf15762030fb2b4cb055698e0a1dd64308e983",
+      "result": "pass",
+      "source_matching_review": "The determinant factors into a positive endpoint distance times the chord gap.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e7",
+      "hint_semantic_sha256": "9527d1245af4d211f8cd66e5d407cb62d60d5653c8f77073d93b4d8c37049126",
+      "original_question_semantic_sha256": "692cbf9e1f32f806a475e21090e9d5b7f3cb80b31ae1087915564fe6953f7243",
+      "result": "pass",
+      "source_matching_review": "Restricting to a scalar segment before subtracting its chord makes the positive-superlevel interval contradiction valid in R^n.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e8",
+      "hint_semantic_sha256": "fbd121f80522e94b59d3490003572b81fac35b40141a972305c5571c99c03464",
+      "original_question_semantic_sha256": "23c4b231dad0d3e30205009a6947a662863efdc8f936eee07e0a218d631869ed",
+      "result": "pass",
+      "source_matching_review": "The reciprocal extrapolation factor (1-t)/t is used only for positive t, with endpoint equalities separate.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e9",
+      "hint_semantic_sha256": "d51b2da9b8924bc52d1ad68b9a226b55b556eeb5bf26eae171a6f5a947703064",
+      "original_question_semantic_sha256": "d5a6926e56424885369bca983ff1baed109a138ee296f8fd5519ff401cae13b0",
+      "result": "pass",
+      "source_matching_review": "The outer function is increasing before its own convexity is applied, and the interval contains interpolated values.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e10",
+      "hint_semantic_sha256": "42f98a164349ae6b5557ba3293c4ba8918b979788d8653881f7c90988e4f4022",
+      "original_question_semantic_sha256": "0560d69b01b673703c00cd61e127fcd8131c0d8bf38227c2be128133e1383f9a",
+      "result": "pass",
+      "source_matching_review": "Jensen for minus log is used only on positive entries; zero weights and zero entries are treated explicitly.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e11",
+      "hint_semantic_sha256": "107c3df02f03f47e676a0772477585c0a73b77ac4a7a40563b2e5e1030cee333",
+      "original_question_semantic_sha256": "14b893038abdaf8035c40dbd5bd8c23ea092da9883b8ac39fa7082385e0887cd",
+      "result": "pass",
+      "source_matching_review": "The conjugate weights and powered inputs reproduce ab in weighted arithmetic-geometric mean.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e12:q1",
+      "hint_semantic_sha256": "2122b8bbf7e3062ae7fffe07d95d216371e100615de41599b45bb8379bdc4338",
+      "original_question_semantic_sha256": "f2bef1021de914dab0e3b854bd7b352849200d45e833261c9b665bc00ceaa7e3",
+      "result": "pass",
+      "source_matching_review": "Second derivatives prove convexity on the positive open ray, with the boundary zero included by continuity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e12:q2",
+      "hint_semantic_sha256": "de65c4eb8b834bbc2a3e73ddbb9e656e9aeaf46026f661314529717501e76bb5",
+      "original_question_semantic_sha256": "cbf785fc3f7342811d442bb1318d6a4c5498b73929b05a070681f6f06b5c16b2",
+      "result": "pass",
+      "source_matching_review": "The derivative 1/x is positive on the logarithm domain.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e12:q3",
+      "hint_semantic_sha256": "d50e693c0237b9aee47156ab6bbbaa0f9b8cee14d4277c6bda91f4e0be8da9f9",
+      "original_question_semantic_sha256": "d743e7528cbdb7bd9ee1c6d0976d45c6d9e399fbbea51a30d60e12c2407c127f",
+      "result": "pass",
+      "source_matching_review": "The second derivative has alpha squared, so the sign of alpha does not control convexity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e12:q4",
+      "hint_semantic_sha256": "690dfda250eed9dbdcc17bc84390963332abb6f232998be596f893eec38bf4bc",
+      "original_question_semantic_sha256": "10af476d863c6efbbec9cfa9d764a7f9b94fa5962b2216152e961088676ad5ec",
+      "result": "pass",
+      "source_matching_review": "The Hessian form reduces to a positive multiple of (yu-xv)^2 on y>0.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e13",
+      "hint_semantic_sha256": "1dd5099ef361ec99a194a3dc6f64ee709d9d8c8a669e58e17c8c3b03f44f7524",
+      "original_question_semantic_sha256": "79ee63eac0b5d9b12c7928e78f9447502aea742f6658454f080dfb15dc0749c3",
+      "result": "pass",
+      "source_matching_review": "One-sided limits of chord slopes yield monotonicity of the derivative without circular use of the target criterion.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e14",
+      "hint_semantic_sha256": "25841cd74df030903d6ada0efc426f3a721dc3b2a14519cdb86e421e15cdc563",
+      "original_question_semantic_sha256": "c46766890f2d12af265a1d8260c3186a981945465fbcb05cedd5b2a9f3f5e834",
+      "result": "pass",
+      "source_matching_review": "The substitution t=ux fixes the integration interval and allows direct convexity under the integral.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q1",
+      "hint_semantic_sha256": "8db6b295d243872d686e186d8ccbd72165e0014ce2dacb31f1bfa2ee2bb6e86b",
+      "original_question_semantic_sha256": "b974db8af65d21df92e13fa5069d147215c4eb19cc99ae6bf1658fb763b2b3cd",
+      "result": "pass",
+      "source_matching_review": "Subtracting the quadratic and expanding the norm yields the exact strong-convexity correction.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q2",
+      "hint_semantic_sha256": "aa2ef5c7ea827dcc5fb6f2e14cbe225472b799368b538a72468be50bc50500a8",
+      "original_question_semantic_sha256": "34712580bc40140eed910bb5c36f1313c1c9bb54ad73f8672d168ff39ee2731c",
+      "result": "pass",
+      "source_matching_review": "Strict positivity of the correction is required only for distinct points and interior weights.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q3",
+      "hint_semantic_sha256": "d3cd0ef52a384586151ef69894285f2a91dbbb43a557e8088a40725fb3d43da0",
+      "original_question_semantic_sha256": "23b630ea480b1315f034789c0a2c0d1eb7605cc77e3bb3dc296f663edc588cb1",
+      "result": "pass",
+      "source_matching_review": "The first-order criterion on possibly lower-dimensional convex C uses a differentiable extension and segment derivatives.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q4",
+      "hint_semantic_sha256": "73ef1e470dc4caabfc686a9b57ae04ff69431ecdc7e31cbfdaa85a08e3a983e7",
+      "original_question_semantic_sha256": "b5d4cad27c656a2e7a5495edae98b8183c4498b8f1f0c34f728f2e810b384813",
+      "result": "pass",
+      "source_matching_review": "The gradient difference inequality is divided by positive t before integration, recovering exactly mu/2.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q5",
+      "hint_semantic_sha256": "8603374337e1336d72d7fbfdae1dffd0ad78beaefa34a64fec4348ab023b137b",
+      "original_question_semantic_sha256": "3279c00bb2e7d727d6537c3f791e2b282cf16561243dc1839df509ce9d2c3f83",
+      "result": "pass",
+      "source_matching_review": "The Hessian equivalence uses the added open-convex-domain hypothesis and one global module.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q6",
+      "hint_semantic_sha256": "f1c1d8d3a5b9fa97b38a2b1e91a44f5d7debd421a81a96da2e970a0989d5e180",
+      "original_question_semantic_sha256": "1cbe6a76c96cf7ab32d0160ff135dd40aefab17cb0f148af29317ab7a0eb1150",
+      "result": "pass",
+      "source_matching_review": "The sum retains the same strong-convexity modulus through subtraction of the defining quadratic.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q7",
+      "hint_semantic_sha256": "4a966379020d429a4cb7c2c0cdcf1c8d291b666d50dbea4a8d4d428cb605e8a4",
+      "original_question_semantic_sha256": "3ef607d91e1e8ffba63355a0fa7e7c0b346bf8943d087c8318c89bd2d77bbe6f",
+      "result": "pass",
+      "source_matching_review": "Pointwise positive curvature gives strict convexity; radial curvature tending to zero excludes strong convexity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e15:q8",
+      "hint_semantic_sha256": "05144f086356e393b45bb9f784c5b46aef04e031bc705bb2a4e1426592a7d39d",
+      "original_question_semantic_sha256": "ba9223f9196f55e589e39615a6fd901ebec18680f62bd0a6b1b79f8e6bba3ca4",
+      "result": "pass",
+      "source_matching_review": "The Hessian is 2A, and a fixed module is distinguished from existence of some positive module.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e16",
+      "hint_semantic_sha256": "013586f87285a4256fe1ab5ce7df78aa62b968d7e1a1b03ed2e6f9f0381ac069",
+      "original_question_semantic_sha256": "776cd4759b9c190439aba5b85aa53fc34e8e5710985e1b439859168fa75cca3a",
+      "result": "pass",
+      "source_matching_review": "Adding tangent inequalities proves monotonicity; an antisymmetric rotation disproves the gradient converse.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td3:e17",
+      "hint_semantic_sha256": "7e7d6b24048f9b1f65c29161067b7105f1f43b5b407872126f1ea3bc36b6b5a7",
+      "original_question_semantic_sha256": "bcd7c01134d8bac25df41a8b9de19c0ecf2aa2933da68c60b7d9c3c3fb8ad305",
+      "result": "pass",
+      "source_matching_review": "Each affine numerator/positive affine denominator term is a perspective-square composition with valid domain.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e1",
+      "hint_semantic_sha256": "ac3b81de98d36ff01ce5cc4ea0827e867f6578b7dced7c20e6cf886b6a5925ce",
+      "original_question_semantic_sha256": "2936737f531942dea020c8eef52882e1d02f4389401072d226c88565e4109a97",
+      "result": "pass",
+      "source_matching_review": "Boundedness below precedes construction of a finite-infimum minimizing sequence and subsequence extraction.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e2:q1",
+      "hint_semantic_sha256": "5debe27935ab5e16c564dda81d8cfcb32c7ac76775dfc661b10a3a42c16ddec9",
+      "original_question_semantic_sha256": "61d1f0f8364c280dbbc0d70ab0b30af8a8940195e2a145c265372f55c71b657f",
+      "result": "pass",
+      "source_matching_review": "For every real level, coercivity and boundedness of the corresponding sublevel are translated with matching quantifiers.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e2:q2",
+      "hint_semantic_sha256": "26331219a259d050c0b51b69765818828b2830818fe509299eba7dce7481faab",
+      "original_question_semantic_sha256": "8ce0cbea2d285a2cb92c5e6dab7098e75d382a19af65083fa953aa7aa751b769",
+      "result": "pass",
+      "source_matching_review": "A finite nonempty sublevel is compact; a convergent subsequence and lower semicontinuity attain a finite minimum.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e2:q3",
+      "hint_semantic_sha256": "a94554f8912454cc072b2939aed6a9d951ac4107cd017f8990155cd22c57fc52",
+      "original_question_semantic_sha256": "c0ce66c68a07f22e77f6906df5215e3cf11c5bf6808c5408757c4226d23a5dda",
+      "result": "pass",
+      "source_matching_review": "A sufficiently large closed ball captures all points whose value can improve on a chosen feasible point.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e2:q4",
+      "hint_semantic_sha256": "7264fb5fbaaa021c5dd9c9bec3d56b704dcdd0ba241d06ff616d7f52caa4208f",
+      "original_question_semantic_sha256": "4aeb00ea4e46c76811da4a4382bbccffc0d44533e594554fce265451d2ed8a09",
+      "result": "pass",
+      "source_matching_review": "Continuity, coercivity, closedness and nonemptiness are all checked for the specific half-space problem.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e3:q1",
+      "hint_semantic_sha256": "28dc234c63780d0d2dccb6c50307690176e7e8855e08809c4cff8a294681a821",
+      "original_question_semantic_sha256": "9eeb7d1297c5f8c7e74afef7fe4c0b245c3f98cdca0b380edb8cdd1100f52c3a",
+      "result": "pass",
+      "source_matching_review": "A segment moves any hypothetical better point into the neighborhood where local minimality applies.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e3:q2",
+      "hint_semantic_sha256": "efbb134bf525317c3faf99ffeb64ab59953357994bb54e0ac82f342046a7cde6",
+      "original_question_semantic_sha256": "5b65e2f0cc63dff861ea36b43a019d400617400e266d35561c3812990929f306",
+      "result": "pass",
+      "source_matching_review": "Convexity gives a value at most the minimum; the definition of the minimum provides the opposite bound.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e3:q3",
+      "hint_semantic_sha256": "b16efd39082c56d33b62ca435694db97169a1b5e4933411f4b16b0dbb7b07737",
+      "original_question_semantic_sha256": "a06bf496849c899eecc9e94cd29417098b1a00931751355887ade6b55ee1f698",
+      "result": "pass",
+      "source_matching_review": "A midpoint of distinct minimizers contradicts strict convexity, proving only at most one minimizer.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e3:q4",
+      "hint_semantic_sha256": "9a37c828d487c22a1ef443c67c037cfd1b5ed28f1a096bb523b4fc0f83e17c30",
+      "original_question_semantic_sha256": "80c9cd994d8eb6d402d3878b11256b8269ab50f8e6303638e426ce231c70b883",
+      "result": "pass",
+      "source_matching_review": "The strong first-order lower bound yields coercivity before existence and uniqueness are invoked.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e4:q1",
+      "hint_semantic_sha256": "12f88b984ca6e3e85fc322332d5a7dbaffb5c293dc1b12d268e1b47ff7f358dc",
+      "original_question_semantic_sha256": "0042039aad01d3e07bead2c4e6e02cfe80009f30debcc3f3ad6296e6f1df8edd",
+      "result": "pass",
+      "source_matching_review": "The two factored gradient cases enumerate three critical points; Hessian signs and an unbounded cubic direction distinguish local and global behavior.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e4:q2",
+      "hint_semantic_sha256": "97ef4105048b139aadf8880d8d4593d09bdb0e2f9c4d37bf1e971e3a0e8e2edd",
+      "original_question_semantic_sha256": "8ab458529346df0196d1bba73c3ab703e899515ec5110539c3184b9878e8760d",
+      "result": "pass",
+      "source_matching_review": "Completing two squares gives both the minimizing point and its distinct minimum value.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e4:q3",
+      "hint_semantic_sha256": "5b927718a277dcfb9072691cb2946985f3b202874cfdaec97770e44f59a70119",
+      "original_question_semantic_sha256": "f22d2b64b92839927095c714ccd61935849d4322f4dd9c373b00048d439da3ad",
+      "result": "pass",
+      "source_matching_review": "Opposite signs along coordinate axes classify the unique critical point as a saddle.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e4:q4",
+      "hint_semantic_sha256": "fc169d0319e50744ced74642bdf8a5dc8d286508036fb99be338f8902da3c903",
+      "original_question_semantic_sha256": "55f7d41e426aacb6953402375ca90ea61483d830f49e651a668cd720c0d3efe8",
+      "result": "pass",
+      "source_matching_review": "Independent critical coordinates give four sign combinations, all classified by the diagonal Hessian.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e4:q5",
+      "hint_semantic_sha256": "1608ac275c66ae24289ad150c29497289644e582ea287674c956d54492461c7c",
+      "original_question_semantic_sha256": "711d0bacd8ed14ea756ce72dac0949aa8f724fc8e52ff08be20eb3afeda1f230",
+      "result": "pass",
+      "source_matching_review": "Two coordinate directions with opposite Hessian signs establish a saddle without unnecessary eigendecomposition.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e5:q1",
+      "hint_semantic_sha256": "deb0d273e51a85d5ec63f9849b9ee21746e697952f74f3a3af866b439d146ae6",
+      "original_question_semantic_sha256": "201a1ce3987904fd52dfd93c75e15c553e7f3b751a7bd0ad7b485c174b4c345b",
+      "result": "pass",
+      "source_matching_review": "The exceptional x_n=-1 case is evaluated before dividing by its cubic factor.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e5:q2",
+      "hint_semantic_sha256": "c293f0f57e0694b9e41800e6cf68fe40cf586e6223e53dc3b4e91aae9f1d552b",
+      "original_question_semantic_sha256": "386adf9601eeafd16d8c9a2b768512d3f2a6419c840f26879a87df314918f61b",
+      "result": "pass",
+      "source_matching_review": "Local positivity of p uses a ball of radius below one; x_n=-2 and another varying coordinate disprove global minimality.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q1",
+      "hint_semantic_sha256": "89705e569e4a6d3c9cf4c3718052818e88111dc477d6900ceb5089fa51d5152c",
+      "original_question_semantic_sha256": "4723cfa3252caa3876f41f13ff19e813b738ec35f0226270bd830dd4aa602bae",
+      "result": "pass",
+      "source_matching_review": "Symmetry yields gradient 2Ax+2b and the exact critical linear system.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q2",
+      "hint_semantic_sha256": "a9613b94e800d14a498720c92c812527f7c9193ec9e467999cdbdb74cf5d7a11",
+      "original_question_semantic_sha256": "77e4cc4fea764956e0b643ec56607674d29b7856a3201fccd6b006e3527976ec",
+      "result": "pass",
+      "source_matching_review": "The critical expansion cancels the linear term, and positive semidefiniteness then proves global minimality.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q3",
+      "hint_semantic_sha256": "2c3883006868c72afa25350ad52eb74cb4a5d38369c2cab674d3c1c1edda8e84",
+      "original_question_semantic_sha256": "521a996ca194bab44f35f0bab05c69c54893aea12fb07c9cd555bb31c1406dbf",
+      "result": "pass",
+      "source_matching_review": "Failure of b to lie in Im A produces a nonzero linear slope along a kernel direction, disproving boundedness below.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q4",
+      "hint_semantic_sha256": "ea13d82369bb7b71aeeee7356e35af4563df41cfd8879dd801e967ee0201394e",
+      "original_question_semantic_sha256": "890189a099f8ea35f9117da3a157693839378db7106c0fe30ff25bf9ba01f0b9",
+      "result": "pass",
+      "source_matching_review": "Invertibility gives the critical point and strict positivity of the displacement form proves the strict global minimum.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q5",
+      "hint_semantic_sha256": "c4e96474edefd801f327e0af472e747c8ae24712f6d298a175c123678bcd3d6c",
+      "original_question_semantic_sha256": "87fda686f8a401f7a3c65983e820f595d27553fb0aa62525025bc9ed7d78f5f9",
+      "result": "pass",
+      "source_matching_review": "The necessity of positive definiteness handles both negative and zero-curvature directions.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e6:q6",
+      "hint_semantic_sha256": "01fa0d7a2e2f2455c7014aae9a8a10d5ff5f49924745f02903c20c7957d03d1e",
+      "original_question_semantic_sha256": "afe8e4cfa483cf40fa5ac7e550d069d938f637c6e396332199de7679fb372a53",
+      "result": "pass",
+      "source_matching_review": "The augmented quadratic form is tested at (u,t); t=0 follows by continuity after the t nonzero scaling argument.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e7:q1",
+      "hint_semantic_sha256": "ee3228ea267eef636d95f714559a39e1d0b898422be9011d320e7b763be8a6b7",
+      "original_question_semantic_sha256": "54b8efc396b355a97a28136518b2e1603a6d66d88c07978778e6b46af46e7a69",
+      "result": "pass",
+      "source_matching_review": "The least-squares Hessian form is ||Ah||^2, so gradient zero characterizes minima by convexity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e7:q2",
+      "hint_semantic_sha256": "7a4faa6b4f149d9915c30737388fe8d3749b8cbd9b054aaf29d4ef3c5bc3ca94",
+      "original_question_semantic_sha256": "1b23ba22f2f8458f14eb004551221e680d62dc2596dc37d55f7a8d047cf0738d",
+      "result": "pass",
+      "source_matching_review": "Equality of kernels and orthogonal-complement identities prove solvability without assuming invertibility.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e7:q3",
+      "hint_semantic_sha256": "b9a96e79b1baf66d3b852c147834f0dd54089d62fddefb6836773ae78f5edc1d",
+      "original_question_semantic_sha256": "d5a5bc17bd16a914539dd4295a537d2e824514e598762938fa9018b45b5e0955",
+      "result": "pass",
+      "source_matching_review": "All normal-equation solutions are a translate of ker A; uniqueness is exactly injectivity.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e7:q4",
+      "hint_semantic_sha256": "b7163ff55cb032b23666155eb9a51fb700e4b932f5a84f5947b68b0a6f1fe90f",
+      "original_question_semantic_sha256": "1072775ac5fe2fcfd9afd6c51c639aa6788a90568f65643174aca66c7d071230",
+      "result": "pass",
+      "source_matching_review": "Adding lambda I with lambda>0 makes the Hessian positive definite for any A.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e8:q1",
+      "hint_semantic_sha256": "2b9d28757fff556d7a63175ee8e6599a6b9aea9ce0a95a824e779a94c0c0c4e1",
+      "original_question_semantic_sha256": "acc699e0c4121abd740b770f73b27903821815e832c1abccdd9e092445cf2894",
+      "result": "pass",
+      "source_matching_review": "One-sided derivatives along feasible segments yield the variational inequality under local minimality.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e8:q2",
+      "hint_semantic_sha256": "974d99a9bf0fe36796c16892aa5e0d02e8db1dd90beff4d5ed8149923335a174",
+      "original_question_semantic_sha256": "e997e54d224d8bb0605a53ae8bfec0ce57d96ba0044afed96df1a20e357c7e98",
+      "result": "pass",
+      "source_matching_review": "The convex tangent lower bound makes the variational inequality sufficient for global minimality.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e8:q3",
+      "hint_semantic_sha256": "8e2205b1c924252c1e03473e09d802a90b92df767b2ee76e20f947a877b0a662",
+      "original_question_semantic_sha256": "8ac02081d7aab22f58d0ef2cb931d06a0e68bcc6e3cf5ababbd50e1f82c58e07",
+      "result": "pass",
+      "source_matching_review": "Opposite admissible directions force zero gradient in the interior or orthogonality to the affine direction space.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e9",
+      "hint_semantic_sha256": "421363832fa6578ccc53339cd37dc4ba698516108a2d8b602cf588de5ad827cb",
+      "original_question_semantic_sha256": "1766ba6ade364bcd497099b9a7c5da8686d57905cbda34dd89812a62a8f83007",
+      "result": "pass",
+      "source_matching_review": "Positive coordinates permit both variation signs; zero coordinates permit only nonnegative variations.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e10",
+      "hint_semantic_sha256": "df9cc19ea3999c8c5bbe5e08e8a0981478827ae7c80db03401156aa5a57d28d5",
+      "original_question_semantic_sha256": "53e1105d5e253ac40c667768f6363c6b141b371f8bb30d420bff135db1aa449c",
+      "result": "pass",
+      "source_matching_review": "Hyperplane stationarity means gradient collinearity with the nonzero normal; positive coefficients justify every ratio.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e11:q1",
+      "hint_semantic_sha256": "9847f1d71af95d7256e96622ce869c34e8fda4f98cc68e0c484bf50330f08892",
+      "original_question_semantic_sha256": "8b58a25c7522b59a752b9350db3345b39fd1e8aee2e7147453ef173256a5775c",
+      "result": "pass",
+      "source_matching_review": "Pairwise mass transfers preserve the simplex sum and lead to the common active-coordinate multiplier.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e11:q2",
+      "hint_semantic_sha256": "47493a0fb0896faf5b1c40b6d2594add991a77cc68b3ecc864d1d827c3e9affb",
+      "original_question_semantic_sha256": "3fd033db16d1f503854409abcb7dd7f34dc0069b793eb1ac6d7cbd223a8e8e09",
+      "result": "pass",
+      "source_matching_review": "The projected quadratic yields a common threshold and the monotone positive-part sum determines it uniquely.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q1",
+      "hint_semantic_sha256": "e3ce6ff7695730c137e0000a19c1ee2638cc88a51395b32e737151613fcc77a0",
+      "original_question_semantic_sha256": "7630ee19fd8bc4da489017e5d128cf59ed05042359999b0ef793a7553d114dc6",
+      "result": "pass",
+      "source_matching_review": "Closedness and coercivity give existence; convexity and strict convexity give uniqueness of projection.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q2",
+      "hint_semantic_sha256": "37dbe218a8ca58302e627a85151ee5ac3911ecdeaaad82fffddbba36fa7f70dc",
+      "original_question_semantic_sha256": "68bcb829cb20f31f0542dd32b320a93557da2b93037260f03506df26f53e8bfe",
+      "result": "pass",
+      "source_matching_review": "Changing p-x to x-p reverses the inequality sign in the projection characterization.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q3",
+      "hint_semantic_sha256": "f3a176114c3636369899927148adc9d41ec9223622bc1f0f7f176005d69880c2",
+      "original_question_semantic_sha256": "84e0d989c19ed0a8c926284df8aff312779f029201072307c97dc5f639cace7b",
+      "result": "pass",
+      "source_matching_review": "Testing each projection against the other gives firm nonexpansiveness; division handles coincident projections separately.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q4:a",
+      "hint_semantic_sha256": "264a0545f3144db98578bfaeae79fcbee9eebc90e2cd476b96c173f0139c50b9",
+      "original_question_semantic_sha256": "2cc812acb1c15b7f71355e7d38f353a4f5dbc1275ccf66950862235e5fb75c69",
+      "result": "pass",
+      "source_matching_review": "Independent nonnegative-coordinate minimizations give componentwise truncation.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q4:b",
+      "hint_semantic_sha256": "0f473dc4171d98e31c9bc18a02e5f9ffa6c0e35944fb3537ad844b24826f4ff4",
+      "original_question_semantic_sha256": "93949abb173f27a4d1e9c74d39327a2e969f060be5005a56a76d5540ecb99b98",
+      "result": "pass",
+      "source_matching_review": "The interior case has zero distance; the radial boundary point attains the reverse-triangle bound outside.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e12:q4:c",
+      "hint_semantic_sha256": "93c3b32db86b8e52d69258708906205fa74f9a081ee33a98182660e9f67f56d8",
+      "original_question_semantic_sha256": "ac5c224c62abc80439b42479ad7a8665dcec02e4f1f00ebc910096b574837f0f",
+      "result": "pass",
+      "source_matching_review": "The normal condition introduces lambda, and the hyperplane membership then determines it with nonzero denominator.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e13:q1",
+      "hint_semantic_sha256": "92197c0b9fb3b20110d5329622f8eb77bd424d5f4e33a20a0e5c25e22f9a27e5",
+      "original_question_semantic_sha256": "64783765fb03ceaef132f54cee8e2e96f094d65048c71c858316eb5e99088b52",
+      "result": "pass",
+      "source_matching_review": "Convexity of extended-valued h supplies a segment upper bound while only g is differentiated.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td4:e13:q2",
+      "hint_semantic_sha256": "d314657ca87fffff6aed4b409bc5ca678bec6a5f0ec3534227fd012227c5f029",
+      "original_question_semantic_sha256": "47ee3d36ed0ef19b65bf872b565c052877396078a548bb585a23446ccb86dd36",
+      "result": "pass",
+      "source_matching_review": "Monotonicity proves the forward implication; the mean-value theorem along a segment proves the converse with no extra C1 assumption.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e1:q1",
+      "hint_semantic_sha256": "c52d26ad9c5b91e4545a27d0dcde7aaa9c12d2949b1cf7309a135ece203c9d37",
+      "original_question_semantic_sha256": "cbe6fc9a8e41792615f9186b3eb2d248f79f1472696e0cc2df7ce2e7e42b7d52",
+      "result": "pass",
+      "source_matching_review": "Cauchy-Schwarz is applied to eigen-coordinates with reciprocal square roots of strictly positive eigenvalues.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e1:q2",
+      "hint_semantic_sha256": "58b1e56497bf8c11e44a59233e9f06858e8102bcc1cdfca785a546512644bf43",
+      "original_question_semantic_sha256": "3dbfdb319089817fd3c47afedbf4b177deb49e8a289a8a3ecc3d8763fc101309",
+      "result": "pass",
+      "source_matching_review": "The scalar spectral inequality gives a positive sum bound, then 4ab<=(a+b)^2 yields Kantorovich with the factor mM retained.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q1",
+      "hint_semantic_sha256": "e4e44477295cec19b9d70896fadf3a4cd3484c501e537cf7b2224c121fa8917d",
+      "original_question_semantic_sha256": "740030603906fde782acd54f6f155e356a2f5ac7f22f58a193902620babea402",
+      "result": "pass",
+      "source_matching_review": "The invertible positive-definite Hessian gives a unique critical minimizer and the exact centered error identities.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q2:a",
+      "hint_semantic_sha256": "3ca04eea49d066303e2eb57068f5826763ef9254fa3863a258ce9ab7f33fc370",
+      "original_question_semantic_sha256": "c5778a75270169d3d7330045e44e206ebdfda2bd13dd38bbca2bfc9d1838efbb",
+      "result": "pass",
+      "source_matching_review": "Exact line minimization produces the step quotient only when the current gradient is nonzero.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q2:b",
+      "hint_semantic_sha256": "b508c4f6d92b69e2ab43723e6535f55691005ce66c5f17275037f36858063798",
+      "original_question_semantic_sha256": "7f9ba606947f3feb88235fd610a6b325bf75f0f0cdff0fdadc63fcb89d4ae128",
+      "result": "pass",
+      "source_matching_review": "The affine gradient update is obtained by direct substitution into Ax+b.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q2:c",
+      "hint_semantic_sha256": "dd2432d08d5c59eb48d817d94a764a49ebfbfa2d32f7d843cae995bc163e4d50",
+      "original_question_semantic_sha256": "ab9738b72e0d279f2a4d2c919b5c1616eb0eb812cfde4529386a6ab0fa804954",
+      "result": "pass",
+      "source_matching_review": "The line-search derivative at its minimum gives orthogonality of consecutive, not all pairwise, gradients.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q2:d",
+      "hint_semantic_sha256": "7a6726ed0ba134c1ca7400c6902c081d473ac9382684b2d4d23f83a4a19d0db8",
+      "original_question_semantic_sha256": "a864c7090a8b18b8341a9541a01c1ea3120665340156d2db220f2d5657fbcb01",
+      "result": "pass",
+      "source_matching_review": "The inverse-Hessian identity supplies twice the value error; division is valid only before exact stopping.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q3:a",
+      "hint_semantic_sha256": "5311c5e59109f32ca3e351b535017c68b873820ca9ae5ff2edca76da1a3db7e9",
+      "original_question_semantic_sha256": "e45d31c70f730b46f2bd0c8bd160a13107d4e9efe5702bdde3210cfeddbcd2fc",
+      "result": "pass",
+      "source_matching_review": "Inverting the positive Kantorovich inequality gives the uniform contraction; condition number one is treated as one-step termination.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q3:b",
+      "hint_semantic_sha256": "e243e313faa67945af388890259c63f4cfb43d51db557211af10818251412e6f",
+      "original_question_semantic_sha256": "cc707ac59d9065f5e0145ce150ab351b682e9fe9031c1e8091aa8411a2050d63",
+      "result": "pass",
+      "source_matching_review": "A smallest-eigenvalue bound converts value error to squared distance before the square root changes the exponent.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e2:q3:c",
+      "hint_semantic_sha256": "705175c645a39837b8948fef411449bc1e5ce6f461158abe2b184b033ebf4149",
+      "original_question_semantic_sha256": "bb08389eace23a0ff1c8796d74b269e654067d4b35c98d9849eb64ed96e97b3b",
+      "result": "pass",
+      "source_matching_review": "The logarithmic inequality yields the stated sufficient integer iteration bound and avoids the zero-factor logarithm at condition number one.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e3:q1",
+      "hint_semantic_sha256": "b2a79b3a93e629a1621e1f75e5768d928910a84d6bc2190c57d7e52651f7ffda",
+      "original_question_semantic_sha256": "b16e4526a0d4c2ef72d98a3c251259b39c5e0f2e861f7bd7126ddec91469cc0f",
+      "result": "pass",
+      "source_matching_review": "The diagonal Hessian produces different gamma powers in g squared and g^TAg.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e3:q2",
+      "hint_semantic_sha256": "8d748d47a519975825617bbcf380a5b728605d7af56ea3e44fee93eedb9bb4e8",
+      "original_question_semantic_sha256": "dcc93b02ce67a503b0176fd125930aa9b02f83f71861f3c1a01e56b8c5de0bd8",
+      "result": "pass",
+      "source_matching_review": "The invariant x^2=gamma^2 y^2 proves the constant step and the two signed geometric sequences, including gamma=1 termination.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e3:q3",
+      "hint_semantic_sha256": "7d5d871af9a9a6c0bd97318b1e5a3213d60641ddf814a20fcd12e79e141b6781",
+      "original_question_semantic_sha256": "d7ba9a3dd6039067aebe5f8c89607f7b0ad30d50c86d3db6ba1d187b9dcc63ad",
+      "result": "pass",
+      "source_matching_review": "The exact value ratio equals the squared spectral factor; post-termination 0/0 quotients are not formed.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e4:q1",
+      "hint_semantic_sha256": "ef133054d559509b821b18e9c938b712525aa50ef399ea17b23d57ac90eb2e84",
+      "original_question_semantic_sha256": "3bdc26eb047570c3a6f8a774cdd43e454476dc5cfbff849e4ccae622007dc133",
+      "result": "pass",
+      "source_matching_review": "Centering at the minimizer gives the linear error recurrence with iteration matrix I-tA.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e4:q2",
+      "hint_semantic_sha256": "fb659f638394e37ec805f82c962b8d39b76213cb6f24b6da50fbc8c4d77d8604",
+      "original_question_semantic_sha256": "94ee933498560c9ca9ec07867ee3418283c873de41676b834472f8c99a73dfbf",
+      "result": "pass",
+      "source_matching_review": "Each eigenmode must contract for every initial point; an eigenvector supplies necessity of the strict step bounds.",
+      "progressive_levels_reviewed": 3
+    },
+    {
+      "question_id": "td5:e4:q3",
+      "hint_semantic_sha256": "729c0a6db909387221acca7772a508310cf901cbfa738b37f32bc38a9243bde2",
+      "original_question_semantic_sha256": "0cbc5a8af4bbe57d7f71d29358b253495473df0c1aac460a938b98d5714a786b",
+      "result": "pass",
+      "source_matching_review": "Balancing the two endpoint affine factors minimizes the worst-case contraction, with position and value rates distinguished.",
+      "progressive_levels_reviewed": 3
+    }
+  ],
+  "figures": [
+    {
+      "activity_id": "practice:convex-hull:independent-2",
+      "path": "content/figures/cours-hull.svg",
+      "sha256": "10be400d141475ccd1b8c767436136ce5d0812dc5225808b61d6491ed3e13a08",
+      "placement": "answer only",
+      "inspection": "Source SVG rendered with PyMuPDF and visually inspected by the independent reviewer.",
+      "mathematical_match": "pass"
+    },
+    {
+      "activity_id": "practice:extreme-points:worked",
+      "path": "content/figures/cours-extreme.svg",
+      "sha256": "3a62d4475e01fa4d1d9ef68250d829324e9233bae3ca5a8fbadd9f285691dc12",
+      "placement": "answer only",
+      "inspection": "Source SVG rendered with PyMuPDF and visually inspected by the independent reviewer.",
+      "mathematical_match": "pass"
+    },
+    {
+      "activity_id": "practice:separation:worked",
+      "path": "content/figures/td4-projection.svg",
+      "sha256": "93fb0f430c3e4ba1c71b5bfc13246743221eefddbc7dd667577bb455820dd04d",
+      "placement": "answer only",
+      "inspection": "Source SVG rendered with PyMuPDF and visually inspected by the independent reviewer.",
+      "mathematical_match": "pass"
+    }
+  ]
+}

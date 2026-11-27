@@ -1,0 +1,10 @@
+{
+  "runtime": "MathReact Studio 1.3.0 renderer 0.7.1",
+  "runtimeArchiveSHA256": "81549766597b9f56bfc13e3f351036285da3c6d2528f3ccdcb1fe4a332079419",
+  "runtimeDoctor": "passed",
+  "workingCopyAdjustments": [
+    "Browser file:// navigation blocked by sandbox: replaced with in-memory HTML via page.setContent in compiler/validation scripts.",
+    "Increased long-document execution timeouts; no changes to mathematical renderer or shared visual components."
+  ],
+  "siteBrowserMode": "BAC0_IN_MEMORY=1 (actual variable BACO_IN_MEMORY); links checked statically; no live click-through navigation in sandbox."
+}

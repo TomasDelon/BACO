@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "change": "Only materialized semantic_hash fields added; reviewed fronts, backs, metadata and source references unchanged.",
+  "reviewed_sha256": {
+    "cards.json": "6539ed4dc3bd30b618b302b359f36c698c81cdf39ada200e92fb1b4d24bafe8f",
+    "questions.json": "2d593605643905b20afdffb8b10a1b67497d9dafb58c37ce05ffff2a8c330d77"
+  },
+  "registered_sha256": {
+    "cards.json": "95da2f6a8109c7da7e8e287c3530ce588be33a5ef67b044783075bacb212cf70",
+    "questions.json": "94c92b9333a59592979120b4973f1c020e6b7be4da30602f3db24adbb2fa5c65"
+  }
+}

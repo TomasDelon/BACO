@@ -1,0 +1,50 @@
+
+/* TP1 full-document question disclosure. Canonical MathReact content is unchanged. */
+.rs1-interactive .rs1-question-interaction-demo{
+ --q-radius:9px;--q-inset:11px;--q-rule:#d5dbe2;--q-surface:#f2f3f5;
+ margin:2px 0 3px;min-width:0;border:1px solid transparent;
+ border-radius:var(--q-radius);overflow:hidden;background:transparent;
+ transition:border-color .14s ease;
+}
+.rs1-interactive .rs1-question-interaction-demo[data-open="true"]{border-color:var(--q-rule);margin-top:5px;margin-bottom:6px;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row{
+ display:flex;align-items:center;gap:10px;min-width:0;padding:4px var(--q-inset);
+ background:transparent;transition:background-color .14s ease;
+}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row:hover,
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row:focus-within,
+.rs1-interactive .rs1-question-interaction-demo[data-open="true"] .rs1-question-row{background:var(--q-surface);}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-statement{flex:1 1 auto;min-width:0;margin:0!important;scroll-margin-top:16pt;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle{
+ display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;padding:0;border:0;
+ border-radius:6px;background:#e4e9f1;color:#476b99;cursor:pointer;
+ opacity:0;pointer-events:none;transition:opacity .12s ease,background-color .12s ease;
+}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row:hover .rs1-question-toggle,
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-row:focus-within .rs1-question-toggle,
+.rs1-interactive .rs1-question-interaction-demo[data-open="true"] .rs1-question-toggle{opacity:1;pointer-events:auto;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle:hover{background:#d8e2ef;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle:focus-visible{opacity:1;pointer-events:auto;outline:2px solid #476b99;outline-offset:2px;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle svg{width:16px;height:16px;transition:transform .14s ease;}
+.rs1-interactive .rs1-question-interaction-demo[data-open="true"] .rs1-question-toggle svg{transform:rotate(180deg);}
+.rs1-interactive .rs1-question-interaction-demo .rs1-correction{margin:0!important;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-correction-heading{margin:0 0 6pt!important;color:#476b99;font-weight:700;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-correction[open]>.rs1-solution{
+ margin:0!important;padding:10px var(--q-inset) 11px!important;border:0!important;
+ border-top:1px solid #e0e3e8!important;background:#fff;min-width:0;
+}
+.rs1-interactive .rs1-question-interaction-demo .rs1-correction[open]>.rs1-solution::after{content:none!important;}
+@media (hover:none),(pointer:coarse){.rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle{opacity:1;pointer-events:auto;flex-basis:40px;width:40px;height:40px;}}
+@media (max-width:520px){.rs1-interactive .rs1-question-interaction-demo{--q-inset:9px;}.rs1-interactive .rs1-question-interaction-demo .rs1-question-row{gap:7px;}}
+@media (prefers-reduced-motion:reduce){.rs1-interactive .rs1-question-interaction-demo,.rs1-interactive .rs1-question-interaction-demo *{transition:none!important;}}
+@media print{
+ .rs1-interactive .rs1-question-interaction-demo{overflow:visible;border-color:var(--q-rule)!important;}
+ .rs1-interactive .rs1-question-interaction-demo .rs1-question-toggle{display:none!important;}
+ .rs1-interactive .rs1-question-interaction-demo .rs1-question-row{background:transparent!important;}
+}
+
+/* A multiline question may contain several statement blocks. All remain visible. */
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-body{flex:1 1 auto;min-width:0;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-body>.mr-paragraph{margin:4px 0 0!important;}
+.rs1-interactive .rs1-question-interaction-demo .rs1-question-body>.mr-paragraph:first-child{margin:0!important;}

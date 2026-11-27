@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "td4-minimum",
+      "mode": "text-only",
+      "reason": "Les deux lignes comparent exactement les quantificateurs global et local ; une image de fonction particulière ajouterait un modèle sans préciser la définition."
+    },
+    {
+      "concept": "td4-compact",
+      "mode": "text-only",
+      "reason": "Le rappel est la propriété séquentielle employée dans la preuve abstraite d’existence ; les suites et sous-suites sont mieux suivies dans le raisonnement écrit."
+    },
+    {
+      "concept": "td4-level",
+      "mode": "text-only",
+      "reason": "Les deux ensembles sont fixés directement par leurs conditions d’appartenance ; cette notation seule ne nécessite pas une seconde représentation."
+    },
+    {
+      "concept": "td4-convex-gradient",
+      "mode": "text-only",
+      "reason": "Le rappel donne l’inégalité d’appui déjà étudiée au TD3 ; les applications ici sont algébriques et une figure redondante éloignerait des exercices."
+    },
+    {
+      "concept": "td4-hessian-test",
+      "mode": "text-only",
+      "reason": "L’alignement distingue les trois implications et la limite du test singulier. Les calculs explicites dans les corrections conservent les signes sans projection 2D trompeuse."
+    },
+    {
+      "concept": "td4-direction",
+      "mode": "text-only",
+      "reason": "Le rappel exprime la limite définissant la dérivée directionnelle ; la géométrie des directions admissibles est illustrée précisément dans la correction de projection."
+    }
+  ]
+}

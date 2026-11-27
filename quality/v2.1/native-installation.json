@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "version": "2.1.0",
+  "timestamp_utc": "2026-11-27T09:37:52.875904+00:00",
+  "original_tables_exact": true,
+  "schema_before": 1,
+  "schema_after": 2,
+  "manifest_files_verified": 531,
+  "validated_candidate_manifest_sha256": "32b895002f00a29d5dcc2dd9133044510bbdcf6d0aae62208429545109688656",
+  "browser": {
+    "status": "passed",
+    "browser": "158.0.8127.36",
+    "pages": [
+      "index",
+      "td4",
+      "flashcards"
+    ],
+    "navigation": 9,
+    "td4_controls": 41,
+    "mutating_requests": 0,
+    "external_requests": 0,
+    "page_errors": 0
+  },
+  "original_personal_tables_preserved": 9,
+  "personal_values_included": false,
+  "original_application_backup_preserved": true,
+  "coherent_database_backup_preserved": true,
+  "installation_path": "Workspace/ENSIMAG-BACO/BACO"
+}

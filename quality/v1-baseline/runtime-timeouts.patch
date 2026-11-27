@@ -1,0 +1,33 @@
+--- runtime/MathReact/build.cjs.original
++++ runtime/MathReact/build.cjs
+@@ -71,7 +71,7 @@
+ const {escapeHTML:esc,renderRich}=require('./lib/rich-text.cjs');
+ const rich=(source,location='source')=>renderRich(source,{math,location,diagnostics});
+ fs.writeFileSync(path.join(work,'composed.json'),JSON.stringify(data));
+-require('child_process').execFileSync('python3',[path.join(root,'render-math.py'),path.join(work,'composed.json'),path.join(work,'equations')],{stdio:'inherit',timeout:120000});
++require('child_process').execFileSync('python3',[path.join(root,'render-math.py'),path.join(work,'composed.json'),path.join(work,'equations')],{stdio:'inherit',timeout:900000});
+ const vectorIndex=JSON.parse(fs.readFileSync(path.join(work,'equations/index.json'),'utf8'));
+ let vectorSerial=0;
+ let fontSize=9.96264;
+--- runtime/MathReact/authoring/build.cjs.original
++++ runtime/MathReact/authoring/build.cjs
+@@ -27,7 +27,7 @@
+  fs.mkdirSync(path.dirname(output),{recursive:true});const lock=output+'.lock';let fd;try{fd=fs.openSync(lock,'wx')}catch{throw Error('Another build owns '+output)};
+  const job=fs.mkdtempSync(path.join(path.dirname(output),'.mathreact-authoring-'));let browser;
+  try{
+-  const json=path.join(job,'normalized.json');fs.writeFileSync(json,JSON.stringify(normalized));execFileSync(process.execPath,[path.join(root,'build.cjs'),json,'base.html'],{cwd:root,env:{...process.env,MATHREACT_OUTPUT_DIR:job},stdio:'pipe',timeout:240000});
++  const json=path.join(job,'normalized.json');fs.writeFileSync(json,JSON.stringify(normalized));execFileSync(process.execPath,[path.join(root,'build.cjs'),json,'base.html'],{cwd:root,env:{...process.env,MATHREACT_OUTPUT_DIR:job},stdio:'pipe',timeout:1200000});
+   browser=await chromium.launch({executablePath:require('./browser.cjs').browserPath(),args:['--no-sandbox']});const page=await browser.newPage({viewport:{width:1100,height:1100}}),errors=[],network=[];page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(/^https?:/.test(r.url()))network.push(r.url())});
+   await page.goto('file://'+path.join(job,'base.html'));await page.waitForFunction(()=>document.documentElement.dataset.mathreactReady==='true');await page.evaluate(()=>document.fonts.ready);
+   await page.evaluate(({insertions,chapters,css})=>{
+--- kit/mathreact-studio/skills/mathreact-documents/scripts/publish_course.py.original
++++ kit/mathreact-studio/skills/mathreact-documents/scripts/publish_course.py
+@@ -71,7 +71,7 @@
+     prefix.parent.mkdir(parents=True, exist_ok=True)
+     receipt_path = Path(str(prefix) + '.publish.json')
+     receipt = {'status':'blocked', 'source':str(source), 'completedStages':[], 'htmlValidated':False, 'hostPreviewVerified':False, 'sourceReview':False, 'mathematicalReview':False}
+-    def run(stage, command, timeout=300):
++    def run(stage, command, timeout=1500):
+         result = subprocess.run(command, capture_output=True, text=True, timeout=timeout)
+         receipt.setdefault('execution', []).append({'stage':stage, 'command':command, 'exitCode':result.returncode, 'stdout':result.stdout[-24000:], 'stderr':result.stderr[-12000:]})
+         if result.returncode:

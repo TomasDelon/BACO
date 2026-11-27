@@ -1,0 +1,66 @@
+{
+  "td1": {
+    "sha256": "f12feb248b024352f8115a40c8ec23c336d96050eb49a7c6815dee82a47fd39b",
+    "exercise_ids": [
+      "exo-1",
+      "exo-2",
+      "exo-3",
+      "exo-4",
+      "exo-5",
+      "exo-6"
+    ],
+    "correction_ids": [
+      "correction-1",
+      "correction-2",
+      "correction-3",
+      "correction-4",
+      "correction-5",
+      "correction-6"
+    ],
+    "bold_question_labels": 30,
+    "mathematical_review": "passed, no critical/major issues",
+    "rendering_review": "not part of this independent review"
+  },
+  "td2": {
+    "sha256": "04818baab3ac7613a677343d805f1d87bf6b9f21e5f0f76c79aea5423e02c73a",
+    "exercise_ids": [
+      "exo-1",
+      "exo-2",
+      "exo-3",
+      "exo-4",
+      "exo-5",
+      "exo-6",
+      "exo-7",
+      "exo-8",
+      "exo-9",
+      "exo-10",
+      "exo-11",
+      "exo-12"
+    ],
+    "correction_ids": [
+      "correction-1",
+      "correction-2",
+      "correction-3",
+      "correction-4",
+      "correction-5",
+      "correction-6",
+      "correction-7",
+      "correction-8",
+      "correction-9",
+      "correction-10",
+      "correction-11",
+      "correction-12"
+    ],
+    "bold_question_labels": 28,
+    "mathematical_review": "passed, no critical/major issues",
+    "rendering_review": "not part of this independent review",
+    "previous_sha256": "0986743a51b3c8f7022780c75cb465e9bfc75e84b000200096ab54983ebebf43",
+    "post_review_delta": {
+      "block": "correction-9",
+      "change": "Replaced the ambiguous containing-zero inference with the homogeneous linear closed-inequality justification.",
+      "review": "Final source and rendered correction re-read; mathematically correct. No change to the result or hypotheses.",
+      "status": "resolved",
+      "reviewed_at_utc": "2026-11-26T21:22:52.117072+00:00"
+    }
+  }
+}

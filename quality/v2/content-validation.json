@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "scope": "Structural/source/identity/coverage only; mathematical review is separate",
+  "version": "2.0.0",
+  "exercises": 52,
+  "review_units": 126,
+  "leaves": 126,
+  "units_by_td": {
+    "td1": 17,
+    "td2": 22,
+    "td3": 30,
+    "td4": 41,
+    "td5": 16
+  },
+  "cards": {
+    "recall": 183,
+    "understanding": 100
+  },
+  "callouts": 345,
+  "nested_callouts": 4,
+  "knowledge": 161,
+  "competencies": 24,
+  "edges": 334,
+  "complexity": {
+    "1": 49,
+    "2": 176,
+    "3": 127,
+    "4": 42,
+    "5": 15
+  },
+  "source_sha256": {
+    "content/cours.json": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+    "content/td1.json": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+    "content/td2.json": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+    "content/td3.json": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+    "content/td4.json": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+    "content/td5.json": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b"
+  }
+}

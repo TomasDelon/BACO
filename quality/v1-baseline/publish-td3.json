@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "completedStages": [
+    "visual_coverage",
+    "editable_sources",
+    "doctor",
+    "build",
+    "browser_validate",
+    "content_reconcile"
+  ],
+  "htmlValidated": true,
+  "inputSHA256": "a7e04a5f92fffd6855d4d4ad2a65bedaf4cbde377029514831729fd38da1f201",
+  "build": {
+    "kitVersion": "0.7.1",
+    "designHash": "101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f",
+    "document": "baco-td3",
+    "pages": 11,
+    "chapters": 0,
+    "calloutCounters": {
+      "definition": 3,
+      "proof": 17,
+      "notation": 1,
+      "theorem": 3,
+      "warning": 3
+    },
+    "illustrations": 0,
+    "images": 1,
+    "splits": [
+      {
+        "kind": "mr-callout mr-proof mr-semantic-note",
+        "location": "document.blocks[93]"
+      }
+    ],
+    "validation": {
+      "componentDesign": [],
+      "pages": 11,
+      "overflow": [],
+      "toc": true,
+      "chapterStarts": true,
+      "chapters": 0,
+      "duplicates": [],
+      "geometry": [],
+      "hydrationErrors": [],
+      "brokenImages": [],
+      "badgeGeometry": [],
+      "automaticCalloutNumbers": true,
+      "contentsPolicy": true,
+      "calloutCounters": {
+        "definition": 3,
+        "proof": 17,
+        "notation": 1,
+        "theorem": 3,
+        "warning": 3
+      },
+      "contentsTitles": 1,
+      "figureChrome": 0
+    },
+    "offline": true,
+    "errors": []
+  },
+  "content": {
+    "status": "passed",
+    "callouts": 27,
+    "displayEquations": 78,
+    "codeBlocks": 0,
+    "stableExplicitIds": true,
+    "sourceReview": false,
+    "mathematicalReview": false
+  },
+  "scope": "Renderer/browser/source-conservation gates. Mathematical review is recorded separately."
+}

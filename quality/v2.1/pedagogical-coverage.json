@@ -1,0 +1,400 @@
+{
+  "status": "pass",
+  "scope": "Coverage, canonical-source integrity, source-span integrity, semantic hashes, standalone input scope and authored-sidecar structure. Mathematical reconstruction and real rendering are separate reviews.",
+  "paths_sha256": "88f9d268964fae1fa33eec55f87f6da0b4e103fb8e5be7cf5423c61f942a3833",
+  "hints_sha256": "9400b6cb3dd3efc522fad5f5cc7b6b86a9cf2c0174a7627a26b3205b0ccb31ab",
+  "modules": 24,
+  "activities": 120,
+  "original_question_hint_packs": 126,
+  "progressive_hints": 378,
+  "activity_counts": {
+    "worked": 24,
+    "guided": 24,
+    "independent": 48,
+    "number": 29,
+    "transfer": 24,
+    "choice": 23,
+    "answer_figures": 3
+  },
+  "unique_source_refs_checked": 930,
+  "assertions": 36666,
+  "errors": [],
+  "module_coverage": [
+    {
+      "id": "module:norms",
+      "competency_id": "competency:norms",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d1",
+        "cours-t1",
+        "cours-t2"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les tests de norme et les constantes optimales se lisent dans les coefficients ; un dessin ne justifierait ni l’injectivité ni l’optimalité.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:topology",
+      "competency_id": "competency:topology",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d7",
+        "cours-p1",
+        "cours-d9",
+        "cours-d27",
+        "cours-p7"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les suites explicites et leurs limites suffisent ; une figure risquerait de confondre fermeture et bornitude.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:differentiate",
+      "competency_id": "competency:differentiate",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d11",
+        "cours-p2",
+        "cours-t7"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "L’objectif est d’isoler une partie linéaire et un reste, pas d’interpréter une surface.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:matrix-calculus",
+      "competency_id": "competency:matrix-calculus",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d14",
+        "cours-t7"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les tailles des matrices et le point image sont plus précis qu’un schéma de composition supplémentaire.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:quadratic-forms",
+      "competency_id": "competency:quadratic-forms",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-p4",
+        "cours-d26",
+        "cours-t33",
+        "cours-p2",
+        "cours-p17"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les décompositions algébriques rendent visibles les directions plates ou strictes sans surface en perspective.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:spectral-sign",
+      "competency_id": "competency:spectral-sign",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t15",
+        "cours-t16",
+        "cours-t17"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Deux directions test et les valeurs propres portent toute la preuve ; la visualisation des surfaces n’est pas nécessaire.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:affine-geometry",
+      "competency_id": "competency:affine-geometry",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d18",
+        "cours-t11",
+        "cours-t14",
+        "cours-d31"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Le point particulier et le vecteur directeur sont explicités dans une paramétrisation directement vérifiable.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:convex-sets",
+      "competency_id": "competency:convex-sets",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d28",
+        "cours-t18"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les contraintes et les contre-exemples sont courts ; la comparaison réciproque doit rester une preuve, non un dessin de courbe.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:convex-hull",
+      "competency_id": "competency:convex-hull",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d31",
+        "cours-t20",
+        "cours-t21"
+      ],
+      "visual_plan": {
+        "mode": "reuse-after-reveal",
+        "rationale": "Le triangle du cours illustre le barycentre à trois poids égaux dans la seconde variante indépendante. Le dessin reste dans la réponse.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:cones",
+      "competency_id": "competency:cones",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d32",
+        "cours-p11"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Le rôle du coefficient nul et les tests de stabilité sont plus décisifs qu’une région coloriée.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:extreme-points",
+      "competency_id": "competency:extreme-points",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d34",
+        "cours-p12",
+        "cours-t25"
+      ],
+      "visual_plan": {
+        "mode": "reuse-after-reveal",
+        "rationale": "Le dessin original juxtapose les quatre sommets d’un carré et le cercle entièrement extrémal ; il soutient la distinction frontière/extrémalité après le raisonnement.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:convex-functions",
+      "competency_id": "competency:convex-functions",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d35",
+        "cours-t27",
+        "cours-t28",
+        "cours-t29",
+        "cours-t33",
+        "cours-p17"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les branches affines et leurs pentes sont indiquées exactement ; aucune figure ne doit révéler le point anguleux avant la réponse.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:differential-convexity",
+      "competency_id": "competency:differential-convexity",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t31",
+        "cours-t32",
+        "cours-t33",
+        "cours-p17",
+        "cours-p18"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "La distinction positivité ponctuelle/minoration uniforme repose sur un calcul de courbure et une limite.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:strict-strong-convexity",
+      "competency_id": "competency:strict-strong-convexity",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-p16",
+        "cours-d36",
+        "cours-p18",
+        "cours-t32",
+        "cours-p17"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les courbures minimales et leurs limites ne seraient pas prouvées par une courbe tracée sur un intervalle fini.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:quasiconvexity",
+      "competency_id": "competency:quasiconvexity",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d38",
+        "cours-p19"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les sous-niveaux sont explicitement des intervalles ou des unions ; leur écriture donne une décision exacte.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:extended-functions",
+      "competency_id": "competency:extended-functions",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d39",
+        "cours-d40",
+        "cours-d41",
+        "cours-d43",
+        "cours-t40",
+        "cours-t38"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les valeurs infinies et le comportement au bord sont expliqués par sous-niveaux et suites, sans représentation graphique ambiguë.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:inequalities",
+      "competency_id": "competency:inequalities",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t27",
+        "cours-p20",
+        "cours-p21",
+        "cours-p22"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les poids, les exposants et les cas d’égalité sont l’objet à reconnaître dans chaque formule.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:existence-minima",
+      "competency_id": "competency:existence-minima",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t5",
+        "cours-t48",
+        "cours-t49",
+        "cours-t51"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Une suite minimisante distingue exactement infimum et minimum, alors qu’un tracé pourrait sembler atteindre une asymptote.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:optimality",
+      "competency_id": "competency:optimality",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t43",
+        "cours-t44",
+        "cours-t45",
+        "cours-t50",
+        "cours-t52"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les signes des directions admissibles et les valeurs des contre-exemples sont donnés explicitement.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:projection",
+      "competency_id": "competency:projection",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t54",
+        "cours-d53",
+        "cours-t55",
+        "cours-t56"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "L’hyperplan est traité par appartenance et normalité, avec calcul du coefficient. La visualisation générale de projection est reprise dans la séparation.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:gradient-descent",
+      "competency_id": "competency:gradient-descent",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d52",
+        "cours-l3",
+        "cours-t53",
+        "cours-t15"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les activités demandent des pas et facteurs exacts ; une trajectoire particulière ne prouverait pas la convergence pour toute initialisation.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:projected-gradient",
+      "competency_id": "competency:projected-gradient",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-p26",
+        "cours-projected-gradient"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Les exemples scalaires montrent directement la descente puis la troncature, sans diagramme supplémentaire.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:duality",
+      "competency_id": "competency:duality",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-d32",
+        "cours-p11",
+        "cours-t18"
+      ],
+      "visual_plan": {
+        "mode": "text-only",
+        "rationale": "Chaque contrainte vient d’un vecteur test nommé ; les deux inclusions demeurent visibles dans le calcul.",
+        "answer_only": true
+      }
+    },
+    {
+      "id": "module:separation",
+      "competency_id": "competency:separation",
+      "activities": 5,
+      "course_anchor_ids": [
+        "cours-t55",
+        "cours-t54",
+        "cours-t56"
+      ],
+      "visual_plan": {
+        "mode": "reuse-after-reveal",
+        "rationale": "Le diagramme original du disque montre le projeté p, le normal x-p et l’angle obtus avec y-p, exactement utilisés dans l’exemple résolu.",
+        "answer_only": true
+      }
+    }
+  ]
+}

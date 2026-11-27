@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "language": "fr",
+  "pages": [
+    {
+      "file": "index.html",
+      "htmlSHA256": "bb02d6fc18e6816e26fead18817c4773bc735364f35f3f0b872a6f527ceebcc6",
+      "htmlBytes": 627661
+    },
+    {
+      "file": "cours.html",
+      "sourceSHA256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+      "htmlSHA256": "74fac4963fc5673cfa34b21369d248f7ea5ae5427011ef262d8b6e502f8a26fd",
+      "corrections": 0,
+      "formulas": 1208,
+      "figures": 12,
+      "htmlBytes": 6302217
+    },
+    {
+      "file": "td1.html",
+      "sourceSHA256": "f12feb248b024352f8115a40c8ec23c336d96050eb49a7c6815dee82a47fd39b",
+      "htmlSHA256": "4489ab309cca89f956e71959d5852476c97a3948ef756752fe7750de6faab499",
+      "corrections": 6,
+      "formulas": 243,
+      "figures": 1,
+      "htmlBytes": 2484528
+    },
+    {
+      "file": "td2.html",
+      "sourceSHA256": "04818baab3ac7613a677343d805f1d87bf6b9f21e5f0f76c79aea5423e02c73a",
+      "htmlSHA256": "485fa86680e69de25147e99eb5ccc62af60a9b3f7494b2e234a5d4fe288affe7",
+      "corrections": 12,
+      "formulas": 324,
+      "figures": 2,
+      "htmlBytes": 2544147
+    },
+    {
+      "file": "td3.html",
+      "sourceSHA256": "a7e04a5f92fffd6855d4d4ad2a65bedaf4cbde377029514831729fd38da1f201",
+      "htmlSHA256": "f38369ab3ad69f33593dbc78bc44a547642c2e6078f956a57fe9f387ea04e1e2",
+      "corrections": 17,
+      "formulas": 491,
+      "figures": 1,
+      "htmlBytes": 3219287
+    },
+    {
+      "file": "td4.html",
+      "sourceSHA256": "9ae920d6e6b037a6e1946c7adddbb6376936642b3621d0754fde9acd2041079d",
+      "htmlSHA256": "3c20f3d3b61f39deb1397320068f8048898840dfafc37203e3fda7912c970fe7",
+      "corrections": 13,
+      "formulas": 567,
+      "figures": 1,
+      "htmlBytes": 3207981
+    },
+    {
+      "file": "td5.html",
+      "sourceSHA256": "1f0882343a230af30f414d1bcb626deac2b8f91db7bf242abf176753e774c1af",
+      "htmlSHA256": "9506488ff479baf2958173f6d90965a929a741c0038423765c4038569fb1c6c3",
+      "corrections": 4,
+      "formulas": 221,
+      "figures": 1,
+      "htmlBytes": 2433832
+    }
+  ],
+  "courseNumberedResults": 146,
+  "exercises": 52,
+  "figures": 18,
+  "publication": "local static files; no remote deployment",
+  "independentMathematicalReview": "passed for all six documents, current content hashes matched"
+}

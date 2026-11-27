@@ -1,0 +1,147 @@
+d1|norms|1|Quels sont les trois axiomes d'une norme $N:\mathbb R^n\to\mathbb R_+$ ?|Restituer séparation, homogénéité absolue et inégalité triangulaire.
+t1|norms|2|Quel théorème compare toute paire de normes $N,N'$ sur $\mathbb R^n$ ? Énoncer leur équivalence avec les quantificateurs, puis la conséquence pour la convergence.|Deux constantes uniformes positives doivent encadrer toutes les valeurs.
+d2|norms|1|Comment définir le produit scalaire euclidien, l'orthogonalité et la norme euclidienne associée ?|Relier coordonnées, orthogonalité et carré de la norme.
+t2|norms|2|Énoncer Cauchy–Schwarz dans $\mathbb R^n$ avec son cas d'égalité.|Distinguer la majoration universelle et la colinéarité au cas d'égalité.
+d3|norms|1|Comment une norme $N$ définit-elle une distance entre deux points ?|Appliquer la norme à une différence de points.
+d4|topology|1|Définir les boules ouverte et fermée de centre $a$ et rayon $r\geq0$ pour une norme $N$.|Distinguer les inégalités stricte et large, notamment pour le rayon nul.
+d5|topology|1|Que signifie qu'une partie $S\subset\mathbb R^n$ est bornée ?|Donner un rayon unique qui contrôle tous les points.
+d6|convex-sets|1|Définir $\lambda A$ et la somme de Minkowski $A+B$ pour deux parties de $\mathbb R^n$.|Décrire l'ensemble des combinaisons avec un point de chaque partie.
+d7|topology|1|Définir un ouvert et un fermé de $\mathbb R^n$ à l'aide des boules et du complémentaire.|Le rayon dépend du point et le complémentaire définit la fermeture.
+t3|topology|2|Quelles unions et intersections préservent les ouverts, et lesquelles préservent les fermés ?|Placer correctement la restriction de finitude dans les deux règles duales.
+p1|topology|2|Comment caractériser les fermés de $\mathbb R^n$ par les limites de suites ?|Quantifier sur toutes les suites convergentes de l'ensemble.
+d8|topology|2|Définir l'intérieur, l'adhérence et le bord d'une partie $S\subset\mathbb R^n$.|Distinguer une boule locale, une approximation par suites et leur différence.
+d9|topology|1|Quel critère caractérise les compacts de $\mathbb R^n$ ?|Restituer ensemble fermé et borné dans le cadre de dimension finie.
+t4|topology|2|Quelle propriété séquentielle possède un compact $K\subset\mathbb R^n$ ?|La sous-suite doit converger vers un point appartenant au compact.
+t5|existence-minima|2|Sous quelles hypothèses une fonction réelle continue atteint-elle son minimum et son maximum ?|Associer continuité à un domaine compact non vide.
+d10|differentiate|1|Donner la définition de $f'(a)$ et sa formulation par un développement avec reste, en dimension un.|Relier un quotient différentiel à un reste petit devant la variation.
+d11|differentiate|2|Définir la différentiabilité de $f:U\subset\mathbb R^n\to\mathbb R^p$ en un point intérieur $a$.|Identifier une application linéaire et un reste petit devant la norme.
+d12|differentiate|1|Comment définir la dérivée partielle de $f$ en $a$ suivant la coordonnée $i$ ?|Restreindre la variation à la direction de base correspondante.
+d13|differentiate|2|Comment le cours définit-il la dérivée directionnelle $f'(a;d)$ ? Préciser le sens de la limite.|La limite est unilatérale en temps positif, contrairement aux dérivées partielles.
+d14|differentiate|2|Pour $f:U\subset\mathbb R^n\to\mathbb R^p$ dont les dérivées partielles existent en $a$, quelles sont les dimensions de $J_f(a)$ ? Comment obtenir le gradient si $p=1$ ?|Respecter la convention colonnes et la transposition dans le cas scalaire.
+p2|differentiate|2|Si $f$ est différentiable en $a$, comment exprimer $Df(a)h$ par la jacobienne, puis par le gradient lorsque $f$ est scalaire ?|Relier l'application linéaire à sa matrice et au produit scalaire.
+d15|differentiate|1|Que signifie $f\in C^1(U;\mathbb R^p)$ sur un ouvert $U$ ?|Exiger existence et continuité de toutes les dérivées partielles.
+t6|differentiate|2|Quelles implications relient classe $C^1$, différentiabilité et continuité sur un ouvert ? Les réciproques sont-elles générales ?|Ordonner trois niveaux de régularité sans inverser les implications.
+t7|differentiate|2|Soient $f:U\to V$ et $g:V\to\mathbb R^p$ de classe $C^1$, avec $U,V$ ouverts. Donner la jacobienne de $g\circ f$.|Évaluer la dérivée extérieure au bon point et conserver l'ordre des matrices.
+c1|differentiate|2|Soient $U\subset\mathbb R^n$ ouvert, $f\in C^1(U;\mathbb R)$, $x\in U$ et $d\in\mathbb R^n$. Pour $\varphi(t)=f(x+td)$ sur $\{t:x+td\in U\}$, exprimer $\varphi'(t)$ et, si $f\in C^2$, $\varphi''(t)$.|Appliquer la chaîne une puis deux fois avec une direction fixe.
+d16|differentiate|1|Définir $\partial_{ij}f$ et la classe $C^2$ sur un ouvert.|Identifier l'ordre des dérivées et leur continuité.
+d17|differentiate|1|Comment définir la hessienne d'une fonction réelle $C^2$ ?|Reconnaître la matrice des dérivées secondes comme jacobienne du gradient.
+t8|differentiate|2|Sous quelle hypothèse le théorème de Schwarz permet-il de permuter les dérivées secondes ?|La régularité des dérivées mixtes est essentielle.
+c2|differentiate|1|Quelle propriété matricielle possède la hessienne d'une fonction $C^2$ ?|Traduire l'égalité des dérivées mixtes en symétrie.
+t9|differentiate|2|Pour $f\in C^1(U)$ et $[x,y]\subset U$, donner la formule intégrale de $f(y)-f(x)$.|Reconstruire l'intégrale le long du segment et sa direction.
+t10|differentiate|2|Pour $f\in C^2(U)$ et $[x,x+h]\subset U$, donner Taylor d'ordre deux avec reste intégral.|Placer la pondération et la forme quadratique de la hessienne le long du segment.
+d18|affine-geometry|1|Comment représenter un ensemble affine non vide à partir d'un point et d'un sous-espace vectoriel ?|Séparer un point de base et une direction vectorielle.
+t11|affine-geometry|2|Pour un ensemble affine non vide $A$, comment calculer sa direction ? Quand $A$ est-il vectoriel ?|Relier différences de points, choix de base et présence de l'origine.
+d19|affine-geometry|1|Comment définir la dimension d'un ensemble affine non vide ?|Passer à la dimension de son espace directeur.
+d20|affine-geometry|1|Donner deux paramétrisations de la droite passant par deux points distincts $x,y$.|Distinguer paramètre réel libre et vecteur directeur.
+d21|affine-geometry|1|Pour $x,y\in\mathbb R^n$ distincts, comment paramétrer $[x,y]$, $[x,y)$, $(x,y]$ et $(x,y)$ ?|Associer les extrémités admises aux bornes du paramètre.
+d22|affine-geometry|1|Quelles conditions les coefficients d'une combinaison affine doivent-ils vérifier ?|Conserver somme un sans imposer de positivité.
+t12|affine-geometry|2|Quelle stabilité par combinaisons de deux points caractérise un ensemble affine non vide ?|Le paramètre parcourt tout l'axe réel, pas seulement un segment.
+t13|affine-geometry|2|Comment reconnaître un ensemble affine non vide par ses combinaisons affines finies ?|Passer du critère à deux points à une famille finie quelconque.
+d23|affine-geometry|1|Définir l'enveloppe affine $\operatorname{aff}(S)$ par une propriété minimale.|Exprimer le plus petit ensemble affine contenant la partie.
+t14|affine-geometry|2|Comment calculer $\operatorname{aff}\{x_1,\ldots,x_m\}$ à partir des différences avec $x_1$ ?|Construire une translation du sous-espace engendré par les différences.
+d24|affine-geometry|2|Définir l'indépendance affine de $x_1,\ldots,x_m$ avec une relation sur les points et une relation sur les coefficients.|Deux relations simultanées remplacent la seule dépendance linéaire.
+p3|affine-geometry|2|Comment tester l'indépendance affine à partir de $x_2-x_1,\ldots,x_m-x_1$ ? Quelle borne sur $m$ en découle dans $\mathbb R^n$ ?|Ramener la question à une indépendance linéaire de m moins un vecteurs.
+d25|spectral-sign|1|Définir valeur propre, vecteur propre et spectre d'une matrice réelle carrée.|Exiger un vecteur propre non nul et distinguer réel et complexe.
+t15|spectral-sign|2|Énoncer la décomposition spectrale d'une matrice symétrique réelle $A$.|Une base orthonormée diagonalise la matrice et donne la reconstruction.
+c3|spectral-sign|1|Comment calculer trace et déterminant d'une matrice symétrique à partir de son spectre ?|Associer somme à la trace et produit au déterminant.
+p4|quadratic-forms|2|Encadrer $x^TAx$ pour $A\in S^n$ par les valeurs propres extrêmes, puis exprimer celles-ci comme minimum et maximum sur la sphère unité.|Relier l’encadrement uniforme aux deux valeurs extrêmes sur la sphère unité.
+d26|spectral-sign|2|Définir les quatre signes semi-définis ou définis d'une matrice symétrique, ainsi que l'indéfinitude.|Distinguer quantificateurs universels et existence de deux signes opposés.
+p5|spectral-sign|1|Que peut-on déduire du signe des éléments diagonaux lorsque $A\succeq0$ ou $A\succ0$ ?|Tester la forme quadratique sur les vecteurs de base.
+p6|spectral-sign|1|Que prouve l'existence de deux éléments diagonaux de signes strictement opposés dans une matrice symétrique ?|Exhiber deux directions qui donnent des signes opposés.
+t16|spectral-sign|2|Comment reconnaître les cinq types de signe d'une matrice symétrique à l'aide de ses valeurs propres extrêmes ?|Placer correctement zéro entre valeurs propres minimales et maximales.
+c4|spectral-sign|2|Si $A\succ0$, que sait-on de son inverse et de la minoration uniforme de $x^TAx$ ?|Relier positivité du spectre, inversion et plus petite valeur propre.
+t17|spectral-sign|2|Énoncer le critère de Sylvester pour une matrice symétrique réelle définie positive.|La condition porte sur tous les mineurs principaux dominants strictement positifs.
+d27|topology|2|Définir $\liminf u_k$ et $\limsup u_k$ dans $\overline{\mathbb R}$ à l'aide des queues de la suite.|Imbriquer correctement infimum, supremum et ordre des queues.
+p7|topology|2|Comment caractériser la convergence d'une suite réelle par sa limite inférieure et supérieure ?|Les deux valeurs doivent coïncider, y compris dans les réels étendus.
+p8|topology|2|Quelles inégalités relient les limites inférieure et supérieure d'une somme à celles de ses termes ? Quand deviennent-elles des égalités ?|Respecter les sens opposés et exclure les formes indéterminées.
+d28|convex-sets|1|Définir la convexité d'une partie $C\subset\mathbb R^n$.|Vérifier que chaque segment de deux points reste dans l'ensemble.
+d29|affine-geometry|2|Quelle différence entre le critère d'un ensemble affine et celui d'un ensemble convexe ?|Distinguer paramètre réel quelconque et paramètre entre zéro et un.
+t18|convex-sets|2|Quelles opérations préservent la convexité des ensembles : intersection, somme pondérée, produit, image ou image réciproque affine ?|Conserver la structure des combinaisons malgré les opérations sur ensembles.
+d30|convex-hull|1|Définir une combinaison convexe et le simplexe de ses coefficients.|Exiger poids positifs ou nuls et somme un.
+t19|convex-hull|2|Que devient une combinaison convexe finie de points d'un convexe ?|Étendre la stabilité par segments à une famille finie.
+d31|convex-hull|1|Définir $\operatorname{Conv}(S)$ avec des combinaisons finies et préciser le cas vide.|Les points et le nombre de termes sont libres, les poids normalisés.
+t20|convex-hull|2|Quelle propriété minimale caractérise $\operatorname{Conv}(S)$ ? Quand est-elle égale à $S$ ?|Relier l'intersection des convexes contenant S et la stabilité de S.
+t21|convex-hull|2|Dans $\mathbb R^n$, combien de points suffisent pour représenter un point de $\operatorname{Conv}(S)$ ? Préciser la version utilisant la dimension affine.|La borne dépend de la dimension affine plus un.
+p9|convex-hull|2|Que peut-on dire de l'enveloppe convexe d'un compact en dimension finie ?|Reconnaître que compacité et dimension finie assurent aussi la fermeture.
+t22|convex-sets|1|L'adhérence d'un convexe est-elle convexe ?|Restituer une stabilité par passage aux limites.
+l1|convex-sets|2|Soient $C$ convexe, $x\in\operatorname{int}C$ et $y\in\overline C$. Quelle partie du segment $[x,y]$ est contenue dans l'intérieur ?|L'extrémité approchée peut rester sur le bord.
+t23|convex-sets|1|L'intérieur d'un convexe est-il convexe ?|Reconnaître une stabilité de l'intérieur, y compris vide.
+p10|convex-sets|2|Si un convexe $C$ a un intérieur non vide, comparer $\overline{\operatorname{int}C}$ à $\overline C$, et $\operatorname{int}(\overline C)$ à $\operatorname{int}C$.|Ne pas oublier l'hypothèse d'intérieur non vide pour les égalités.
+d32|cones|1|Définir un cône et préciser ce qu'impose sa non-vacuité à l'origine.|La stabilité vaut pour tous les facteurs positifs ou nuls.
+p11|cones|2|Quelles deux stabilités caractérisent un cône convexe ?|Relier addition et multiplication positive aux combinaisons convexes.
+d33|cones|2|Définir l'enveloppe conique d'une partie non vide et rappeler la convention du cours pour la partie vide.|Les coefficients positifs ne sont pas normalisés; le cas vide est conventionnel.
+d34|extreme-points|2|Définir un point extrémal d'une partie $S\subset\mathbb R^n$.|Toute représentation dans un segment ouvert doit être triviale.
+p12|extreme-points|2|Pour $C$ convexe et $x\in C$, quel critère par deux déplacements opposés caractérise le fait que $x$ n'est pas extrémal ?|Passer d'un segment quelconque à un segment centré non trivial.
+p13|extreme-points|2|Pour la boule unité d'une norme $N$ et $N(x)=1$, comment caractériser la non-extrémalité de $x$ par un segment de la sphère ?|La condition porte sur tout le segment plat dans la frontière.
+p14|extreme-points|2|Quelle existence de point extrémal est garantie pour un convexe compact non vide ? Quel type de point peut-on choisir ?|Retenir un maximiseur de distance et la compacité nécessaire à son existence.
+t24|extreme-points|2|Si $C=\operatorname{Conv}(S)$ et $x\in C$, quel lien relie l'extrémalité de $x$ à $\operatorname{Conv}(S\setminus\{x\})$ ?|Un point extrémal est un générateur indispensable.
+c5|extreme-points|1|Si $C=\operatorname{Conv}(S)$, où se trouvent les points extrémaux de $C$ ?|Identifier les générateurs qui ne peuvent être reconstruits par les autres.
+p15|extreme-points|2|Comment reconstruire un polytope à partir de ses sommets ?|Le cas fini permet de retirer les générateurs non extrémaux.
+t25|extreme-points|2|Énoncer la représentation de Minkowski pour un convexe compact de dimension finie.|La compacité permet une enveloppe convexe sans adhérence supplémentaire.
+t26|optimality|2|Sur un convexe compact non vide, où peut-on chercher les valeurs extrêmes d'une forme linéaire ?|Il existe un optimum extrémal, sans exclure les optima sur une face.
+d35|convex-functions|1|Sur un convexe non vide $C$, définir la convexité de $f:C\to\mathbb R$.|Comparer la valeur sur un segment à la moyenne pondérée des valeurs.
+t27|convex-functions|2|Énoncer Jensen pour une fonction convexe et une combinaison convexe finie.|Réutiliser exactement les mêmes poids dans les points et dans les valeurs.
+c6|convex-functions|1|Comment majorer une fonction convexe sur une combinaison convexe finie à partir des valeurs aux générateurs ?|Une moyenne pondérée est majorée par le plus grand terme.
+t28|convex-functions|2|Quelles sommes, quels maxima finis et quelles compositions affines préservent la convexité d'une fonction ?|Les coefficients de somme sont positifs et la composition préserve les segments.
+t29|convex-functions|2|Sous quelles hypothèses sur $f$ et la fonction extérieure $g$ peut-on garantir la convexité de $g\circ f$ ?|La croissance de la fonction extérieure accompagne sa convexité.
+t30|convex-functions|2|Soient $C,D$ convexes non vides et $f$ conjointement convexe. Sous quelle condition $g(x)=\inf_{y\in D}f(x,y)$ est-elle une fonction réelle convexe ?|Contrôler la finitude de l'infimum sans supposer qu'il est atteint.
+l2|convex-functions|2|Pour $f:C\to\mathbb R$, $C$ convexe non vide, reformuler la convexité au point $z=y+\alpha(y-x)\in C$, avec $\alpha\geq0$.|Au-delà de la corde, le sens de comparaison s'inverse.
+t31|differential-convexity|2|Sur un ouvert convexe non vide $C$, quelle inégalité du premier ordre caractérise la convexité de $f\in C^1(C)$ ?|Le gradient en x définit une minoration affine globale.
+c7|optimality|2|Soit $f\in C^1(C)$ convexe sur un ouvert convexe non vide. Que garantit $\nabla f(x^*)=0$ ?|La stationnarité annule le terme linéaire de la minoration.
+p16|strict-strong-convexity|2|Sur un ouvert convexe non vide, quel critère de premier ordre caractérise la stricte convexité d'une fonction $C^1$ ?|L'inégalité est stricte pour deux points distincts.
+t32|differential-convexity|2|Sur un ouvert convexe non vide, comment caractériser la convexité d'une fonction $C^1$ par la monotonie de son gradient ?|Former le produit scalaire de deux différences avec les bons signes.
+t33|differential-convexity|2|Sur un ouvert convexe non vide $C$, quel signe de la hessienne caractérise la convexité de $f\in C^2(C)$ ?|La condition semi-définie positive doit valoir en tout point.
+p17|strict-strong-convexity|2|Sur un ouvert convexe non vide, quelle condition sur la hessienne suffit à la stricte convexité d'une fonction $C^2$ ?|Distinguer condition suffisante définie positive et équivalence fausse.
+d36|strict-strong-convexity|2|Pour $\mu>0$ fixé et $C$ convexe non vide, définir la $\mu$-forte convexité de $f:C\to\mathbb R$.|Soustraire une quadratique de courbure uniforme déterminée.
+p18|strict-strong-convexity|2|Donner les critères de premier et second ordre de $\mu$-forte convexité sur un ouvert convexe non vide, avec leurs régularités respectives.|Conserver le même module uniforme dans l'inégalité et la borne matricielle.
+t34|convex-functions|2|Quelle régularité possède toute fonction convexe finie sur tout $\mathbb R^n$ ?|La finitude et l'absence de bord assurent la continuité partout.
+t35|convex-functions|2|Quelle régularité locale est assurée à l'intérieur du domaine convexe d'une fonction réelle convexe ?|Restreindre la garantie à une boule située dans l'intérieur.
+t36|convex-functions|2|Pour une fonction convexe réelle, un point intérieur $x$ et une direction $d$, comment exprimer $f'(x;d)$ avec les taux d'accroissement positifs ?|La limite finie est l'infimum des pentes admissibles.
+d37|quasiconvexity|1|Définir le sous-niveau $\operatorname{Lev}(f,\alpha)$ d'une fonction réelle.|Retenir l'inégalité large inférieure et le domaine.
+t37|quasiconvexity|1|Quelle propriété géométrique possèdent tous les sous-niveaux d'une fonction convexe ?|Appliquer la convexité à deux valeurs bornées par le même niveau.
+d38|quasiconvexity|2|Définir la quasi-convexité et la quasi-concavité sur un convexe non vide.|Distinguer géométrie des sous-niveaux et convexité de la fonction.
+p19|quasiconvexity|2|Quel critère à deux points caractérise la quasi-convexité sur un convexe non vide ?|La borne utilise le maximum des valeurs, pas leur moyenne.
+d39|extended-functions|1|Définir le domaine effectif d'une fonction $f:\mathbb R^n\to\overline{\mathbb R}$.|Exclure uniquement la valeur plus infini selon la convention du cours.
+d40|extended-functions|2|Quand une fonction $f:\mathbb R^n\to\overline{\mathbb R}$ est-elle propre ?|Combiner absence de moins infini et existence d'une valeur finie.
+d41|extended-functions|1|Définir l'épigraphe d'une fonction à valeurs étendues.|La dernière coordonnée est réelle et au-dessus de la valeur.
+t38|extended-functions|2|Quel lien relie la convexité d'une fonction et celle de son épigraphe ?|Transférer une inégalité fonctionnelle à la géométrie des segments.
+t39|extended-functions|2|Le supremum ponctuel d'une famille de fonctions convexes est-il convexe ? Quelle identité d'épigraphes l'explique ?|L'épigraphe du supremum est une intersection, même pour une famille infinie.
+d42|extended-functions|1|Que signifie qu'une fonction à valeurs étendues est fermée ?|Appliquer la fermeture à son épigraphe dans l'espace augmenté.
+d43|extended-functions|2|Définir la semi-continuité inférieure en un point par les suites convergentes.|Le sens de l'inégalité autorise un saut vers le bas, pas vers le haut.
+t40|extended-functions|2|Quelles trois propriétés équivalentes caractérisent la semi-continuité inférieure d'une fonction à valeurs étendues ?|Relier suites, épigraphe fermé et tous les sous-niveaux fermés.
+t41|convex-functions|2|Que peut-on conclure si une fonction convexe réelle atteint un maximum global à l'intérieur de son domaine convexe ?|L'intériorité permet de prolonger une corde et force la constance.
+t42|extreme-points|2|Sous quelles hypothèses un maximum d'une fonction convexe peut-il être atteint en un point extrémal du domaine ?|Combiner convexité, continuité, compacité et non-vacuité.
+p20|convex-functions|2|Énoncer l'inégalité arithmético-géométrique pondérée pour $x_i\geq0$ et des poids $\lambda_i\geq0$ de somme un.|Associer exposants et coefficients identiques et traiter les poids nuls.
+p21|norms|2|Énoncer l'inégalité de Young pour deux exposants conjugués strictement supérieurs à un.|Placer les puissances et leurs diviseurs correspondants.
+p22|norms|2|Énoncer Hölder pour les normes $\ell^p$ et $\ell^q$, y compris les exposants limites.|Conserver la conjugaison et les cas un et infini.
+p23|norms|1|Énoncer l'inégalité de Minkowski pour la norme $\ell^p$, avec la plage admissible de $p$.|Reconnaître l'inégalité triangulaire uniquement pour p supérieur ou égal à un.
+d44|optimality|1|Définir un minimiseur global et un minimiseur global strict de $f:S\to\mathbb R$.|Quantifier sur tout le domaine et exclure le point pour la stricte comparaison.
+d45|optimality|1|Distinguer $\inf_S f$, $\min_S f$ et $\operatorname{argmin}_S f$.|Séparer une valeur optimale, son atteinte et l'ensemble des points qui l'atteignent.
+d46|optimality|2|Définir un minimum local de $f:S\to\mathbb R$ en tenant compte d'une éventuelle contrainte $S$.|Le voisinage doit être intersecté avec l'ensemble admissible.
+p24|optimality|2|Énoncer la règle de Fermat pour une fonction dérivable d'une variable.|Le point doit être intérieur et la condition est seulement nécessaire.
+t43|optimality|2|Quelle condition nécessaire de premier ordre vaut à un extremum intérieur si les dérivées partielles existent ?|Appliquer Fermat séparément dans chaque direction de base.
+d47|optimality|1|Que signifie qu'un point intérieur est critique ou stationnaire pour une fonction différentiable ?|Annuler le gradient sans conclure à l'optimalité.
+t44|optimality|2|Quelles conditions nécessaires du premier et du second ordre valent-elles à un minimum local intérieur d'une fonction $C^2$ ? Et à un maximum ?|Différencier signe semi-défini nécessaire et signe strict suffisant.
+t45|optimality|2|À un point critique intérieur d'une fonction $C^2$, quels signes de hessienne garantissent un extremum local strict ?|Le gradient nul et un signe défini de la hessienne forment ensemble une condition suffisante.
+t46|optimality|2|Soit $f\in C^2(\mathbb R^n)$ de hessienne positive semi-définie partout. Que peut-on conclure d'un point critique ?|La positivité partout fournit la convexité et l'optimalité globale.
+d48|optimality|1|Définir un point selle d'une fonction $C^1$ sur un ouvert.|Le point est critique mais n'est aucun extremum local.
+t47|optimality|2|Quel type de point critique est garanti par une hessienne indéfinie pour une fonction $C^2$ ?|Deux directions de courbure opposées excluent les deux extrema.
+d49|existence-minima|2|Définir la coercivité d'une fonction sur $\mathbb R^n$ et en donner la forme quantifiée.|Le contrôle concerne toutes les directions lorsque la norme tend vers l'infini.
+t48|existence-minima|2|Sous quelles hypothèses une fonction continue coercive atteint-elle un minimum sur une contrainte $S\subset\mathbb R^n$ ?|La contrainte doit être fermée non vide, mais n'a pas besoin d'être bornée.
+t49|existence-minima|2|Quelle garantie de minimum donne l'association fonction propre, semi-continue inférieurement et coercive ?|Les trois hypothèses assurent un minimiseur et une valeur réelle.
+d50|convex-functions|1|Quand le problème $\min_{x\in C}f(x)$ est-il un problème convexe ?|La convexité doit porter à la fois sur la fonction et sur la contrainte.
+t50|optimality|2|Pour une fonction convexe sur un convexe, quel lien relie minimum local et minimum global ?|La validité vaut aussi au bord du domaine admissible.
+t51|optimality|2|Quelle géométrie possède l'ensemble des minimiseurs d'un problème convexe ? Que change la stricte convexité ?|Distinguer convexité de l'ensemble solution et unicité éventuelle.
+c8|existence-minima|2|Pour $f\in C^1(\mathbb R^n)$ fortement convexe, sous quelles hypothèses sur $C$ le minimum sur $C$ existe-t-il et est-il unique ?|La forte convexité donne coercivité et stricte convexité, avec une contrainte fermée convexe non vide.
+d51|optimality|2|Écrire la stationnarité de $x^*\in C$ pour $C$ convexe fermé non vide et $f$ de classe $C^1$ autour de $C$.|Quantifier le produit scalaire sur toutes les directions vers des points admissibles.
+t52|optimality|3|Sur un convexe fermé non vide $C$, quand l'inégalité variationnelle du gradient est-elle nécessaire, et quand caractérise-t-elle un minimum global ?|Séparer nécessité locale et suffisance qui utilise la convexité de f.
+d52|gradient-descent|2|Définir une fonction $L$-régulière sur $\mathbb R^n$. Quel contrôle de hessienne suffit dans le cas $C^2$ ?|La constante porte sur la norme de la différence des gradients.
+l3|gradient-descent|2|Énoncer le lemme de descente pour une fonction $L$-régulière.|La courbure L fournit une majoration quadratique globale.
+t53|gradient-descent|2|Soit $f\in C^1(\mathbb R^n)$, $\mu$-fortement convexe et $L$-régulière, de minimiseur $x^*$. Encadrer l'erreur en valeur par l'erreur en position.|Utiliser les deux courbures au minimiseur stationnaire.
+p25|extreme-points|2|Pour une forme linéaire sur un convexe compact non vide $C$, comment décrire les points extrémaux et l'enveloppe convexe de l'ensemble des minimiseurs ?|Reconnaître la face optimale et ses sommets hérités du convexe.
+t54|projection|2|Sous quelles hypothèses sur $C\subset\mathbb R^n$ tout point possède-t-il un unique point le plus proche dans $C$ ?|Séparer existence par fermeture et coercivité, unicité par convexité.
+d53|projection|2|Pour $C$ convexe fermé non vide, définir $P_C(x)$ et relier sa valeur à la distance $d_C(x)$.|Identifier l'unique minimiseur et la distance résiduelle.
+t55|projection|2|Soient $C$ convexe fermé non vide, $x\in\mathbb R^n$ et $z\in C$. Quelle inégalité caractérise $z=P_C(x)$ ?|Conserver le bon signe et le quantificateur sur tous les points admissibles.
+t56|projection|2|Pour $C$ convexe fermé non vide, quelle inégalité relie deux projetés à leurs points de départ et entraîne la non-expansivité ?|Relier cocoercivité, produit scalaire et distance sans inverser les termes.
+p26|projected-gradient|2|Pour $C$ convexe fermé non vide, $f\in C^1(U)$ autour de $C$ et $\tau>0$, quelle équation de point fixe caractérise la stationnarité sur $C$ ?|Transcrire le signe du gradient via la caractérisation du projecteur.
+projected-gradient|projected-gradient|2|Donner une itération de gradient projeté, avec les hypothèses et données qui rendent l'itération définie.|Faire successivement un pas de gradient et une projection admissible.

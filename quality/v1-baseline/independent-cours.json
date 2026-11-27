@@ -1,0 +1,1875 @@
+{
+  "document": "content/cours.json",
+  "reviewer": "independent td3_page agent, not course author",
+  "reviewed_at_utc": "2026-11-26T21:10:46.757775+00:00",
+  "document_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+  "official_source": "recovered/[26-27] Bases d'analyse convexe et optimisation/Cours/lectures_temp.pdf",
+  "official_source_sha256": "41993c7b602a709951826c36f1c855b545251a3863eaf2e7a4f87832d33b8e77",
+  "review_status": "pass, final frozen source verified",
+  "critical_findings": 0,
+  "major_findings": 0,
+  "unresolved_findings": 0,
+  "coverage": {
+    "definitions": 53,
+    "theorems": 56,
+    "propositions": 26,
+    "corollaries": 8,
+    "lemmas": 3,
+    "numbered_results": 146,
+    "proof_blocks_reviewed": 56,
+    "numbered_ids_missing": [],
+    "numbered_ids_duplicated": []
+  },
+  "scope": "All numbered official statements compared against the original extracted PDF text. All 56 authored proof blocks read and mathematically checked. Selected original PDF pages visually inspected. This review does not certify every rendered visual or browser interaction.",
+  "source_visuals_independent": [
+    "audit/independent-course-source-images/page-5.png",
+    "audit/independent-course-source-images/page-36.png",
+    "audit/independent-course-source-images/page-46.png",
+    "audit/independent-course-source-images/page-83.png"
+  ],
+  "resolved_findings": [
+    {
+      "id": "COURSE-R1",
+      "block": "cours-t28",
+      "issue": "Finite index scope needed for sums and maxima.",
+      "resolution": "Explicit m>=1 and i=1,...,m in both hypotheses and sums/maxima.",
+      "status": "verified"
+    },
+    {
+      "id": "COURSE-R2",
+      "block": "cours-p26",
+      "issue": "Nonempty closed convex C was only inherited across a section boundary.",
+      "resolution": "All three set hypotheses are explicitly restated in the proposition.",
+      "status": "verified"
+    },
+    {
+      "id": "COURSE-R3",
+      "block": "cours-example-matrix-extreme",
+      "issue": "Bistochastic matrices used without a definition.",
+      "resolution": "Nonnegative entries, all row sums and all column sums equal 1 now displayed.",
+      "status": "verified"
+    }
+  ],
+  "precision_checks": [
+    {
+      "id": "cours-d1",
+      "status": "pass",
+      "note": "All three norm axioms quantified together, no ambiguous chained equivalence."
+    },
+    {
+      "id": "cours-p1",
+      "status": "pass",
+      "note": "Universal sequence quantifier and implication grouped inside the equivalence."
+    },
+    {
+      "id": "cours-d24",
+      "status": "pass",
+      "note": "Universal real coefficient quantifier explicit."
+    },
+    {
+      "id": "cours-d34",
+      "status": "pass",
+      "note": "Universal y,z,t scope explicit."
+    },
+    {
+      "id": "cours-t39",
+      "status": "pass",
+      "note": "Empty supremum is the constant -infinity under the epigraph definition; empty intersection is all R^(n+1)."
+    }
+  ],
+  "source_conventions_and_errata": [
+    {
+      "blocks": [
+        "cours-d32",
+        "cours-d33"
+      ],
+      "assessment": "The empty cone is allowed by the source definition, but the source separately assigns cone(empty)={0}. The author correctly restricts the smallest-convex-cone assertion to nonempty S."
+    },
+    {
+      "blocks": [
+        "cours-t33",
+        "cours-t34"
+      ],
+      "assessment": "Open ambient domain retained for Hessian equivalences. Lower-dimensional restrictions do not justify ambient Hessian positivity. Strict convexity is not identified with everywhere positive definite Hessian."
+    },
+    {
+      "blocks": [
+        "cours-t38",
+        "cours-t39"
+      ],
+      "assessment": "General extended-real convexity uses epigraphs; undefined +infinity minus infinity arithmetic is not used."
+    },
+    {
+      "blocks": [
+        "cours-t52",
+        "cours-p26"
+      ],
+      "assessment": "Ambiguous source C1(C) on a closed set is clarified as C1 on an open neighbourhood U containing C."
+    },
+    {
+      "blocks": [
+        "cours-d4"
+      ],
+      "assessment": "B(a,r) is the closed ball, as in the course. TD2 follows its own source convention B open and B_f closed. This is a documented cross-source notation difference."
+    }
+  ],
+  "proof_review_groups": [
+    {
+      "scope": "Chapter 1",
+      "proofs": [
+        "cours-proof-cauchy",
+        "cours-proof-rayleigh"
+      ],
+      "checks": "Quadratic discriminant and zero-vector cases; orthogonal diagonalization and Rayleigh quotient extrema."
+    },
+    {
+      "scope": "Chapter 2",
+      "proofs": [
+        "cours-proof-convex-operations",
+        "cours-proof-convex-combinations",
+        "cours-proof-minimal-hull",
+        "cours-proof-caratheodory",
+        "cours-proof-compact-hull",
+        "cours-proof-closure",
+        "cours-proof-segment",
+        "cours-proof-interior-closure",
+        "cours-proof-cone",
+        "cours-proof-extreme-tools",
+        "cours-proof-farthest",
+        "cours-proof-indispensable",
+        "cours-proof-polytope",
+        "cours-proof-linear-maximum"
+      ],
+      "checks": "Affine combination coefficients, Caratheodory elimination, compact image argument, nonempty-interior scope, empty-cone convention, extremality midpoint criterion, minimal finite generators, compactness hypotheses."
+    },
+    {
+      "scope": "Chapter 3",
+      "proofs": [
+        "cours-proof-jensen",
+        "cours-proof-maximum-convex",
+        "cours-proof-composition",
+        "cours-proof-partial-min",
+        "cours-proof-beyond-chord",
+        "cours-proof-first-order",
+        "cours-proof-strict-first-order",
+        "cours-proof-monotone-gradient",
+        "cours-proof-hessian",
+        "cours-proof-strong",
+        "cours-proof-continuity",
+        "cours-proof-directional-convex",
+        "cours-proof-sublevel",
+        "cours-proof-quasiconvex",
+        "cours-proof-epigraph",
+        "cours-proof-lsc",
+        "cours-proof-interior-maximum",
+        "cours-proof-convex-maximum",
+        "cours-proof-ag",
+        "cours-proof-young",
+        "cours-proof-holder",
+        "cours-proof-minkowski"
+      ],
+      "checks": "Convex combination weights, epsilon-minimizers, open-domain differential criteria, positive strong-convexity constant, finite real values for local regularity, extended-real arithmetic, zero weights and zero vectors, endpoint Holder cases, no circular norm inequality."
+    },
+    {
+      "scope": "Chapter 4",
+      "proofs": [
+        "cours-proof-fermat-one",
+        "cours-proof-fermat-many",
+        "cours-proof-necessary-second",
+        "cours-proof-sufficient-second",
+        "cours-proof-saddle",
+        "cours-proof-coercive-existence",
+        "cours-proof-lsc-existence",
+        "cours-proof-local-global",
+        "cours-proof-uniqueness",
+        "cours-proof-strong-existence",
+        "cours-proof-stationarity",
+        "cours-proof-descent",
+        "cours-proof-quantitative",
+        "cours-proof-optimal-face",
+        "cours-proof-projection-existence",
+        "cours-proof-projection-characterization",
+        "cours-proof-nonexpansive",
+        "cours-proof-fixed-point"
+      ],
+      "checks": "Interior stationarity, Taylor remainder signs, finite-dimensional compactness, proper/lsc/coercive existence, one-sided feasible derivatives, exact mu/L constants, optimal-face identity, projection signs and fixed-point scaling."
+    }
+  ],
+  "numbered_results": [
+    {
+      "id": "cours-d1",
+      "title": "Norme",
+      "source_refs": [
+        "D1"
+      ],
+      "pdf_pages": [
+        5
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t1",
+      "title": "Équivalence des normes",
+      "source_refs": [
+        "T1"
+      ],
+      "pdf_pages": [
+        5
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d2",
+      "title": "Produit scalaire euclidien",
+      "source_refs": [
+        "D2"
+      ],
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t2",
+      "title": "Cauchy–Schwarz",
+      "source_refs": [
+        "T2"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d3",
+      "title": "Distance induite par une norme",
+      "source_refs": [
+        "D3"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d4",
+      "title": "Boules",
+      "source_refs": [
+        "D4"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d5",
+      "title": "Ensemble borné",
+      "source_refs": [
+        "D5"
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d6",
+      "title": "Somme de Minkowski",
+      "source_refs": [
+        "D6"
+      ],
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d7",
+      "title": "Ouvert et fermé",
+      "source_refs": [
+        "D7"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t3",
+      "title": "Opérations topologiques",
+      "source_refs": [
+        "T3"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p1",
+      "title": "Fermeture et limites de suites",
+      "source_refs": [
+        "P1"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d8",
+      "title": "Intérieur, adhérence et bord",
+      "source_refs": [
+        "D8"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d9",
+      "title": "Compact de dimension finie",
+      "source_refs": [
+        "D9"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t4",
+      "title": "Bolzano–Weierstrass",
+      "source_refs": [
+        "T4"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t5",
+      "title": "Weierstrass",
+      "source_refs": [
+        "T5"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d10",
+      "title": "Dérivée en dimension un",
+      "source_refs": [
+        "D10"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d11",
+      "title": "Différentielle",
+      "source_refs": [
+        "D11"
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d12",
+      "title": "Dérivée partielle",
+      "source_refs": [
+        "D12"
+      ],
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d13",
+      "title": "Dérivée directionnelle",
+      "source_refs": [
+        "D13"
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d14",
+      "title": "Jacobienne et gradient",
+      "source_refs": [
+        "D14"
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p2",
+      "title": "Expression de la différentielle",
+      "source_refs": [
+        "P2"
+      ],
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d15",
+      "title": "Classe C1",
+      "source_refs": [
+        "D15"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t6",
+      "title": "Une fonction C1 est différentiable",
+      "source_refs": [
+        "T6"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t7",
+      "title": "Règle de la chaîne",
+      "source_refs": [
+        "T7"
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c1",
+      "title": "Restriction à une droite",
+      "source_refs": [
+        "C1"
+      ],
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d16",
+      "title": "Dérivées secondes et classe C2",
+      "source_refs": [
+        "D16"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d17",
+      "title": "Hessienne",
+      "source_refs": [
+        "D17"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t8",
+      "title": "Schwarz",
+      "source_refs": [
+        "T8"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c2",
+      "title": "Symétrie de la hessienne",
+      "source_refs": [
+        "C2"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t9",
+      "title": "Taylor à l’ordre un",
+      "source_refs": [
+        "T9"
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t10",
+      "title": "Taylor à l’ordre deux",
+      "source_refs": [
+        "T10"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d18",
+      "title": "Ensemble affine",
+      "source_refs": [
+        "D18"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t11",
+      "title": "Direction d’un ensemble affine",
+      "source_refs": [
+        "T11"
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d19",
+      "title": "Dimension affine",
+      "source_refs": [
+        "D19"
+      ],
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d20",
+      "title": "Droite passant par deux points",
+      "source_refs": [
+        "D20"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d21",
+      "title": "Segments",
+      "source_refs": [
+        "D21"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d22",
+      "title": "Combinaison affine",
+      "source_refs": [
+        "D22"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t12",
+      "title": "Stabilité par droites",
+      "source_refs": [
+        "T12"
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t13",
+      "title": "Stabilité par combinaisons affines",
+      "source_refs": [
+        "T13"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d23",
+      "title": "Enveloppe affine",
+      "source_refs": [
+        "D23"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t14",
+      "title": "Calcul de l’enveloppe affine",
+      "source_refs": [
+        "T14"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d24",
+      "title": "Indépendance affine",
+      "source_refs": [
+        "D24"
+      ],
+      "pdf_pages": [
+        14
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p3",
+      "title": "Critères d’indépendance affine",
+      "source_refs": [
+        "P3"
+      ],
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d25",
+      "title": "Valeur propre",
+      "source_refs": [
+        "D25"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t15",
+      "title": "Décomposition spectrale",
+      "source_refs": [
+        "T15"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c3",
+      "title": "Trace et déterminant",
+      "source_refs": [
+        "C3"
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p4",
+      "title": "Quotient de Rayleigh",
+      "source_refs": [
+        "P4"
+      ],
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d26",
+      "title": "Matrices définies et semi-définies",
+      "source_refs": [
+        "D26"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p5",
+      "title": "Signe de la diagonale",
+      "source_refs": [
+        "P5"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p6",
+      "title": "Deux signes diagonaux opposés",
+      "source_refs": [
+        "P6"
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t16",
+      "title": "Critère spectral",
+      "source_refs": [
+        "T16"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c4",
+      "title": "Conséquences de la positivité",
+      "source_refs": [
+        "C4"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t17",
+      "title": "Critère de Sylvester",
+      "source_refs": [
+        "T17"
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d27",
+      "title": "Lim inf et lim sup",
+      "source_refs": [
+        "D27"
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p7",
+      "title": "Valeurs d’adhérence et convergence",
+      "source_refs": [
+        "P7"
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p8",
+      "title": "Calcul avec les limites inférieure et supérieure",
+      "source_refs": [
+        "P8"
+      ],
+      "pdf_pages": [
+        19
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d28",
+      "title": "Ensemble convexe",
+      "source_refs": [
+        "D28"
+      ],
+      "pdf_pages": [
+        20
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d29",
+      "title": "Ensemble affine et convexité",
+      "source_refs": [
+        "D29"
+      ],
+      "pdf_pages": [
+        21
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t18",
+      "title": "Intersection, somme, produit et applications affines",
+      "source_refs": [
+        "T18"
+      ],
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d30",
+      "title": "Combinaison convexe et simplexe",
+      "source_refs": [
+        "D30"
+      ],
+      "pdf_pages": [
+        23
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t19",
+      "title": "Stabilité par combinaisons convexes finies",
+      "source_refs": [
+        "T19"
+      ],
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d31",
+      "title": "Enveloppe convexe",
+      "source_refs": [
+        "D31"
+      ],
+      "pdf_pages": [
+        24
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t20",
+      "title": "Plus petit convexe contenant un ensemble",
+      "source_refs": [
+        "T20"
+      ],
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t21",
+      "title": "Carathéodory",
+      "source_refs": [
+        "T21"
+      ],
+      "pdf_pages": [
+        26
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p9",
+      "title": "Enveloppe convexe d’un compact",
+      "source_refs": [
+        "P9"
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t22",
+      "title": "Adhérence d’un convexe",
+      "source_refs": [
+        "T22"
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-l1",
+      "title": "Lemme du segment",
+      "source_refs": [
+        "L1"
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t23",
+      "title": "Intérieur d’un convexe",
+      "source_refs": [
+        "T23"
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p10",
+      "title": "Adhérence et intérieur d’un convexe",
+      "source_refs": [
+        "P10"
+      ],
+      "pdf_pages": [
+        30,
+        31
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d32",
+      "title": "Cône",
+      "source_refs": [
+        "D32"
+      ],
+      "pdf_pages": [
+        31
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p11",
+      "title": "Caractérisation d’un cône convexe",
+      "source_refs": [
+        "P11"
+      ],
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d33",
+      "title": "Enveloppe conique",
+      "source_refs": [
+        "D33"
+      ],
+      "pdf_pages": [
+        32
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d34",
+      "title": "Point extrémal",
+      "source_refs": [
+        "D34"
+      ],
+      "pdf_pages": [
+        32
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p12",
+      "title": "Outils pour reconnaître les points extrémaux",
+      "source_refs": [
+        "P12"
+      ],
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p13",
+      "title": "Segments plats sur une sphère",
+      "source_refs": [
+        "P13"
+      ],
+      "pdf_pages": [
+        37
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p14",
+      "title": "Existence de points extrémaux",
+      "source_refs": [
+        "P14"
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t24",
+      "title": "Points indispensables à une enveloppe convexe",
+      "source_refs": [
+        "T24"
+      ],
+      "pdf_pages": [
+        40,
+        41
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c5",
+      "title": "Les points extrémaux font partie des générateurs",
+      "source_refs": [
+        "C5"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p15",
+      "title": "Un polytope est engendré par ses sommets",
+      "source_refs": [
+        "P15"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t25",
+      "title": "Représentation de Minkowski",
+      "source_refs": [
+        "T25"
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t26",
+      "title": "Optimisation linéaire sur un convexe compact",
+      "source_refs": [
+        "T26"
+      ],
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d35",
+      "title": "Fonction convexe",
+      "source_refs": [
+        "D35"
+      ],
+      "pdf_pages": [
+        44
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t27",
+      "title": "Inégalité de Jensen",
+      "source_refs": [
+        "T27"
+      ],
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c6",
+      "title": "Majoration par les valeurs aux générateurs",
+      "source_refs": [
+        "C6"
+      ],
+      "pdf_pages": [
+        46
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t28",
+      "title": "Sommes positives, maximum et composition affine",
+      "source_refs": [
+        "T28"
+      ],
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t29",
+      "title": "Composition avec une fonction convexe croissante",
+      "source_refs": [
+        "T29"
+      ],
+      "pdf_pages": [
+        47,
+        48
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t30",
+      "title": "Minimisation partielle",
+      "source_refs": [
+        "T30"
+      ],
+      "pdf_pages": [
+        48
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-l2",
+      "title": "Au-delà d’une corde",
+      "source_refs": [
+        "L2"
+      ],
+      "pdf_pages": [
+        49
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t31",
+      "title": "Critère du premier ordre",
+      "source_refs": [
+        "T31"
+      ],
+      "pdf_pages": [
+        50
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c7",
+      "title": "Un point critique d’une fonction convexe minimise",
+      "source_refs": [
+        "C7"
+      ],
+      "pdf_pages": [
+        50
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p16",
+      "title": "Critère du premier ordre pour la stricte convexité",
+      "source_refs": [
+        "P16"
+      ],
+      "pdf_pages": [
+        50,
+        51
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t32",
+      "title": "Monotonie du gradient",
+      "source_refs": [
+        "T32"
+      ],
+      "pdf_pages": [
+        51
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t33",
+      "title": "Critère de la hessienne",
+      "source_refs": [
+        "T33"
+      ],
+      "pdf_pages": [
+        52,
+        53
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p17",
+      "title": "Hessienne définie positive et stricte convexité",
+      "source_refs": [
+        "P17"
+      ],
+      "pdf_pages": [
+        53
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d36",
+      "title": "Convexité forte",
+      "source_refs": [
+        "D36"
+      ],
+      "pdf_pages": [
+        54
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p18",
+      "title": "Critères de convexité forte",
+      "source_refs": [
+        "P18"
+      ],
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t34",
+      "title": "Une fonction convexe finie est continue",
+      "source_refs": [
+        "T34"
+      ],
+      "pdf_pages": [
+        55
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t35",
+      "title": "Régularité à l’intérieur du domaine",
+      "source_refs": [
+        "T35"
+      ],
+      "pdf_pages": [
+        56
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t36",
+      "title": "Dérivée directionnelle d’une fonction convexe",
+      "source_refs": [
+        "T36"
+      ],
+      "pdf_pages": [
+        56,
+        57
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d37",
+      "title": "Sous-ensemble de niveau",
+      "source_refs": [
+        "D37"
+      ],
+      "pdf_pages": [
+        57
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t37",
+      "title": "Sous-niveaux convexes",
+      "source_refs": [
+        "T37"
+      ],
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d38",
+      "title": "Quasi-convexité",
+      "source_refs": [
+        "D38"
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p19",
+      "title": "Critère de quasi-convexité",
+      "source_refs": [
+        "P19"
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d39",
+      "title": "Domaine effectif",
+      "source_refs": [
+        "D39"
+      ],
+      "pdf_pages": [
+        59
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d40",
+      "title": "Fonction propre",
+      "source_refs": [
+        "D40"
+      ],
+      "pdf_pages": [
+        60
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d41",
+      "title": "Épigraphe",
+      "source_refs": [
+        "D41"
+      ],
+      "pdf_pages": [
+        60
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t38",
+      "title": "Convexité de l’épigraphe",
+      "source_refs": [
+        "T38"
+      ],
+      "pdf_pages": [
+        60,
+        61
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t39",
+      "title": "Supremum de fonctions convexes",
+      "source_refs": [
+        "T39"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d42",
+      "title": "Fonction fermée",
+      "source_refs": [
+        "D42"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d43",
+      "title": "Semi-continuité inférieure",
+      "source_refs": [
+        "D43"
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t40",
+      "title": "Trois critères équivalents de fermeture",
+      "source_refs": [
+        "T40"
+      ],
+      "pdf_pages": [
+        62
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t41",
+      "title": "Maximum atteint à l’intérieur",
+      "source_refs": [
+        "T41"
+      ],
+      "pdf_pages": [
+        62,
+        63
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t42",
+      "title": "Un maximum convexe se trouve en un point extrémal",
+      "source_refs": [
+        "T42"
+      ],
+      "pdf_pages": [
+        63
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p20",
+      "title": "Inégalité arithmético-géométrique",
+      "source_refs": [
+        "P20"
+      ],
+      "pdf_pages": [
+        64,
+        65
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p21",
+      "title": "Young",
+      "source_refs": [
+        "P21"
+      ],
+      "pdf_pages": [
+        65
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p22",
+      "title": "Hölder",
+      "source_refs": [
+        "P22"
+      ],
+      "pdf_pages": [
+        65
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p23",
+      "title": "Minkowski",
+      "source_refs": [
+        "P23"
+      ],
+      "pdf_pages": [
+        65,
+        66
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d44",
+      "title": "Minimum et maximum globaux",
+      "source_refs": [
+        "D44"
+      ],
+      "pdf_pages": [
+        67
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d45",
+      "title": "Valeur optimale et minimiseurs",
+      "source_refs": [
+        "D45"
+      ],
+      "pdf_pages": [
+        67
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d46",
+      "title": "Extrema locaux",
+      "source_refs": [
+        "D46"
+      ],
+      "pdf_pages": [
+        68
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p24",
+      "title": "Règle de Fermat en dimension un",
+      "source_refs": [
+        "P24"
+      ],
+      "pdf_pages": [
+        68,
+        69
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t43",
+      "title": "Condition nécessaire du premier ordre",
+      "source_refs": [
+        "T43"
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d47",
+      "title": "Point critique",
+      "source_refs": [
+        "D47"
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t44",
+      "title": "Conditions nécessaires du second ordre",
+      "source_refs": [
+        "T44"
+      ],
+      "pdf_pages": [
+        69,
+        70
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t45",
+      "title": "Conditions suffisantes du second ordre",
+      "source_refs": [
+        "T45"
+      ],
+      "pdf_pages": [
+        70
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t46",
+      "title": "Optimalité globale par une hessienne positive",
+      "source_refs": [
+        "T46"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d48",
+      "title": "Point selle",
+      "source_refs": [
+        "D48"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t47",
+      "title": "Hessienne indéfinie et point selle",
+      "source_refs": [
+        "T47"
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d49",
+      "title": "Coercivité",
+      "source_refs": [
+        "D49"
+      ],
+      "pdf_pages": [
+        73
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t48",
+      "title": "Minimum d’une fonction continue et coercive",
+      "source_refs": [
+        "T48"
+      ],
+      "pdf_pages": [
+        73
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t49",
+      "title": "Minimum d’une fonction propre, sci et coercive",
+      "source_refs": [
+        "T49"
+      ],
+      "pdf_pages": [
+        73,
+        74
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d50",
+      "title": "Problème convexe",
+      "source_refs": [
+        "D50"
+      ],
+      "pdf_pages": [
+        74
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t50",
+      "title": "Un minimum local convexe est global",
+      "source_refs": [
+        "T50"
+      ],
+      "pdf_pages": [
+        74,
+        75
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t51",
+      "title": "Ensemble des minimiseurs et unicité",
+      "source_refs": [
+        "T51"
+      ],
+      "pdf_pages": [
+        75
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-c8",
+      "title": "Existence et unicité sous convexité forte",
+      "source_refs": [
+        "C8"
+      ],
+      "pdf_pages": [
+        75
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d51",
+      "title": "Stationnarité avec contrainte convexe",
+      "source_refs": [
+        "D51"
+      ],
+      "pdf_pages": [
+        76
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t52",
+      "title": "Optimalité sur un convexe",
+      "source_refs": [
+        "T52"
+      ],
+      "pdf_pages": [
+        76,
+        77
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d52",
+      "title": "Gradient lipschitzien et fonction L-régulière",
+      "source_refs": [
+        "D52"
+      ],
+      "pdf_pages": [
+        78
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-l3",
+      "title": "Lemme de descente",
+      "source_refs": [
+        "L3"
+      ],
+      "pdf_pages": [
+        78
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t53",
+      "title": "Erreur en valeur, erreur en position et gradient",
+      "source_refs": [
+        "T53"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p25",
+      "title": "La face des solutions optimales",
+      "source_refs": [
+        "P25"
+      ],
+      "pdf_pages": [
+        80
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t54",
+      "title": "Existence et unicité de la projection",
+      "source_refs": [
+        "T54"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-d53",
+      "title": "Projecteur orthogonal",
+      "source_refs": [
+        "D53"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t55",
+      "title": "Caractérisation de la projection",
+      "source_refs": [
+        "T55"
+      ],
+      "pdf_pages": [
+        81,
+        82
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-t56",
+      "title": "Cocoercivité et non-expansivité",
+      "source_refs": [
+        "T56"
+      ],
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "statement_review": "pass"
+    },
+    {
+      "id": "cours-p26",
+      "title": "Stationnarité comme équation de point fixe",
+      "source_refs": [
+        "P26"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "statement_review": "pass"
+    }
+  ],
+  "limitations": [
+    "No claim that unnumbered remarks and examples are exhaustively transcribed.",
+    "Source-admitted results stay admitted; no fabricated proof is claimed.",
+    "The final projected-gradient recurrence is presented without an unsupported convergence guarantee.",
+    "Rendering and browser verification are separate gates handled by the publishing owner."
+  ],
+  "previous_document_sha256": "97bd28e07a45425d20bd241abf2b2f96583d50e0fd1a45b9f9763e1894642936",
+  "post_review_deltas": [
+    {
+      "block": "cours-d21",
+      "type": "TeX typography only",
+      "change": "Inserted empty TeX groups before [x,y] and [x,y) in aligned to disambiguate optional row-spacing syntax.",
+      "verification": "Read final source expression; mathematical segment definitions and endpoint conditions are unchanged.",
+      "reviewed_at_utc": "2026-11-26T21:18:14.422305+00:00"
+    },
+    {
+      "type": "Callout title typography only",
+      "change": "Removed redundant generic title from 39 examples, 18 warnings and 56 proofs; canonical kind label remains supplied by the renderer.",
+      "verification": "Restoring precisely these titles and the Minkowski title in the frozen final source reconstructs the exact previously-reviewed SHA256 97bd28e07a45425d20bd241abf2b2f96583d50e0fd1a45b9f9763e1894642936. All mathematical children and every other byte of the identically serialized JSON are unchanged.",
+      "evidence": "audit/cours-title-delta-verification.json",
+      "status": "resolved",
+      "reviewed_at_utc": "2026-11-26T21:36:24.682832+00:00"
+    },
+    {
+      "block": "cours-t25",
+      "type": "Callout title typography only",
+      "before": "Théorème de Minkowski",
+      "after": "Représentation de Minkowski",
+      "verification": "Title-only delta included in exact prior-hash reconstruction; theorem statement and proof dependencies unchanged.",
+      "status": "resolved"
+    }
+  ],
+  "initial_review_document_sha256": "e388b2f226715db2bfb5408f7f96532750826a643a588e70cea849fd6899be07"
+}

@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "status": "applied-and-independently-rechecked",
+  "source": "Independent review by exercise_mapping plus actual MathReact 390px layout checks",
+  "cards_sha256": "6539ed4dc3bd30b618b302b359f36c698c81cdf39ada200e92fb1b4d24bafe8f",
+  "cards": 283,
+  "changes": [
+    {
+      "id": "recall:cours-t1",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Que signifie l'équivalence de deux normes $N,N'$ sur $\\mathbb R^n$ ? Préciser les quantificateurs et la conséquence pour la convergence."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Quel théorème compare toute paire de normes $N,N'$ sur $\\mathbb R^n$ ? Énoncer leur équivalence avec les quantificateurs, puis la conséquence pour la convergence."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-d14",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pour $f:U\\subset\\mathbb R^n\\to\\mathbb R^p$, quelles sont les dimensions de $J_f(a)$ ? Comment obtenir le gradient si $p=1$ ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Pour $f:U\\subset\\mathbb R^n\\to\\mathbb R^p$ dont les dérivées partielles existent en $a$, quelles sont les dimensions de $J_f(a)$ ? Comment obtenir le gradient si $p=1$ ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:chain-dimensions",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Les dimensions sont $J_u(x)\\in\\mathbb R^{m\\times n}$ et $J_f(u(x))\\in\\mathbb R^{p\\times m}$. La composée va de $\\mathbb R^n$ vers $\\mathbb R^p$ : sa jacobienne est $J_f(u(x))J_u(x)\\in\\mathbb R^{p\\times n}$. Même quand l’autre produit est défini, il ne représente pas la composée dans le bon ordre."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Les dimensions sont $J_u(x)\\in\\mathbb R^{m\\times n}$ et $J_f(u(x))\\in\\mathbb R^{p\\times m}$. La composée va de $\\mathbb R^n$ vers $\\mathbb R^p$ : sa jacobienne est $J_f(u(x))J_u(x)\\in\\mathbb R^{p\\times n}$. Même quand l’autre produit est défini, il ne représente pas en général la différentielle de la composée dans le bon ordre."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-c1",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pour $\\varphi(t)=f(x+td)$, exprimer $\\varphi'(t)$ et, si $f\\in C^2$, $\\varphi''(t)$."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f\\in C^1(U;\\mathbb R)$, $x\\in U$ et $d\\in\\mathbb R^n$. Pour $\\varphi(t)=f(x+td)$ sur $\\{t:x+td\\in U\\}$, exprimer $\\varphi'(t)$ et, si $f\\in C^2$, $\\varphi''(t)$."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:taylor-mean-value",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Soient $f\\in C^1(U)$ et $[x,y]\\subset U$. Quelle forme des accroissements finis exprime $f(y)-f(x)$ avec le gradient en un point du segment ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f\\in C^1(U;\\mathbb R)$ et $[x,y]\\subset U$. Quelle forme des accroissements finis exprime $f(y)-f(x)$ avec le gradient en un point du segment ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t10",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:taylor-second-mean",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Soient $f\\in C^2(U)$ et $[x,y]\\subset U$. Donner Taylor d’ordre deux avec la hessienne en un point du segment."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f\\in C^2(U;\\mathbb R)$ et $[x,y]\\subset U$. Donner Taylor d’ordre deux avec la hessienne en un point du segment."
+            }
+          ]
+        },
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-d21",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Comment paramétrer $[x,y]$, $[x,y)$, $(x,y]$ et $(x,y)$ ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Pour $x,y\\in\\mathbb R^n$ distincts, comment paramétrer $[x,y]$, $[x,y)$, $(x,y]$ et $(x,y)$ ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p4",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Encadrer $x^TAx$ pour $A\\in S^n$ par les valeurs propres extrêmes et préciser où les bornes sont atteintes."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Encadrer $x^TAx$ pour $A\\in S^n$ par les valeurs propres extrêmes, puis exprimer celles-ci comme minimum et maximum sur la sphère unité."
+            }
+          ]
+        },
+        "complexity_rationale": {
+          "before": "Normaliser par la norme et reconnaître les directions propres extrêmes.",
+          "after": "Relier l’encadrement uniforme aux deux valeurs extrêmes sur la sphère unité."
+        }
+      }
+    },
+    {
+      "id": "recall:loewner-order",
+      "change": "review-repair",
+      "fields": {
+        "answer_refs": {
+          "before": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-d26",
+              "anchor": "cours-d26",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                16
+              ],
+              "pointer": "/blocks/68/children/2",
+              "sha256": "20dc8d4f967f9b8a11276c050085fe74191470ee51969dc2d1ed652251e5ad1b"
+            }
+          ],
+          "after": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-d26",
+              "anchor": "cours-d26",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                16
+              ],
+              "pointer": "/blocks/68/children/2",
+              "sha256": "20dc8d4f967f9b8a11276c050085fe74191470ee51969dc2d1ed652251e5ad1b",
+              "source_slice": [
+                79,
+                134
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p8",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:liminf-epsilon",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:liminf-eventual-order",
+      "change": "review-repair",
+      "fields": {
+        "answer_refs": {
+          "before": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-p8",
+              "anchor": "cours-p8",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                19
+              ],
+              "pointer": "/blocks/79/children/2",
+              "sha256": "550027f8e523b077550b60c5e79c09e3b9311b826ed02df6ad6fb567505bfd36"
+            }
+          ],
+          "after": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-p8",
+              "anchor": "cours-p8",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                19
+              ],
+              "pointer": "/blocks/79/children/2",
+              "sha256": "550027f8e523b077550b60c5e79c09e3b9311b826ed02df6ad6fb567505bfd36",
+              "source_slice": [
+                0,
+                84
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:caratheodory-zero-weight",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Dans la preuve de Carathéodory, les poids positifs $\\lambda_i$ sont modifiés en $\\beta_i=\\lambda_i+\\varepsilon\\mu_i$, avec $\\sum_i\\mu_i x_i=0$ et $\\sum_i\\mu_i=0$. Quel choix de $\\varepsilon>0$ supprime un poids sans changer le point représenté ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Dans la preuve de Carathéodory, les poids $\\lambda_i>0$ de somme $1$ sont modifiés en $\\beta_i=\\lambda_i+\\varepsilon\\mu_i$, avec $\\mu\\ne0$, $\\sum_i\\mu_i x_i=0$ et $\\sum_i\\mu_i=0$. Quel choix de $\\varepsilon>0$ supprime un poids sans changer le point représenté ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:segment-interior-endpoint",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pourquoi le lemme du segment donne-t-il $[x,y)\\subset\\operatorname{int}C$ pour $x$ intérieur et $y\\in\\overline C$, sans garantir que $y$ soit intérieur ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $C\\subset\\mathbb R^n$ convexe, $x\\in\\operatorname{int}C$ et $y\\in\\overline C$. Pourquoi le lemme du segment donne-t-il $[x,y)\\subset\\operatorname{int}C$, sans garantir que $y$ soit intérieur ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p13",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-c6",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Comment majorer une fonction convexe sur une combinaison finie à partir des valeurs aux générateurs ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Comment majorer une fonction convexe sur une combinaison convexe finie à partir des valeurs aux générateurs ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:maximum-convex",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pour chaque $i$, $f_i((1-t)x+ty)\\leq(1-t)f_i(x)+tf_i(y)\\leq(1-t)\\max_jf_j(x)+t\\max_jf_j(y)$. La borne de droite est indépendante de $i$; prendre le maximum à gauche donne la convexité."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Pour chaque $i\\in\\{1,2\\}$, la convexité donne"
+            },
+            {
+              "type": "equation",
+              "tex": "\\begin{aligned}f_i((1-t)x+ty)&\\leq(1-t)f_i(x)+tf_i(y)\\\\&\\leq(1-t)\\max_jf_j(x)+t\\max_jf_j(y).\\end{aligned}"
+            },
+            {
+              "type": "paragraph",
+              "source": "La borne de droite est indépendante de $i$; prendre le maximum à gauche donne la convexité."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t30",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p18",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t36",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "understanding:convex-slope-monotonicity",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Soit $f$ convexe et $x$ intérieur. Pour une direction $d$, pourquoi les quotients $q(t)=[f(x+td)-f(x)]/t$ ont-ils une limite finie quand $t\\downarrow0$ ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $C\\subset\\mathbb R^n$ convexe, $f:C\\to\\mathbb R$ convexe et $x\\in\\operatorname{int}C$. Pour une direction $d\\in\\mathbb R^n$, pourquoi les quotients $q(t)=[f(x+td)-f(x)]/t$ ont-ils une limite finie quand $t\\downarrow0$ ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:epigraph-segment",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pour une fonction réelle $f$ sur un convexe, quels points de l’épigraphe faut-il choisir pour retrouver l’inégalité de convexité de $f$ ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soit $f:C\\to\\mathbb R$, avec $C$ convexe non vide et $\\operatorname{epi}f$ convexe. Quels points de l’épigraphe faut-il choisir pour retrouver l’inégalité de convexité de $f$ ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:support-convex",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Pourquoi la fonction d’appui $\\sigma_S(x)=\\sup_{y\\in S}\\langle x,y\\rangle$ est-elle convexe même si $S$ ne l’est pas ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Pour $S\\subset\\mathbb R^n$ non vide, pourquoi la fonction d’appui $\\sigma_S(x)=\\sup_{y\\in S}\\langle x,y\\rangle$ est-elle convexe même si $S$ ne l’est pas ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:entropy-extrema",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "La fonction $u\\mapsto u\\log u$ est convexe sur $\\mathbb R_+$. Jensen avec les poids égaux donne $\\frac1n\\sum_i x_i\\log x_i\\geq\\frac1n\\log(1/n)$. Multiplier par $n$ donne la borne, atteinte pour $x_i=1/n$ pour tous $i$."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "La fonction $u\\mapsto u\\log u$, prolongée par $0$ en zéro, est strictement convexe sur $\\mathbb R_+$. Jensen avec les poids égaux donne $\\frac1n\\sum_i x_i\\log x_i\\geq\\frac1n\\log(1/n)$. Multiplier par $n$ donne la borne. Par stricte convexité, l’égalité a lieu si et seulement si tous les $x_i$ sont égaux, donc valent $1/n$."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p20",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Énoncer l'inégalité arithmético-géométrique pondérée pour $x_i\\geq0$ et des poids de somme un."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Énoncer l'inégalité arithmético-géométrique pondérée pour $x_i\\geq0$ et des poids $\\lambda_i\\geq0$ de somme un."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:weighted-ag",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "La concavité de $\\log$ donne $\\sum_i\\lambda_i\\log x_i\\leq\\log(\\sum_i\\lambda_i x_i)$. L’exponentielle est croissante; elle transforme le membre gauche en $\\prod_i x_i^{\\lambda_i}$. Si une valeur nulle porte un poids positif, le produit est nul et l’inégalité est immédiate."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "La concavité de $\\log$ donne $\\sum_i\\lambda_i\\log x_i\\leq\\log(\\sum_i\\lambda_i x_i)$. L’exponentielle est croissante; elle transforme le membre gauche en $\\prod_i x_i^{\\lambda_i}$."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:coercivity-compact-reduction",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Fixer $x_0\\in S$. Choisir une boule assez grande pour contenir $x_0$ et pour que $f(x)>f(x_0)$ à l’extérieur. Aucun point extérieur ne peut améliorer cette valeur. Le minimum se cherche donc sur $S\\cap B(0,R)$, fermé, borné et non vide, où Weierstrass s’applique."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Fixer $x_0\\in S$. Choisir une boule fermée assez grande pour contenir $x_0$ et pour que $f(x)>f(x_0)$ à l’extérieur. Aucun point extérieur ne peut améliorer cette valeur. Le minimum se cherche donc sur $S\\cap B(0,R)$, fermé, borné et non vide, où Weierstrass s’applique."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-c8",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "understanding:strong-coercivity",
+      "change": "review-repair",
+      "fields": {
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Le critère du premier ordre en zéro donne $f(x)\\geq f(0)+\\langle\\nabla f(0),x\\rangle+\\tfrac\\mu2\\|x\\|^2\\geq f(0)-\\|\\nabla f(0)\\|\\|x\\|+\\tfrac\\mu2\\|x\\|^2$. Le terme quadratique positif domine le terme linéaire quand $\\|x\\|\\to\\infty$."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Le critère du premier ordre en zéro donne"
+            },
+            {
+              "type": "equation",
+              "tex": "\\begin{aligned}f(x)&\\geq f(0)+\\langle\\nabla f(0),x\\rangle+\\tfrac\\mu2\\|x\\|^2\\\\&\\geq f(0)-\\|\\nabla f(0)\\|\\|x\\|+\\tfrac\\mu2\\|x\\|^2.\\end{aligned}"
+            },
+            {
+              "type": "paragraph",
+              "source": "Le terme quadratique positif domine le terme linéaire quand $\\|x\\|\\to\\infty$."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:descent-step",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Si $f$ est $L$-régulière, quelle baisse le lemme de descente garantit-il pour $y=x-\\nabla f(x)/L$ ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $f:\\mathbb R^n\\to\\mathbb R$ de classe $C^1$ et $L>0$, avec $f$ $L$-régulière. Quelle baisse le lemme de descente garantit-il pour $y=x-\\nabla f(x)/L$ ?"
+            }
+          ]
+        },
+        "answer_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "En remplaçant $y-x$ par $-\\nabla f(x)/L$, on obtient $f(y)\\leq f(x)-\\|\\nabla f(x)\\|^2/L+\\|\\nabla f(x)\\|^2/(2L)=f(x)-\\|\\nabla f(x)\\|^2/(2L)$. La baisse est stricte lorsque le gradient est non nul."
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Avec $y-x=-\\nabla f(x)/L$, le lemme de descente donne"
+            },
+            {
+              "type": "equation",
+              "tex": "\\begin{aligned}f(y)&\\leq f(x)-\\frac{\\|\\nabla f(x)\\|^2}{L}+\\frac{\\|\\nabla f(x)\\|^2}{2L}\\\\&=f(x)-\\frac{\\|\\nabla f(x)\\|^2}{2L}.\\end{aligned}"
+            },
+            {
+              "type": "paragraph",
+              "source": "La baisse est stricte lorsque le gradient est non nul."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t53",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:gradient-position-bound",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Sous forte convexité de module $\\mu>0$ et régularité du cours, quelle borne du gradient contrôle $\\|x-x^*\\|$ pour le minimiseur sans contrainte ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soit $f\\in C^1(\\mathbb R^n)$, $\\mu$-fortement convexe avec $\\mu>0$ et $L$-régulière. Quelle borne du gradient contrôle $\\|x-x^*\\|$ pour son minimiseur sans contrainte ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:gradient-value-bounds",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p25",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t54",
+      "change": "review-repair",
+      "fields": {
+        "answer_refs": {
+          "before": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-t54",
+              "anchor": "cours-t54",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                81
+              ],
+              "sha256": "7095e3a5660cbc1ea6ec5bccbaa29e6e9112b1e4dc0ce03316e4801f9e8cd086",
+              "children_only": true
+            }
+          ],
+          "after": [
+            {
+              "path": "content/cours.json",
+              "pointer": "/blocks/295",
+              "anchor": "cours-sec-4-6",
+              "sha256": "8c73d61908ad3f961bc0d0b8f6cde8b7c2bf9288b1ffb4b6dd2a75cd7c548d79",
+              "source_slice": [
+                20,
+                72
+              ],
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                81
+              ],
+              "role": "section-hypotheses"
+            },
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-t54",
+              "anchor": "cours-t54",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                81
+              ],
+              "sha256": "7095e3a5660cbc1ea6ec5bccbaa29e6e9112b1e4dc0ce03316e4801f9e8cd086",
+              "children_only": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "understanding:projection-sign",
+      "change": "review-repair",
+      "fields": {
+        "front_blocks": {
+          "before": [
+            {
+              "type": "paragraph",
+              "source": "Comment retrouver le signe de l’inégalité $\\langle x-z,y-z\\rangle\\leq0$ caractérisant $z=P_C(x)$, sans le mémoriser isolément ?"
+            }
+          ],
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Soient $C\\subset\\mathbb R^n$ convexe fermé non vide, $x\\in\\mathbb R^n$ et $z\\in C$. Comment retrouver le signe de l’inégalité $\\langle x-z,y-z\\rangle\\leq0$ pour tout $y\\in C$, caractérisant $z=P_C(x)$, sans le mémoriser isolément ?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recall:cours-t56",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:cours-p26",
+      "change": "review-repair",
+      "fields": {
+        "complexity": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": "recall:liminf-cluster-values",
+      "change": "added-atomic-objective",
+      "fields": {
+        "front_blocks": {
+          "before": null,
+          "after": [
+            {
+              "type": "paragraph",
+              "source": "Pour une suite réelle, comment interpréter sa limite inférieure et sa limite supérieure comme valeurs d’adhérence dans $\\overline{\\mathbb R}$ ?"
+            }
+          ]
+        },
+        "answer_refs": {
+          "before": null,
+          "after": [
+            {
+              "path": "content/cours.json",
+              "block_id": "cours-p7",
+              "anchor": "cours-p7",
+              "source_sha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+              "pdf": "Cours/lectures_temp.pdf",
+              "pdf_pages": [
+                18
+              ],
+              "pointer": "/blocks/78/children/0",
+              "sha256": "e650a27cd26f20ba0d5b2fcdd87c5320e196bd1f826e23069e4fd01f24fcd16a"
+            }
+          ]
+        },
+        "complexity": {
+          "before": null,
+          "after": 2
+        },
+        "complexity_rationale": {
+          "before": null,
+          "after": "Distinguer les deux extrêmes de l’ensemble des valeurs d’adhérence, y compris les limites infinies."
+        }
+      }
+    }
+  ],
+  "independent_review": "quality/v2/independent-card-review.json"
+}

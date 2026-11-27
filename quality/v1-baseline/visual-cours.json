@@ -1,0 +1,355 @@
+{
+  "status": "PASS",
+  "sourceSha256": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+  "htmlSha256": "74fac4963fc5673cfa34b21369d248f7ea5ae5427011ef262d8b6e502f8a26fd",
+  "homeHtmlSha256": "bb02d6fc18e6816e26fead18817c4773bc735364f35f3f0b872a6f527ceebcc6",
+  "viewports": {
+    "desktop": {
+      "width": 1100,
+      "height": 1000
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "fullReview": {
+    "status": "PASS after typography-only remediation",
+    "evidenceFile": "cours-final-render-review.json",
+    "checked": [
+      "four original chapter titles and stable anchors",
+      "180 TOC targets",
+      "all 146 numbered source mappings plus final algorithm",
+      "260 callouts and automatic bold kind badges",
+      "all 12 embedded images",
+      "spectral criteria, norm definition, strong convexity and projection at both widths",
+      "no global overflow or browser/mathematical rendering errors"
+    ],
+    "desktop": {
+      "title": "Cours | BACO",
+      "overflow": false,
+      "missingSourceIds": [],
+      "duplicates": [],
+      "chapters": [
+        {
+          "id": "cours-ch1",
+          "text": "Chapitre 1 · Rappels et préliminaires"
+        },
+        {
+          "id": "cours-ch2",
+          "text": "Chapitre 2 · Ensembles convexes"
+        },
+        {
+          "id": "cours-ch3",
+          "text": "Chapitre 3 · Fonctions convexes"
+        },
+        {
+          "id": "cours-ch4",
+          "text": "Chapitre 4 · Introduction à l’optimisation convexe"
+        }
+      ],
+      "chapterToc": [
+        {
+          "id": "cours-ch1",
+          "count": 1,
+          "text": "Chapitre 1 · Rappels et préliminaires3"
+        },
+        {
+          "id": "cours-ch2",
+          "count": 1,
+          "text": "Chapitre 2 · Ensembles convexes14"
+        },
+        {
+          "id": "cours-ch3",
+          "count": 1,
+          "text": "Chapitre 3 · Fonctions convexes22"
+        },
+        {
+          "id": "cours-ch4",
+          "count": 1,
+          "text": "Chapitre 4 · Introduction à l’optimisation convexe33"
+        }
+      ],
+      "tocCount": 180,
+      "brokenToc": [],
+      "counts": {
+        "definition": 53,
+        "example": 39,
+        "theorem": 93,
+        "proof": 56,
+        "warning": 18,
+        "algorithm": 1
+      },
+      "images": [
+        {
+          "alt": "Trois boules unités exactes dans R² : norme 1, norme euclidienne et norme infinie.",
+          "loaded": true
+        },
+        {
+          "alt": "Droite affine D(x,y) et segment fermé [x,y], avec un point (1-t)x+ty pour t=0,4.",
+          "loaded": true
+        },
+        {
+          "alt": "Un disque convexe et un anneau non convexe : le milieu d’une corde de l’anneau sort de l’ensemble.",
+          "loaded": true
+        },
+        {
+          "alt": "Enveloppe convexe de trois points non alignés et barycentre de poids 1/3, 1/3, 1/3.",
+          "loaded": true
+        },
+        {
+          "alt": "Réduction de Carathéodory sur un carré : les poids (1/8,1/4,1/2,1/8) deviennent (0,3/8,5/8,0), sans changer le point (13/8,11/8).",
+          "loaded": true
+        },
+        {
+          "alt": "Lemme du segment dans le disque unité : x=0, y=(1,0), et les boules de rayon (1-t)r restent dans le disque pour t<1.",
+          "loaded": true
+        },
+        {
+          "alt": "Carré : seuls les quatre sommets sont extrémaux. Disque : tous les points du cercle sont extrémaux. Des segments montrent les points qui ne le sont pas.",
+          "loaded": true
+        },
+        {
+          "alt": "Pour f(x)=x², le graphe est sous ses cordes et au-dessus de ses tangentes.",
+          "loaded": true
+        },
+        {
+          "alt": "Sous-niveaux de f(x,y)=(x²+4y²)/2. Les contours sont des ellipses; chaque sous-niveau contient toute la région intérieure.",
+          "loaded": true
+        },
+        {
+          "alt": "Épigraphe de f(x)=x²/2 et segment entre deux points de cet épigraphe.",
+          "loaded": true
+        },
+        {
+          "alt": "Projection d’un point extérieur sur le disque unité : le produit scalaire entre x-z et y-z est négatif, et la tangente sépare x du disque.",
+          "loaded": true
+        },
+        {
+          "alt": "Gradient projeté sur C=[0,1] pour f(x)=(x-2)²/2 : x⁰=0,3, pas τ=1, z⁰=2, puis x¹=P_C(z⁰)=1.",
+          "loaded": true
+        }
+      ],
+      "activeNav": [
+        "Cours"
+      ],
+      "badgeWeights": [
+        "900"
+      ],
+      "errorsMath": 0,
+      "errors": [],
+      "chapterLinkClick": {
+        "hash": "#cours-ch3",
+        "targetTop": 37.8125
+      }
+    },
+    "mobile": {
+      "title": "Cours | BACO",
+      "overflow": false,
+      "missingSourceIds": [],
+      "duplicates": [],
+      "chapters": [
+        {
+          "id": "cours-ch1",
+          "text": "Chapitre 1 · Rappels et préliminaires"
+        },
+        {
+          "id": "cours-ch2",
+          "text": "Chapitre 2 · Ensembles convexes"
+        },
+        {
+          "id": "cours-ch3",
+          "text": "Chapitre 3 · Fonctions convexes"
+        },
+        {
+          "id": "cours-ch4",
+          "text": "Chapitre 4 · Introduction à l’optimisation convexe"
+        }
+      ],
+      "chapterToc": [
+        {
+          "id": "cours-ch1",
+          "count": 1,
+          "text": "Chapitre 1 · Rappels et préliminaires3"
+        },
+        {
+          "id": "cours-ch2",
+          "count": 1,
+          "text": "Chapitre 2 · Ensembles convexes14"
+        },
+        {
+          "id": "cours-ch3",
+          "count": 1,
+          "text": "Chapitre 3 · Fonctions convexes22"
+        },
+        {
+          "id": "cours-ch4",
+          "count": 1,
+          "text": "Chapitre 4 · Introduction à l’optimisation convexe33"
+        }
+      ],
+      "tocCount": 180,
+      "brokenToc": [],
+      "counts": {
+        "definition": 53,
+        "example": 39,
+        "theorem": 93,
+        "proof": 56,
+        "warning": 18,
+        "algorithm": 1
+      },
+      "images": [
+        {
+          "alt": "Trois boules unités exactes dans R² : norme 1, norme euclidienne et norme infinie.",
+          "loaded": true
+        },
+        {
+          "alt": "Droite affine D(x,y) et segment fermé [x,y], avec un point (1-t)x+ty pour t=0,4.",
+          "loaded": true
+        },
+        {
+          "alt": "Un disque convexe et un anneau non convexe : le milieu d’une corde de l’anneau sort de l’ensemble.",
+          "loaded": true
+        },
+        {
+          "alt": "Enveloppe convexe de trois points non alignés et barycentre de poids 1/3, 1/3, 1/3.",
+          "loaded": true
+        },
+        {
+          "alt": "Réduction de Carathéodory sur un carré : les poids (1/8,1/4,1/2,1/8) deviennent (0,3/8,5/8,0), sans changer le point (13/8,11/8).",
+          "loaded": true
+        },
+        {
+          "alt": "Lemme du segment dans le disque unité : x=0, y=(1,0), et les boules de rayon (1-t)r restent dans le disque pour t<1.",
+          "loaded": true
+        },
+        {
+          "alt": "Carré : seuls les quatre sommets sont extrémaux. Disque : tous les points du cercle sont extrémaux. Des segments montrent les points qui ne le sont pas.",
+          "loaded": true
+        },
+        {
+          "alt": "Pour f(x)=x², le graphe est sous ses cordes et au-dessus de ses tangentes.",
+          "loaded": true
+        },
+        {
+          "alt": "Sous-niveaux de f(x,y)=(x²+4y²)/2. Les contours sont des ellipses; chaque sous-niveau contient toute la région intérieure.",
+          "loaded": true
+        },
+        {
+          "alt": "Épigraphe de f(x)=x²/2 et segment entre deux points de cet épigraphe.",
+          "loaded": true
+        },
+        {
+          "alt": "Projection d’un point extérieur sur le disque unité : le produit scalaire entre x-z et y-z est négatif, et la tangente sépare x du disque.",
+          "loaded": true
+        },
+        {
+          "alt": "Gradient projeté sur C=[0,1] pour f(x)=(x-2)²/2 : x⁰=0,3, pas τ=1, z⁰=2, puis x¹=P_C(z⁰)=1.",
+          "loaded": true
+        }
+      ],
+      "activeNav": [
+        "Cours"
+      ],
+      "badgeWeights": [
+        "900"
+      ],
+      "errorsMath": 0,
+      "errors": [],
+      "chapterLinkClick": {
+        "hash": "#cours-ch3",
+        "targetTop": 38.25
+      }
+    }
+  },
+  "homeReview": {
+    "status": "PASS",
+    "evidenceFile": "cours-home-review.json",
+    "counts": [
+      4,
+      6,
+      12,
+      17,
+      13,
+      4
+    ],
+    "navigationTargetsExist": true,
+    "desktopOverflow": false,
+    "mobileOverflow": false
+  },
+  "mobileKeyboardScroll": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "formula",
+        "before": {
+          "tabindex": "0",
+          "scrollLeft": 0,
+          "clientWidth": 328,
+          "scrollWidth": 419,
+          "overflowX": "auto"
+        },
+        "after": {
+          "scrollLeft": 91,
+          "clientWidth": 328,
+          "scrollWidth": 419
+        }
+      },
+      {
+        "name": "figure",
+        "before": {
+          "tabindex": "0",
+          "scrollLeft": 0,
+          "clientWidth": 350,
+          "scrollWidth": 560,
+          "overflowX": "auto"
+        },
+        "after": {
+          "scrollLeft": 210,
+          "clientWidth": 350,
+          "scrollWidth": 560
+        }
+      }
+    ],
+    "evidenceFile": "cours-mobile-scroll-review.json"
+  },
+  "resolvedFindings": [
+    {
+      "id": "generic-title-duplication",
+      "status": "resolved",
+      "change": "113 generic titles emptied; canonical kind labels retained"
+    },
+    {
+      "id": "minkowski-title-duplication",
+      "status": "resolved",
+      "change": "cours-t25 title changed to Représentation de Minkowski"
+    }
+  ],
+  "finalFocusedVerification": {
+    "desktop": {
+      "genericDuplicateTitles": [],
+      "genericBlocks": 113,
+      "minkowskiHeader": "46Théorème Représentation de Minkowski",
+      "minkowskiToc": "46Théorème Représentation de Minkowski21",
+      "overflow": false
+    },
+    "mobile": {
+      "genericDuplicateTitles": [],
+      "genericBlocks": 113,
+      "minkowskiHeader": "46Théorème Représentation de Minkowski",
+      "minkowskiToc": "46Théorème Représentation de Minkowski21",
+      "overflow": false
+    }
+  },
+  "finalScreenshots": [
+    "cours-focused-desktop-headers.png",
+    "cours-focused-mobile-headers.png",
+    "cours-focused-desktop-minkowski.png",
+    "cours-focused-mobile-minkowski.png"
+  ],
+  "notes": [
+    "Earlier full-review screenshots predate title deduplication. Mathematical children are byte-identical after reconstructing the reviewed titles, as independently verified.",
+    "Final focused screenshots and this HTML hash refer to the final enhanced course.",
+    "This review supplements the parent publisher and exhaustive site reports; it does not replace them."
+  ]
+}

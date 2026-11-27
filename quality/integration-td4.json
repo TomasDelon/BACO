@@ -1,0 +1,12 @@
+{
+  "source": "td4",
+  "sourceSHA256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+  "sourceHTMLSHA256": "b3a40932d42d0a6d149083cb199b12b1dc378e52e7259a2be4273f9a8134d296",
+  "htmlSHA256": "774d96c1d19f40b7c39ae7fc7f7f911e25946bdceca5c2e73400fef9694e9a30",
+  "corrections": 13,
+  "formulasPreserved": 639,
+  "figuresPreserved": 1,
+  "paragraphsPreserved": true,
+  "tocEntries": 22,
+  "canonicalComponentsPreserved": true
+}

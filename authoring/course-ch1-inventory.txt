@@ -1,0 +1,301 @@
+[3] cours-d1 definition Norme
+Soit $N:\mathbb R^n\to\mathbb R_+$. C’est une norme lorsque, pour tous $x,y\in\mathbb R^n$ et $\lambda\in\mathbb R$,
+\begin{aligned}N(x)=0&\iff x=0,\\N(\lambda x)&=|\lambda|N(x),\\N(x+y)&\leq N(x)+N(y).\end{aligned}
+
+[4] cours-example-norms example 
+\|x\|_p=\left(\sum_{i=1}^n|x_i|^p\right)^{1/p}\quad(1\leq p<\infty),\qquad\|x\|_\infty=\max_i|x_i|.
+On note simplement $\|x\|=\|x\|_2$ pour la norme euclidienne.
+
+[5] cours-t1 theorem Équivalence des normes
+Soient $N,N^{\prime}$ deux normes sur $\mathbb R^n$.
+\exists\alpha,\beta>0,\quad\forall x\in\mathbb R^n,\quad\alpha N(x)\leq N^{\prime}(x)\leq\beta N(x).
+\|x\|_\infty\leq\|x\|_2\leq\|x\|_1\leq\sqrt n\|x\|_2\leq n\|x\|_\infty.
+Les notions de convergence, continuité et différentiabilité ne dépendent donc pas de la norme choisie en dimension finie.
+
+[6] cours-d2 definition Produit scalaire euclidien
+Soient $x,y\in\mathbb R^n$.
+\langle x,y\rangle=x^Ty=\sum_{i=1}^n x_i y_i,\qquad x\perp y\iff\langle x,y\rangle=0.
+\|x\|^2=\langle x,x\rangle,\qquad\|x+y\|^2=\|x\|^2+2\langle x,y\rangle+\|y\|^2.
+
+[7] cours-t2 theorem Cauchy–Schwarz
+Pour tous $x,y\in\mathbb R^n$,
+|\langle x,y\rangle|\leq\|x\|\|y\|,\qquad\text{égalité}\iff x,y\text{ colinéaires}.
+
+[8] cours-proof-cauchy proof 
+Si $y=0$, le résultat est immédiat. Sinon $0\leq\|x+ty\|^2=\|x\|^2+2t\langle x,y\rangle+t^2\|y\|^2$ pour tout $t\in\mathbb R$. Le discriminant est donc négatif ou nul. Il est nul exactement lorsque $x+ty=0$ pour un certain $t$.
+
+[9] cours-d3 definition Distance induite par une norme
+Soit $N$ une norme sur $\mathbb R^n$.
+d_N(x,y)=N(x-y).
+\begin{aligned}d_N(x,y)=0&\iff x=y,\\d_N(x,y)&=d_N(y,x),\\d_N(x,y)&\leq d_N(x,z)+d_N(z,y).\end{aligned}
+
+[10] cours-d4 definition Boules
+Soient une norme $N$, $a\in\mathbb R^n$ et $r\geq0$.
+\begin{aligned}B_N(a,r)&=\{x:N(x-a)\leq r\},\\B_N^\circ(a,r)&=\{x:N(x-a)<r\}.\end{aligned}
+Dans ce cours, $B(a,r)$ désigne la boule euclidienne fermée.
+
+[12] cours-d5 definition Ensemble borné
+Soit $S\subset\mathbb R^n$.
+S\text{ borné}\iff\exists R>0,\quad S\subset B_N(0,R).
+
+[13] cours-d6 definition Somme de Minkowski
+Soient $A,B\subset\mathbb R^n$ et $\lambda\in\mathbb R$.
+\lambda A=\{\lambda a:a\in A\},\qquad A+B=\{a+b:a\in A,\ b\in B\}.
+Pour un singleton, on écrit $a+B$. En particulier $B(a,r)=a+rB(0,1)$.
+
+[15] cours-d7 definition Ouvert et fermé
+Soient $U,F\subset\mathbb R^n$.
+\begin{aligned}U\text{ ouvert}&\iff\forall x\in U,\ \exists r>0,\ B(x,r)\subset U,\\F\text{ fermé}&\iff\mathbb R^n\setminus F\text{ ouvert}.\end{aligned}
+
+[16] cours-t3 theorem Opérations topologiques
+$\varnothing$ et $\mathbb R^n$ sont ouverts et fermés. Toute union d’ouverts est ouverte; une intersection finie d’ouverts est ouverte. Toute intersection de fermés est fermée; une union finie de fermés est fermée.
+
+[17] cours-warning-infinite-intersection warning 
+\bigcap_{k\geq1}(-1/k,1/k)=\{0\}.
+Une intersection infinie d’ouverts peut ne pas être ouverte.
+
+[18] cours-p1 theorem Fermeture et limites de suites
+Soit $F\subset\mathbb R^n$.
+F\text{ fermé}\iff\left[\forall(x^k)\subset F,\quad x^k\to x\Longrightarrow x\in F\right].
+
+[19] cours-d8 definition Intérieur, adhérence et bord
+Soit $S\subset\mathbb R^n$.
+\begin{aligned}\operatorname{int}S&=\{x:\exists r>0,\ B(x,r)\subset S\},\\\overline S&=\{x:\exists(x^k)\subset S,\ x^k\to x\},\\\partial S&=\overline S\setminus\operatorname{int}S.\end{aligned}
+L’intérieur est le plus grand ouvert contenu dans $S$; l’adhérence est le plus petit fermé qui contient $S$.
+
+[20] cours-d9 definition Compact de dimension finie
+Soit $K\subset\mathbb R^n$.
+K\text{ compact}\iff K\text{ fermé et borné}.
+
+[21] cours-t4 theorem Bolzano–Weierstrass
+Soit $K\subset\mathbb R^n$ compact. Toute suite de $K$ possède une sous-suite convergeant vers un point de $K$.
+
+[22] cours-t5 theorem Weierstrass
+Soient $K\subset\mathbb R^n$ compact non vide et $f:K\to\mathbb R$ continue.
+\exists x_{\min},x_{\max}\in K,\quad\forall x\in K,\quad f(x_{\min})\leq f(x)\leq f(x_{\max}).
+
+[23] cours-warning-existence warning 
+Sur $(0,1]$, la fonction $x\mapsto x$ n’atteint pas son infimum. Sur $\mathbb R$, $x\mapsto e^x$ ne l’atteint pas non plus. Fermeture et contrôle à l’infini jouent des rôles différents.
+
+[25] cours-d10 definition Dérivée en dimension un
+Soient $f$ définie au voisinage de $a\in\mathbb R$ et $\ell\in\mathbb R$.
+f^{\prime}(a)=\ell\iff\lim_{h\to0}\frac{f(a+h)-f(a)}h=\ell\iff f(a+h)=f(a)+\ell h+o(|h|).
+
+[26] cours-d11 definition Différentielle
+Soient $U\subset\mathbb R^n$ ouvert, $f:U\to\mathbb R^p$ et $a\in U$.
+f\text{ différentiable en }a\iff\exists L\in\mathcal L(\mathbb R^n,\mathbb R^p),\quad f(a+h)=f(a)+Lh+o(\|h\|).
+Cette application linéaire est unique et se note $Df(a)$. La différentiabilité implique la continuité.
+
+[27] cours-d12 definition Dérivée partielle
+Soient $U\subset\mathbb R^n$ ouvert, $f:U\to\mathbb R^p$, $a\in U$ et $i\in\{1,\ldots,n\}$. Lorsque la limite existe,
+\frac{\partial f}{\partial x_i}(a)=\lim_{t\to0}\frac{f(a+te_i)-f(a)}t.
+
+[28] cours-d13 definition Dérivée directionnelle
+Soient $f:U\to\mathbb R$, $U$ ouvert, $a\in U$ et $d\in\mathbb R^n$. Lorsque la limite finie existe,
+f^{\prime}(a;d)=\lim_{t\downarrow0}\frac{f(a+td)-f(a)}t.
+
+[29] cours-warning-directional warning 
+La dérivée partielle est bilatérale; la dérivée directionnelle est prise pour $t\downarrow0$. Pour $f(x)=|x|$, on a $f^{\prime}(0;1)=f^{\prime}(0;-1)=1$, mais $f$ n’est pas dérivable en $0$. L’existence de toutes les dérivées partielles ne garantit pas la continuité.
+
+[30] cours-d14 definition Jacobienne et gradient
+Soit $f:U\subset\mathbb R^n\to\mathbb R^p$ admettant toutes ses dérivées partielles en $a$.
+J_f(a)=\left(\frac{\partial f_i}{\partial x_j}(a)\right)_{1\leq i\leq p,\,1\leq j\leq n}\in\mathbb R^{p\times n}.
+Pour une fonction scalaire, le gradient est une colonne :
+\nabla f(a)=J_f(a)^T\in\mathbb R^n.
+
+[31] cours-p2 theorem Expression de la différentielle
+Si $f:U\to\mathbb R^p$ est différentiable en $a$, alors
+Df(a)h=J_f(a)h\quad\forall h\in\mathbb R^n.
+Dans le cas scalaire,
+Df(a)h=\langle\nabla f(a),h\rangle,\qquad f^{\prime}(a;d)=\langle\nabla f(a),d\rangle.
+
+[32] cours-example-gradient-direction example 
+Si $\nabla f(a)\ne0$, la plus forte décroissance parmi les directions unitaires est obtenue en $d=-\nabla f(a)/\|\nabla f(a)\|$, avec $f^{\prime}(a;d)=-\|\nabla f(a)\|$. Cela résulte de Cauchy–Schwarz.
+
+[33] cours-d15 definition Classe C1
+Soient $U\subset\mathbb R^n$ ouvert et $f:U\to\mathbb R^p$. On écrit $f\in C^1(U;\mathbb R^p)$ lorsque toutes ses dérivées partielles existent et sont continues sur $U$.
+
+[34] cours-t6 theorem Une fonction C1 est différentiable
+Soient $U\subset\mathbb R^n$ ouvert et $f:U\to\mathbb R^p$.
+f\in C^1(U)\Longrightarrow f\text{ différentiable sur }U\Longrightarrow f\text{ continue sur }U.
+Les réciproques sont fausses en général.
+
+[35] cours-t7 theorem Règle de la chaîne
+Soient $U\subset\mathbb R^n$, $V\subset\mathbb R^m$ ouverts, $f:U\to V$ et $g:V\to\mathbb R^p$ de classe $C^1$. Alors $g\circ f\in C^1$ et
+J_{g\circ f}(x)=J_g(f(x))J_f(x).
+
+[36] cours-c1 theorem Restriction à une droite
+Soient $f\in C^1(U;\mathbb R)$, $x\in U$, $d\in\mathbb R^n$ et $\varphi(t)=f(x+td)$ sur $I=\{t:x+td\in U\}$.
+\varphi^{\prime}(t)=\langle\nabla f(x+td),d\rangle.
+Si $f\in C^2(U)$,
+\varphi^{\prime\prime}(t)=\langle\nabla^2 f(x+td)d,d\rangle.
+
+[37] cours-d16 definition Dérivées secondes et classe C2
+Soient $U\subset\mathbb R^n$ ouvert et $f\in C^1(U;\mathbb R)$.
+\partial_{ij}f=\frac{\partial}{\partial x_i}\left(\frac{\partial f}{\partial x_j}\right).
+La fonction $f$ est de classe $C^2$ lorsque toutes ces dérivées existent et sont continues sur $U$.
+
+[38] cours-d17 definition Hessienne
+Soit $f\in C^2(U;\mathbb R)$.
+H_f(x)=\nabla^2f(x)=\bigl(\partial_{ij}f(x)\bigr)_{i,j}=J_{\nabla f}(x).
+
+[39] cours-t8 theorem Schwarz
+Soit $f\in C^2(U;\mathbb R)$, avec $U$ ouvert.
+\partial_{ij}f(x)=\partial_{ji}f(x)\quad\forall x\in U,\quad\forall i,j.
+
+[40] cours-c2 theorem Symétrie de la hessienne
+Pour $f\in C^2(U;\mathbb R)$,
+\nabla^2f(x)=\nabla^2f(x)^T\quad\forall x\in U.
+
+[41] cours-t9 theorem Taylor à l’ordre un
+Soient $f\in C^1(U;\mathbb R)$ et $x,y\in U$ avec $[x,y]\subset U$.
+f(y)-f(x)=\int_0^1\langle\nabla f(x+t(y-x)),y-x\rangle\,dt.
+\exists\xi\in[x,y],\quad f(y)-f(x)=\langle\nabla f(\xi),y-x\rangle.
+f(x+h)=f(x)+\langle\nabla f(x),h\rangle+o(\|h\|).
+
+[42] cours-t10 theorem Taylor à l’ordre deux
+Soient $f\in C^2(U;\mathbb R)$, $x,y\in U$ et $h=y-x$, avec $[x,y]\subset U$.
+\begin{aligned}f(x+h)&=f(x)+\langle\nabla f(x),h\rangle\\&\quad+\int_0^1(1-t)\langle\nabla^2f(x+th)h,h\rangle\,dt.\end{aligned}
+\exists\xi\in[x,y],\quad f(y)=f(x)+\langle\nabla f(x),h\rangle+\tfrac12\langle\nabla^2f(\xi)h,h\rangle.
+f(x+h)=f(x)+\langle\nabla f(x),h\rangle+\tfrac12\langle\nabla^2f(x)h,h\rangle+o(\|h\|^2).
+
+[43] cours-example-usual-gradients example 
+Soient $A\in\mathbb R^{n\times n}$, $b,u\in\mathbb R^n$, $c\in\mathbb R$, $M\in\mathbb R^{m\times n}$ et $y\in\mathbb R^m$.
+\begin{aligned}f(x)=u^Tx&\quad\Longrightarrow\quad\nabla f(x)=u,\\f(x)=\tfrac12x^TAx+b^Tx+c&\quad\Longrightarrow\quad\nabla f(x)=\tfrac12(A+A^T)x+b,\\f(x)=\tfrac12\|Mx-y\|^2&\quad\Longrightarrow\quad\nabla f(x)=M^T(Mx-y),\\f(x)=\|x\|,\quad x\ne0&\quad\Longrightarrow\quad\nabla f(x)=x/\|x\|.\end{aligned}
+La norme euclidienne n’est pas différentiable à l’origine.
+
+[45] cours-d18 definition Ensemble affine
+Un ensemble affine non vide est une partie $A\subset\mathbb R^n$ de la forme
+A=a+V=\{a+v:v\in V\},
+où $a\in\mathbb R^n$ et $V$ est un sous-espace vectoriel. Le polycopié emploie aussi le mot « plan ». Par convention, $\varnothing$ est affine.
+
+[46] cours-t11 theorem Direction d’un ensemble affine
+Soit $A$ affine non vide. Sa direction est l’unique sous-espace
+V=A-A=\{x-y:x,y\in A\},\qquad A=a+V\iff a\in A.
+A\text{ sous-espace vectoriel}\iff0\in A.
+
+[47] cours-d19 definition Dimension affine
+Pour un ensemble affine non vide $A$,
+\operatorname{lin}(A)=A-A,\qquad\dim A=\dim\operatorname{lin}(A).
+Par convention $\dim\varnothing=-1$. Points, droites et hyperplans ont respectivement les dimensions $0$, $1$ et $n-1$.
+
+[48] cours-example-linear-system example 
+Si $S=\{x:Mx=b\}\ne\varnothing$ et $x_0\in S$, alors
+S=x_0+\ker M,\qquad\dim S=n-\operatorname{rang}M.
+
+[49] cours-d20 definition Droite passant par deux points
+Soient $x\ne y$ dans $\mathbb R^n$.
+D(x,y)=\{(1-t)x+ty:t\in\mathbb R\}=x+\operatorname{Vect}(y-x).
+
+[50] cours-d21 definition Segments
+Soient $x,y\in\mathbb R^n$.
+\begin{aligned}{}[x,y]&=\{(1-t)x+ty:0\leq t\leq1\},\\{}[x,y)&=\{(1-t)x+ty:0\leq t<1\},\\(x,y]&=\{(1-t)x+ty:0<t\leq1\},\\(x,y)&=\{(1-t)x+ty:0<t<1\}.\end{aligned}
+
+[52] cours-d22 definition Combinaison affine
+Soient $x_1,\ldots,x_m\in\mathbb R^n$. Une combinaison affine est
+\sum_{i=1}^m\lambda_i x_i,\qquad\lambda_i\in\mathbb R,\quad\sum_{i=1}^m\lambda_i=1.
+
+[53] cours-t12 theorem Stabilité par droites
+Soit $A\subset\mathbb R^n$ non vide.
+A\text{ affine}\iff\forall x,y\in A,\ \forall t\in\mathbb R,\quad(1-t)x+ty\in A.
+
+[54] cours-t13 theorem Stabilité par combinaisons affines
+Une partie non vide de $\mathbb R^n$ est affine exactement lorsqu’elle contient toutes les combinaisons affines finies de ses points.
+
+[55] cours-d23 definition Enveloppe affine
+Soit $S\subset\mathbb R^n$.
+\operatorname{aff}(S)=\bigcap_{A\supset S,\ A\text{ affine}}A.
+C’est le plus petit ensemble affine contenant $S$.
+
+[56] cours-t14 theorem Calcul de l’enveloppe affine
+Pour $S\ne\varnothing$, $\operatorname{aff}(S)$ est l’ensemble de toutes les combinaisons affines finies de points de $S$. En particulier,
+\operatorname{aff}\{x_1,\ldots,x_m\}=x_1+\operatorname{Vect}(x_2-x_1,\ldots,x_m-x_1).
+
+[57] cours-d24 definition Indépendance affine
+Les points $x_1,\ldots,x_m\in\mathbb R^n$ sont affinement indépendants lorsque, pour tous $\lambda_1,\ldots,\lambda_m\in\mathbb R$,
+\left[\sum_i\lambda_i x_i=0\quad\text{et}\quad\sum_i\lambda_i=0\right]\Longrightarrow\lambda_1=\cdots=\lambda_m=0.
+Un point seul est affinement indépendant.
+
+[58] cours-p3 theorem Critères d’indépendance affine
+Soient $x_1,\ldots,x_m\in\mathbb R^n$. Les conditions suivantes sont équivalentes :
+\begin{aligned}&x_1,\ldots,x_m\text{ affinement indépendants},\\&x_2-x_1,\ldots,x_m-x_1\text{ linéairement indépendants},\\&\binom{x_1}{1},\ldots,\binom{x_m}{1}\text{ linéairement indépendants},\\&\dim\operatorname{aff}\{x_1,\ldots,x_m\}=m-1.\end{aligned}
+Une famille affinement indépendante de $\mathbb R^n$ contient donc au plus $n+1$ points.
+
+[61] cours-d25 definition Valeur propre
+Soit $A\in\mathbb R^{n\times n}$.
+\lambda\in\sigma(A)\iff\exists v\in\mathbb C^n\setminus\{0\},\quad Av=\lambda v.
+Le vecteur $v$ est un vecteur propre et $\sigma(A)$ le spectre. Pour $A\in S^n$, les valeurs propres sont réelles.
+
+[62] cours-t15 theorem Décomposition spectrale
+Soit $A\in S^n$.
+\exists U\in O(n),\quad A=U\operatorname{diag}(\lambda_1,\ldots,\lambda_n)U^T.
+Les colonnes $u_i$ de $U$ forment une base orthonormée de vecteurs propres; $A=\sum_i\lambda_i u_i u_i^T$.
+
+[63] cours-c3 theorem Trace et déterminant
+Soit $A\in S^n$.
+\operatorname{tr}A=\sum_i\lambda_i(A),\qquad\det A=\prod_i\lambda_i(A).
+
+[64] cours-p4 theorem Quotient de Rayleigh
+Soit $A\in S^n$.
+\lambda_{\min}(A)\|x\|^2\leq x^TAx\leq\lambda_{\max}(A)\|x\|^2\quad\forall x\in\mathbb R^n.
+\lambda_{\min}(A)=\min_{\|x\|=1}x^TAx,\qquad\lambda_{\max}(A)=\max_{\|x\|=1}x^TAx.
+
+[65] cours-proof-rayleigh proof 
+Écrivons $A=UDU^T$ et $y=U^Tx$. Alors $\|y\|=\|x\|$ et $x^TAx=\sum_i\lambda_i y_i^2$. Encadrer chaque $\lambda_i$ donne les inégalités. Les bornes sont atteintes sur des vecteurs propres unitaires.
+
+[66] cours-example-operator-norm example 
+Pour $M\in\mathbb R^{m\times n}$,
+\|M\|_2=\max_{\|x\|=1}\|Mx\|=\sqrt{\lambda_{\max}(M^TM)},\qquad\|Mx\|\leq\|M\|_2\|x\|.
+Pour $A\in S^n$, $\|A\|_2=\max_i|\lambda_i(A)|$.
+
+[68] cours-d26 definition Matrices définies et semi-définies
+Soit $A\in S^n$.
+\begin{aligned}A\succeq0&\iff\forall x,\ x^TAx\geq0,\\A\succ0&\iff\forall x\ne0,\ x^TAx>0,\\A\preceq0&\iff\forall x,\ x^TAx\leq0,\\A\prec0&\iff\forall x\ne0,\ x^TAx<0,\\A\text{ indéfinie}&\iff\exists x,y,\ x^TAx<0<y^TAy.\end{aligned}
+On note $S^n_+$, $S^n_{++}$, $S^n_-$, $S^n_{--}$ ces quatre premières classes. Pour $A,B\in S^n$, $A\succeq B$ signifie $A-B\succeq0$.
+
+[69] cours-p5 theorem Signe de la diagonale
+Soit $A=(a_{ij})\in S^n$.
+\begin{aligned}A\succeq0&\Longrightarrow a_{ii}\geq0,\\A\succ0&\Longrightarrow a_{ii}>0.\end{aligned}
+Les signes sont renversés dans les cas négatifs. Il suffit de calculer $e_i^TAe_i=a_{ii}$.
+
+[70] cours-p6 theorem Deux signes diagonaux opposés
+Soit $A\in S^n$.
+\exists i,j,\ a_{ii}<0<a_{jj}\Longrightarrow A\text{ indéfinie}.
+
+[71] cours-t16 theorem Critère spectral
+Soit $A\in S^n$.
+\begin{aligned}A\text{ définie positive}&\iff\lambda_{\min}(A)>0,\\A\text{ semi-définie positive}&\iff\lambda_{\min}(A)\geq0,\\A\text{ définie négative}&\iff\lambda_{\max}(A)<0,\\A\text{ semi-définie négative}&\iff\lambda_{\max}(A)\leq0,\\A\text{ indéfinie}&\iff\lambda_{\min}(A)<0<\lambda_{\max}(A).\end{aligned}
+
+[72] cours-c4 theorem Conséquences de la positivité
+Soit $A\in S^n$.
+A\succ0\Longrightarrow A\text{ inversible et }A^{-1}\succ0.
+A\succ0\Longrightarrow\forall x\in\mathbb R^n,\quad x^TAx\geq\lambda_{\min}(A)\|x\|^2.
+A\succeq0\Longrightarrow\det A\geq0,\quad\operatorname{tr}A\geq0.
+
+[73] cours-t17 theorem Critère de Sylvester
+Soient $A=(a_{ij})\in S^n$ et $\Delta_k=\det(a_{ij})_{1\leq i,j\leq k}$.
+A\succ0\iff\Delta_k>0\quad\forall k\in\{1,\ldots,n\}.
+
+[74] cours-warning-sylvester warning 
+Pour $A\succeq0$, il faut que tous les mineurs principaux soient positifs ou nuls, pas seulement les dominants. La matrice $\operatorname{diag}(0,-1)$ a ses deux mineurs dominants nuls, mais elle n’est pas semi-définie positive. Une diagonale positive ne suffit pas non plus.
+
+[75] cours-example-two-by-two example 
+Pour $A=\begin{pmatrix}a&b\\b&c\end{pmatrix}$,
+\begin{aligned}A\succ0&\iff a>0,\ ac-b^2>0,\\A\prec0&\iff a<0,\ ac-b^2>0,\\A\text{ indéfinie}&\iff ac-b^2<0.\end{aligned}
+
+[77] cours-d27 definition Lim inf et lim sup
+Soit $(u_k)$ une suite réelle. Dans $\overline{\mathbb R}=[-\infty,+\infty]$,
+\liminf_{k\to\infty}u_k=\sup_m\inf_{k\geq m}u_k,\qquad\limsup_{k\to\infty}u_k=\inf_m\sup_{k\geq m}u_k.
+
+[78] cours-p7 theorem Valeurs d’adhérence et convergence
+La limite inférieure est la plus petite valeur d’adhérence dans $\overline{\mathbb R}$; la limite supérieure est la plus grande.
+\liminf u_k\leq\limsup u_k,\qquad u_k\to\ell\iff\liminf u_k=\limsup u_k=\ell.
+
+[79] cours-p8 theorem Calcul avec les limites inférieure et supérieure
+Soient $(u_k),(v_k)$ réelles. Lorsque les sommes ne présentent pas de forme $+\infty-\infty$,
+\begin{aligned}\liminf(-u_k)&=-\limsup u_k,\\\liminf u_k+\liminf v_k&\leq\liminf(u_k+v_k),\\\limsup(u_k+v_k)&\leq\limsup u_k+\limsup v_k.\end{aligned}
+Une inégalité $u_k\leq v_k$ à partir d’un certain rang se transmet aux deux limites. Les deux inégalités de somme deviennent des égalités si l’une des suites converge vers un réel.
+\liminf u_k\geq\ell\iff\forall\varepsilon>0,\ \exists K,\ \forall k\geq K,\ u_k\geq\ell-\varepsilon\quad(\ell\in\mathbb R).
+
+[80] cours-example-liminf example 
+u_k=(-1)^k+1/k\quad\Longrightarrow\quad\liminf u_k=-1,\quad\limsup u_k=1.

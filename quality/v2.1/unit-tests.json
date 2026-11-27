@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py"
+  ],
+  "tests": 104,
+  "seconds": 22.526,
+  "timestamp_utc": "2026-11-27T09:28:43.103852+00:00",
+  "exit_code": 0,
+  "data": "Isolated test fixtures; no personal database.",
+  "source_sha256": {
+    "server/__init__.py": "2629b6f7f0e153c1fe88f4ee98813defe8fb3dedb06a46a57a8bb10eee88dcd1",
+    "server/adaptive.py": "2dae87c56908450c195a64ff773624cd56fcf532197e67f3e7b426a8b99f0461",
+    "server/app.py": "1a061aaf5e69d12a5b471c5ed7d87bf5282038635392701ca440d1aae1b81791",
+    "server/cli.py": "bfbef78302dad1939fb1b4a2321e61e5d6ffd708669d9e57ed2a6e5ebb1d60e6",
+    "server/db.py": "3dfd016255a9923ed72f52be7bdfdc248ffc910e8973e3d1b82159642df589fb",
+    "server/queues.py": "c9ecb15ccd801b8217e68151e72dc65f587bdc9d60e015ce77915d99790ae0ca",
+    "server/scheduling.py": "3a1219460f20ae375d75206a8a99530413ca1aeb75fd8a822026418207a19ef2",
+    "tests/full_corpus_update.py": "b0610b6ec6d66607e5c9911fe04034aa387f1048d3d0a06232850a60f576704c",
+    "tests/full_practice_restore.py": "d0886534cefcd4592dd7afdee9dd98efce6d4d4baf44c48a2626b7e50575dba4",
+    "tests/make_vertical_slice.py": "f16b2dadfe09074db424e01298f94af1f01dd330d302179f37afd3bdf9b32472",
+    "tests/run_browser.py": "3df9e99d5a61cb03d84c09386c528b16b53b9d29d3e397d2460a729273a0dc4d",
+    "tests/test_adaptive.py": "728ce3a6735863710f76eb73c05b6bc4495b57a0acbba6c2e87adc322c1d1625",
+    "tests/test_backend.py": "a9c542e3b2bc1e27b0160f40e3ab2e02a62584f91395a64b42fe05795a8a66db",
+    "tests/test_backend_launcher.py": "8579b1e6c6e33a6f77ce3ca178ee48c41b43bffc02326f635fbb1611b0811645",
+    "tests/test_backend_queues.py": "4ed3dd4f44d68948c2fa7897b20bec39418211715328870ece6b7cfbe2305a5c",
+    "tests/test_content.py": "79992de01f5d2dde8be38286aeb2ffa509cfa0826ab0224bc6aa23bfe9eb61f4",
+    "tests/test_release_packaging.py": "b06a8bc7e996a5f9e1a0905efe9b5793f3bb99a2f67108e5e1ee4d39f3e4fd4b",
+    "tests/test_scheduling.py": "d0fe2d7eda7edf40af8116faf8d922ff7deb202dcf67d128bf2abc135e9eab22"
+  },
+  "log": "quality/v2.1/unit-tests.log"
+}

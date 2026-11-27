@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "transport": "actual file URLs",
+  "reports": [
+    {
+      "page": "index",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "cours",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "td1",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "td2",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "td3",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "td4",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "td5",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "flashcards",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    },
+    {
+      "page": "revision",
+      "staticReading": true,
+      "requests": [],
+      "errors": []
+    }
+  ]
+}

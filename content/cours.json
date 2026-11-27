@@ -1,0 +1,4639 @@
+{
+  "schemaVersion": 2,
+  "id": "baco-cours",
+  "title": "BACO · Cours",
+  "language": "fr",
+  "provenance": {
+    "source": "lectures_temp.pdf, version du 16 novembre 2026, chapitres 1 à 4",
+    "scope": "Cours de travail reformulé; tous les résultats numérotés sont représentés. Preuves sélectionnées et illustrations originales."
+  },
+  "blocks": [
+    {
+      "type": "chapter",
+      "id": "cours-ch1",
+      "number": "1",
+      "title": "Rappels et préliminaires"
+    },
+    {
+      "type": "paragraph",
+      "source": "On travaille dans $\\mathbb R^n$, avec $n\\geq1$. Les vecteurs sont des colonnes; $e_1,\\ldots,e_n$ est la base canonique et $I_n$ la matrice identité. Les suites de vecteurs sont notées $(x^k)_{k\\in\\mathbb N}$."
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-1",
+      "number": "1.1",
+      "title": "Normes, produit scalaire et distances",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d1",
+      "kind": "definition",
+      "title": "Norme",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $N:\\mathbb R^n\\to\\mathbb R_+$. C’est une norme lorsque, pour tous $x,y\\in\\mathbb R^n$ et $\\lambda\\in\\mathbb R$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}N(x)=0&\\iff x=0,\\\\N(\\lambda x)&=|\\lambda|N(x),\\\\N(x+y)&\\leq N(x)+N(y).\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-norms",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\|x\\|_p=\\left(\\sum_{i=1}^n|x_i|^p\\right)^{1/p}\\quad(1\\leq p<\\infty),\\qquad\\|x\\|_\\infty=\\max_i|x_i|."
+        },
+        {
+          "type": "paragraph",
+          "source": "On note simplement $\\|x\\|=\\|x\\|_2$ pour la norme euclidienne."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t1",
+      "kind": "theorem",
+      "title": "Équivalence des normes",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $N,N^{\\prime}$ deux normes sur $\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists\\alpha,\\beta>0,\\quad\\forall x\\in\\mathbb R^n,\\quad\\alpha N(x)\\leq N^{\\prime}(x)\\leq\\beta N(x)."
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x\\|_\\infty\\leq\\|x\\|_2\\leq\\|x\\|_1\\leq\\sqrt n\\|x\\|_2\\leq n\\|x\\|_\\infty."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les notions de convergence, continuité et différentiabilité ne dépendent donc pas de la norme choisie en dimension finie."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d2",
+      "kind": "definition",
+      "title": "Produit scalaire euclidien",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x,y\\in\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle x,y\\rangle=x^Ty=\\sum_{i=1}^n x_i y_i,\\qquad x\\perp y\\iff\\langle x,y\\rangle=0."
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x\\|^2=\\langle x,x\\rangle,\\qquad\\|x+y\\|^2=\\|x\\|^2+2\\langle x,y\\rangle+\\|y\\|^2."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t2",
+      "kind": "theorem",
+      "title": "Cauchy–Schwarz",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour tous $x,y\\in\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "|\\langle x,y\\rangle|\\leq\\|x\\|\\|y\\|,\\qquad\\text{égalité}\\iff x,y\\text{ colinéaires}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-cauchy",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $y=0$, le résultat est immédiat. Sinon $0\\leq\\|x+ty\\|^2=\\|x\\|^2+2t\\langle x,y\\rangle+t^2\\|y\\|^2$ pour tout $t\\in\\mathbb R$. Le discriminant est donc négatif ou nul. Il est nul exactement lorsque $x+ty=0$ pour un certain $t$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d3",
+      "kind": "definition",
+      "title": "Distance induite par une norme",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $N$ une norme sur $\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "d_N(x,y)=N(x-y)."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}d_N(x,y)=0&\\iff x=y,\\\\d_N(x,y)&=d_N(y,x),\\\\d_N(x,y)&\\leq d_N(x,z)+d_N(z,y).\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d4",
+      "kind": "definition",
+      "title": "Boules",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient une norme $N$, $a\\in\\mathbb R^n$ et $r\\geq0$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}B_N(a,r)&=\\{x:N(x-a)\\leq r\\},\\\\B_N^\\circ(a,r)&=\\{x:N(x-a)<r\\}.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Dans ce cours, $B(a,r)$ désigne la boule euclidienne fermée."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-norms",
+      "path": "figures/cours-norms.svg",
+      "description": "Trois boules unités exactes dans R² : norme 1, norme euclidienne et norme infinie.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-d5",
+      "kind": "definition",
+      "title": "Ensemble borné",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "S\\text{ borné}\\iff\\exists R>0,\\quad S\\subset B_N(0,R)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d6",
+      "kind": "definition",
+      "title": "Somme de Minkowski",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $A,B\\subset\\mathbb R^n$ et $\\lambda\\in\\mathbb R$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\lambda A=\\{\\lambda a:a\\in A\\},\\qquad A+B=\\{a+b:a\\in A,\\ b\\in B\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour un singleton, on écrit $a+B$. En particulier $B(a,r)=a+rB(0,1)$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-2",
+      "number": "1.2",
+      "title": "Topologie",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d7",
+      "kind": "definition",
+      "title": "Ouvert et fermé",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U,F\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}U\\text{ ouvert}&\\iff\\forall x\\in U,\\ \\exists r>0,\\ B(x,r)\\subset U,\\\\F\\text{ fermé}&\\iff\\mathbb R^n\\setminus F\\text{ ouvert}.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t3",
+      "kind": "theorem",
+      "title": "Opérations topologiques",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "$\\varnothing$ et $\\mathbb R^n$ sont ouverts et fermés. Toute union d’ouverts est ouverte; une intersection finie d’ouverts est ouverte. Toute intersection de fermés est fermée; une union finie de fermés est fermée."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-infinite-intersection",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\bigcap_{k\\geq1}(-1/k,1/k)=\\{0\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Une intersection infinie d’ouverts peut ne pas être ouverte."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p1",
+      "kind": "theorem",
+      "title": "Fermeture et limites de suites",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $F\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "F\\text{ fermé}\\iff\\left[\\forall(x^k)\\subset F,\\quad x^k\\to x\\Longrightarrow x\\in F\\right]."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d8",
+      "kind": "definition",
+      "title": "Intérieur, adhérence et bord",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}\\operatorname{int}S&=\\{x:\\exists r>0,\\ B(x,r)\\subset S\\},\\\\\\overline S&=\\{x:\\exists(x^k)\\subset S,\\ x^k\\to x\\},\\\\\\partial S&=\\overline S\\setminus\\operatorname{int}S.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "L’intérieur est le plus grand ouvert contenu dans $S$; l’adhérence est le plus petit fermé qui contient $S$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d9",
+      "kind": "definition",
+      "title": "Compact de dimension finie",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $K\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "K\\text{ compact}\\iff K\\text{ fermé et borné}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t4",
+      "kind": "theorem",
+      "title": "Bolzano–Weierstrass",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $K\\subset\\mathbb R^n$ compact. Toute suite de $K$ possède une sous-suite convergeant vers un point de $K$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t5",
+      "kind": "theorem",
+      "title": "Weierstrass",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $K\\subset\\mathbb R^n$ compact non vide et $f:K\\to\\mathbb R$ continue."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists x_{\\min},x_{\\max}\\in K,\\quad\\forall x\\in K,\\quad f(x_{\\min})\\leq f(x)\\leq f(x_{\\max})."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-existence",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sur $(0,1]$, la fonction $x\\mapsto x$ n’atteint pas son infimum. Sur $\\mathbb R$, $x\\mapsto e^x$ ne l’atteint pas non plus. Fermeture et contrôle à l’infini jouent des rôles différents."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-3",
+      "number": "1.3",
+      "title": "Calcul différentiel",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d10",
+      "kind": "definition",
+      "title": "Dérivée en dimension un",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f$ définie au voisinage de $a\\in\\mathbb R$ et $\\ell\\in\\mathbb R$."
+        },
+        {
+          "type": "equation",
+          "tex": "f^{\\prime}(a)=\\ell\\iff\\lim_{h\\to0}\\frac{f(a+h)-f(a)}h=\\ell\\iff f(a+h)=f(a)+\\ell h+o(|h|)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d11",
+      "kind": "definition",
+      "title": "Différentielle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f:U\\to\\mathbb R^p$ et $a\\in U$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ différentiable en }a\\iff\\exists L\\in\\mathcal L(\\mathbb R^n,\\mathbb R^p),\\quad f(a+h)=f(a)+Lh+o(\\|h\\|)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Cette application linéaire est unique et se note $Df(a)$. La différentiabilité implique la continuité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d12",
+      "kind": "definition",
+      "title": "Dérivée partielle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f:U\\to\\mathbb R^p$, $a\\in U$ et $i\\in\\{1,\\ldots,n\\}$. Lorsque la limite existe,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac{\\partial f}{\\partial x_i}(a)=\\lim_{t\\to0}\\frac{f(a+te_i)-f(a)}t."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d13",
+      "kind": "definition",
+      "title": "Dérivée directionnelle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:U\\to\\mathbb R$, $U$ ouvert, $a\\in U$ et $d\\in\\mathbb R^n$. Lorsque la limite finie existe,"
+        },
+        {
+          "type": "equation",
+          "tex": "f^{\\prime}(a;d)=\\lim_{t\\downarrow0}\\frac{f(a+td)-f(a)}t."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-directional",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La dérivée partielle est bilatérale; la dérivée directionnelle est prise pour $t\\downarrow0$. Pour $f(x)=|x|$, on a $f^{\\prime}(0;1)=f^{\\prime}(0;-1)=1$, mais $f$ n’est pas dérivable en $0$. L’existence de toutes les dérivées partielles ne garantit pas la continuité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d14",
+      "kind": "definition",
+      "title": "Jacobienne et gradient",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:U\\subset\\mathbb R^n\\to\\mathbb R^p$ admettant toutes ses dérivées partielles en $a$."
+        },
+        {
+          "type": "equation",
+          "tex": "J_f(a)=\\left(\\frac{\\partial f_i}{\\partial x_j}(a)\\right)_{1\\leq i\\leq p,\\,1\\leq j\\leq n}\\in\\mathbb R^{p\\times n}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour une fonction scalaire, le gradient est une colonne :"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla f(a)=J_f(a)^T\\in\\mathbb R^n."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p2",
+      "kind": "theorem",
+      "title": "Expression de la différentielle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f:U\\to\\mathbb R^p$ est différentiable en $a$, alors"
+        },
+        {
+          "type": "equation",
+          "tex": "Df(a)h=J_f(a)h\\quad\\forall h\\in\\mathbb R^n."
+        },
+        {
+          "type": "paragraph",
+          "source": "Dans le cas scalaire,"
+        },
+        {
+          "type": "equation",
+          "tex": "Df(a)h=\\langle\\nabla f(a),h\\rangle,\\qquad f^{\\prime}(a;d)=\\langle\\nabla f(a),d\\rangle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-gradient-direction",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $\\nabla f(a)\\ne0$, la plus forte décroissance parmi les directions unitaires est obtenue en $d=-\\nabla f(a)/\\|\\nabla f(a)\\|$, avec $f^{\\prime}(a;d)=-\\|\\nabla f(a)\\|$. Cela résulte de Cauchy–Schwarz."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d15",
+      "kind": "definition",
+      "title": "Classe C1",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert et $f:U\\to\\mathbb R^p$. On écrit $f\\in C^1(U;\\mathbb R^p)$ lorsque toutes ses dérivées partielles existent et sont continues sur $U$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t6",
+      "kind": "theorem",
+      "title": "Une fonction C1 est différentiable",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert et $f:U\\to\\mathbb R^p$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\in C^1(U)\\Longrightarrow f\\text{ différentiable sur }U\\Longrightarrow f\\text{ continue sur }U."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les réciproques sont fausses en général."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t7",
+      "kind": "theorem",
+      "title": "Règle de la chaîne",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$, $V\\subset\\mathbb R^m$ ouverts, $f:U\\to V$ et $g:V\\to\\mathbb R^p$ de classe $C^1$. Alors $g\\circ f\\in C^1$ et"
+        },
+        {
+          "type": "equation",
+          "tex": "J_{g\\circ f}(x)=J_g(f(x))J_f(x)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c1",
+      "kind": "theorem",
+      "title": "Restriction à une droite",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(U;\\mathbb R)$, $x\\in U$, $d\\in\\mathbb R^n$ et $\\varphi(t)=f(x+td)$ sur $I=\\{t:x+td\\in U\\}$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\varphi^{\\prime}(t)=\\langle\\nabla f(x+td),d\\rangle."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $f\\in C^2(U)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\varphi^{\\prime\\prime}(t)=\\langle\\nabla^2 f(x+td)d,d\\rangle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d16",
+      "kind": "definition",
+      "title": "Dérivées secondes et classe C2",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert et $f\\in C^1(U;\\mathbb R)$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\partial_{ij}f=\\frac{\\partial}{\\partial x_i}\\left(\\frac{\\partial f}{\\partial x_j}\\right)."
+        },
+        {
+          "type": "paragraph",
+          "source": "La fonction $f$ est de classe $C^2$ lorsque toutes ces dérivées existent et sont continues sur $U$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d17",
+      "kind": "definition",
+      "title": "Hessienne",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^2(U;\\mathbb R)$."
+        },
+        {
+          "type": "equation",
+          "tex": "H_f(x)=\\nabla^2f(x)=\\bigl(\\partial_{ij}f(x)\\bigr)_{i,j}=J_{\\nabla f}(x)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t8",
+      "kind": "theorem",
+      "title": "Schwarz",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^2(U;\\mathbb R)$, avec $U$ ouvert."
+        },
+        {
+          "type": "equation",
+          "tex": "\\partial_{ij}f(x)=\\partial_{ji}f(x)\\quad\\forall x\\in U,\\quad\\forall i,j."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c2",
+      "kind": "theorem",
+      "title": "Symétrie de la hessienne",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $f\\in C^2(U;\\mathbb R)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x)=\\nabla^2f(x)^T\\quad\\forall x\\in U."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t9",
+      "kind": "theorem",
+      "title": "Taylor à l’ordre un",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(U;\\mathbb R)$ et $x,y\\in U$ avec $[x,y]\\subset U$."
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)-f(x)=\\int_0^1\\langle\\nabla f(x+t(y-x)),y-x\\rangle\\,dt."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists\\xi\\in[x,y],\\quad f(y)-f(x)=\\langle\\nabla f(\\xi),y-x\\rangle."
+        },
+        {
+          "type": "equation",
+          "tex": "f(x+h)=f(x)+\\langle\\nabla f(x),h\\rangle+o(\\|h\\|)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t10",
+      "kind": "theorem",
+      "title": "Taylor à l’ordre deux",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^2(U;\\mathbb R)$, $x,y\\in U$ et $h=y-x$, avec $[x,y]\\subset U$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}f(x+h)&=f(x)+\\langle\\nabla f(x),h\\rangle\\\\&\\quad+\\int_0^1(1-t)\\langle\\nabla^2f(x+th)h,h\\rangle\\,dt.\\end{aligned}"
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists\\xi\\in[x,y],\\quad f(y)=f(x)+\\langle\\nabla f(x),h\\rangle+\\tfrac12\\langle\\nabla^2f(\\xi)h,h\\rangle."
+        },
+        {
+          "type": "equation",
+          "tex": "f(x+h)=f(x)+\\langle\\nabla f(x),h\\rangle+\\tfrac12\\langle\\nabla^2f(x)h,h\\rangle+o(\\|h\\|^2)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-usual-gradients",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $A\\in\\mathbb R^{n\\times n}$, $b,u\\in\\mathbb R^n$, $c\\in\\mathbb R$, $M\\in\\mathbb R^{m\\times n}$ et $y\\in\\mathbb R^m$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}f(x)=u^Tx&\\quad\\Longrightarrow\\quad\\nabla f(x)=u,\\\\f(x)=\\tfrac12x^TAx+b^Tx+c&\\quad\\Longrightarrow\\quad\\nabla f(x)=\\tfrac12(A+A^T)x+b,\\\\f(x)=\\tfrac12\\|Mx-y\\|^2&\\quad\\Longrightarrow\\quad\\nabla f(x)=M^T(Mx-y),\\\\f(x)=\\|x\\|,\\quad x\\ne0&\\quad\\Longrightarrow\\quad\\nabla f(x)=x/\\|x\\|.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "La norme euclidienne n’est pas différentiable à l’origine."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-4",
+      "number": "1.4",
+      "title": "Structure affine",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d18",
+      "kind": "definition",
+      "title": "Ensemble affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Un ensemble affine non vide est une partie $A\\subset\\mathbb R^n$ de la forme"
+        },
+        {
+          "type": "equation",
+          "tex": "A=a+V=\\{a+v:v\\in V\\},"
+        },
+        {
+          "type": "paragraph",
+          "source": "où $a\\in\\mathbb R^n$ et $V$ est un sous-espace vectoriel. Le polycopié emploie aussi le mot « plan ». Par convention, $\\varnothing$ est affine."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t11",
+      "kind": "theorem",
+      "title": "Direction d’un ensemble affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A$ affine non vide. Sa direction est l’unique sous-espace"
+        },
+        {
+          "type": "equation",
+          "tex": "V=A-A=\\{x-y:x,y\\in A\\},\\qquad A=a+V\\iff a\\in A."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\text{ sous-espace vectoriel}\\iff0\\in A."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d19",
+      "kind": "definition",
+      "title": "Dimension affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour un ensemble affine non vide $A$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{lin}(A)=A-A,\\qquad\\dim A=\\dim\\operatorname{lin}(A)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Par convention $\\dim\\varnothing=-1$. Points, droites et hyperplans ont respectivement les dimensions $0$, $1$ et $n-1$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-linear-system",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $S=\\{x:Mx=b\\}\\ne\\varnothing$ et $x_0\\in S$, alors"
+        },
+        {
+          "type": "equation",
+          "tex": "S=x_0+\\ker M,\\qquad\\dim S=n-\\operatorname{rang}M."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d20",
+      "kind": "definition",
+      "title": "Droite passant par deux points",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x\\ne y$ dans $\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "D(x,y)=\\{(1-t)x+ty:t\\in\\mathbb R\\}=x+\\operatorname{Vect}(y-x)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d21",
+      "kind": "definition",
+      "title": "Segments",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x,y\\in\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}{}[x,y]&=\\{(1-t)x+ty:0\\leq t\\leq1\\},\\\\{}[x,y)&=\\{(1-t)x+ty:0\\leq t<1\\},\\\\(x,y]&=\\{(1-t)x+ty:0<t\\leq1\\},\\\\(x,y)&=\\{(1-t)x+ty:0<t<1\\}.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-affine",
+      "path": "figures/cours-affine.svg",
+      "description": "Droite affine D(x,y) et segment fermé [x,y], avec un point (1-t)x+ty pour t=0,4.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-d22",
+      "kind": "definition",
+      "title": "Combinaison affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_1,\\ldots,x_m\\in\\mathbb R^n$. Une combinaison affine est"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^m\\lambda_i x_i,\\qquad\\lambda_i\\in\\mathbb R,\\quad\\sum_{i=1}^m\\lambda_i=1."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t12",
+      "kind": "theorem",
+      "title": "Stabilité par droites",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\subset\\mathbb R^n$ non vide."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\text{ affine}\\iff\\forall x,y\\in A,\\ \\forall t\\in\\mathbb R,\\quad(1-t)x+ty\\in A."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t13",
+      "kind": "theorem",
+      "title": "Stabilité par combinaisons affines",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Une partie non vide de $\\mathbb R^n$ est affine exactement lorsqu’elle contient toutes les combinaisons affines finies de ses points."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d23",
+      "kind": "definition",
+      "title": "Enveloppe affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{aff}(S)=\\bigcap_{A\\supset S,\\ A\\text{ affine}}A."
+        },
+        {
+          "type": "paragraph",
+          "source": "C’est le plus petit ensemble affine contenant $S$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t14",
+      "kind": "theorem",
+      "title": "Calcul de l’enveloppe affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $S\\ne\\varnothing$, $\\operatorname{aff}(S)$ est l’ensemble de toutes les combinaisons affines finies de points de $S$. En particulier,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{aff}\\{x_1,\\ldots,x_m\\}=x_1+\\operatorname{Vect}(x_2-x_1,\\ldots,x_m-x_1)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d24",
+      "kind": "definition",
+      "title": "Indépendance affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les points $x_1,\\ldots,x_m\\in\\mathbb R^n$ sont affinement indépendants lorsque, pour tous $\\lambda_1,\\ldots,\\lambda_m\\in\\mathbb R$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\left[\\sum_i\\lambda_i x_i=0\\quad\\text{et}\\quad\\sum_i\\lambda_i=0\\right]\\Longrightarrow\\lambda_1=\\cdots=\\lambda_m=0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Un point seul est affinement indépendant."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p3",
+      "kind": "theorem",
+      "title": "Critères d’indépendance affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_1,\\ldots,x_m\\in\\mathbb R^n$. Les conditions suivantes sont équivalentes :"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}&x_1,\\ldots,x_m\\text{ affinement indépendants},\\\\&x_2-x_1,\\ldots,x_m-x_1\\text{ linéairement indépendants},\\\\&\\binom{x_1}{1},\\ldots,\\binom{x_m}{1}\\text{ linéairement indépendants},\\\\&\\dim\\operatorname{aff}\\{x_1,\\ldots,x_m\\}=m-1.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Une famille affinement indépendante de $\\mathbb R^n$ contient donc au plus $n+1$ points."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-5",
+      "number": "1.5",
+      "title": "Valeurs propres et matrices symétriques",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "source": "On note $S^n=\\{A\\in\\mathbb R^{n\\times n}:A^T=A\\}$ et $O(n)=\\{U:U^TU=I_n\\}$. Pour $A\\in S^n$, on conserve l’ordre du cours : $\\lambda_1(A)\\geq\\cdots\\geq\\lambda_n(A)$, avec $\\lambda_{\\max}=\\lambda_1$ et $\\lambda_{\\min}=\\lambda_n$."
+    },
+    {
+      "type": "callout",
+      "id": "cours-d25",
+      "kind": "definition",
+      "title": "Valeur propre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in\\mathbb R^{n\\times n}$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\lambda\\in\\sigma(A)\\iff\\exists v\\in\\mathbb C^n\\setminus\\{0\\},\\quad Av=\\lambda v."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le vecteur $v$ est un vecteur propre et $\\sigma(A)$ le spectre. Pour $A\\in S^n$, les valeurs propres sont réelles."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t15",
+      "kind": "theorem",
+      "title": "Décomposition spectrale",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists U\\in O(n),\\quad A=U\\operatorname{diag}(\\lambda_1,\\ldots,\\lambda_n)U^T."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les colonnes $u_i$ de $U$ forment une base orthonormée de vecteurs propres; $A=\\sum_i\\lambda_i u_i u_i^T$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c3",
+      "kind": "theorem",
+      "title": "Trace et déterminant",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{tr}A=\\sum_i\\lambda_i(A),\\qquad\\det A=\\prod_i\\lambda_i(A)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p4",
+      "kind": "theorem",
+      "title": "Quotient de Rayleigh",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\lambda_{\\min}(A)\\|x\\|^2\\leq x^TAx\\leq\\lambda_{\\max}(A)\\|x\\|^2\\quad\\forall x\\in\\mathbb R^n."
+        },
+        {
+          "type": "equation",
+          "tex": "\\lambda_{\\min}(A)=\\min_{\\|x\\|=1}x^TAx,\\qquad\\lambda_{\\max}(A)=\\max_{\\|x\\|=1}x^TAx."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-rayleigh",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Écrivons $A=UDU^T$ et $y=U^Tx$. Alors $\\|y\\|=\\|x\\|$ et $x^TAx=\\sum_i\\lambda_i y_i^2$. Encadrer chaque $\\lambda_i$ donne les inégalités. Les bornes sont atteintes sur des vecteurs propres unitaires."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-operator-norm",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $M\\in\\mathbb R^{m\\times n}$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|M\\|_2=\\max_{\\|x\\|=1}\\|Mx\\|=\\sqrt{\\lambda_{\\max}(M^TM)},\\qquad\\|Mx\\|\\leq\\|M\\|_2\\|x\\|."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $A\\in S^n$, $\\|A\\|_2=\\max_i|\\lambda_i(A)|$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-6",
+      "number": "1.6",
+      "title": "Signe des matrices symétriques",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d26",
+      "kind": "definition",
+      "title": "Matrices définies et semi-définies",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}A\\succeq0&\\iff\\forall x,\\ x^TAx\\geq0,\\\\A\\succ0&\\iff\\forall x\\ne0,\\ x^TAx>0,\\\\A\\preceq0&\\iff\\forall x,\\ x^TAx\\leq0,\\\\A\\prec0&\\iff\\forall x\\ne0,\\ x^TAx<0,\\\\A\\text{ indéfinie}&\\iff\\exists x,y,\\ x^TAx<0<y^TAy.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "On note $S^n_+$, $S^n_{++}$, $S^n_-$, $S^n_{--}$ ces quatre premières classes. Pour $A,B\\in S^n$, $A\\succeq B$ signifie $A-B\\succeq0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p5",
+      "kind": "theorem",
+      "title": "Signe de la diagonale",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A=(a_{ij})\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}A\\succeq0&\\Longrightarrow a_{ii}\\geq0,\\\\A\\succ0&\\Longrightarrow a_{ii}>0.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Les signes sont renversés dans les cas négatifs. Il suffit de calculer $e_i^TAe_i=a_{ii}$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p6",
+      "kind": "theorem",
+      "title": "Deux signes diagonaux opposés",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists i,j,\\ a_{ii}<0<a_{jj}\\Longrightarrow A\\text{ indéfinie}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t16",
+      "kind": "theorem",
+      "title": "Critère spectral",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}A\\text{ définie positive}&\\iff\\lambda_{\\min}(A)>0,\\\\A\\text{ semi-définie positive}&\\iff\\lambda_{\\min}(A)\\geq0,\\\\A\\text{ définie négative}&\\iff\\lambda_{\\max}(A)<0,\\\\A\\text{ semi-définie négative}&\\iff\\lambda_{\\max}(A)\\leq0,\\\\A\\text{ indéfinie}&\\iff\\lambda_{\\min}(A)<0<\\lambda_{\\max}(A).\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c4",
+      "kind": "theorem",
+      "title": "Conséquences de la positivité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\in S^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\succ0\\Longrightarrow A\\text{ inversible et }A^{-1}\\succ0."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\succ0\\Longrightarrow\\forall x\\in\\mathbb R^n,\\quad x^TAx\\geq\\lambda_{\\min}(A)\\|x\\|^2."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\succeq0\\Longrightarrow\\det A\\geq0,\\quad\\operatorname{tr}A\\geq0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t17",
+      "kind": "theorem",
+      "title": "Critère de Sylvester",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $A=(a_{ij})\\in S^n$ et $\\Delta_k=\\det(a_{ij})_{1\\leq i,j\\leq k}$."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\succ0\\iff\\Delta_k>0\\quad\\forall k\\in\\{1,\\ldots,n\\}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-sylvester",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $A\\succeq0$, il faut que tous les mineurs principaux soient positifs ou nuls, pas seulement les dominants. La matrice $\\operatorname{diag}(0,-1)$ a ses deux mineurs dominants nuls, mais elle n’est pas semi-définie positive. Une diagonale positive ne suffit pas non plus."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-two-by-two",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $A=\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}A\\succ0&\\iff a>0,\\ ac-b^2>0,\\\\A\\prec0&\\iff a<0,\\ ac-b^2>0,\\\\A\\text{ indéfinie}&\\iff ac-b^2<0.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-1-7",
+      "number": "1.7",
+      "title": "Limites inférieure et supérieure",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d27",
+      "kind": "definition",
+      "title": "Lim inf et lim sup",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $(u_k)$ une suite réelle. Dans $\\overline{\\mathbb R}=[-\\infty,+\\infty]$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\liminf_{k\\to\\infty}u_k=\\sup_m\\inf_{k\\geq m}u_k,\\qquad\\limsup_{k\\to\\infty}u_k=\\inf_m\\sup_{k\\geq m}u_k."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p7",
+      "kind": "theorem",
+      "title": "Valeurs d’adhérence et convergence",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La limite inférieure est la plus petite valeur d’adhérence dans $\\overline{\\mathbb R}$; la limite supérieure est la plus grande."
+        },
+        {
+          "type": "equation",
+          "tex": "\\liminf u_k\\leq\\limsup u_k,\\qquad u_k\\to\\ell\\iff\\liminf u_k=\\limsup u_k=\\ell."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p8",
+      "kind": "theorem",
+      "title": "Calcul avec les limites inférieure et supérieure",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $(u_k),(v_k)$ réelles. Lorsque les sommes ne présentent pas de forme $+\\infty-\\infty$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}\\liminf(-u_k)&=-\\limsup u_k,\\\\\\liminf u_k+\\liminf v_k&\\leq\\liminf(u_k+v_k),\\\\\\limsup(u_k+v_k)&\\leq\\limsup u_k+\\limsup v_k.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Une inégalité $u_k\\leq v_k$ à partir d’un certain rang se transmet aux deux limites. Les deux inégalités de somme deviennent des égalités si l’une des suites converge vers un réel."
+        },
+        {
+          "type": "equation",
+          "tex": "\\liminf u_k\\geq\\ell\\iff\\forall\\varepsilon>0,\\ \\exists K,\\ \\forall k\\geq K,\\ u_k\\geq\\ell-\\varepsilon\\quad(\\ell\\in\\mathbb R)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-liminf",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "u_k=(-1)^k+1/k\\quad\\Longrightarrow\\quad\\liminf u_k=-1,\\quad\\limsup u_k=1."
+        }
+      ]
+    },
+    {
+      "type": "chapter",
+      "id": "cours-ch2",
+      "number": "2",
+      "title": "Ensembles convexes"
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-1",
+      "number": "2.1",
+      "title": "Convexité et affinité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d28",
+      "kind": "definition",
+      "title": "Ensemble convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "C\\text{ convexe}\\iff\\forall x,y\\in C,\\ \\forall t\\in[0,1],\\quad(1-t)x+ty\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "Autrement dit, $[x,y]\\subset C$ pour tous $x,y\\in C$. L’ensemble vide est convexe."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-convexity",
+      "path": "figures/cours-convexity.svg",
+      "description": "Un disque convexe et un anneau non convexe : le milieu d’une corde de l’anneau sort de l’ensemble.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-convex-sets",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les intervalles de $\\mathbb R$, les boules de toute norme, les hyperplans et demi-espaces, les sous-espaces affines, $S^n_+$ et $S^n_{++}$ sont convexes. La sphère unité n’est pas convexe : $e_1$ et $-e_1$ y sont, mais leur milieu $0$ n’y est pas."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d29",
+      "kind": "definition",
+      "title": "Ensemble affine et convexité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $A\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "A\\text{ affine}\\iff\\forall x,y\\in A,\\ \\forall t\\in\\mathbb R,\\quad(1-t)x+ty\\in A."
+        },
+        {
+          "type": "paragraph",
+          "source": "Un ensemble affine est convexe. La réciproque est fausse : un segment non réduit à un point est convexe mais non affine."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-2",
+      "number": "2.2",
+      "title": "Opérations préservant la convexité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t18",
+      "kind": "theorem",
+      "title": "Intersection, somme, produit et applications affines",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $(C_i)$ des ensembles convexes. Une intersection quelconque $\\bigcap_iC_i$ est convexe. Pour une famille finie et des scalaires réels $\\alpha_i$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^m\\alpha_i C_i\\quad\\text{et}\\quad\\prod_{i=1}^m C_i\\quad\\text{sont convexes}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $\\Phi(x)=Ax+b$ est affine, alors l’image $\\Phi(C)$ d’un convexe $C$ et l’image réciproque $\\Phi^{-1}(D)$ d’un convexe $D$ sont convexes."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-convex-operations",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour l’intersection, deux points appartiennent à chaque $C_i$, donc leur segment aussi. Pour la somme, soient $x=\\sum_i\\alpha_i x_i$, $y=\\sum_i\\alpha_i y_i$ avec $x_i,y_i\\in C_i$; alors"
+        },
+        {
+          "type": "equation",
+          "tex": "(1-t)x+ty=\\sum_i\\alpha_i\\bigl((1-t)x_i+ty_i\\bigr)\\in\\sum_i\\alpha_i C_i."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour une application affine, utiliser $\\Phi((1-t)x+ty)=(1-t)\\Phi(x)+t\\Phi(y)$. Le produit se traite coordonnée par coordonnée."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-convex-union",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Une réunion de convexes peut ne pas être convexe, comme $[0,1]\\cup[2,3]$. En revanche, la réunion d’une suite croissante de convexes est convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-polyhedra",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Un polyèdre $P=\\{x\\in\\mathbb R^n:Ax\\leq b\\}$ est une intersection finie de demi-espaces, donc un convexe fermé. Un polyèdre borné est un polytope; les polytopes sont exactement les enveloppes convexes d’ensembles finis, résultat admis dans le cours."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-ellipsoids",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $c\\in\\mathbb R^n$ et $P\\succ0$. L’ellipsoïde"
+        },
+        {
+          "type": "equation",
+          "tex": "E=\\{x:(x-c)^TP^{-1}(x-c)\\leq1\\}=c+P^{1/2}B(0,1)"
+        },
+        {
+          "type": "paragraph",
+          "source": "est convexe, comme image affine d’une boule. La racine $P^{1/2}$ s’obtient en prenant les racines positives des valeurs propres."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-3",
+      "number": "2.3",
+      "title": "Enveloppe convexe et Carathéodory",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d30",
+      "kind": "definition",
+      "title": "Combinaison convexe et simplexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_1,\\ldots,x_m\\in\\mathbb R^n$. Une combinaison convexe est"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^m\\lambda_i x_i,\\qquad\\lambda\\in\\Delta_m:=\\left\\{\\lambda\\in\\mathbb R^m:\\lambda_i\\geq0,\\ \\sum_i\\lambda_i=1\\right\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les coefficients sont des masses positives ou nulles, de masse totale $1$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t19",
+      "kind": "theorem",
+      "title": "Stabilité par combinaisons convexes finies",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ convexe. Alors"
+        },
+        {
+          "type": "equation",
+          "tex": "\\forall m\\geq1,\\ \\forall x_1,\\ldots,x_m\\in C,\\ \\forall\\lambda\\in\\Delta_m,\\quad\\sum_i\\lambda_i x_i\\in C."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-convex-combinations",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "On raisonne par récurrence sur $m$. Si le dernier coefficient vaut $1$, la somme est le dernier point. Sinon,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^{m+1}\\lambda_i x_i=(1-\\lambda_{m+1})\\underbrace{\\sum_{i=1}^m\\frac{\\lambda_i}{1-\\lambda_{m+1}}x_i}_{y\\in C}+\\lambda_{m+1}x_{m+1}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les coefficients de $y$ sont positifs ou nuls et de somme $1$. L’hypothèse de récurrence donne $y\\in C$, puis la convexité conclut."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d31",
+      "kind": "definition",
+      "title": "Enveloppe convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{Conv}(S)=\\left\\{\\sum_{i=1}^m\\lambda_i x_i:m\\geq1,\\ x_i\\in S,\\ \\lambda\\in\\Delta_m\\right\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Par convention, $\\operatorname{Conv}(\\varnothing)=\\varnothing$."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-hull",
+      "path": "figures/cours-hull.svg",
+      "description": "Enveloppe convexe de trois points non alignés et barycentre de poids 1/3, 1/3, 1/3.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-t20",
+      "kind": "theorem",
+      "title": "Plus petit convexe contenant un ensemble",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour toute partie $S\\subset\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{Conv}(S)=\\bigcap_{C\\supset S,\\ C\\text{ convexe}}C,\\qquad S\\text{ convexe}\\iff S=\\operatorname{Conv}(S)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-minimal-hull",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Une combinaison convexe de deux combinaisons convexes reste une combinaison convexe, en multipliant leurs coefficients par $1-t$ et $t$. Donc $\\operatorname{Conv}(S)$ est convexe et contient $S$. Tout convexe contenant $S$ contient ses combinaisons convexes finies, donc contient $\\operatorname{Conv}(S)$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t21",
+      "kind": "theorem",
+      "title": "Carathéodory",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $S\\subset\\mathbb R^n$ et $x\\in\\operatorname{Conv}(S)$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists m\\leq n+1,\\ \\exists x_1,\\ldots,x_m\\in S,\\quad x\\in\\operatorname{Conv}\\{x_1,\\ldots,x_m\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "On peut choisir les points affinement indépendants. Si $\\dim\\operatorname{aff}(S)=d$, la borne devient $d+1$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-caratheodory",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Écrivons $x=\\sum_{i=1}^k\\lambda_i x_i$ avec tous les $\\lambda_i>0$. Si les points sont affinement dépendants, choisissons $\\mu\\ne0$ tel que $\\sum_i\\mu_i x_i=0$ et $\\sum_i\\mu_i=0$. Il existe un indice avec $\\mu_i<0$. Posons"
+        },
+        {
+          "type": "equation",
+          "tex": "\\varepsilon=\\min_{\\mu_i<0}\\frac{\\lambda_i}{-\\mu_i}>0,\\qquad\\beta_i=\\lambda_i+\\varepsilon\\mu_i."
+        },
+        {
+          "type": "equation",
+          "tex": "\\beta_i\\geq0,\\qquad\\sum_i\\beta_i=1,\\qquad\\sum_i\\beta_i x_i=x."
+        },
+        {
+          "type": "paragraph",
+          "source": "Au moins un coefficient est nul. On supprime les poids nuls et on recommence jusqu’à obtenir une famille affinement indépendante, qui compte au plus $n+1$ points."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-carath",
+      "path": "figures/cours-carath.svg",
+      "description": "Réduction de Carathéodory sur un carré : les poids (1/8,1/4,1/2,1/8) deviennent (0,3/8,5/8,0), sans changer le point (13/8,11/8).",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-p9",
+      "kind": "theorem",
+      "title": "Enveloppe convexe d’un compact",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $K\\subset\\mathbb R^n$ est compact, alors $\\operatorname{Conv}(K)$ est compact."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-compact-hull",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $K\\ne\\varnothing$, Carathéodory donne $\\operatorname{Conv}(K)=F(\\Delta_{n+1}\\times K^{n+1})$, avec $F(\\lambda,x_1,\\ldots,x_{n+1})=\\sum_i\\lambda_i x_i$. Le domaine est compact et $F$ continue. Le cas vide est immédiat."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-closed-hull",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "L’enveloppe convexe d’un fermé non borné peut ne pas être fermée. Par exemple, pour $S=\\{(0,0)\\}\\cup\\{(t,1):t\\in\\mathbb R\\}$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{Conv}(S)=\\{(0,0)\\}\\cup\\bigl(\\mathbb R\\times(0,1]\\bigr)."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-4",
+      "number": "2.4",
+      "title": "Convexité et topologie",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t22",
+      "kind": "theorem",
+      "title": "Adhérence d’un convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $C\\subset\\mathbb R^n$ est convexe, alors $\\overline C$ est convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-closure",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x,y\\in\\overline C$ et $t\\in[0,1]$. Prenons $x^k,y^k\\in C$ convergeant vers $x,y$. Alors $(1-t)x^k+ty^k\\in C$ et cette suite converge vers $(1-t)x+ty$, qui appartient donc à $\\overline C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-l1",
+      "kind": "theorem",
+      "title": "Lemme du segment",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe, $x\\in\\operatorname{int}C$ et $y\\in\\overline C$."
+        },
+        {
+          "type": "equation",
+          "tex": "[x,y)\\subset\\operatorname{int}C."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le point $y$ peut appartenir seulement à l’adhérence, et l’extrémité $y$ est exclue de la conclusion."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-segment",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Choisissons $r>0$ tel que $B(x,r)\\subset C$, puis $t\\in(0,1)$ et $z=(1-t)x+ty$. Pour $\\|w-z\\|<(1-t)r$, choisissons $u\\in C$ assez proche de $y$ pour que"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|w-z\\|+t\\|y-u\\|<(1-t)r."
+        },
+        {
+          "type": "paragraph",
+          "source": "Posons $v=(w-tu)/(1-t)$. Alors $\\|v-x\\|<r$, donc $v\\in C$. Comme $w=(1-t)v+tu$, la convexité donne $w\\in C$. Une boule ouverte autour de $z$ est ainsi contenue dans $C$. Le cas $t=0$ est immédiat."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-segment",
+      "path": "figures/cours-segment.svg",
+      "description": "Lemme du segment dans le disque unité : x=0, y=(1,0), et les boules de rayon (1-t)r restent dans le disque pour t<1.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-t23",
+      "kind": "theorem",
+      "title": "Intérieur d’un convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $C\\subset\\mathbb R^n$ est convexe, alors $\\operatorname{int}C$ est convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p10",
+      "kind": "theorem",
+      "title": "Adhérence et intérieur d’un convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ convexe avec $\\operatorname{int}C\\ne\\varnothing$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\overline{\\operatorname{int}C}=\\overline C,\\qquad\\operatorname{int}(\\overline C)=\\operatorname{int}C."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-interior-closure",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Fixons $a\\in\\operatorname{int}C$. Pour $y\\in\\overline C$, les points $(1-1/k)y+a/k$ appartiennent à $\\operatorname{int}C$ et tendent vers $y$. Cela donne la première égalité. Si $z\\in\\operatorname{int}(\\overline C)$, on prolonge légèrement le segment de $a$ vers $z$ jusqu’à un point $y\\in\\overline C$; alors $z\\in[a,y)\\subset\\operatorname{int}C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-relative-interior",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Un segment de $\\mathbb R^2$ a un intérieur vide. Pour un convexe de dimension inférieure à $n$, l’intérieur relatif est l’intérieur dans $\\operatorname{aff}(C)$. Un convexe non vide a un intérieur relatif non vide. La somme de deux fermés convexes, ou l’image linéaire d’un fermé convexe, peut ne pas être fermée."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-5",
+      "number": "2.5",
+      "title": "Cônes convexes",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d32",
+      "kind": "definition",
+      "title": "Cône",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $K\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "K\\text{ cône}\\iff\\forall x\\in K,\\ \\forall\\lambda\\geq0,\\quad\\lambda x\\in K."
+        },
+        {
+          "type": "paragraph",
+          "source": "Tout cône non vide contient $0$. Un cône peut ne pas être convexe, comme la réunion de deux axes."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p11",
+      "kind": "theorem",
+      "title": "Caractérisation d’un cône convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $K\\subset\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "K\\text{ cône convexe}\\iff\\begin{cases}\\lambda x\\in K&\\forall x\\in K,\\ \\lambda\\geq0,\\\\x+y\\in K&\\forall x,y\\in K.\\end{cases}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-cone",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La stabilité par somme et multiplication positive donne les combinaisons convexes. Réciproquement, si $K$ est un cône convexe, $x+y=2\\bigl((x+y)/2\\bigr)\\in K$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d33",
+      "kind": "definition",
+      "title": "Enveloppe conique",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$ non vide."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{cone}(S)=\\left\\{\\sum_{i=1}^m\\lambda_i x_i:m\\geq1,\\ x_i\\in S,\\ \\lambda_i\\geq0\\right\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "C’est le plus petit cône convexe contenant $S$. Le cours fixe séparément la convention $\\operatorname{cone}(\\varnothing)=\\{0\\}$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-cones",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\operatorname{cone}\\{e_1,\\ldots,e_n\\}=\\mathbb R_+^n,\\qquad\\operatorname{cone}\\{a_1,\\ldots,a_m\\}=\\{A\\lambda:\\lambda\\in\\mathbb R_+^m\\},"
+        },
+        {
+          "type": "paragraph",
+          "source": "où les $a_i$ sont les colonnes de $A$. Les ensembles $\\{x:Ax\\leq0\\}$, $S^n_+$ et le cône de Lorentz $\\{(x,t):\\|x\\|\\leq t\\}$ sont des cônes convexes."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-6",
+      "number": "2.6",
+      "title": "Points extrémaux",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d34",
+      "kind": "definition",
+      "title": "Point extrémal",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $S\\subset\\mathbb R^n$ et $x\\in S$. On dit que $x\\in\\operatorname{ext}(S)$ lorsque, pour tous $y,z\\in S$ et $t\\in(0,1)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "x=(1-t)y+tz\\Longrightarrow y=z=x."
+        },
+        {
+          "type": "paragraph",
+          "source": "Un point extrémal n’appartient à aucun segment ouvert non trivial joignant deux points de $S$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p12",
+      "kind": "theorem",
+      "title": "Outils pour reconnaître les points extrémaux",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe et $x\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "x\\notin\\operatorname{ext}(C)\\iff\\exists d\\ne0,\\quad x-d\\in C,\\quad x+d\\in C."
+        },
+        {
+          "type": "paragraph",
+          "source": "Un point intérieur n’est pas extrémal. Si $C\\subset C^{\\prime}$ avec $C^{\\prime}$ convexe, alors $\\operatorname{ext}(C^{\\prime})\\cap C\\subset\\operatorname{ext}(C)$. Pour une bijection affine $\\Phi$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{ext}(\\Phi(C))=\\Phi(\\operatorname{ext}(C))."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $x$ est l’unique maximiseur sur $C$ d’une forme linéaire $w\\mapsto\\langle c,w\\rangle$, alors $x$ est extrémal; on dit qu’il est exposé."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-extreme-tools",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Dans un convexe, tout point d’un segment ouvert est le milieu d’un sous-segment non trivial : choisir deux petits déplacements opposés le long du segment. Cela donne le premier critère. Un point intérieur admet ces déplacements. Les inclusions et bijections affines transportent les segments. Enfin, si un maximiseur unique était milieu de deux points distincts, la linéarité forcerait ces deux points à être aussi maximisateurs."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-extreme",
+      "path": "figures/cours-extreme.svg",
+      "description": "Carré : seuls les quatre sommets sont extrémaux. Disque : tous les points du cercle sont extrémaux. Des segments montrent les points qui ne le sont pas.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-extreme-examples",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}\\operatorname{ext}([-1,1]^n)&=\\{-1,1\\}^n,\\\\\\operatorname{ext}(B_{\\|\\cdot\\|_1}(0,1))&=\\{\\pm e_1,\\ldots,\\pm e_n\\},\\\\\\operatorname{ext}(\\Delta_m)&=\\{e_1,\\ldots,e_m\\},\\\\\\operatorname{ext}(B_{\\|\\cdot\\|_p}(0,1))&=\\{x:\\|x\\|_p=1\\}\\quad(1<p<\\infty).\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Un ouvert non vide et un espace affine de dimension au moins $1$ n’ont aucun point extrémal. Le seul point extrémal de $\\mathbb R_+^n$ est $0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p13",
+      "kind": "theorem",
+      "title": "Segments plats sur une sphère",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $N$ une norme, $B=\\{x:N(x)\\leq1\\}$ et $N(x)=1$. Alors"
+        },
+        {
+          "type": "equation",
+          "tex": "x\\notin\\operatorname{ext}(B)\\iff\\exists y\\ne z,\\quad x=\\tfrac12(y+z),\\quad[y,z]\\subset\\{w:N(w)=1\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $1<p<\\infty$, la sphère de la norme $\\ell^p$ ne contient pas de segment non trivial. Cela ne signifie pas que la fonction norme est strictement convexe sur tout l’espace."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-exposed",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Dans le stade $C=[(-1,0),(1,0)]+B(0,1)$, les quatre points $(\\pm1,\\pm1)$ sont extrémaux sans être exposés. La droite d’appui horizontale touche tout un segment. Ainsi « exposé » est plus fort que « extrémal »."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-matrix-extreme",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le cours admet les exemples suivants : les points extrémaux de la boule de norme spectrale dans $\\mathbb R^{n\\times n}$ sont les matrices orthogonales; ceux de $\\{A\\succeq0:\\operatorname{tr}A=1\\}$ sont les $uu^T$ avec $\\|u\\|=1$; ceux du polytope des matrices bistochastiques sont les matrices de permutation, théorème de Birkhoff–von Neumann. Une matrice bistochastique $P\\in\\mathbb R^{n\\times n}$ vérifie"
+        },
+        {
+          "type": "equation",
+          "tex": "P_{ij}\\geq0,\\qquad\\sum_j P_{ij}=1\\quad\\forall i,\\qquad\\sum_i P_{ij}=1\\quad\\forall j."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p14",
+      "kind": "theorem",
+      "title": "Existence de points extrémaux",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe compact non vide et $a\\in\\mathbb R^n$. Tout maximiseur sur $C$ de $x\\mapsto\\|x-a\\|$ est extrémal. Donc $\\operatorname{ext}(C)\\ne\\varnothing$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-farthest",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Weierstrass assure l’existence d’un point le plus éloigné $x$. S’il était le milieu de $y\\ne z$ dans $C$, alors"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x-a\\|^2=\\tfrac12\\|y-a\\|^2+\\tfrac12\\|z-a\\|^2-\\tfrac14\\|y-z\\|^2<\\max\\{\\|y-a\\|^2,\\|z-a\\|^2\\},"
+        },
+        {
+          "type": "paragraph",
+          "source": "ce qui contredit sa maximalité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t24",
+      "kind": "theorem",
+      "title": "Points indispensables à une enveloppe convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $S\\subset\\mathbb R^n$, $C=\\operatorname{Conv}(S)$ et $x\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "x\\in\\operatorname{ext}(C)\\iff x\\notin\\operatorname{Conv}(S\\setminus\\{x\\})."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-indispensable",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $x$ est combinaison convexe de points distincts de lui, on regroupe un point et les autres pour écrire $x$ à l’intérieur d’un segment de $C$. Réciproquement, si $x=(y+z)/2$ avec $y\\ne z$ dans $C$, on développe $y,z$ comme combinaisons de points de $S$. Le coefficient total de $x$ est strictement inférieur à $1$. On le transfère à gauche et on normalise les autres poids, ce qui écrit $x$ dans $\\operatorname{Conv}(S\\setminus\\{x\\})$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c5",
+      "kind": "theorem",
+      "title": "Les points extrémaux font partie des générateurs",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $C=\\operatorname{Conv}(S)$, alors"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{ext}(C)\\subset S."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p15",
+      "kind": "theorem",
+      "title": "Un polytope est engendré par ses sommets",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $S\\subset\\mathbb R^n$ fini et $C=\\operatorname{Conv}(S)$. Alors $\\operatorname{ext}(C)$ est fini et"
+        },
+        {
+          "type": "equation",
+          "tex": "C=\\operatorname{Conv}(\\operatorname{ext}(C))."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-polytope",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Choisissons une partie $S^{\\prime}\\subset S$ minimale telle que $\\operatorname{Conv}(S^{\\prime})=C$. Un point non extrémal de $S^{\\prime}$ pourrait être supprimé sans modifier l’enveloppe, contradiction. Donc $S^{\\prime}\\subset\\operatorname{ext}(C)$; l’inclusion inverse vient du corollaire précédent."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t25",
+      "kind": "theorem",
+      "title": "Représentation de Minkowski",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $C\\subset\\mathbb R^n$ convexe compact. Alors"
+        },
+        {
+          "type": "equation",
+          "tex": "C=\\operatorname{Conv}(\\operatorname{ext}(C))."
+        },
+        {
+          "type": "paragraph",
+          "source": "Ce résultat est admis dans le cours. La compacité est essentielle; aucune adhérence supplémentaire n’est nécessaire en dimension finie."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-extreme-compactness",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le cône $\\mathbb R_+^n$ n’est pas l’enveloppe convexe de son seul point extrémal $0$. La boule ouverte n’a aucun point extrémal. Même lorsque $C$ est compact, $\\operatorname{ext}(C)$ peut ne pas être fermé en dimension $3$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-2-7",
+      "number": "2.7",
+      "title": "Principe du maximum",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t26",
+      "kind": "theorem",
+      "title": "Optimisation linéaire sur un convexe compact",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe compact non vide et $c\\in\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}\\max_{x\\in C}\\langle c,x\\rangle&=\\max_{x\\in\\operatorname{ext}(C)}\\langle c,x\\rangle,\\\\\\min_{x\\in C}\\langle c,x\\rangle&=\\min_{x\\in\\operatorname{ext}(C)}\\langle c,x\\rangle.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-linear-maximum",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Un maximiseur $x$ existe par Weierstrass. Minkowski l’écrit $x=\\sum_i\\lambda_i v_i$ avec $v_i$ extrémaux et $\\lambda_i>0$ de somme $1$. La moyenne $\\sum_i\\lambda_i\\langle c,v_i\\rangle$ vaut le maximum; chaque terme utilisé atteint donc lui aussi le maximum. Pour le minimum, remplacer $c$ par $-c$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-linear-square",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sur $[0,1]^2$, la fonction $2x_1+x_2$ prend aux sommets les valeurs $0,2,1,3$. Son maximum vaut donc $3$, atteint en $(1,1)$. Un optimum linéaire peut aussi être atteint sur une arête entière."
+        }
+      ]
+    },
+    {
+      "type": "chapter",
+      "id": "cours-ch3",
+      "number": "3",
+      "title": "Fonctions convexes"
+    },
+    {
+      "type": "paragraph",
+      "source": "Dans ce chapitre, $C\\subset\\mathbb R^n$ est un convexe non vide. Les fonctions sont à valeurs réelles jusqu’à la section consacrée aux valeurs étendues."
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-1",
+      "number": "3.1",
+      "title": "Convexité, stricte convexité et Jensen",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d35",
+      "kind": "definition",
+      "title": "Fonction convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$. La fonction est convexe lorsque, pour tous $x,y\\in C$ et $t\\in[0,1]$,"
+        },
+        {
+          "type": "equation",
+          "tex": "f((1-t)x+ty)\\leq(1-t)f(x)+tf(y)."
+        },
+        {
+          "type": "paragraph",
+          "source": "La convexité est stricte si l’inégalité est stricte pour $x\\ne y$ et $0<t<1$. La fonction $f$ est concave lorsque $-f$ est convexe."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-convex-function",
+      "path": "figures/cours-convex-function.svg",
+      "description": "Pour f(x)=x², le graphe est sous ses cordes et au-dessus de ses tangentes.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-convex-functions",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les fonctions affines, les normes, $x\\mapsto x^2$, $x\\mapsto e^x$, $x\\mapsto-\\log x$ sur $(0,\\infty)$ et $x\\mapsto\\max_i x_i$ sont convexes. Une fonction convexe et concave est affine. Pour tester la convexité, on peut tester toutes les restrictions $t\\mapsto f(x+td)$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-norm-strict",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La norme euclidienne n’est pas une fonction strictement convexe sur $\\mathbb R^n$ : elle est affine sur chaque demi-droite issue de $0$. En revanche, $x\\mapsto\\|x\\|^2$ est strictement convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t27",
+      "kind": "theorem",
+      "title": "Inégalité de Jensen",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:C\\to\\mathbb R$ convexe, $x_1,\\ldots,x_m\\in C$ et $\\lambda\\in\\Delta_m$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\left(\\sum_{i=1}^m\\lambda_i x_i\\right)\\leq\\sum_{i=1}^m\\lambda_i f(x_i)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-jensen",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La preuve est une récurrence sur le nombre de points. Si le dernier poids est inférieur à $1$, regrouper les autres points en leur barycentre de poids renormalisés. Appliquer d’abord la convexité à ces deux groupes, puis l’hypothèse de récurrence au premier groupe. Si le dernier poids vaut $1$, l’inégalité est une égalité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c6",
+      "kind": "theorem",
+      "title": "Majoration par les valeurs aux générateurs",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Avec les hypothèses de Jensen,"
+        },
+        {
+          "type": "equation",
+          "tex": "f\\left(\\sum_i\\lambda_i x_i\\right)\\leq\\sum_i\\lambda_i f(x_i)\\leq\\max_i f(x_i)."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-2",
+      "number": "3.2",
+      "title": "Opérations préservant la convexité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t28",
+      "kind": "theorem",
+      "title": "Sommes positives, maximum et composition affine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f_i:C\\to\\mathbb R$ convexes et $\\alpha_i\\geq0$, pour $i=1,\\ldots,m$ avec $m\\geq1$. Les fonctions"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_{i=1}^m\\alpha_i f_i\\quad\\text{et}\\quad\\max_{1\\leq i\\leq m} f_i"
+        },
+        {
+          "type": "paragraph",
+          "source": "sont convexes. Si $f:C\\to\\mathbb R$ est convexe et $\\Phi(y)=Ay+b$, alors $f\\circ\\Phi$ est convexe sur le convexe $\\{y:Ay+b\\in C\\}$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-maximum-convex",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour le maximum, appliquer la convexité à chaque $f_i$, puis utiliser"
+        },
+        {
+          "type": "equation",
+          "tex": "\\max_i\\bigl((1-t)f_i(x)+tf_i(y)\\bigr)\\leq(1-t)\\max_i f_i(x)+t\\max_i f_i(y)."
+        },
+        {
+          "type": "paragraph",
+          "source": "La somme positive conserve directement les inégalités. Pour la composition affine, utiliser $\\Phi((1-t)x+ty)=(1-t)\\Phi(x)+t\\Phi(y)$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-min-product",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le minimum de deux fonctions convexes peut ne pas être convexe : $\\min(x^2,(x-2)^2)$ vaut $0$ en $0$ et $2$, mais $1$ en leur milieu. Le produit de fonctions convexes n’est pas stable non plus : $x$ et $x^2$ sont convexes sur $\\mathbb R$, mais pas leur produit $x^3$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t29",
+      "kind": "theorem",
+      "title": "Composition avec une fonction convexe croissante",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:C\\to\\mathbb R$ convexe et $g:I\\to\\mathbb R$ convexe et croissante, avec $I$ intervalle contenant $f(C)$. Alors $g\\circ f$ est convexe sur $C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-composition",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $x,y\\in C$ et $t\\in[0,1]$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}g(f((1-t)x+ty))&\\leq g((1-t)f(x)+tf(y))&&\\text{convexité de }f,\\text{ croissance de }g,\\\\&\\leq(1-t)g(f(x))+tg(f(y))&&\\text{convexité de }g.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-power-exp",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe, $e^f$ est convexe. Pour $p\\geq1$, $x\\mapsto\\|x\\|^p$ est convexe. Pour $p>1$, $t\\mapsto|t|^p$ est strictement convexe sur $\\mathbb R$. L’hypothèse de croissance de la fonction extérieure est essentielle : $e^{-x^2}$ n’est pas convexe sur $\\mathbb R$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t30",
+      "kind": "theorem",
+      "title": "Minimisation partielle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$, $D\\subset\\mathbb R^m$ convexes non vides et $f:C\\times D\\to\\mathbb R$ conjointement convexe. Si"
+        },
+        {
+          "type": "equation",
+          "tex": "g(x)=\\inf_{y\\in D}f(x,y)>-\\infty\\quad\\forall x\\in C,"
+        },
+        {
+          "type": "paragraph",
+          "source": "alors $g:C\\to\\mathbb R$ est convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-partial-min",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $x_1,x_2\\in C$ et $\\varepsilon>0$, choisissons $y_i\\in D$ tels que $f(x_i,y_i)\\leq g(x_i)+\\varepsilon$. Pour $t\\in[0,1]$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}g((1-t)x_1+tx_2)&\\leq f((1-t)x_1+tx_2,(1-t)y_1+ty_2)\\\\&\\leq(1-t)f(x_1,y_1)+tf(x_2,y_2)\\\\&\\leq(1-t)g(x_1)+tg(x_2)+\\varepsilon.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Faire tendre $\\varepsilon$ vers $0$. Aucune atteinte des infima n’a été supposée."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-distance-convex",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $S\\subset\\mathbb R^n$ est convexe non vide, $d_S(x)=\\inf_{y\\in S}\\|x-y\\|$ est convexe. Appliquer la minimisation partielle à la fonction conjointement convexe $(x,y)\\mapsto\\|x-y\\|$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-l2",
+      "kind": "theorem",
+      "title": "Au-delà d’une corde",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$. La fonction $f$ est convexe exactement lorsque, pour tous $x,y\\in C$ et $\\alpha\\geq0$ tels que $z=y+\\alpha(y-x)\\in C$,"
+        },
+        {
+          "type": "equation",
+          "tex": "f(z)\\geq f(y)+\\alpha\\bigl(f(y)-f(x)\\bigr)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-beyond-chord",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "L’identité $y=\\alpha x/(1+\\alpha)+z/(1+\\alpha)$ transforme l’inégalité de convexité en l’inégalité affichée. Réciproquement, appliquer cette dernière au couple $(y,(1-t)y+tx)$ avec $\\alpha=(1-t)/t$ pour $t>0$. Le cas $t=0$ est immédiat."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-3",
+      "number": "3.3",
+      "title": "Critères différentiels et convexité forte",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "source": "Dans cette section, $C$ est un ouvert convexe. Cette hypothèse autorise les variations dans toutes les directions."
+    },
+    {
+      "type": "callout",
+      "id": "cours-t31",
+      "kind": "theorem",
+      "title": "Critère du premier ordre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^1(C;\\mathbb R)$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ convexe}\\iff\\forall x,y\\in C,\\quad f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-first-order",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe, pour $0<t<1$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac{f(x+t(y-x))-f(x)}t\\leq f(y)-f(x)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le passage à la limite $t\\downarrow0$ donne le critère. Réciproquement, pour $z=(1-t)x+ty$, appliquer la minoration affine en $z$ aux points $x$ et $y$. Multiplier les deux inégalités par $1-t$ et $t$, puis sommer; les termes de gradient s’annulent."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c7",
+      "kind": "theorem",
+      "title": "Un point critique d’une fonction convexe minimise",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(C)$ convexe et $x^*\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla f(x^*)=0\\Longrightarrow\\forall y\\in C,\\quad f(y)\\geq f(x^*)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p16",
+      "kind": "theorem",
+      "title": "Critère du premier ordre pour la stricte convexité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^1(C;\\mathbb R)$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ strictement convexe}\\iff\\forall x\\ne y\\in C,\\quad f(y)>f(x)+\\langle\\nabla f(x),y-x\\rangle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-strict-first-order",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour le sens direct, appliquer la stricte convexité au milieu $(x+y)/2$, puis le critère du premier ordre à ce milieu depuis $x$. Pour la réciproque, reprendre la preuve du critère précédent; lorsque $x\\ne y$ et $0<t<1$, les deux inégalités sont strictes."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t32",
+      "kind": "theorem",
+      "title": "Monotonie du gradient",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^1(C;\\mathbb R)$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ convexe}\\iff\\forall x,y\\in C,\\quad\\langle\\nabla f(x)-\\nabla f(y),x-y\\rangle\\geq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "La stricte convexité équivaut à la stricte monotonie : l’inégalité est stricte pour $x\\ne y$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-monotone-gradient",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe, sommer les minorations affines en $(x,y)$ et $(y,x)$. Réciproquement, avec $h=y-x$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}f(y)-f(x)-\\langle\\nabla f(x),h\\rangle&=\\int_0^1\\langle\\nabla f(x+th)-\\nabla f(x),h\\rangle\\,dt\\\\&\\geq0.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $t>0$, le produit scalaire est positif ou nul par monotonie, en divisant par $t$. La continuité traite $t=0$. Dans le cas strict et pour $x\\ne y$, les minorations affines sont strictes; réciproquement, la stricte monotonie rend l’intégrande strictement positif pour $t>0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t33",
+      "kind": "theorem",
+      "title": "Critère de la hessienne",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^2(C;\\mathbb R)$, avec $C$ ouvert convexe."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ convexe}\\iff\\forall x\\in C,\\quad\\nabla^2f(x)\\succeq0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-hessian",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe, la monotonie du gradient donne, pour $t>0$ petit,"
+        },
+        {
+          "type": "equation",
+          "tex": "0\\leq\\left\\langle\\frac{\\nabla f(x+td)-\\nabla f(x)}t,d\\right\\rangle\\longrightarrow\\langle\\nabla^2f(x)d,d\\rangle."
+        },
+        {
+          "type": "paragraph",
+          "source": "Cela vaut pour toute direction $d$. Réciproquement, le reste intégral de Taylor d’ordre deux est positif ou nul, donc $f$ vérifie le critère du premier ordre."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p17",
+      "kind": "theorem",
+      "title": "Hessienne définie positive et stricte convexité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^2(C;\\mathbb R)$, avec $C$ ouvert convexe."
+        },
+        {
+          "type": "equation",
+          "tex": "\\bigl[\\forall x\\in C,\\ \\nabla^2f(x)\\succ0\\bigr]\\Longrightarrow f\\text{ strictement convexe}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-hessian-strict",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La réciproque est fausse : $x\\mapsto x^4$ est strictement convexe, mais $f^{\\prime\\prime}(0)=0$. Sur un convexe de dimension inférieure à $n$, seule la hessienne restreinte aux directions de son espace affine contrôle la convexité; la positivité de la hessienne ambiante n’est pas nécessaire."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-quadratic-convexity",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $A\\in S^n$, $b\\in\\mathbb R^n$ et $f(x)=\\tfrac12x^TAx+b^Tx+c$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f=A,\\qquad f\\text{ convexe}\\iff A\\succeq0,\\qquad f\\text{ strictement convexe}\\iff A\\succ0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Dans le cas semi-défini singulier, une direction non nulle de $\\ker A$ rend $f$ affine le long d’une droite. Dans le cas non semi-défini positif, $f$ n’est même pas convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-quadratic-over-linear",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La fonction $g(u,t)=u^2/t$ est convexe sur $\\mathbb R\\times(0,\\infty)$ car"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2g(u,t)=\\frac{2}{t^3}\\begin{pmatrix}t\\\\-u\\end{pmatrix}\\begin{pmatrix}t&-u\\end{pmatrix}\\succeq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Elle n’est pas strictement convexe, puisque $g(su,st)=sg(u,t)$ pour $s>0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-logsumexp",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La fonction $f(x)=\\log\\sum_i e^{x_i}$ est convexe et vérifie"
+        },
+        {
+          "type": "equation",
+          "tex": "\\max_i x_i\\leq f(x)\\leq\\max_i x_i+\\log n."
+        },
+        {
+          "type": "paragraph",
+          "source": "Elle est affine dans la direction $(1,\\ldots,1)$, donc pas strictement convexe sur $\\mathbb R^n$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d36",
+      "kind": "definition",
+      "title": "Convexité forte",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:C\\to\\mathbb R$ et $\\mu>0$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ $\\mu$-fortement convexe}\\iff x\\longmapsto f(x)-\\frac\\mu2\\|x\\|^2\\text{ convexe sur }C."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p18",
+      "kind": "theorem",
+      "title": "Critères de convexité forte",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C$ ouvert convexe et $\\mu>0$. Si $f\\in C^1(C)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}f\\text{ $\\mu$-fortement convexe}\\iff\\forall x,y\\in C,\\quad f(y)&\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle\\\\&\\quad+\\frac\\mu2\\|y-x\\|^2.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $f\\in C^2(C)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ $\\mu$-fortement convexe}\\iff\\forall x\\in C,\\quad\\nabla^2f(x)\\succeq\\mu I_n."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-strong",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Appliquer les critères du premier et du second ordre à $g(x)=f(x)-\\mu\\|x\\|^2/2$, avec $\\nabla g=\\nabla f-\\mu x$ et $\\nabla^2g=\\nabla^2f-\\mu I_n$. L’identité $\\|y\\|^2-\\|x\\|^2-2\\langle x,y-x\\rangle=\\|y-x\\|^2$ donne le premier critère."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-strong-vs-strict",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\text{fortement convexe}\\Longrightarrow\\text{strictement convexe}\\Longrightarrow\\text{convexe}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Les réciproques sont fausses. La fonction $e^x$ est strictement convexe sur $\\mathbb R$, mais sa dérivée seconde n’est minorée par aucun $\\mu>0$. Pour une quadratique avec $A\\succ0$, le meilleur module de convexité forte est $\\lambda_{\\min}(A)$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-4",
+      "number": "3.4",
+      "title": "Continuité et dérivées directionnelles",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t34",
+      "kind": "theorem",
+      "title": "Une fonction convexe finie est continue",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Toute fonction convexe $f:\\mathbb R^n\\to\\mathbb R$ est continue sur $\\mathbb R^n$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t35",
+      "kind": "theorem",
+      "title": "Régularité à l’intérieur du domaine",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:C\\to\\mathbb R$ convexe et $x_0\\in\\operatorname{int}C$. Il existe $r,L>0$ tels que $B(x_0,r)\\subset C$ et"
+        },
+        {
+          "type": "equation",
+          "tex": "|f(x)-f(x_0)|\\leq L\\|x-x_0\\|\\quad\\forall x\\in B(x_0,r)."
+        },
+        {
+          "type": "paragraph",
+          "source": "En particulier, $f$ est continue sur $\\operatorname{int}C$. Elle est même lipschitzienne sur une boule plus petite."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-continuity",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Choisir un petit cube centré en $x_0$ et contenu dans $C$. Jensen majore $f$ dans ce cube par le maximum $M$ de ses valeurs aux sommets. Pour $x$ proche de $x_0$, comparer $x$ aux deux points opposés de la petite sphère dans la direction $x-x_0$. La convexité donne"
+        },
+        {
+          "type": "equation",
+          "tex": "|f(x)-f(x_0)|\\leq\\frac{M-f(x_0)}r\\|x-x_0\\|."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $M=f(x_0)$, la fonction est constante sur la boule."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-boundary-continuity",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Au bord, la continuité peut échouer : sur $[0,1]$, poser $f(0)=1$ et $f(x)=x^2$ pour $x>0$. La fonction est convexe, mais discontinue en $0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t36",
+      "kind": "theorem",
+      "title": "Dérivée directionnelle d’une fonction convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:C\\to\\mathbb R$ convexe, $x\\in\\operatorname{int}C$ et $d\\in\\mathbb R^n$. Alors $f^{\\prime}(x;d)$ existe et est finie, avec"
+        },
+        {
+          "type": "equation",
+          "tex": "f^{\\prime}(x;d)=\\inf_{t>0,\\ x+td\\in C}\\frac{f(x+td)-f(x)}t."
+        },
+        {
+          "type": "equation",
+          "tex": "f(x+td)\\geq f(x)+tf^{\\prime}(x;d)\\quad\\text{si }t\\geq0,\\ x+td\\in C."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-directional-convex",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le taux $q(t)=(f(x+td)-f(x))/t$ est croissant pour $t>0$, par convexité sur le segment. Un point $x-t_0d\\in C$ donne la minoration $q(t)\\geq(f(x)-f(x-t_0d))/t_0$. Le taux admet donc une limite finie en $0$, égale à son infimum."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-nondiff-convex",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $f(x)=\\|x\\|$, $f^{\\prime}(0;d)=\\|d\\|$ existe pour toute direction, mais dépend de $d$ de façon non linéaire : $f$ n’est pas différentiable en $0$. En dimension un, une fonction convexe vérifie $f_-^{\\prime}(x)\\leq f_+^{\\prime}(x)$ à l’intérieur du domaine."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-5",
+      "number": "3.5",
+      "title": "Sous-niveaux et quasi-convexité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d37",
+      "kind": "definition",
+      "title": "Sous-ensemble de niveau",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:S\\to\\mathbb R$ et $\\alpha\\in\\mathbb R$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{Lev}(f,\\alpha)=\\{x\\in S:f(x)\\leq\\alpha\\}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t37",
+      "kind": "theorem",
+      "title": "Sous-niveaux convexes",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f:C\\to\\mathbb R$ est convexe, alors $\\operatorname{Lev}(f,\\alpha)$ est convexe pour tout $\\alpha\\in\\mathbb R$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-sublevel",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x,y$ de valeurs au plus $\\alpha$. Alors $f((1-t)x+ty)\\leq(1-t)f(x)+tf(y)\\leq\\alpha$ pour $0\\leq t\\leq1$."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-levels",
+      "path": "figures/cours-levels.svg",
+      "description": "Sous-niveaux de f(x,y)=(x²+4y²)/2. Les contours sont des ellipses; chaque sous-niveau contient toute la région intérieure.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-d38",
+      "kind": "definition",
+      "title": "Quasi-convexité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ quasi-convexe}\\iff\\forall\\alpha\\in\\mathbb R,\\quad\\operatorname{Lev}(f,\\alpha)\\text{ convexe}."
+        },
+        {
+          "type": "paragraph",
+          "source": "La fonction $f$ est quasi-concave si $-f$ est quasi-convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p19",
+      "kind": "theorem",
+      "title": "Critère de quasi-convexité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ quasi-convexe}\\iff\\forall x,y\\in C,\\ t\\in[0,1],\\quad f((1-t)x+ty)\\leq\\max\\{f(x),f(y)\\}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-quasiconvex",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Dans le sens direct, prendre le sous-niveau $\\alpha=\\max\\{f(x),f(y)\\}$. Dans l’autre sens, si les deux valeurs sont au plus $\\alpha$, le critère garde tout le segment dans le même sous-niveau."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-quasiconvex",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La fonction $f(x)=\\sqrt{|x|}$ est quasi-convexe, car ses sous-niveaux non vides sont $[-\\alpha^2,\\alpha^2]$, mais elle n’est pas convexe. Toute fonction monotone sur $\\mathbb R$ est quasi-convexe. La somme de deux fonctions quasi-convexes peut ne pas l’être : $x^3$ et $-x$ sont monotones, mais $x^3-x$ n’est pas quasi-convexe."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-6",
+      "number": "3.6",
+      "title": "Valeurs étendues, épigraphe et semi-continuité",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "source": "On pose $\\overline{\\mathbb R}=[-\\infty,+\\infty]$. On adopte $0\\cdot(\\pm\\infty)=0$, mais on ne forme jamais $+\\infty-\\infty$. Pour les problèmes de minimisation, on utilise principalement les fonctions propres à valeurs dans $\\mathbb R\\cup\\{+\\infty\\}$."
+    },
+    {
+      "type": "callout",
+      "id": "cours-d39",
+      "kind": "definition",
+      "title": "Domaine effectif",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{dom}f=\\{x\\in\\mathbb R^n:f(x)<+\\infty\\}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-indicator",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "L’indicatrice convexe d’un ensemble $C$ vaut"
+        },
+        {
+          "type": "equation",
+          "tex": "\\delta_C(x)=\\begin{cases}0&x\\in C,\\\\+\\infty&x\\notin C.\\end{cases}\\qquad\\operatorname{dom}\\delta_C=C."
+        },
+        {
+          "type": "paragraph",
+          "source": "Elle encode la contrainte : minimiser $f$ sur $C$ revient à minimiser $f+\\delta_C$ sur $\\mathbb R^n$. Elle diffère de la fonction indicatrice à valeurs $0$ et $1$ utilisée en probabilités."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d40",
+      "kind": "definition",
+      "title": "Fonction propre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ propre}\\iff\\left[\\forall x,\\ f(x)>-\\infty\\right]\\ \\text{et}\\ \\operatorname{dom}f\\ne\\varnothing."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d41",
+      "kind": "definition",
+      "title": "Épigraphe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{epi}f=\\{(x,t)\\in\\mathbb R^n\\times\\mathbb R:f(x)\\leq t\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $f:C\\to\\mathbb R$, on impose aussi $x\\in C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t38",
+      "kind": "theorem",
+      "title": "Convexité de l’épigraphe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $f:C\\to\\mathbb R$, ou $f:\\mathbb R^n\\to\\mathbb R\\cup\\{+\\infty\\}$,"
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ convexe}\\iff\\operatorname{epi}f\\text{ convexe}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Plus généralement, pour une fonction à valeurs dans $\\overline{\\mathbb R}$, on définit la convexité par celle de son épigraphe."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-epigraph",
+      "path": "figures/cours-epigraph.svg",
+      "description": "Épigraphe de f(x)=x²/2 et segment entre deux points de cet épigraphe.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-epigraph",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe et $s\\geq f(x)$, $t\\geq f(y)$, alors $f((1-\\lambda)x+\\lambda y)\\leq(1-\\lambda)s+\\lambda t$. Réciproquement, appliquer la convexité de l’épigraphe aux points $(x,f(x))$ et $(y,f(y))$ lorsque les valeurs sont finies. Si une valeur est $+\\infty$ et $0<\\lambda<1$, l’inégalité de convexité est automatique."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-indicator-epi",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "equation",
+          "tex": "\\operatorname{epi}\\delta_C=C\\times\\mathbb R_+,\\qquad\\delta_C\\text{ convexe}\\iff C\\text{ convexe}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le domaine d’une fonction convexe est convexe. Prolonger une fonction convexe par $+\\infty$ en dehors de son domaine conserve la convexité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t39",
+      "kind": "theorem",
+      "title": "Supremum de fonctions convexes",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $(f_i)_{i\\in I}$ une famille de fonctions convexes $\\mathbb R^n\\to\\mathbb R\\cup\\{+\\infty\\}$. Alors"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)=\\sup_{i\\in I}f_i(x)\\quad\\text{est convexe},\\qquad\\operatorname{epi}f=\\bigcap_{i\\in I}\\operatorname{epi}f_i."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $I=\\varnothing$, la convention $\\sup\\varnothing=-\\infty$ donne la fonction constante $-\\infty$, convexe au sens de son épigraphe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-support-spectral",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La fonction d’appui $\\sigma_S(x)=\\sup_{y\\in S}\\langle x,y\\rangle$ d’un ensemble non vide est convexe, même si $S$ ne l’est pas. La fonction $A\\mapsto\\lambda_{\\max}(A)$ est convexe sur $S^n$, car elle est le supremum des formes linéaires $A\\mapsto u^TAu$ sur $\\|u\\|=1$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d42",
+      "kind": "definition",
+      "title": "Fonction fermée",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ fermée}\\iff\\operatorname{epi}f\\text{ fermé dans }\\mathbb R^{n+1}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d43",
+      "kind": "definition",
+      "title": "Semi-continuité inférieure",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ sci en }x\\iff\\forall(x^k)\\to x,\\quad f(x)\\leq\\liminf_{k\\to\\infty}f(x^k)."
+        },
+        {
+          "type": "paragraph",
+          "source": "La fonction est sci si elle l’est en tout point. On note $\\Gamma_0(\\mathbb R^n)$ la classe des fonctions convexes, propres et sci à valeurs dans $\\mathbb R\\cup\\{+\\infty\\}$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t40",
+      "kind": "theorem",
+      "title": "Trois critères équivalents de fermeture",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\overline{\\mathbb R}$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ sci}\\iff\\operatorname{epi}f\\text{ fermé}\\iff\\forall\\alpha\\in\\mathbb R,\\quad\\operatorname{Lev}(f,\\alpha)\\text{ fermé}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-lsc",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est sci et $(x^k,t_k)\\in\\operatorname{epi}f$ converge vers $(x,t)$, alors $f(x)\\leq\\liminf f(x^k)\\leq t$, donc l’épigraphe est fermé. Un épigraphe fermé donne des sous-niveaux fermés en fixant la dernière coordonnée. Enfin, si la sci échouait, on choisirait $\\alpha$ strictement entre $\\liminf f(x^k)$ et $f(x)$; une sous-suite appartiendrait au sous-niveau fermé $\\alpha$ et convergerait vers $x$, contradiction."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-gamma-zero",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Toute fonction continue est sci. Une fonction convexe finie sur $\\mathbb R^n$ appartient à $\\Gamma_0(\\mathbb R^n)$. Pour $C$ convexe fermé non vide, $\\delta_C\\in\\Gamma_0(\\mathbb R^n)$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-7",
+      "number": "3.7",
+      "title": "Maxima de fonctions convexes",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-t41",
+      "kind": "theorem",
+      "title": "Maximum atteint à l’intérieur",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:C\\to\\mathbb R$ convexe. Si un maximum global est atteint en un point de $\\operatorname{int}C$, alors $f$ est constante sur $C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-interior-maximum",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Supposons que $a\\in\\operatorname{int}C$ maximise $f$ et qu’il existe $y\\in C$ avec $f(y)<f(a)$. Pour $\\varepsilon>0$ petit, $z=a+\\varepsilon(a-y)\\in C$. Le lemme au-delà d’une corde donne $f(z)\\geq f(a)+\\varepsilon(f(a)-f(y))>f(a)$, contradiction."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t42",
+      "kind": "theorem",
+      "title": "Un maximum convexe se trouve en un point extrémal",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe compact non vide et $f:C\\to\\mathbb R$ convexe et continue."
+        },
+        {
+          "type": "equation",
+          "tex": "\\max_{x\\in C}f(x)=\\max_{x\\in\\operatorname{ext}(C)}f(x)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-convex-maximum",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Weierstrass fournit un maximiseur $x$. Minkowski donne $x=\\sum_i\\lambda_i v_i$ avec $v_i$ extrémaux. Jensen donne $f(x)\\leq\\sum_i\\lambda_i f(v_i)\\leq\\max_C f=f(x)$. Tout sommet utilisé avec un poids positif est donc aussi maximiseur."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-maximum-applications",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour un polytope $P=\\operatorname{Conv}\\{v_1,\\ldots,v_m\\}$ et $a\\in\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\max_{x\\in P}\\|x-a\\|=\\max_i\\|v_i-a\\|,\\qquad\\operatorname{diam}P=\\max_{i,j}\\|v_i-v_j\\|."
+        },
+        {
+          "type": "paragraph",
+          "source": "Cela ne dit pas que le point le plus proche de $a$ est un sommet. Pour une fonction convexe, le minimum peut être intérieur."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-entropy",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sur $\\Delta_n$, avec $0\\log0=0$,"
+        },
+        {
+          "type": "equation",
+          "tex": "-\\log n\\leq\\sum_{i=1}^n x_i\\log x_i\\leq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le minimum est atteint à la loi uniforme $(1/n,\\ldots,1/n)$; le maximum est atteint aux sommets. La fonction opposée est l’entropie de Shannon."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-3-8",
+      "number": "3.8",
+      "title": "Inégalités classiques",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-p20",
+      "kind": "theorem",
+      "title": "Inégalité arithmético-géométrique",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x_i\\geq0$ et $\\lambda\\in\\Delta_n$. Avec la convention $0^0=1$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\prod_{i=1}^n x_i^{\\lambda_i}\\leq\\sum_{i=1}^n\\lambda_i x_i."
+        },
+        {
+          "type": "paragraph",
+          "source": "En particulier, pour $\\lambda_i=1/n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\left(\\prod_{i=1}^n x_i\\right)^{1/n}\\leq\\frac1n\\sum_{i=1}^n x_i."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-ag",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si un $x_i$ est nul avec $\\lambda_i>0$, le résultat est immédiat. Sinon, ignorer les poids nuls et appliquer Jensen à la fonction concave $\\log$, puis la croissance de l’exponentielle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p21",
+      "kind": "theorem",
+      "title": "Young",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $a,b\\geq0$ et $p,q>1$ avec $1/p+1/q=1$."
+        },
+        {
+          "type": "equation",
+          "tex": "ab\\leq\\frac{a^p}{p}+\\frac{b^q}{q}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-young",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Appliquer l’inégalité arithmético-géométrique aux nombres $a^p,b^q$ et aux poids $1/p,1/q$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p22",
+      "kind": "theorem",
+      "title": "Hölder",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $p,q\\in[1,\\infty]$ conjugués, avec $1/p+1/q=1$ et $1/\\infty=0$. Pour tous $x,y\\in\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "|\\langle x,y\\rangle|\\leq\\sum_i|x_i y_i|\\leq\\|x\\|_p\\|y\\|_q."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-holder",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $1<p<\\infty$ et $x,y\\ne0$, appliquer Young à $a_i=|x_i|/\\|x\\|_p$ et $b_i=|y_i|/\\|y\\|_q$, puis sommer : $\\sum_i a_i b_i\\leq1/p+1/q=1$. Si $p=1,q=\\infty$, utiliser $\\sum_i|x_i y_i|\\leq\\max_i|y_i|\\sum_i|x_i|$. Le cas symétrique et les vecteurs nuls sont immédiats."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p23",
+      "kind": "theorem",
+      "title": "Minkowski",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $p\\in[1,\\infty]$ et $x,y\\in\\mathbb R^n$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x+y\\|_p\\leq\\|x\\|_p+\\|y\\|_p."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-minkowski",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $p<\\infty$ et $x,y\\ne0$, poser $a=\\|x\\|_p$, $b=\\|y\\|_p$. La convexité de $t\\mapsto|t|^p$ donne"
+        },
+        {
+          "type": "equation",
+          "tex": "\\sum_i\\left|\\frac{x_i+y_i}{a+b}\\right|^p\\leq\\frac a{a+b}\\sum_i\\left|\\frac{x_i}a\\right|^p+\\frac b{a+b}\\sum_i\\left|\\frac{y_i}b\\right|^p=1."
+        },
+        {
+          "type": "paragraph",
+          "source": "Prendre la racine $p$-ième. Pour $p=\\infty$, appliquer $|x_i+y_i|\\leq|x_i|+|y_i|$ puis prendre le maximum. Si un vecteur est nul, l’égalité est immédiate."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-p-less-one",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $0<p<1$ et $n\\geq2$, l’expression $(\\sum_i|x_i|^p)^{1/p}$ n’est pas une norme : $\\|e_1+e_2\\|_p=2^{1/p}>2=\\|e_1\\|_p+\\|e_2\\|_p$."
+        }
+      ]
+    },
+    {
+      "type": "chapter",
+      "id": "cours-ch4",
+      "number": "4",
+      "title": "Introduction à l’optimisation convexe"
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-1",
+      "number": "4.1",
+      "title": "Extrema et conditions d’optimalité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d44",
+      "kind": "definition",
+      "title": "Minimum et maximum globaux",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:S\\to\\mathbb R$ et $x^*\\in S$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}x^*\\text{ minimum global}&\\iff\\forall x\\in S,\\quad f(x)\\geq f(x^*),\\\\x^*\\text{ minimum global strict}&\\iff\\forall x\\in S\\setminus\\{x^*\\},\\quad f(x)>f(x^*).\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Les maxima se définissent en inversant les inégalités; ils sont les minima de $-f$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d45",
+      "kind": "definition",
+      "title": "Valeur optimale et minimiseurs",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:S\\to\\mathbb R$ et $m=\\inf_{x\\in S}f(x)$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname*{argmin}_{x\\in S}f(x)=\\{x\\in S:f(x)=m\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Cet ensemble peut être vide. On écrit $\\min_S f$ lorsque l’infimum est atteint. La valeur minimale est un nombre; un minimiseur est un point. On définit de même $\\operatorname*{argmax}_S f$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d46",
+      "kind": "definition",
+      "title": "Extrema locaux",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:S\\to\\mathbb R$ et $x^*\\in S$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\text{ minimum local}\\iff\\exists r>0,\\ \\forall x\\in S\\cap B(x^*,r),\\quad f(x)\\geq f(x^*)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Le minimum local est strict lorsque l’inégalité est stricte pour $x\\ne x^*$. Les maxima locaux s’obtiennent en remplaçant $f$ par $-f$. Un extremum local est un minimum local ou un maximum local."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-p24",
+      "kind": "theorem",
+      "title": "Règle de Fermat en dimension un",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:(a,b)\\to\\mathbb R$ dérivable en $x^*\\in(a,b)$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\text{ extremum local}\\Longrightarrow f^{\\prime}(x^*)=0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-fermat-one",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour un minimum local, les quotients $(f(x^*+h)-f(x^*))/h$ sont positifs ou nuls pour $h>0$, et négatifs ou nuls pour $h<0$. Leur limite commune est donc $0$. Appliquer ce raisonnement à $-f$ pour un maximum."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t43",
+      "kind": "theorem",
+      "title": "Condition nécessaire du premier ordre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:S\\to\\mathbb R$ et $x^*\\in\\operatorname{int}S$. Si $x^*$ est un extremum local et si toutes les dérivées partielles de $f$ existent en $x^*$, alors"
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla f(x^*)=0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-fermat-many",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour chaque $i$, la restriction $t\\mapsto f(x^*+te_i)$ est définie autour de $0$, dérivable en $0$, et y possède un extremum local. Fermat donne $\\partial_i f(x^*)=0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d47",
+      "kind": "definition",
+      "title": "Point critique",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f$ différentiable au voisinage de $x^*\\in\\operatorname{int}S$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\text{ point critique ou stationnaire}\\iff\\nabla f(x^*)=0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-stationary",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Un point critique peut ne pas être un extremum : $x^3$ en $0$, ou $x^2-y^2$ en $(0,0)$. Au bord d’une contrainte, un minimum peut avoir un gradient non nul : $f(x)=x$ sur $[0,1]$ minimise en $0$, mais $f^{\\prime}(0)=1$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t44",
+      "kind": "theorem",
+      "title": "Conditions nécessaires du second ordre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U\\subset\\mathbb R^n$ ouvert, $f\\in C^2(U)$ et $x^*\\in U$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}x^*\\text{ minimum local}&\\Longrightarrow\\nabla f(x^*)=0,\\quad\\nabla^2f(x^*)\\succeq0,\\\\x^*\\text{ maximum local}&\\Longrightarrow\\nabla f(x^*)=0,\\quad\\nabla^2f(x^*)\\preceq0.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-necessary-second",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le gradient est nul par Fermat. Pour une direction $d$, Taylor donne"
+        },
+        {
+          "type": "equation",
+          "tex": "0\\leq f(x^*+td)-f(x^*)=\\tfrac12t^2d^T\\nabla^2f(x^*)d+o(t^2)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Diviser par $t^2/2$ et faire tendre $t$ vers $0$. Le cas du maximum se traite avec $-f$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t45",
+      "kind": "theorem",
+      "title": "Conditions suffisantes du second ordre",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $U$ ouvert, $f\\in C^2(U)$ et $x^*\\in U$ avec $\\nabla f(x^*)=0$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}\\nabla^2f(x^*)\\succ0&\\Longrightarrow x^*\\text{ minimum local strict},\\\\\\nabla^2f(x^*)\\prec0&\\Longrightarrow x^*\\text{ maximum local strict}.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-sufficient-second",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $\\lambda=\\lambda_{\\min}(\\nabla^2f(x^*))>0$, Taylor donne"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x^*+h)-f(x^*)\\geq\\tfrac\\lambda2\\|h\\|^2+o(\\|h\\|^2)\\geq\\tfrac\\lambda4\\|h\\|^2>0"
+        },
+        {
+          "type": "paragraph",
+          "source": "pour $h\\ne0$ assez petit. Pour le maximum, remplacer $f$ par $-f$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t46",
+      "kind": "theorem",
+      "title": "Optimalité globale par une hessienne positive",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^2(\\mathbb R^n)$ telle que $\\nabla^2f(x)\\succeq0$ pour tout $x$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla f(x^*)=0\\Longrightarrow x^*\\in\\operatorname*{argmin}_{\\mathbb R^n}f."
+        },
+        {
+          "type": "paragraph",
+          "source": "La hessienne est positive en tout point, pas seulement en $x^*$. Cela équivaut à la convexité de $f$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d48",
+      "kind": "definition",
+      "title": "Point selle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(U)$, $U$ ouvert, et $x^*\\in U$ critique. Le point $x^*$ est un point selle lorsqu’il n’est ni minimum local ni maximum local."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t47",
+      "kind": "theorem",
+      "title": "Hessienne indéfinie et point selle",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^2(U)$, $U$ ouvert, et $\\nabla f(x^*)=0$."
+        },
+        {
+          "type": "equation",
+          "tex": "\\nabla^2f(x^*)\\text{ indéfinie}\\Longrightarrow x^*\\text{ point selle}."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-saddle",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Choisir des directions $d_+,d_-$ donnant des formes quadratiques strictement positive et strictement négative. Taylor montre que, pour $t\\ne0$ petit, $f(x^*+td_+)>f(x^*)$ et $f(x^*+td_-)<f(x^*)$. Aucun extremum local n’est possible."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-singular-hessian",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Une hessienne semi-définie singulière ne permet pas de conclure en général. Les fonctions $x^4$, $0$ et $x^3$ ont toutes dérivée et dérivée seconde nulles en $0$, avec trois comportements différents."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-critical-example",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $f(x,y)=(x^2+y^2-1)^2+(y^2-1)^2$, les points critiques sont $(0,0)$, $(\\pm1,0)$ et $(0,\\pm1)$. Leurs hessiennes sont respectivement $\\operatorname{diag}(-4,-8)$, $\\operatorname{diag}(8,-4)$ et $\\operatorname{diag}(0,16)$. Les deux derniers points $(0,\\pm1)$ sont des minima globaux car $f\\geq0$ et y vaut $0$; cette conclusion ne vient pas du seul signe de leur hessienne."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-2",
+      "number": "4.2",
+      "title": "Existence d’un minimiseur",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d49",
+      "kind": "definition",
+      "title": "Coercivité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R\\cup\\{+\\infty\\}$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ coercive}\\iff\\lim_{\\|x\\|\\to\\infty}f(x)=+\\infty."
+        },
+        {
+          "type": "equation",
+          "tex": "\\forall M\\in\\mathbb R,\\ \\exists R>0,\\quad\\|x\\|>R\\Longrightarrow f(x)>M."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-coercivity",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les fonctions $\\|x\\|$ et $\\|x-a\\|^2$ sont coercives. Si $A\\succ0$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\tfrac12x^TAx-b^Tx\\geq\\tfrac12\\lambda_{\\min}(A)\\|x\\|^2-\\|b\\|\\|x\\|\\longrightarrow+\\infty."
+        },
+        {
+          "type": "paragraph",
+          "source": "En revanche, $e^x$ sur $\\mathbb R$ et $(x,y)\\mapsto x^2$ sur $\\mathbb R^2$ ne sont pas coercives."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t48",
+      "kind": "theorem",
+      "title": "Minimum d’une fonction continue et coercive",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f:\\mathbb R^n\\to\\mathbb R$ continue et coercive, et $S\\subset\\mathbb R^n$ fermé non vide. Alors $f$ atteint un minimum global sur $S$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-coercive-existence",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Fixons $x_0\\in S$. La coercivité fournit $R$ tel que $f(x)>f(x_0)$ pour $\\|x\\|>R$. Le minimum sur $S$ se ramène donc au compact non vide $S\\cap B(0,R)$, où Weierstrass s’applique."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t49",
+      "kind": "theorem",
+      "title": "Minimum d’une fonction propre, sci et coercive",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R\\cup\\{+\\infty\\}$ propre, sci et coercive. Alors"
+        },
+        {
+          "type": "equation",
+          "tex": "\\exists x^*\\in\\operatorname{dom}f,\\quad f(x^*)=\\min_{x\\in\\mathbb R^n}f(x)\\in\\mathbb R."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-lsc-existence",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Une suite minimisante peut être choisie dans un sous-niveau fini de $f$. La coercivité la rend bornée; une sous-suite converge vers $x^*$. La semi-continuité inférieure donne"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x^*)\\leq\\liminf_j f(x^{k_j})=\\inf f\\leq f(x^*)."
+        },
+        {
+          "type": "paragraph",
+          "source": "L’égalité s’ensuit. Comme $f$ est propre, cette valeur n’est pas $-\\infty$; elle est finie puisque le domaine est non vide."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-3",
+      "number": "4.3",
+      "title": "Optimisation convexe et stationnarité",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d50",
+      "kind": "definition",
+      "title": "Problème convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le problème $\\min_{x\\in C}f(x)$ est convexe lorsque $C\\subset\\mathbb R^n$ est convexe et $f:C\\to\\mathbb R$ est convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-constraints",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les contraintes $Ax=b$ et $h_i(x)\\leq0$ avec $h_i$ convexes définissent un ensemble admissible convexe. Une égalité portant sur une fonction convexe ne suffit pas : $\\|x\\|^2=1$ décrit une sphère non convexe."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t50",
+      "kind": "theorem",
+      "title": "Un minimum local convexe est global",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C$ convexe, $f:C\\to\\mathbb R$ convexe et $x^*\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\text{ minimum local sur }C\\Longrightarrow x^*\\text{ minimum global sur }C."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-local-global",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f(y)<f(x^*)$ pour un $y\\in C$, alors, pour tout $0<t<1$,"
+        },
+        {
+          "type": "equation",
+          "tex": "f((1-t)x^*+ty)\\leq(1-t)f(x^*)+tf(y)<f(x^*)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Ces points appartiennent à $C$ et se rapprochent de $x^*$ lorsque $t\\downarrow0$, ce qui contredit la minimalité locale."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t51",
+      "kind": "theorem",
+      "title": "Ensemble des minimiseurs et unicité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C$ convexe et $f:C\\to\\mathbb R$ convexe. Alors $S=\\operatorname*{argmin}_C f$ est convexe. Si $f$ est strictement convexe,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\#S\\leq1."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-uniqueness",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Deux minimiseurs de valeur $m$ ont des combinaisons convexes de valeur au plus $m$, donc exactement $m$. S’ils étaient distincts et $f$ strictement convexe, leur milieu aurait une valeur strictement inférieure à $m$, contradiction."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-uniqueness-existence",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La stricte convexité assure au plus un minimiseur; elle n’en assure pas l’existence. La fonction $e^x$ est strictement convexe sur $\\mathbb R$ et n’a pas de minimiseur."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-c8",
+      "kind": "theorem",
+      "title": "Existence et unicité sous convexité forte",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(\\mathbb R^n)$ $\\mu$-fortement convexe avec $\\mu>0$, et $C\\subset\\mathbb R^n$ convexe fermé non vide. Alors $\\min_C f$ possède une unique solution."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-strong-existence",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La minoration quadratique"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)\\geq f(0)-\\|\\nabla f(0)\\|\\|x\\|+\\tfrac\\mu2\\|x\\|^2"
+        },
+        {
+          "type": "paragraph",
+          "source": "donne la coercivité. La continuité et la fermeture donnent l’existence; la stricte convexité donne l’unicité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-least-squares",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $A\\succ0$, minimiser $\\tfrac12x^TAx-b^Tx$ sur $\\mathbb R^n$ revient à résoudre $Ax=b$, donc $x^*=A^{-1}b$. Pour $M\\in\\mathbb R^{m\\times n}$, les minimiseurs de $\\tfrac12\\|Mx-y\\|^2$ vérifient"
+        },
+        {
+          "type": "equation",
+          "tex": "M^TMx=M^Ty."
+        },
+        {
+          "type": "paragraph",
+          "source": "Ils existent, car il s’agit de projeter $y$ sur le sous-espace fermé $\\operatorname{Im}M$. Si $\\operatorname{rang}M=n$, le minimiseur est unique : $(M^TM)^{-1}M^Ty$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d51",
+      "kind": "definition",
+      "title": "Stationnarité avec contrainte convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe fermé non vide et $f$ de classe $C^1$ sur un ouvert contenant $C$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\in C\\text{ stationnaire}\\iff\\forall y\\in C,\\quad\\langle\\nabla f(x^*),y-x^*\\rangle\\geq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Aucune direction vers un autre point admissible ne fait décroître $f$ au premier ordre. Si $x^*\\in\\operatorname{int}C$, cette condition équivaut à $\\nabla f(x^*)=0$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t52",
+      "kind": "theorem",
+      "title": "Optimalité sur un convexe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe fermé non vide, $f\\in C^1(U)$ sur un ouvert $U\\supset C$, et $x^*\\in C$. Un minimum local est stationnaire. Si $f$ est convexe sur $C$,"
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\in\\operatorname*{argmin}_C f\\iff\\forall y\\in C,\\quad\\langle\\nabla f(x^*),y-x^*\\rangle\\geq0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-stationarity",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour un minimum local, $x^*+t(y-x^*)\\in C$ et le quotient $[f(x^*+t(y-x^*))-f(x^*)]/t$ est positif ou nul pour $t>0$ petit. Passer à la limite donne la stationnarité. Si $f$ est convexe, l’inégalité du premier ordre le long du segment donne $f(y)\\geq f(x^*)+\\langle\\nabla f(x^*),y-x^*\\rangle\\geq f(x^*)$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-boundary-optimum",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour $f(x)=(x-2)^2$ sur $[0,1]$, le minimum est $x^*=1$, bien que $f^{\\prime}(1)=-2\\ne0$ : $-2(y-1)\\geq0$ pour tout $y\\in[0,1]$. Pour $\\tfrac12\\|x-a\\|^2$ sur $\\mathbb R_+^n$, la solution est $x_i^*=\\max(a_i,0)$."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-4",
+      "number": "4.4",
+      "title": "Régularité et estimations quantitatives",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-d52",
+      "kind": "definition",
+      "title": "Gradient lipschitzien et fonction L-régulière",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $f\\in C^1(\\mathbb R^n)$ et $L>0$."
+        },
+        {
+          "type": "equation",
+          "tex": "f\\text{ $L$-régulière}\\iff\\forall x,y\\in\\mathbb R^n,\\quad\\|\\nabla f(x)-\\nabla f(y)\\|\\leq L\\|x-y\\|."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $f\\in C^2(\\mathbb R^n)$, la condition $\\|\\nabla^2f(x)\\|_2\\leq L$ pour tout $x$ suffit."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-smooth-classes",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "On note $C_L^{1,1}(\\mathbb R^n)$ la classe des fonctions $L$-régulières, $F_L^{1,1}$ celles qui sont aussi convexes et $S_{\\mu,L}^{1,1}$ celles qui sont $\\mu$-fortement convexes. Pour $f(x)=\\tfrac12x^TAx-b^Tx$ avec $A\\succ0$, on peut prendre $\\mu=\\lambda_{\\min}(A)$ et $L=\\lambda_{\\max}(A)$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-l3",
+      "kind": "theorem",
+      "title": "Lemme de descente",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f:\\mathbb R^n\\to\\mathbb R$ $L$-régulière."
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\leq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\tfrac L2\\|y-x\\|^2\\quad\\forall x,y."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-descent",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Posons $h=y-x$. Taylor et Cauchy–Schwarz donnent"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}f(y)-f(x)-\\langle\\nabla f(x),h\\rangle&=\\int_0^1\\langle\\nabla f(x+th)-\\nabla f(x),h\\rangle\\,dt\\\\&\\leq\\int_0^1 Lt\\|h\\|^2\\,dt=\\tfrac L2\\|h\\|^2.\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-condition-number",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est à la fois $\\mu$-fortement convexe et $L$-régulière, $0<\\mu\\leq L$ et son conditionnement est $\\kappa=L/\\mu$. En chaque point, $f$ est encadrée par une minoration quadratique de courbure $\\mu$ et une majoration quadratique de courbure $L$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t53",
+      "kind": "theorem",
+      "title": "Erreur en valeur, erreur en position et gradient",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soit $f\\in C^1(\\mathbb R^n)$ $\\mu$-fortement convexe et $L$-régulière. Soient $x^*$ son unique minimiseur sur $\\mathbb R^n$ et $f^*=f(x^*)$. Pour tout $x\\in\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac\\mu2\\|x-x^*\\|^2\\leq f(x)-f^*\\leq\\frac L2\\|x-x^*\\|^2,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\frac1{2L}\\|\\nabla f(x)\\|^2\\leq f(x)-f^*\\leq\\frac1{2\\mu}\\|\\nabla f(x)\\|^2,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|x-x^*\\|\\leq\\frac1\\mu\\|\\nabla f(x)\\|."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-quantitative",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Les bornes en position s’obtiennent par les minorations et majorations quadratiques en $x^*$, où $\\nabla f(x^*)=0$. Pour la borne supérieure en gradient, minimiser la minoration quadratique en $y$ :"
+        },
+        {
+          "type": "equation",
+          "tex": "f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle+\\tfrac\\mu2\\|y-x\\|^2\\geq f(x)-\\tfrac1{2\\mu}\\|\\nabla f(x)\\|^2."
+        },
+        {
+          "type": "paragraph",
+          "source": "Puis prendre $y=x^*$. Pour la borne inférieure, le lemme de descente en $y=x-\\nabla f(x)/L$ donne $f^*\\leq f(y)\\leq f(x)-\\|\\nabla f(x)\\|^2/(2L)$. Enfin, la forte monotonie du gradient et Cauchy–Schwarz donnent"
+        },
+        {
+          "type": "equation",
+          "tex": "\\mu\\|x-x^*\\|^2\\leq\\langle\\nabla f(x),x-x^*\\rangle\\leq\\|\\nabla f(x)\\|\\|x-x^*\\|."
+        },
+        {
+          "type": "paragraph",
+          "source": "Diviser si $x\\ne x^*$; le cas $x=x^*$ est immédiat."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-stopping",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sous les mêmes hypothèses, un critère $\\|\\nabla f(x)\\|\\leq\\varepsilon$ garantit"
+        },
+        {
+          "type": "equation",
+          "tex": "f(x)-f^*\\leq\\frac{\\varepsilon^2}{2\\mu},\\qquad\\|x-x^*\\|\\leq\\frac\\varepsilon\\mu."
+        },
+        {
+          "type": "paragraph",
+          "source": "Ces garanties portent sur le problème sans contraintes. Au bord d’un ensemble admissible, un minimiseur peut avoir un gradient non nul."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-5",
+      "number": "4.5",
+      "title": "Solutions des problèmes linéaires",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-p25",
+      "kind": "theorem",
+      "title": "La face des solutions optimales",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe compact non vide, $c\\in\\mathbb R^n$ et $S=\\operatorname*{argmin}_{x\\in C}\\langle c,x\\rangle$. Alors $S$ est convexe compact non vide et"
+        },
+        {
+          "type": "equation",
+          "tex": "\\operatorname{ext}(S)=\\operatorname{ext}(C)\\cap S,\\qquad S=\\operatorname{Conv}(\\operatorname{ext}(C)\\cap S)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-optimal-face",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "L’ensemble $S$ est l’intersection de $C$ avec l’hyperplan de valeur optimale. Si un point de $S$ est le milieu de $y,z\\in C$, la moyenne de leurs valeurs vaut la valeur minimale; leurs deux valeurs sont donc minimales, et $y,z\\in S$. Les points extrémaux de $S$ sont ainsi exactement les points extrémaux optimaux de $C$. Appliquer Minkowski à $S$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-optimal-face",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sur $[0,1]^2$, minimiser $x_1+x_2$ donne le sommet unique $(0,0)$. Minimiser $x_1$ donne toute l’arête $\\{0\\}\\times[0,1]$, enveloppe convexe de ses deux sommets."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-6",
+      "number": "4.6",
+      "title": "Projection orthogonale",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "source": "Dans cette section, $C\\subset\\mathbb R^n$ est un convexe fermé non vide."
+    },
+    {
+      "type": "callout",
+      "id": "cours-t54",
+      "kind": "theorem",
+      "title": "Existence et unicité de la projection",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour tout $x\\in\\mathbb R^n$, le problème"
+        },
+        {
+          "type": "equation",
+          "tex": "\\min_{y\\in C}\\|y-x\\|^2"
+        },
+        {
+          "type": "paragraph",
+          "source": "possède une unique solution."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-projection-existence",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La fonction $y\\mapsto\\|y-x\\|^2$ est continue et coercive, donc le minimum existe sur le fermé non vide $C$. Sa stricte convexité et la convexité de $C$ donnent l’unicité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-d53",
+      "kind": "definition",
+      "title": "Projecteur orthogonal",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Le projecteur sur $C$ est l’application $P_C:\\mathbb R^n\\to C$ définie par"
+        },
+        {
+          "type": "equation",
+          "tex": "P_C(x)=\\operatorname*{argmin}_{y\\in C}\\|y-x\\|^2."
+        },
+        {
+          "type": "paragraph",
+          "source": "Ici, on identifie l’ensemble singleton des minimiseurs à son unique élément. On a $d_C(x)=\\|x-P_C(x)\\|$ et $P_C(x)=x\\iff x\\in C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t55",
+      "kind": "theorem",
+      "title": "Caractérisation de la projection",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $x\\in\\mathbb R^n$ et $z\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "z=P_C(x)\\iff\\forall y\\in C,\\quad\\langle x-z,y-z\\rangle\\leq0."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-projection-characterization",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Appliquer la condition d’optimalité convexe à $\\varphi(y)=\\|y-x\\|^2$, de gradient $\\nabla\\varphi(z)=2(z-x)$. On obtient $\\langle z-x,y-z\\rangle\\geq0$, soit l’inégalité annoncée."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-projection",
+      "path": "figures/cours-projection.svg",
+      "description": "Projection d’un point extérieur sur le disque unité : le produit scalaire entre x-z et y-z est négatif, et la tangente sépare x du disque.",
+      "width": 480
+    },
+    {
+      "type": "callout",
+      "id": "cours-warning-projection-hypotheses",
+      "kind": "warning",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Sans fermeture, la projection peut ne pas exister : projeter $-1$ sur $(0,1]$. Sans convexité, elle peut ne pas être unique : projeter $0$ sur $\\{-1,1\\}$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-example-projection-formulas",
+      "kind": "example",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour un pavé $C=\\prod_i[a_i,b_i]$,"
+        },
+        {
+          "type": "equation",
+          "tex": "(P_C(x))_i=\\min\\{\\max\\{x_i,a_i\\},b_i\\}."
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour une boule $B(c,r)$,"
+        },
+        {
+          "type": "equation",
+          "tex": "P_{B(c,r)}(x)=\\begin{cases}x&\\|x-c\\|\\leq r,\\\\c+r\\dfrac{x-c}{\\|x-c\\|}&\\|x-c\\|>r.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Pour $u\\ne0$, $H=\\{y:u^Ty=\\beta\\}$ et $H_-=\\{y:u^Ty\\leq\\beta\\}$,"
+        },
+        {
+          "type": "equation",
+          "tex": "P_H(x)=x-\\frac{u^Tx-\\beta}{\\|u\\|^2}u,\\qquad P_{H_-}(x)=x-\\frac{\\max\\{u^Tx-\\beta,0\\}}{\\|u\\|^2}u."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-t56",
+      "kind": "theorem",
+      "title": "Cocoercivité et non-expansivité",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Pour tous $x,y\\in\\mathbb R^n$,"
+        },
+        {
+          "type": "equation",
+          "tex": "\\|P_C(x)-P_C(y)\\|^2\\leq\\langle P_C(x)-P_C(y),x-y\\rangle."
+        },
+        {
+          "type": "paragraph",
+          "source": "En particulier, $P_C$ est monotone et $1$-lipschitzien :"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle P_C(x)-P_C(y),x-y\\rangle\\geq0,\\qquad\\|P_C(x)-P_C(y)\\|\\leq\\|x-y\\|."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-nonexpansive",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Posons $p=P_C(x)$ et $q=P_C(y)$. La caractérisation de la projection donne"
+        },
+        {
+          "type": "equation",
+          "tex": "\\langle x-p,q-p\\rangle\\leq0,\\qquad\\langle y-q,p-q\\rangle\\leq0."
+        },
+        {
+          "type": "paragraph",
+          "source": "Sommer puis réorganiser donne $\\|p-q\\|^2\\leq\\langle p-q,x-y\\rangle$. Cauchy–Schwarz donne la non-expansivité après division par $\\|p-q\\|$ si $p\\ne q$; sinon elle est immédiate."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cours-sec-4-7",
+      "number": "4.7",
+      "title": "Vers le gradient projeté",
+      "level": 2
+    },
+    {
+      "type": "callout",
+      "id": "cours-p26",
+      "kind": "theorem",
+      "title": "Stationnarité comme équation de point fixe",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Soient $C\\subset\\mathbb R^n$ convexe fermé non vide, $f\\in C^1(U)$ sur un ouvert $U\\supset C$, $\\tau>0$ et $x^*\\in C$."
+        },
+        {
+          "type": "equation",
+          "tex": "x^*\\text{ stationnaire sur }C\\iff x^*=P_C\\bigl(x^*-\\tau\\nabla f(x^*)\\bigr)."
+        },
+        {
+          "type": "paragraph",
+          "source": "Si $f$ est convexe sur $C$, ces points fixes sont exactement les minimiseurs de $f$ sur $C$."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-proof-fixed-point",
+      "kind": "proof",
+      "title": "",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "La caractérisation de la projection transforme le point fixe en $\\langle-\\tau\\nabla f(x^*),y-x^*\\rangle\\leq0$ pour tout $y\\in C$. Diviser par $\\tau>0$ donne exactement la stationnarité."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cours-projected-gradient",
+      "kind": "algorithm",
+      "title": "Itération du gradient projeté",
+      "children": [
+        {
+          "type": "paragraph",
+          "source": "Données : un convexe fermé non vide $C$, une fonction $f\\in C^1(U)$ sur $U\\supset C$, un point initial $x^0\\in C$ et un pas $\\tau>0$. Répéter"
+        },
+        {
+          "type": "equation",
+          "tex": "\\begin{aligned}z^k&=x^k-\\tau\\nabla f(x^k)&&\\text{pas de gradient},\\\\x^{k+1}&=P_C(z^k)&&\\text{retour dans }C.\\end{aligned}"
+        },
+        {
+          "type": "paragraph",
+          "source": "Chaque itéré appartient à $C$. Pour $C=\\mathbb R^n$, on retrouve $x^{k+1}=x^k-\\tau\\nabla f(x^k)$. La récurrence seule ne garantit pas la convergence; le choix du pas et son analyse nécessitent des hypothèses supplémentaires."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "cours-fig-projected-step",
+      "path": "figures/cours-projected-step.svg",
+      "description": "Gradient projeté sur C=[0,1] pour f(x)=(x-2)²/2 : x⁰=0,3, pas τ=1, z⁰=2, puis x¹=P_C(z⁰)=1.",
+      "width": 480
+    }
+  ]
+}

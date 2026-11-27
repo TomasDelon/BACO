@@ -1,0 +1,149 @@
+{
+  "page": "td3.html",
+  "reviewer": "independent agent /root/td4_page",
+  "review_type": "mathematical and source-fidelity review",
+  "timestamp_utc": "2026-11-26T21:12:47.349077+00:00",
+  "status": "PASS: all mathematical review findings integrated and verified",
+  "reviewed_content_sha256": "a7e04a5f92fffd6855d4d4ad2a65bedaf4cbde377029514831729fd38da1f201",
+  "replacement_sha256": "2e36bf843ddb8244e26e463aafae7bd85ab8e5523161ff0cb118ed4e34dd17f3",
+  "source_pdf": "recovered/[26-27] Bases d'analyse convexe et optimisation/TD/TD3.pdf",
+  "source_visual_pages": [
+    1,
+    2,
+    3
+  ],
+  "exercises_reviewed": 17,
+  "numbered_subquestions_reviewed": 17,
+  "checks": [
+    {
+      "exercise": 1,
+      "review": "Affine, norme et maximum : inégalités correctes pour tous les poids dans [0,1]."
+    },
+    {
+      "exercise": 2,
+      "review": "Épigraphe : les deux sens sont prouvés, y compris les hauteurs arbitraires au-dessus du graphe."
+    },
+    {
+      "exercise": 3,
+      "review": "Prolongement de segment dans tout R^n ; la borne uniforme donne f(x) ≤ f(y), puis symétrie."
+    },
+    {
+      "exercise": 4,
+      "review": "Sous-niveaux convexes et inégalité avec le maximum : équivalence complète, sous-niveau vide inclus."
+    },
+    {
+      "exercise": 5,
+      "review": "Corde et deux inégalités de pentes ; coefficients et signes des dénominateurs contrôlés."
+    },
+    {
+      "exercise": 6,
+      "review": "Développement du déterminant : signe positif équivalent à la position sous la corde."
+    },
+    {
+      "exercise": 7,
+      "review": "La réciproque continue est valide : niveau positif entre les deux derniers/premiers croisements, puis contradiction intégrale sur ce sous-segment."
+    },
+    {
+      "exercise": 8,
+      "review": "Extrapolation : substitutions et domaines corrects, cas de poids nul séparé."
+    },
+    {
+      "exercise": 9,
+      "review": "Composition : croissance de g puis convexité de g ; domaine intervalle vérifié."
+    },
+    {
+      "exercise": 10,
+      "review": "Moyenne arithmétique-géométrique : poids nuls exclus et facteurs nuls de poids positif traités avant le logarithme."
+    },
+    {
+      "exercise": 11,
+      "review": "Young : AM-GM pondérée avec poids 1/p et 1/q et valeurs a^p, b^q."
+    },
+    {
+      "exercise": 12,
+      "review": "Quatre calculs corrects : bord 0 pour x^p, x log x, exponentielle, Hessienne de x²/y."
+    },
+    {
+      "exercise": 13,
+      "review": "Pentes puis limites de la dérivée ; croissance de f′ et positivité de f″ lorsqu’elle existe."
+    },
+    {
+      "exercise": 14,
+      "review": "Version simplifiée effectivement lue : F(x)=int_0^1 f(ux)du ; intégration de l’inégalité de convexité."
+    },
+    {
+      "exercise": 15,
+      "review": "Huit parties examinées. La réparation de portée en (3) est intégrée mot pour mot et s’applique aussi à (4). Les rectifications explicites de (5) et (8) sont exactes. La référence de (7) pointe désormais vers le critère hessien de (5)."
+    },
+    {
+      "exercise": 16,
+      "review": "Omission de différentiabilité signalée ; monotonie du gradient prouvée ; rotation antisymétrique monotone sans potentiel en dimension 2."
+    },
+    {
+      "exercise": 17,
+      "review": "Version simplifiée effectivement lue : somme de perspectives scalaires s²/t composées avec des applications affines ; domaine positif vérifié."
+    }
+  ],
+  "findings": [
+    {
+      "id": "TD3-I01",
+      "severity": "required-proof-scope",
+      "exercise": "15(3), hence 15(4)",
+      "status": "integrated-and-verified-verbatim",
+      "issue": "The authored proof assumed C open, although the source allows arbitrary convex C.",
+      "resolution": "Define C¹(C) by a C¹ extension to a neighborhood, prove both directions of the first-order criterion by segments and weighted inequalities, and retain arbitrary convex C.",
+      "replacement": "audit/td3-ex15-3-replacement.json"
+    },
+    {
+      "id": "TD3-I02",
+      "severity": "minor-cross-reference",
+      "exercise": "15(7)",
+      "status": "integrated-and-verified",
+      "issue": "D’après la question précédente points to (6), whereas the Hessian criterion is (5).",
+      "resolution": "Replace by D’après le critère hessien de la question \\textbf{(5)}."
+    },
+    {
+      "id": "TD3-S01",
+      "severity": "source-domain-omission",
+      "exercise": "15(5)",
+      "status": "correctly-disclosed-and-resolved",
+      "issue": "Ambient Hessian bound is not necessary on an arbitrary lower dimensional convex set.",
+      "resolution": "The published correction states the open-convex course setting and supplies a lower-dimensional counterexample."
+    },
+    {
+      "id": "TD3-S02",
+      "severity": "source-quantifier-error",
+      "exercise": "15(8)",
+      "status": "correctly-disclosed-and-resolved",
+      "issue": "Positive definiteness gives existence of some modulus, not any prescribed positive modulus.",
+      "resolution": "For fixed mu, 2A >= mu I; maximal modulus 2 lambda_min(A)."
+    },
+    {
+      "id": "TD3-S03",
+      "severity": "source-missing-hypothesis",
+      "exercise": "16",
+      "status": "correctly-disclosed-and-resolved",
+      "issue": "Convexity alone does not define a gradient everywhere.",
+      "resolution": "The correction states differentiability explicitly, gives |x| as counterexample to the omitted assumption, then proves the requested conclusion."
+    }
+  ],
+  "limitations": [
+    "No browser or publisher validation claimed by this review.",
+    "The source PDF has been visually inspected on all three pages.",
+    "The original source wording remains preserved; mathematical caveats belong in collapsed corrections.",
+    "The existing author-review descriptions of exercises 14 and 17 predate the simplifications; this independent review evaluates the newer, simpler proofs."
+  ],
+  "files_modified": [
+    "audit/td3-ex15-3-replacement.json",
+    "audit/independent-td3.json",
+    "audit/independent-td3.md"
+  ],
+  "final_verification_utc": "2026-11-26T21:13:12.926119+00:00",
+  "verification": {
+    "replacement_15_3_equals_provided_array": true,
+    "reference_15_7_points_to_5": true,
+    "simplified_14_reviewed": true,
+    "simplified_17_reviewed": true,
+    "unsupported_tag_commands": 0
+  }
+}

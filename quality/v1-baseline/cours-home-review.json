@@ -1,0 +1,212 @@
+{
+  "desktop": {
+    "title": "Accueil | BACO",
+    "h1": "Bases d’analyse convexe et optimisation",
+    "overflow": false,
+    "nav": [
+      {
+        "text": "Accueil",
+        "href": "index.html",
+        "current": "page"
+      },
+      {
+        "text": "Cours",
+        "href": "cours.html",
+        "current": null
+      },
+      {
+        "text": "TD 1",
+        "href": "td1.html",
+        "current": null
+      },
+      {
+        "text": "TD 2",
+        "href": "td2.html",
+        "current": null
+      },
+      {
+        "text": "TD 3",
+        "href": "td3.html",
+        "current": null
+      },
+      {
+        "text": "TD 4",
+        "href": "td4.html",
+        "current": null
+      },
+      {
+        "text": "TD 5",
+        "href": "td5.html",
+        "current": null
+      }
+    ],
+    "cards": [
+      {
+        "title": "Cours",
+        "description": "Les quatre chapitres, définitions, théorèmes et démonstrations.",
+        "count": "4 chapitres",
+        "href": "cours.html"
+      },
+      {
+        "title": "TD 1",
+        "description": "Calcul différentiel et matrices symétriques.",
+        "count": "6 exercices",
+        "href": "td1.html"
+      },
+      {
+        "title": "TD 2",
+        "description": "Ensembles convexes, enveloppes et cônes.",
+        "count": "12 exercices",
+        "href": "td2.html"
+      },
+      {
+        "title": "TD 3",
+        "description": "Fonctions convexes et critères différentiels.",
+        "count": "17 exercices",
+        "href": "td3.html"
+      },
+      {
+        "title": "TD 4",
+        "description": "Minimiseurs, conditions d’optimalité et projections.",
+        "count": "13 exercices",
+        "href": "td4.html"
+      },
+      {
+        "title": "TD 5",
+        "description": "Descente de gradient, pas et convergence.",
+        "count": "4 exercices",
+        "href": "td5.html"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Cabin",
+        "status": "loaded"
+      },
+      {
+        "family": "Cabin",
+        "status": "loaded"
+      },
+      {
+        "family": "Cabin",
+        "status": "unloaded"
+      },
+      {
+        "family": "NotoSans",
+        "status": "loaded"
+      },
+      {
+        "family": "XCharterMath",
+        "status": "unloaded"
+      }
+    ],
+    "skipTarget": true,
+    "errors": [],
+    "linksExist": true
+  },
+  "mobile": {
+    "title": "Accueil | BACO",
+    "h1": "Bases d’analyse convexe et optimisation",
+    "overflow": false,
+    "nav": [
+      {
+        "text": "Accueil",
+        "href": "index.html",
+        "current": "page"
+      },
+      {
+        "text": "Cours",
+        "href": "cours.html",
+        "current": null
+      },
+      {
+        "text": "TD 1",
+        "href": "td1.html",
+        "current": null
+      },
+      {
+        "text": "TD 2",
+        "href": "td2.html",
+        "current": null
+      },
+      {
+        "text": "TD 3",
+        "href": "td3.html",
+        "current": null
+      },
+      {
+        "text": "TD 4",
+        "href": "td4.html",
+        "current": null
+      },
+      {
+        "text": "TD 5",
+        "href": "td5.html",
+        "current": null
+      }
+    ],
+    "cards": [
+      {
+        "title": "Cours",
+        "description": "Les quatre chapitres, définitions, théorèmes et démonstrations.",
+        "count": "4 chapitres",
+        "href": "cours.html"
+      },
+      {
+        "title": "TD 1",
+        "description": "Calcul différentiel et matrices symétriques.",
+        "count": "6 exercices",
+        "href": "td1.html"
+      },
+      {
+        "title": "TD 2",
+        "description": "Ensembles convexes, enveloppes et cônes.",
+        "count": "12 exercices",
+        "href": "td2.html"
+      },
+      {
+        "title": "TD 3",
+        "description": "Fonctions convexes et critères différentiels.",
+        "count": "17 exercices",
+        "href": "td3.html"
+      },
+      {
+        "title": "TD 4",
+        "description": "Minimiseurs, conditions d’optimalité et projections.",
+        "count": "13 exercices",
+        "href": "td4.html"
+      },
+      {
+        "title": "TD 5",
+        "description": "Descente de gradient, pas et convergence.",
+        "count": "4 exercices",
+        "href": "td5.html"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Cabin",
+        "status": "loaded"
+      },
+      {
+        "family": "Cabin",
+        "status": "loaded"
+      },
+      {
+        "family": "Cabin",
+        "status": "unloaded"
+      },
+      {
+        "family": "NotoSans",
+        "status": "loaded"
+      },
+      {
+        "family": "XCharterMath",
+        "status": "unloaded"
+      }
+    ],
+    "skipTarget": true,
+    "errors": [],
+    "linksExist": true
+  }
+}

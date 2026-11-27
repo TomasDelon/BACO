@@ -1,0 +1,2552 @@
+{
+  "schema_version": 1,
+  "review_scope": "Every authored front/back context addition; exact reference slices remain in questions.json.",
+  "review_status": "author-self-review; separate independent reviewer must assess pedagogy, truth and absence of active-answer leakage",
+  "items": [
+    {
+      "id": "td1:e1:q1",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On fixe $u\\in\\mathbb R^n$."
+          },
+          "reason": "Expliciter un domaine ou des dimensions compatibles avec l’expression originale, sans donner de méthode ni de résultat.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/10",
+              "sha256": "a70479837cc63bf3cba8e25a61dcd8178096a4189c635e96a28c0c5103e5db65"
+            }
+          ],
+          "kind": "implicit-domain",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td1.json",
+          "pointer": "/blocks/9",
+          "sha256": "468fa681423c4bd6802a56701e95e536d1b877273bcd12d91830de1640ba03fc"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td1:e1:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On fixe $A\\in\\mathbb R^{m\\times n}$ et $b\\in\\mathbb R^m$."
+          },
+          "reason": "Expliciter un domaine ou des dimensions compatibles avec l’expression originale, sans donner de méthode ni de résultat.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/11",
+              "sha256": "4ede89fa655fb27a7998a1efc3d707a4fc1ae2dbeb57b318bcf20427c208af2b"
+            },
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/13",
+              "sha256": "0cb1408fc74529bcc1391ba42751896b6747d95577917b234b914c60f619338d"
+            }
+          ],
+          "kind": "implicit-domain",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td1.json",
+          "pointer": "/blocks/9",
+          "sha256": "468fa681423c4bd6802a56701e95e536d1b877273bcd12d91830de1640ba03fc"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td1:e1:q5",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (3) : pour $q(x)=x^Tx$, $\\nabla q(x)=2x$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/17/children/13",
+              "sha256": "6f4cdf825e2407bdb45f759ffd495b7451090c201cf60beca34f6a1af58e04e8"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "La variable $x$ appartient à $\\mathbb R^n$."
+          },
+          "reason": "Expliciter un domaine ou des dimensions compatibles avec l’expression originale, sans donner de méthode ni de résultat.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/14",
+              "sha256": "cf1530177bdada0af180b5c6dd10a36b0fa0691de6e9e90f25ee5adf04861c96"
+            },
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/17/children/18",
+              "sha256": "7c36af72b6b22fc588796ab9f34219fabf805d3e6eef8a30b93bfaefb787099b"
+            }
+          ],
+          "kind": "implicit-domain",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td1.json",
+          "pointer": "/blocks/9",
+          "sha256": "468fa681423c4bd6802a56701e95e536d1b877273bcd12d91830de1640ba03fc"
+        }
+      ],
+      "depends_on_questions": [
+        "td1:e1:q3"
+      ]
+    },
+    {
+      "id": "td1:e1:q6",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : pour $\\ell(x)=u^Tx$, $\\nabla\\ell(x)=u$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/17/children/3",
+              "sha256": "adcc026554cf8fdcbaa3795072917dcedab61b3994e217d05b64b36640664486"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "La variable $x$ appartient à $\\mathbb R^n$."
+          },
+          "reason": "Expliciter un domaine ou des dimensions compatibles avec l’expression originale, sans donner de méthode ni de résultat.",
+          "source_refs": [
+            {
+              "path": "content/td1.json",
+              "pointer": "/blocks/15",
+              "sha256": "837b5d0c5221254ade49cdf6c0af289e343b990f91e9b31162fc5fed40de9a7b"
+            }
+          ],
+          "kind": "implicit-domain",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td1.json",
+          "pointer": "/blocks/9",
+          "sha256": "468fa681423c4bd6802a56701e95e536d1b877273bcd12d91830de1640ba03fc"
+        }
+      ],
+      "depends_on_questions": [
+        "td1:e1:q1"
+      ]
+    },
+    {
+      "id": "td2:e4:q4",
+      "front_context_additions": [],
+      "back_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Pour la seconde inclusion, on utilisera les représentations $u=\\sum_i\\alpha_i s_i\\in\\operatorname{Conv}(S)$ et $v=\\sum_j\\beta_j t_j\\in\\operatorname{Conv}(T)$ de (2), où $s_i\\in S$, $t_j\\in T$, $\\alpha_i,\\beta_j\\geq0$ et $\\sum_i\\alpha_i=\\sum_j\\beta_j=1$."
+          },
+          "reason": "Les variables utilisées dans la seconde inclusion étaient définies dans la correction de (2). Les réintroduire sans annoncer prématurément le sens réciproque.",
+          "source_refs": [
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/28/children/3",
+              "sha256": "0eee99c142704e1759aaba6c75d01c1ea1f17160868a116d1a297350d13c9e31"
+            },
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/28/children/4",
+              "sha256": "5ddf7d43ddbdc5c3a862f5ffe4ee823efb9da1f626fb759346bf1fa10b913b9b"
+            },
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/28/children/5",
+              "sha256": "a67ce0c268ad85c2550d814bfe20114c62e2e7a83986816d3774a720dddbd19d"
+            }
+          ],
+          "kind": "local-notation",
+          "provenance": "DERIVED"
+        }
+      ],
+      "context_spans": [
+        {
+          "path": "content/td2.json",
+          "pointer": "/blocks/23",
+          "sha256": "e712cc73c1768a689df126b25401f89057c117d397b1c841ee857bdd8ab6d087"
+        }
+      ],
+      "depends_on_questions": [
+        "td2:e4:q2"
+      ]
+    },
+    {
+      "id": "td2:e6",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} On considère d’abord $a\\ne0$, condition nécessaire pour parler d’hyperplans. Dans le cas dégénéré $a=0$, on prend la convention $\\inf\\varnothing=+\\infty$ pour la distance entre ensembles."
+          },
+          "reason": "Rendre disponible la convention nécessaire au cas dégénéré déjà traité dans la correction originale, sans en dévoiler les ensembles ni la distance.",
+          "source_refs": [
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/40/children/0",
+              "sha256": "ae7074378354ed2ca9a046457bb7d378e083c3b8577b23733a70a8f438b1753b"
+            },
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/40/children/6",
+              "sha256": "4da888462e32803a0d3481c03088b9ddd5a69b09d2ccff98ed2232e533d718e3"
+            }
+          ],
+          "kind": "necessary-qualification",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td2:e7",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} Pour la dernière question, prolonger la même définition de $V_\\theta$ aux valeurs $\\theta>1$."
+          },
+          "reason": "La feuille fixe initialement l’intervalle [0,1] puis demande le cas supérieur à 1 ; la correction originale explicite ce prolongement.",
+          "source_refs": [
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/42",
+              "sha256": "ae41ff00810a022bf06a418c240012b4397b81b53dd105f3223a15fe33a0153f"
+            },
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/44",
+              "sha256": "b0186a5a3317cb9b12bfe49b37a7f72a2c0f8a2c019cc2637e91c5c1ba90411b"
+            },
+            {
+              "path": "content/td2.json",
+              "pointer": "/blocks/45/children/11",
+              "sha256": "e3db93552d3db196fed3ddd7e670adbac2affb7a283ace468f5142778389a7e5"
+            }
+          ],
+          "kind": "domain-convention",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e6",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 5 : pour $a<x<b$, la convexité équivaut à $f(x)\\leq\\frac{b-x}{b-a}f(a)+\\frac{x-a}{b-a}f(b)$ pour tous ces triplets."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/25",
+              "sha256": "8baceeaeff60de28fde81539b1587d479099105f00a32ba8e8661eea15066cff"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": [
+        "td3:e5:q1"
+      ]
+    },
+    {
+      "id": "td3:e11",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 10 : si $u,v\\geq0$ et $\\lambda\\in(0,1)$, alors $u^\\lambda v^{1-\\lambda}\\leq\\lambda u+(1-\\lambda)v$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/48",
+              "sha256": "7a201a7677d003e366616d335906eebd145291ba432fc3ba2acb53c82a3cf419"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/49",
+              "sha256": "3ddfb237205ce619d7e2735be5b879ed4327c3a267492020894369aa2946cdf9"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": [
+        "td3:e10"
+      ]
+    },
+    {
+      "id": "td3:e13",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 5 : si $h:\\mathbb R\\to\\mathbb R$ est convexe, $a<b$ et $u\\in(a,b)$, alors $\\frac{h(u)-h(a)}{u-a}\\leq\\frac{h(b)-h(a)}{b-a}\\leq\\frac{h(b)-h(u)}{b-u}$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/23",
+              "sha256": "506ac69033488e296b40c91be675653adcc170d178f9c042600161cafdb2aad8"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/27",
+              "sha256": "15f92698c6c2220a0d1dfb4efed687bb4ff0b481a49b2b47f35900776932bde3"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": [
+        "td3:e5:q2"
+      ]
+    },
+    {
+      "id": "td3:e15:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+          },
+          "reason": "Rendre explicite la convention de différentiabilité sur un convexe non nécessairement ouvert, déjà présente dans la correction.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/7",
+              "sha256": "a6dfa2c31c61629c56b9605ed6b5855899506d1a0bcde518574ee5c31813e30b"
+            }
+          ],
+          "kind": "domain-convention",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e15:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+          },
+          "reason": "Rendre explicite la convention de différentiabilité sur un convexe non nécessairement ouvert, déjà présente dans la correction.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/7",
+              "sha256": "a6dfa2c31c61629c56b9605ed6b5855899506d1a0bcde518574ee5c31813e30b"
+            }
+          ],
+          "kind": "domain-convention",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/84",
+          "sha256": "3e46d495eb4c08b84043e66aa1fa75f97677c23cca0ae081167a7dfd71e5ef81",
+          "source_slice": [
+            27,
+            97
+          ]
+        },
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/85",
+          "sha256": "296a98f91717dbc7666f7dc8abc3995ac85edaa8e3962fbc756326204d9f5e07"
+        }
+      ],
+      "depends_on_questions": [
+        "td3:e15:q3"
+      ]
+    },
+    {
+      "id": "td3:e15:q5",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} Pour cette question, on suppose $C$ ouvert convexe, comme dans le critère du second ordre du cours."
+          },
+          "reason": "L’équivalence hessienne littérale est fausse sur un convexe de dimension inférieure. La correction V1.1 consigne déjà cette précision.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/23",
+              "sha256": "e61a5ae3e4eef3d819564bf411de46b4f4d20e5c151d002ee3bd1c9805a3e636"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/25",
+              "sha256": "3b007c587714c14ee5cc7917a4d07090fa50ab4e256b591622bd41257770cac0"
+            }
+          ],
+          "kind": "necessary-qualification",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e15:q6",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Dans cette question, $g$ désigne la fonction convexe ajoutée à $f$, et non la fonction auxiliaire de la définition commune."
+          },
+          "reason": "La lettre g est réutilisée dans l’énoncé original pour un objet différent ; expliciter sa portée évite de confondre les deux fonctions.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/79",
+              "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/90",
+              "sha256": "a20781b124223dbb99a750a2ea0ae1d01e383d2bccdf68134c76312afcf5fd52"
+            }
+          ],
+          "kind": "local-notation",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e15:q7",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Critère disponible de (5) : sur un ouvert convexe, une fonction $C^2$ est $\\mu$-fortement convexe si et seulement si $\\nabla^2f(x)\\succeq\\mu I$ pour tout $x$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/88",
+              "sha256": "b7367289e95cb8a14a15e549029b76e73b7c30cce305eb3b0ecd775a1d311c68"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/89",
+              "sha256": "7609e40b63bed8d7d11e8b5cd201b7d3e88a8ce3845e21ce69c100db838781f1"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/23",
+              "sha256": "e61a5ae3e4eef3d819564bf411de46b4f4d20e5c151d002ee3bd1c9805a3e636"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} Dans cette question, $C=\\mathbb R^n$ et la convexité demandée porte sur tout cet espace."
+          },
+          "reason": "La non-existence d’un module uniforme est une propriété sur tout R^n ; sur un domaine borné la conclusion peut changer. C’est le domaine explicitement traité par la correction originale.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/29",
+              "sha256": "c7fe9bb54afecd102b9b13f6f25b2b16daebf62939b3d3c7a6334f4212828cd4"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/35",
+              "sha256": "58dd1e3f1f316cdb6d1a4bcf7b3372af22c68f4e0988bb81a9cac96c6b558350"
+            }
+          ],
+          "kind": "necessary-qualification",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        }
+      ],
+      "depends_on_questions": [
+        "td3:e15:q5"
+      ]
+    },
+    {
+      "id": "td3:e15:q8",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} Ici, $C=\\mathbb R^n$. Dans la question reproduite ci-dessous, lire « il existe un module $\\mu>0$ de forte convexité » dans l’équivalence. Déterminer ensuite les modules admissibles et le plus grand d’entre eux."
+          },
+          "reason": "Distinguer le module fixé de l’existence d’un module. Le qualificatif « le module » désigne ici le plus grand module, conformément à la correction V1.1.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/36",
+              "sha256": "390c4d5554c3c768b39c216ed84fffe1376f2530d2db7d8d42f9fb85af227fb8"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/38",
+              "sha256": "4994058a295c21801cb8aa7509eed69da8631f22b18e408b171ae72d75881ad5"
+            },
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/93/children/40",
+              "sha256": "22457cfb1b13241db3f279987980093254fe886c1c19bda2f30e878b4c72e7e2"
+            }
+          ],
+          "kind": "necessary-qualification",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td3.json",
+          "pointer": "/blocks/79",
+          "sha256": "3c247c31fd1593cfc271403098860cf5965cbb37553c9687cca91af21e178602"
+        }
+      ],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e16",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Critère disponible du cours : pour une fonction convexe différentiable, $f(y)\\geq f(x)+\\langle\\nabla f(x),y-x\\rangle$ pour tous $x,y$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/98/children/2",
+              "sha256": "c131a28eb26eada690326d947df1fb31c45b44ab8aef45f875f776ff1afc12c1"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "\\textbf{Précision de l’énoncé.} On suppose $f$ différentiable sur $\\mathbb R^n$."
+          },
+          "reason": "La feuille omet l’hypothèse nécessaire pour que le gradient existe partout ; la correction V1.1 l’explicite déjà.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/98/children/0",
+              "sha256": "4e55a370ecd2a5a41a2bdf1c67bd898b64ae516f07a07c88a07436aa04880c14"
+            }
+          ],
+          "kind": "necessary-qualification",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td3:e17",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 12 (4) : $(s,t)\\mapsto s^2/t$ est convexe sur $\\mathbb R\\times(0,+\\infty)$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td3.json",
+              "pointer": "/blocks/65",
+              "sha256": "96cbec884f3d26c62fc3486e9d9dbd26b4901234b0412e558d168e57313220d5"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": [
+        "td3:e12:q4"
+      ]
+    },
+    {
+      "id": "td4:e2:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : la coercivité entraîne la bornitude de chaque sous-niveau $\\operatorname{Lev}(f,\\alpha)=\\{x:f(x)\\leq\\alpha\\}$, $\\alpha\\in\\mathbb R$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/9",
+              "sha256": "2ae2dfe5471a4bb12e127b8a66c5984880e67fcd5b8b7dd8aa7c30c3efb2938e"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/8",
+          "sha256": "52b6c97d4bc11457ff5394e8c7bf5b4502d4d72587cb84e3c9c9c732dc094d56"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e2:q1"
+      ]
+    },
+    {
+      "id": "td4:e2:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 1 : une fonction continue atteint son minimum sur tout compact non vide."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/4",
+              "sha256": "cb74824c1fa8ea6f5a3991849c216e078b86b8afc3444beb32ffd70d3936820b"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/8",
+          "sha256": "52b6c97d4bc11457ff5394e8c7bf5b4502d4d72587cb84e3c9c9c732dc094d56"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e1"
+      ]
+    },
+    {
+      "id": "td4:e2:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (3) : une fonction continue et coercive sur $\\mathbb R^n$ atteint son minimum sur tout fermé non vide."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/11",
+              "sha256": "c55ab37c666d82c3395e6299984ac653f08b605b25c5cddc8917294ba167c21c"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/8",
+          "sha256": "52b6c97d4bc11457ff5394e8c7bf5b4502d4d72587cb84e3c9c9c732dc094d56"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e2:q3"
+      ]
+    },
+    {
+      "id": "td4:e3:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultats disponibles : une fonction continue et coercive atteint son minimum sur tout fermé non vide, exercice 2 (3) ; une fonction strictement convexe admet au plus un minimiseur sur un convexe, question (3)."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/11",
+              "sha256": "c55ab37c666d82c3395e6299984ac653f08b605b25c5cddc8917294ba167c21c"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/20",
+              "sha256": "d3ad2342d3524a33cb423ed46e80a5123a031a5b0724ec2cbb2f85b3e7df8bb0"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/17",
+          "sha256": "a3dafaef556c732d7907ad7fec19874143d1c3b090d110f15c7d4cc5cdccffd2"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e2:q3",
+        "td4:e3:q3"
+      ]
+    },
+    {
+      "id": "td4:e6:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2) : si $A\\succeq0$, les minimiseurs de $f$ sont exactement les solutions de $Ax^*=-b$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/42",
+              "sha256": "8804f06e72261f6871eab9d70d5f67c028cde4734f15adb1e9c17537d92e40b2"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/40",
+          "sha256": "e0fd66e5b45e5c1f2b4a1758767a06313868eb8b3ef8ab7f3e4e4263b307aadc"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e6:q2"
+      ]
+    },
+    {
+      "id": "td4:e6:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Identité disponible de (2) : si $Ax^*=-b$, alors $f(x^*+h)-f(x^*)=h^TAh$ pour tout $h\\in\\mathbb R^n$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/48/children/2",
+              "sha256": "fdff0a4aeb2a466ea2a2c3c1ae7fb00ba8cf03a321817853ed2aa2e826520454"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/40",
+          "sha256": "e0fd66e5b45e5c1f2b4a1758767a06313868eb8b3ef8ab7f3e4e4263b307aadc"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e6:q2"
+      ]
+    },
+    {
+      "id": "td4:e7:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : $x^*$ minimise $f$ si et seulement si $A^TAx^*=A^Ty$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/51",
+              "sha256": "31ff8c600ef17769e93871cf23045660ba331ca1960a42565e6cb8ca7f0724d4"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/50",
+          "sha256": "407d16e2f3053c648af68d7126518fcd46d07c7dcc2f62862a8d4f9ddb7c46bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e7:q1"
+      ]
+    },
+    {
+      "id": "td4:e7:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultats disponibles de (1) et (2) : les minimiseurs sont les solutions de $A^TAx=A^Ty$ ; il en existe au moins un, et $\\ker(A^TA)=\\ker A$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/51",
+              "sha256": "31ff8c600ef17769e93871cf23045660ba331ca1960a42565e6cb8ca7f0724d4"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/52",
+              "sha256": "be5d65558c4614742a1fb4a75f295f7e49e39174a17b29b3ccfc74a16a4a6e55"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/55/children/5",
+              "sha256": "305304fea2b2acc0626a1f382023d69141cc9db2adb7dee1ae83d930bd72c141"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/50",
+          "sha256": "407d16e2f3053c648af68d7126518fcd46d07c7dcc2f62862a8d4f9ddb7c46bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e7:q1",
+        "td4:e7:q2"
+      ]
+    },
+    {
+      "id": "td4:e7:q4",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 6 : une quadratique de Hessienne définie positive admet un unique minimiseur, caractérisé par l’annulation de son gradient."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/41",
+              "sha256": "62b62a1445445cb07c8d663f08908a173dcd52fce592f55cbf970f25f53095c3"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/44",
+              "sha256": "6154d3714886bc6a4da75757a557968cfce8e4e122bcf065e24196a35e416390"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/50",
+          "sha256": "407d16e2f3053c648af68d7126518fcd46d07c7dcc2f62862a8d4f9ddb7c46bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e6:q1",
+        "td4:e6:q4"
+      ]
+    },
+    {
+      "id": "td4:e8:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : tout minimiseur local sur $C$ est stationnaire."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/61",
+              "sha256": "f3537c8407b958baac0a5cb5040a2b88af417922ec5ddcc1d7ee3a037c6365fb"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/59",
+          "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/60",
+          "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e8:q1"
+      ]
+    },
+    {
+      "id": "td4:e9",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Définition de la stationnarité : pour une fonction différentiable $f$ et un convexe $C$, un point $x^*\\in C$ est stationnaire sur $C$ si $\\langle\\nabla f(x^*),x-x^*\\rangle\\geq0$ pour tout $x\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/59",
+              "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/60",
+              "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": []
+    },
+    {
+      "id": "td4:e10",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 8 (3) : sur un sous-espace affine $C=x_0+V$, un point admissible $x^*$ est stationnaire si et seulement si $\\nabla f(x^*)\\in V^\\perp$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/64/children/8",
+              "sha256": "dbecd53975d43f606dc20832474ec50d7e131532d2ac22604e1118291a13eebf"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/64/children/9",
+              "sha256": "941fe40084e6ab67698fc9e5cf465c5eedb33898dc8d979135a9c46555117378"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Définition de la stationnarité : pour une fonction différentiable $f$ et un convexe $C$, un point $x^*\\in C$ est stationnaire sur $C$ si $\\langle\\nabla f(x^*),x-x^*\\rangle\\geq0$ pour tout $x\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/59",
+              "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/60",
+              "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [],
+      "depends_on_questions": [
+        "td4:e8:q3"
+      ]
+    },
+    {
+      "id": "td4:e11:q1",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 8 (2) : pour une fonction convexe différentiable et un convexe fermé non vide $C$, un point $p\\in C$ minimise la fonction si et seulement si $\\langle\\nabla f(p),y-p\\rangle\\geq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/59",
+              "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/60",
+              "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/62",
+              "sha256": "58e0ac212779310f24db1557ea777ae0b03767155a4188f87538395624e04d96"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/78",
+          "sha256": "6d465e3f062633e617892928b3912742e54bfa2266d88b5de2dcf9570018ba0f"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e8:q2"
+      ]
+    },
+    {
+      "id": "td4:e11:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : $x^*\\in\\Delta_n$ minimise une fonction convexe $C^1$ si et seulement s’il existe $\\lambda\\in\\mathbb R$ tel que $\\partial_i f(x^*)=\\lambda$ lorsque $x_i^*>0$, et $\\partial_i f(x^*)\\geq\\lambda$ lorsque $x_i^*=0$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/79",
+              "sha256": "4dd09ebba9e2389e457f769ba9096351a5ec83553518666a2fd3dee34625640a"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/80",
+              "sha256": "f33199e7f7c5a53ecfb2dcfa3021d63d52c57af7a85b3b5a15a5c7f0e446bc4e"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/78",
+          "sha256": "6d465e3f062633e617892928b3912742e54bfa2266d88b5de2dcf9570018ba0f"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e11:q1"
+      ]
+    },
+    {
+      "id": "td4:e12:q1",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultats disponibles : une fonction continue et coercive atteint son minimum sur tout fermé non vide, exercice 2 (3) ; la stricte convexité assure au plus un minimiseur sur un convexe, exercice 3 (3)."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/11",
+              "sha256": "c55ab37c666d82c3395e6299984ac653f08b605b25c5cddc8917294ba167c21c"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/20",
+              "sha256": "d3ad2342d3524a33cb423ed46e80a5123a031a5b0724ec2cbb2f85b3e7df8bb0"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e2:q3",
+        "td4:e3:q3"
+      ]
+    },
+    {
+      "id": "td4:e12:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 8 (2) : pour une fonction convexe différentiable et un convexe fermé non vide $C$, un point $p\\in C$ minimise la fonction si et seulement si $\\langle\\nabla f(p),y-p\\rangle\\geq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/59",
+              "sha256": "5c6cfed342a943ead09aee9f348977c71d17a7b359602d388e649b6ce6478849"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/60",
+              "sha256": "88b8172c485c491e1fbe50aa6ad452816bf93c9e2bd254e93ddd92f0e6e88570"
+            },
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/62",
+              "sha256": "58e0ac212779310f24db1557ea777ae0b03767155a4188f87538395624e04d96"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e8:q2"
+      ]
+    },
+    {
+      "id": "td4:e12:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ]
+    },
+    {
+      "id": "td4:e12:q4:a",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ]
+    },
+    {
+      "id": "td4:e12:q4:b",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ]
+    },
+    {
+      "id": "td4:e12:q4:c",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2), pour $C$ convexe fermé non vide : $p=p_C(x)$ si et seulement si $p\\in C$ et $\\langle x-p,y-p\\rangle\\leq0$ pour tout $y\\in C$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/86",
+              "sha256": "92d22af6a15502d02e7b67ae37669e85604e168b571019097639c7fe3d2a431d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/84",
+          "sha256": "4200528ea5ba2ad3097e3097107a32ede8b68ad6afeb7812654597f2fcb830bd"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/88",
+          "sha256": "c9c775870c091b10dd02b59874bccbe5c974e49fd62462b347d81dde392b3a5a",
+          "source_slice": [
+            0,
+            33
+          ]
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e12:q2"
+      ]
+    },
+    {
+      "id": "td4:e13:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On considère $\\bar x\\in\\operatorname{dom}h$."
+          },
+          "reason": "L’appartenance au domaine rend les différences de valeurs bien définies, comme le précise la correction originale.",
+          "source_refs": [
+            {
+              "path": "content/td4.json",
+              "pointer": "/blocks/98/children/6",
+              "sha256": "b92bf27d960e7827cc5c93c5c084f4f1f70fe3af53859654d13f0fb4fb1f91a3"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/91",
+          "sha256": "58408add5a4011a511e3c8a47717c37b43943de66c2b54e109351ed8d3db07f2"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/92",
+          "sha256": "a16c8f950eadcf5b96cdba0f95aad0c1a33ca094440ac8a78e8a10808267bf01"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/93",
+          "sha256": "617760ff928e5e04da1f277de5dd561e9bdb407b43ff713e68bf011921870845"
+        },
+        {
+          "path": "content/td4.json",
+          "pointer": "/blocks/95",
+          "sha256": "70151da04ff682cb5daf347f47bbdb82be05f44dda8403ed9e2cd664db5ee295"
+        }
+      ],
+      "depends_on_questions": [
+        "td4:e13:q1"
+      ]
+    },
+    {
+      "id": "td5:e2:q2:a",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/19",
+          "sha256": "d5cc7df9e27c1315274d5e27af8102211c978305c70349a970aabb6b2d57febb"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1"
+      ]
+    },
+    {
+      "id": "td5:e2:q2:b",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/19",
+          "sha256": "d5cc7df9e27c1315274d5e27af8102211c978305c70349a970aabb6b2d57febb"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1"
+      ]
+    },
+    {
+      "id": "td5:e2:q2:c",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/19",
+          "sha256": "d5cc7df9e27c1315274d5e27af8102211c978305c70349a970aabb6b2d57febb"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q2:a",
+        "td5:e2:q1"
+      ]
+    },
+    {
+      "id": "td5:e2:q2:d",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (2)(a), tant que $\\nabla f(x_k)\\ne0$ : $t_k=\\|\\nabla f(x_k)\\|^2/\\langle A\\nabla f(x_k),\\nabla f(x_k)\\rangle$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/20",
+              "sha256": "362decebcd856e9d26e095ff4ba3f33b473632abf1ae9d632a8bb6f02c4a8c6f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/19",
+          "sha256": "d5cc7df9e27c1315274d5e27af8102211c978305c70349a970aabb6b2d57febb"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e2:q2:a"
+      ]
+    },
+    {
+      "id": "td5:e2:q3:a",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 1 : pour $A\\succ0$ de conditionnement $\\kappa$, $\\langle Av,v\\rangle\\langle A^{-1}v,v\\rangle\\leq\\frac{(\\kappa+1)^2}{4\\kappa}\\|v\\|^4$ pour tout $v\\ne0$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/4",
+              "sha256": "be9a1c48820ef05c842cecd8c5bb9c004177a8cb33b815b9f4429ed0d6c633d4"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/6",
+              "sha256": "61a9d4d96c4ac48c9acc8ba4d1fc59fda5df4d5691714ad4187f3ec89d1b58d0"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/26",
+              "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+          },
+          "reason": "Convention d’arrêt nécessaire pour formuler une borne à tous les indices, explicitée dans la correction originale.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/31/children/5",
+              "sha256": "e7445e534e20c0be72f9f78812f89dc6a59b56ca093572d0cd948c51e507170f"
+            }
+          ],
+          "kind": "iteration-convention",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "L’identité de (2)(d) rappelée ci-dessous s’utilise avant l’arrêt, lorsque $\\nabla f(x_k)\\ne0$ ; après l’arrêt, les erreurs sont nulles."
+          },
+          "reason": "Conserver la condition de non-nullité du gradient lorsque le quotient de la question précédente est isolé de son chapeau original.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/19",
+              "sha256": "d5cc7df9e27c1315274d5e27af8102211c978305c70349a970aabb6b2d57febb"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/24",
+              "sha256": "8305e662289f74a54460f1e7854b36202889fd2b2f979958858d8bbf0aac9215"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/31/children/5",
+              "sha256": "e7445e534e20c0be72f9f78812f89dc6a59b56ca093572d0cd948c51e507170f"
+            }
+          ],
+          "kind": "iteration-convention",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/24",
+          "sha256": "8305e662289f74a54460f1e7854b36202889fd2b2f979958858d8bbf0aac9215"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e2:q2:d",
+        "td5:e1:q2"
+      ]
+    },
+    {
+      "id": "td5:e2:q3:b",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+          },
+          "reason": "Convention d’arrêt nécessaire pour formuler une borne à tous les indices, explicitée dans la correction originale.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/31/children/5",
+              "sha256": "e7445e534e20c0be72f9f78812f89dc6a59b56ca093572d0cd948c51e507170f"
+            }
+          ],
+          "kind": "iteration-convention",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (3)(a), dans le cadre ci-dessous : $f(x_k)-f^*\\leq(f(x_0)-f^*)\\left(\\frac{c(A)-1}{c(A)+1}\\right)^{2k}$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/26",
+              "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/27",
+              "sha256": "21b5ba25d4a201a517f1b05ac3e13da544a68d1e30e857669b3906badb0baa0f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e2:q3:a"
+      ]
+    },
+    {
+      "id": "td5:e2:q3:c",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+          },
+          "reason": "Convention d’arrêt nécessaire pour formuler une borne à tous les indices, explicitée dans la correction originale.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/31/children/5",
+              "sha256": "e7445e534e20c0be72f9f78812f89dc6a59b56ca093572d0cd948c51e507170f"
+            }
+          ],
+          "kind": "iteration-convention",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (3)(a), dans le cadre ci-dessous : $f(x_k)-f^*\\leq(f(x_0)-f^*)\\left(\\frac{c(A)-1}{c(A)+1}\\right)^{2k}$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/26",
+              "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/27",
+              "sha256": "21b5ba25d4a201a517f1b05ac3e13da544a68d1e30e857669b3906badb0baa0f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/17",
+          "sha256": "015d9070491208429ee794687a25618cd5a36933bdb5b05071570d84e7421f84"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/18",
+          "sha256": "b71cebf550e91c66bd221ae532dadf1f98a32faf2e641417bfc7e919cbd31440"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e2:q3:a"
+      ]
+    },
+    {
+      "id": "td5:e3:q1",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de l’exercice 2 (2)(a) : pour une quadratique de Hessienne $A\\succ0$, le pas optimal dans la direction $-g_k$ vaut $t_k=\\|g_k\\|^2/\\langle Ag_k,g_k\\rangle$ lorsque $g_k\\ne0$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/14",
+              "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/20",
+              "sha256": "362decebcd856e9d26e095ff4ba3f33b473632abf1ae9d632a8bb6f02c4a8c6f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/33",
+          "sha256": "4e63729be8b28b35cd174d82fc5ff4317ed04c89d346faaab19d37e787682040"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/34",
+          "sha256": "28fe825bc0f5d8a4cee87e8ea5e1a17d3d19089edc81553c271ba75d433853ca"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/35",
+          "sha256": "ca08323b57baaff9237ade4d797893d79dd1d395bb6adf33acb9cffe03cac032"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q2:a"
+      ]
+    },
+    {
+      "id": "td5:e3:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Le quotient donnant le pas optimal rappelé ci-dessous s’applique seulement si $(x_k,y_k)\\ne(0,0)$. Dès que l’origine est atteinte, on y conserve les itérés suivants sans calculer ce quotient."
+          },
+          "reason": "Préserver la condition du résultat de (1), notamment pour gamma=1, où l’itération atteint l’origine dès le premier pas.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/39/children/0",
+              "sha256": "bd56bf1caa2bdc9f189e1582a0dc86463e092c3c731eb7bd4e835d5d46b80924"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/39/children/1",
+              "sha256": "5067c50f6734e9d3b5289cafcaae57f503613c8cd7e3572cbab02dd2ffe3939c"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/39/children/2",
+              "sha256": "1086fcdf455e605a7e9a06114eaffea0668fa715734177fa0d6741cf21e78e5e"
+            }
+          ],
+          "kind": "iteration-convention",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/33",
+          "sha256": "4e63729be8b28b35cd174d82fc5ff4317ed04c89d346faaab19d37e787682040"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/34",
+          "sha256": "28fe825bc0f5d8a4cee87e8ea5e1a17d3d19089edc81553c271ba75d433853ca"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/35",
+          "sha256": "ca08323b57baaff9237ade4d797893d79dd1d395bb6adf33acb9cffe03cac032"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/39/children/1",
+          "sha256": "5067c50f6734e9d3b5289cafcaae57f503613c8cd7e3572cbab02dd2ffe3939c"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e3:q1"
+      ]
+    },
+    {
+      "id": "td5:e3:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Référence de comparaison, exercice 2 (3)(a) : pour une quadratique $h$ de Hessienne $M\\succ0$, de conditionnement $\\kappa=\\lambda_{\\max}(M)/\\lambda_{\\min}(M)$, la descente à pas optimal vérifie $h(z_k)-h^*\\leq(h(z_0)-h^*)[(\\kappa-1)/(\\kappa+1)]^{2k}$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/14",
+              "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/26",
+              "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/27",
+              "sha256": "21b5ba25d4a201a517f1b05ac3e13da544a68d1e30e857669b3906badb0baa0f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On pose $\\alpha=(\\gamma-1)/(\\gamma+1)$. Si $\\gamma=1$, l’itération reste à l’origine après le premier pas."
+          },
+          "reason": "Conserver la définition du paramètre et le cas d’arrêt de la question précédente pour interpréter la formule des itérés.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/37",
+              "sha256": "9b51602cc293f35102f9a1b34cccec73911bc93bc2191f18276c6574ed23abbb"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/39/children/10",
+              "sha256": "e5fccbb277a70fcbf4e0f54a0971b7ebecb39441a1e88d12f95d9ce6b4b1e99d"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/33",
+          "sha256": "4e63729be8b28b35cd174d82fc5ff4317ed04c89d346faaab19d37e787682040"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/34",
+          "sha256": "28fe825bc0f5d8a4cee87e8ea5e1a17d3d19089edc81553c271ba75d433853ca"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/35",
+          "sha256": "ca08323b57baaff9237ade4d797893d79dd1d395bb6adf33acb9cffe03cac032"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/39/children/9",
+          "sha256": "4eab3837628a3b8776925cb005ac6c0d0f98bce60f8c170cd24b633bc4d1a74d"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e3:q2",
+        "td5:e2:q3:a"
+      ]
+    },
+    {
+      "id": "td5:e4:q1",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/42",
+          "sha256": "291a75258e0c42fda8216682a61ffc9bde8c304b5f9ccad1abda624e7c8ac711"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85",
+          "source_slice": [
+            13,
+            209
+          ]
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1"
+      ]
+    },
+    {
+      "id": "td5:e4:q2",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : en posant $e_k=x_k-x^*$, on a $e_{k+1}=(I-tA)e_k$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/43",
+              "sha256": "d3d58dd1ca1d949c746c3cdbd356b71e4e099560b2af8103f7715b4d641c01c4"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/42",
+          "sha256": "291a75258e0c42fda8216682a61ffc9bde8c304b5f9ccad1abda624e7c8ac711"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85",
+          "source_slice": [
+            13,
+            209
+          ]
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e4:q1"
+      ]
+    },
+    {
+      "id": "td5:e4:q3",
+      "front_context_additions": [
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Résultat disponible de (1) : en posant $e_k=x_k-x^*$, on a $e_{k+1}=(I-tA)e_k$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/43",
+              "sha256": "d3d58dd1ca1d949c746c3cdbd356b71e4e099560b2af8103f7715b4d641c01c4"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "Référence de comparaison, exercice 2 (3)(a) : pour une quadratique $h$ de Hessienne $M\\succ0$, de conditionnement $\\kappa=\\lambda_{\\max}(M)/\\lambda_{\\min}(M)$, la descente à pas optimal vérifie $h(z_k)-h^*\\leq(h(z_0)-h^*)[(\\kappa-1)/(\\kappa+1)]^{2k}$."
+          },
+          "reason": "Résultat antérieur nécessaire à la correction, rendu disponible sans donner la conclusion de la question active.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/14",
+              "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/26",
+              "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/27",
+              "sha256": "21b5ba25d4a201a517f1b05ac3e13da544a68d1e30e857669b3906badb0baa0f"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        },
+        {
+          "block": {
+            "type": "paragraph",
+            "source": "On note $x^*$ l’unique minimiseur de $f$ et $f^*=f(x^*)$."
+          },
+          "reason": "Résultat et notation établis à la question (1), nécessaires aux questions suivantes.",
+          "source_refs": [
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/15",
+              "sha256": "a2d44f80274e35497f8a33c405b15612c1d90db3490ebee4a275bdb127fbad59"
+            },
+            {
+              "path": "content/td5.json",
+              "pointer": "/blocks/16",
+              "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+            }
+          ],
+          "kind": "prior-result",
+          "provenance": "DERIVED"
+        }
+      ],
+      "back_context_additions": [],
+      "context_spans": [
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/12",
+          "sha256": "56500ae54bc7c0ca6ae1fd28ca4d7d1301d6a39e3b92d3fb540fa9ceb930f3e8"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/13",
+          "sha256": "f02d0dc0fa73bd2c33d6ec8eb3be6b049aab12d52906dfff304604128a23f35b"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/14",
+          "sha256": "54ac25f2893a596374857e525914e34ff79669737c17e0ff39fd1ba8798df5e7"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/42",
+          "sha256": "291a75258e0c42fda8216682a61ffc9bde8c304b5f9ccad1abda624e7c8ac711"
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/26",
+          "sha256": "b01d6b2f721e9e1df9c6793266df808fb3c3c5019ba599201f8e56c027381e85",
+          "source_slice": [
+            13,
+            209
+          ]
+        },
+        {
+          "path": "content/td5.json",
+          "pointer": "/blocks/16",
+          "sha256": "c82fe2af744787ac06b555fc92dc22103b00046482bae5b119d502eb75af3366"
+        }
+      ],
+      "depends_on_questions": [
+        "td5:e2:q1",
+        "td5:e4:q2",
+        "td5:e4:q1",
+        "td5:e2:q3:a"
+      ]
+    }
+  ]
+}

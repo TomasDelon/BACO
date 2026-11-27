@@ -1,0 +1,254 @@
+[240] cours-d44 definition Minimum et maximum globaux
+Soient $f:S\to\mathbb R$ et $x^*\in S$.
+\begin{aligned}x^*\text{ minimum global}&\iff\forall x\in S,\quad f(x)\geq f(x^*),\\x^*\text{ minimum global strict}&\iff\forall x\in S\setminus\{x^*\},\quad f(x)>f(x^*).\end{aligned}
+Les maxima se définissent en inversant les inégalités; ils sont les minima de $-f$.
+
+[241] cours-d45 definition Valeur optimale et minimiseurs
+Soient $f:S\to\mathbb R$ et $m=\inf_{x\in S}f(x)$.
+\operatorname*{argmin}_{x\in S}f(x)=\{x\in S:f(x)=m\}.
+Cet ensemble peut être vide. On écrit $\min_S f$ lorsque l’infimum est atteint. La valeur minimale est un nombre; un minimiseur est un point. On définit de même $\operatorname*{argmax}_S f$.
+
+[242] cours-d46 definition Extrema locaux
+Soient $f:S\to\mathbb R$ et $x^*\in S$.
+x^*\text{ minimum local}\iff\exists r>0,\ \forall x\in S\cap B(x^*,r),\quad f(x)\geq f(x^*).
+Le minimum local est strict lorsque l’inégalité est stricte pour $x\ne x^*$. Les maxima locaux s’obtiennent en remplaçant $f$ par $-f$. Un extremum local est un minimum local ou un maximum local.
+
+[243] cours-p24 theorem Règle de Fermat en dimension un
+Soit $f:(a,b)\to\mathbb R$ dérivable en $x^*\in(a,b)$.
+x^*\text{ extremum local}\Longrightarrow f^{\prime}(x^*)=0.
+
+[244] cours-proof-fermat-one proof 
+Pour un minimum local, les quotients $(f(x^*+h)-f(x^*))/h$ sont positifs ou nuls pour $h>0$, et négatifs ou nuls pour $h<0$. Leur limite commune est donc $0$. Appliquer ce raisonnement à $-f$ pour un maximum.
+
+[245] cours-t43 theorem Condition nécessaire du premier ordre
+Soient $f:S\to\mathbb R$ et $x^*\in\operatorname{int}S$. Si $x^*$ est un extremum local et si toutes les dérivées partielles de $f$ existent en $x^*$, alors
+\nabla f(x^*)=0.
+
+[246] cours-proof-fermat-many proof 
+Pour chaque $i$, la restriction $t\mapsto f(x^*+te_i)$ est définie autour de $0$, dérivable en $0$, et y possède un extremum local. Fermat donne $\partial_i f(x^*)=0$.
+
+[247] cours-d47 definition Point critique
+Soit $f$ différentiable au voisinage de $x^*\in\operatorname{int}S$.
+x^*\text{ point critique ou stationnaire}\iff\nabla f(x^*)=0.
+
+[248] cours-warning-stationary warning 
+Un point critique peut ne pas être un extremum : $x^3$ en $0$, ou $x^2-y^2$ en $(0,0)$. Au bord d’une contrainte, un minimum peut avoir un gradient non nul : $f(x)=x$ sur $[0,1]$ minimise en $0$, mais $f^{\prime}(0)=1$.
+
+[249] cours-t44 theorem Conditions nécessaires du second ordre
+Soient $U\subset\mathbb R^n$ ouvert, $f\in C^2(U)$ et $x^*\in U$.
+\begin{aligned}x^*\text{ minimum local}&\Longrightarrow\nabla f(x^*)=0,\quad\nabla^2f(x^*)\succeq0,\\x^*\text{ maximum local}&\Longrightarrow\nabla f(x^*)=0,\quad\nabla^2f(x^*)\preceq0.\end{aligned}
+
+[250] cours-proof-necessary-second proof 
+Le gradient est nul par Fermat. Pour une direction $d$, Taylor donne
+0\leq f(x^*+td)-f(x^*)=\tfrac12t^2d^T\nabla^2f(x^*)d+o(t^2).
+Diviser par $t^2/2$ et faire tendre $t$ vers $0$. Le cas du maximum se traite avec $-f$.
+
+[251] cours-t45 theorem Conditions suffisantes du second ordre
+Soient $U$ ouvert, $f\in C^2(U)$ et $x^*\in U$ avec $\nabla f(x^*)=0$.
+\begin{aligned}\nabla^2f(x^*)\succ0&\Longrightarrow x^*\text{ minimum local strict},\\\nabla^2f(x^*)\prec0&\Longrightarrow x^*\text{ maximum local strict}.\end{aligned}
+
+[252] cours-proof-sufficient-second proof 
+Si $\lambda=\lambda_{\min}(\nabla^2f(x^*))>0$, Taylor donne
+f(x^*+h)-f(x^*)\geq\tfrac\lambda2\|h\|^2+o(\|h\|^2)\geq\tfrac\lambda4\|h\|^2>0
+pour $h\ne0$ assez petit. Pour le maximum, remplacer $f$ par $-f$.
+
+[253] cours-t46 theorem Optimalité globale par une hessienne positive
+Soit $f\in C^2(\mathbb R^n)$ telle que $\nabla^2f(x)\succeq0$ pour tout $x$.
+\nabla f(x^*)=0\Longrightarrow x^*\in\operatorname*{argmin}_{\mathbb R^n}f.
+La hessienne est positive en tout point, pas seulement en $x^*$. Cela équivaut à la convexité de $f$.
+
+[254] cours-d48 definition Point selle
+Soient $f\in C^1(U)$, $U$ ouvert, et $x^*\in U$ critique. Le point $x^*$ est un point selle lorsqu’il n’est ni minimum local ni maximum local.
+
+[255] cours-t47 theorem Hessienne indéfinie et point selle
+Soient $f\in C^2(U)$, $U$ ouvert, et $\nabla f(x^*)=0$.
+\nabla^2f(x^*)\text{ indéfinie}\Longrightarrow x^*\text{ point selle}.
+
+[256] cours-proof-saddle proof 
+Choisir des directions $d_+,d_-$ donnant des formes quadratiques strictement positive et strictement négative. Taylor montre que, pour $t\ne0$ petit, $f(x^*+td_+)>f(x^*)$ et $f(x^*+td_-)<f(x^*)$. Aucun extremum local n’est possible.
+
+[257] cours-warning-singular-hessian warning 
+Une hessienne semi-définie singulière ne permet pas de conclure en général. Les fonctions $x^4$, $0$ et $x^3$ ont toutes dérivée et dérivée seconde nulles en $0$, avec trois comportements différents.
+
+[258] cours-example-critical-example example 
+Pour $f(x,y)=(x^2+y^2-1)^2+(y^2-1)^2$, les points critiques sont $(0,0)$, $(\pm1,0)$ et $(0,\pm1)$. Leurs hessiennes sont respectivement $\operatorname{diag}(-4,-8)$, $\operatorname{diag}(8,-4)$ et $\operatorname{diag}(0,16)$. Les deux derniers points $(0,\pm1)$ sont des minima globaux car $f\geq0$ et y vaut $0$; cette conclusion ne vient pas du seul signe de leur hessienne.
+
+[260] cours-d49 definition Coercivité
+Soit $f:\mathbb R^n\to\mathbb R\cup\{+\infty\}$.
+f\text{ coercive}\iff\lim_{\|x\|\to\infty}f(x)=+\infty.
+\forall M\in\mathbb R,\ \exists R>0,\quad\|x\|>R\Longrightarrow f(x)>M.
+
+[261] cours-example-coercivity example 
+Les fonctions $\|x\|$ et $\|x-a\|^2$ sont coercives. Si $A\succ0$,
+\tfrac12x^TAx-b^Tx\geq\tfrac12\lambda_{\min}(A)\|x\|^2-\|b\|\|x\|\longrightarrow+\infty.
+En revanche, $e^x$ sur $\mathbb R$ et $(x,y)\mapsto x^2$ sur $\mathbb R^2$ ne sont pas coercives.
+
+[262] cours-t48 theorem Minimum d’une fonction continue et coercive
+Soient $f:\mathbb R^n\to\mathbb R$ continue et coercive, et $S\subset\mathbb R^n$ fermé non vide. Alors $f$ atteint un minimum global sur $S$.
+
+[263] cours-proof-coercive-existence proof 
+Fixons $x_0\in S$. La coercivité fournit $R$ tel que $f(x)>f(x_0)$ pour $\|x\|>R$. Le minimum sur $S$ se ramène donc au compact non vide $S\cap B(0,R)$, où Weierstrass s’applique.
+
+[264] cours-t49 theorem Minimum d’une fonction propre, sci et coercive
+Soit $f:\mathbb R^n\to\mathbb R\cup\{+\infty\}$ propre, sci et coercive. Alors
+\exists x^*\in\operatorname{dom}f,\quad f(x^*)=\min_{x\in\mathbb R^n}f(x)\in\mathbb R.
+
+[265] cours-proof-lsc-existence proof 
+Une suite minimisante peut être choisie dans un sous-niveau fini de $f$. La coercivité la rend bornée; une sous-suite converge vers $x^*$. La semi-continuité inférieure donne
+f(x^*)\leq\liminf_j f(x^{k_j})=\inf f\leq f(x^*).
+L’égalité s’ensuit. Comme $f$ est propre, cette valeur n’est pas $-\infty$; elle est finie puisque le domaine est non vide.
+
+[267] cours-d50 definition Problème convexe
+Le problème $\min_{x\in C}f(x)$ est convexe lorsque $C\subset\mathbb R^n$ est convexe et $f:C\to\mathbb R$ est convexe.
+
+[268] cours-example-constraints example 
+Les contraintes $Ax=b$ et $h_i(x)\leq0$ avec $h_i$ convexes définissent un ensemble admissible convexe. Une égalité portant sur une fonction convexe ne suffit pas : $\|x\|^2=1$ décrit une sphère non convexe.
+
+[269] cours-t50 theorem Un minimum local convexe est global
+Soient $C$ convexe, $f:C\to\mathbb R$ convexe et $x^*\in C$.
+x^*\text{ minimum local sur }C\Longrightarrow x^*\text{ minimum global sur }C.
+
+[270] cours-proof-local-global proof 
+Si $f(y)<f(x^*)$ pour un $y\in C$, alors, pour tout $0<t<1$,
+f((1-t)x^*+ty)\leq(1-t)f(x^*)+tf(y)<f(x^*).
+Ces points appartiennent à $C$ et se rapprochent de $x^*$ lorsque $t\downarrow0$, ce qui contredit la minimalité locale.
+
+[271] cours-t51 theorem Ensemble des minimiseurs et unicité
+Soient $C$ convexe et $f:C\to\mathbb R$ convexe. Alors $S=\operatorname*{argmin}_C f$ est convexe. Si $f$ est strictement convexe,
+\#S\leq1.
+
+[272] cours-proof-uniqueness proof 
+Deux minimiseurs de valeur $m$ ont des combinaisons convexes de valeur au plus $m$, donc exactement $m$. S’ils étaient distincts et $f$ strictement convexe, leur milieu aurait une valeur strictement inférieure à $m$, contradiction.
+
+[273] cours-warning-uniqueness-existence warning 
+La stricte convexité assure au plus un minimiseur; elle n’en assure pas l’existence. La fonction $e^x$ est strictement convexe sur $\mathbb R$ et n’a pas de minimiseur.
+
+[274] cours-c8 theorem Existence et unicité sous convexité forte
+Soient $f\in C^1(\mathbb R^n)$ $\mu$-fortement convexe avec $\mu>0$, et $C\subset\mathbb R^n$ convexe fermé non vide. Alors $\min_C f$ possède une unique solution.
+
+[275] cours-proof-strong-existence proof 
+La minoration quadratique
+f(x)\geq f(0)-\|\nabla f(0)\|\|x\|+\tfrac\mu2\|x\|^2
+donne la coercivité. La continuité et la fermeture donnent l’existence; la stricte convexité donne l’unicité.
+
+[276] cours-example-least-squares example 
+Pour $A\succ0$, minimiser $\tfrac12x^TAx-b^Tx$ sur $\mathbb R^n$ revient à résoudre $Ax=b$, donc $x^*=A^{-1}b$. Pour $M\in\mathbb R^{m\times n}$, les minimiseurs de $\tfrac12\|Mx-y\|^2$ vérifient
+M^TMx=M^Ty.
+Ils existent, car il s’agit de projeter $y$ sur le sous-espace fermé $\operatorname{Im}M$. Si $\operatorname{rang}M=n$, le minimiseur est unique : $(M^TM)^{-1}M^Ty$.
+
+[277] cours-d51 definition Stationnarité avec contrainte convexe
+Soient $C\subset\mathbb R^n$ convexe fermé non vide et $f$ de classe $C^1$ sur un ouvert contenant $C$.
+x^*\in C\text{ stationnaire}\iff\forall y\in C,\quad\langle\nabla f(x^*),y-x^*\rangle\geq0.
+Aucune direction vers un autre point admissible ne fait décroître $f$ au premier ordre. Si $x^*\in\operatorname{int}C$, cette condition équivaut à $\nabla f(x^*)=0$.
+
+[278] cours-t52 theorem Optimalité sur un convexe
+Soient $C\subset\mathbb R^n$ convexe fermé non vide, $f\in C^1(U)$ sur un ouvert $U\supset C$, et $x^*\in C$. Un minimum local est stationnaire. Si $f$ est convexe sur $C$,
+x^*\in\operatorname*{argmin}_C f\iff\forall y\in C,\quad\langle\nabla f(x^*),y-x^*\rangle\geq0.
+
+[279] cours-proof-stationarity proof 
+Pour un minimum local, $x^*+t(y-x^*)\in C$ et le quotient $[f(x^*+t(y-x^*))-f(x^*)]/t$ est positif ou nul pour $t>0$ petit. Passer à la limite donne la stationnarité. Si $f$ est convexe, l’inégalité du premier ordre le long du segment donne $f(y)\geq f(x^*)+\langle\nabla f(x^*),y-x^*\rangle\geq f(x^*)$.
+
+[280] cours-example-boundary-optimum example 
+Pour $f(x)=(x-2)^2$ sur $[0,1]$, le minimum est $x^*=1$, bien que $f^{\prime}(1)=-2\ne0$ : $-2(y-1)\geq0$ pour tout $y\in[0,1]$. Pour $\tfrac12\|x-a\|^2$ sur $\mathbb R_+^n$, la solution est $x_i^*=\max(a_i,0)$.
+
+[282] cours-d52 definition Gradient lipschitzien et fonction L-régulière
+Soient $f\in C^1(\mathbb R^n)$ et $L>0$.
+f\text{ $L$-régulière}\iff\forall x,y\in\mathbb R^n,\quad\|\nabla f(x)-\nabla f(y)\|\leq L\|x-y\|.
+Pour $f\in C^2(\mathbb R^n)$, la condition $\|\nabla^2f(x)\|_2\leq L$ pour tout $x$ suffit.
+
+[283] cours-example-smooth-classes example 
+On note $C_L^{1,1}(\mathbb R^n)$ la classe des fonctions $L$-régulières, $F_L^{1,1}$ celles qui sont aussi convexes et $S_{\mu,L}^{1,1}$ celles qui sont $\mu$-fortement convexes. Pour $f(x)=\tfrac12x^TAx-b^Tx$ avec $A\succ0$, on peut prendre $\mu=\lambda_{\min}(A)$ et $L=\lambda_{\max}(A)$.
+
+[284] cours-l3 theorem Lemme de descente
+Soit $f:\mathbb R^n\to\mathbb R$ $L$-régulière.
+f(y)\leq f(x)+\langle\nabla f(x),y-x\rangle+\tfrac L2\|y-x\|^2\quad\forall x,y.
+
+[285] cours-proof-descent proof 
+Posons $h=y-x$. Taylor et Cauchy–Schwarz donnent
+\begin{aligned}f(y)-f(x)-\langle\nabla f(x),h\rangle&=\int_0^1\langle\nabla f(x+th)-\nabla f(x),h\rangle\,dt\\&\leq\int_0^1 Lt\|h\|^2\,dt=\tfrac L2\|h\|^2.\end{aligned}
+
+[286] cours-example-condition-number example 
+Si $f$ est à la fois $\mu$-fortement convexe et $L$-régulière, $0<\mu\leq L$ et son conditionnement est $\kappa=L/\mu$. En chaque point, $f$ est encadrée par une minoration quadratique de courbure $\mu$ et une majoration quadratique de courbure $L$.
+
+[287] cours-t53 theorem Erreur en valeur, erreur en position et gradient
+Soit $f\in C^1(\mathbb R^n)$ $\mu$-fortement convexe et $L$-régulière. Soient $x^*$ son unique minimiseur sur $\mathbb R^n$ et $f^*=f(x^*)$. Pour tout $x\in\mathbb R^n$,
+\frac\mu2\|x-x^*\|^2\leq f(x)-f^*\leq\frac L2\|x-x^*\|^2,
+\frac1{2L}\|\nabla f(x)\|^2\leq f(x)-f^*\leq\frac1{2\mu}\|\nabla f(x)\|^2,
+\|x-x^*\|\leq\frac1\mu\|\nabla f(x)\|.
+
+[288] cours-proof-quantitative proof 
+Les bornes en position s’obtiennent par les minorations et majorations quadratiques en $x^*$, où $\nabla f(x^*)=0$. Pour la borne supérieure en gradient, minimiser la minoration quadratique en $y$ :
+f(y)\geq f(x)+\langle\nabla f(x),y-x\rangle+\tfrac\mu2\|y-x\|^2\geq f(x)-\tfrac1{2\mu}\|\nabla f(x)\|^2.
+Puis prendre $y=x^*$. Pour la borne inférieure, le lemme de descente en $y=x-\nabla f(x)/L$ donne $f^*\leq f(y)\leq f(x)-\|\nabla f(x)\|^2/(2L)$. Enfin, la forte monotonie du gradient et Cauchy–Schwarz donnent
+\mu\|x-x^*\|^2\leq\langle\nabla f(x),x-x^*\rangle\leq\|\nabla f(x)\|\|x-x^*\|.
+Diviser si $x\ne x^*$; le cas $x=x^*$ est immédiat.
+
+[289] cours-example-stopping example 
+Sous les mêmes hypothèses, un critère $\|\nabla f(x)\|\leq\varepsilon$ garantit
+f(x)-f^*\leq\frac{\varepsilon^2}{2\mu},\qquad\|x-x^*\|\leq\frac\varepsilon\mu.
+Ces garanties portent sur le problème sans contraintes. Au bord d’un ensemble admissible, un minimiseur peut avoir un gradient non nul.
+
+[291] cours-p25 theorem La face des solutions optimales
+Soient $C\subset\mathbb R^n$ convexe compact non vide, $c\in\mathbb R^n$ et $S=\operatorname*{argmin}_{x\in C}\langle c,x\rangle$. Alors $S$ est convexe compact non vide et
+\operatorname{ext}(S)=\operatorname{ext}(C)\cap S,\qquad S=\operatorname{Conv}(\operatorname{ext}(C)\cap S).
+
+[292] cours-proof-optimal-face proof 
+L’ensemble $S$ est l’intersection de $C$ avec l’hyperplan de valeur optimale. Si un point de $S$ est le milieu de $y,z\in C$, la moyenne de leurs valeurs vaut la valeur minimale; leurs deux valeurs sont donc minimales, et $y,z\in S$. Les points extrémaux de $S$ sont ainsi exactement les points extrémaux optimaux de $C$. Appliquer Minkowski à $S$.
+
+[293] cours-example-optimal-face example 
+Sur $[0,1]^2$, minimiser $x_1+x_2$ donne le sommet unique $(0,0)$. Minimiser $x_1$ donne toute l’arête $\{0\}\times[0,1]$, enveloppe convexe de ses deux sommets.
+
+[296] cours-t54 theorem Existence et unicité de la projection
+Pour tout $x\in\mathbb R^n$, le problème
+\min_{y\in C}\|y-x\|^2
+possède une unique solution.
+
+[297] cours-proof-projection-existence proof 
+La fonction $y\mapsto\|y-x\|^2$ est continue et coercive, donc le minimum existe sur le fermé non vide $C$. Sa stricte convexité et la convexité de $C$ donnent l’unicité.
+
+[298] cours-d53 definition Projecteur orthogonal
+Le projecteur sur $C$ est l’application $P_C:\mathbb R^n\to C$ définie par
+P_C(x)=\operatorname*{argmin}_{y\in C}\|y-x\|^2.
+Ici, on identifie l’ensemble singleton des minimiseurs à son unique élément. On a $d_C(x)=\|x-P_C(x)\|$ et $P_C(x)=x\iff x\in C$.
+
+[299] cours-t55 theorem Caractérisation de la projection
+Soient $x\in\mathbb R^n$ et $z\in C$.
+z=P_C(x)\iff\forall y\in C,\quad\langle x-z,y-z\rangle\leq0.
+
+[300] cours-proof-projection-characterization proof 
+Appliquer la condition d’optimalité convexe à $\varphi(y)=\|y-x\|^2$, de gradient $\nabla\varphi(z)=2(z-x)$. On obtient $\langle z-x,y-z\rangle\geq0$, soit l’inégalité annoncée.
+
+[302] cours-warning-projection-hypotheses warning 
+Sans fermeture, la projection peut ne pas exister : projeter $-1$ sur $(0,1]$. Sans convexité, elle peut ne pas être unique : projeter $0$ sur $\{-1,1\}$.
+
+[303] cours-example-projection-formulas example 
+Pour un pavé $C=\prod_i[a_i,b_i]$,
+(P_C(x))_i=\min\{\max\{x_i,a_i\},b_i\}.
+Pour une boule $B(c,r)$,
+P_{B(c,r)}(x)=\begin{cases}x&\|x-c\|\leq r,\\c+r\dfrac{x-c}{\|x-c\|}&\|x-c\|>r.\end{cases}
+Pour $u\ne0$, $H=\{y:u^Ty=\beta\}$ et $H_-=\{y:u^Ty\leq\beta\}$,
+P_H(x)=x-\frac{u^Tx-\beta}{\|u\|^2}u,\qquad P_{H_-}(x)=x-\frac{\max\{u^Tx-\beta,0\}}{\|u\|^2}u.
+
+[304] cours-t56 theorem Cocoercivité et non-expansivité
+Pour tous $x,y\in\mathbb R^n$,
+\|P_C(x)-P_C(y)\|^2\leq\langle P_C(x)-P_C(y),x-y\rangle.
+En particulier, $P_C$ est monotone et $1$-lipschitzien :
+\langle P_C(x)-P_C(y),x-y\rangle\geq0,\qquad\|P_C(x)-P_C(y)\|\leq\|x-y\|.
+
+[305] cours-proof-nonexpansive proof 
+Posons $p=P_C(x)$ et $q=P_C(y)$. La caractérisation de la projection donne
+\langle x-p,q-p\rangle\leq0,\qquad\langle y-q,p-q\rangle\leq0.
+Sommer puis réorganiser donne $\|p-q\|^2\leq\langle p-q,x-y\rangle$. Cauchy–Schwarz donne la non-expansivité après division par $\|p-q\|$ si $p\ne q$; sinon elle est immédiate.
+
+[307] cours-p26 theorem Stationnarité comme équation de point fixe
+Soient $C\subset\mathbb R^n$ convexe fermé non vide, $f\in C^1(U)$ sur un ouvert $U\supset C$, $\tau>0$ et $x^*\in C$.
+x^*\text{ stationnaire sur }C\iff x^*=P_C\bigl(x^*-\tau\nabla f(x^*)\bigr).
+Si $f$ est convexe sur $C$, ces points fixes sont exactement les minimiseurs de $f$ sur $C$.
+
+[308] cours-proof-fixed-point proof 
+La caractérisation de la projection transforme le point fixe en $\langle-\tau\nabla f(x^*),y-x^*\rangle\leq0$ pour tout $y\in C$. Diviser par $\tau>0$ donne exactement la stationnarité.
+
+[309] cours-projected-gradient algorithm Itération du gradient projeté
+Données : un convexe fermé non vide $C$, une fonction $f\in C^1(U)$ sur $U\supset C$, un point initial $x^0\in C$ et un pas $\tau>0$. Répéter
+\begin{aligned}z^k&=x^k-\tau\nabla f(x^k)&&\text{pas de gradient},\\x^{k+1}&=P_C(z^k)&&\text{retour dans }C.\end{aligned}
+Chaque itéré appartient à $C$. Pour $C=\mathbb R^n$, on retrouve $x^{k+1}=x^k-\tau\nabla f(x^k)$. La récurrence seule ne garantit pas la convergence; le choix du pas et son analyse nécessitent des hypothèses supplémentaires.

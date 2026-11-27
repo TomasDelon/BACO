@@ -1,0 +1,61 @@
+{
+  "status": "verified",
+  "sources": [
+    {
+      "filename": "BACO_V2_TECHNICAL_PLAN_R2.md",
+      "bytes": 50686,
+      "sha256": "a04d6fdcd0005eb4be37c85a1b183c7e85fcb3b8c889233b1fc539783768a873"
+    },
+    {
+      "filename": "BACO_V2_PRO_IMPLEMENTATION_PROMPT_R2.md",
+      "bytes": 4174,
+      "sha256": "4ebfe4ce6d5cacf9ecd2da92f3dc344a238c99d0514eac4fcdca6147553bcade"
+    },
+    {
+      "filename": "BACO_HTML_v1.1.0.zip",
+      "bytes": 7034237,
+      "sha256": "5f0fde40e65f7913b80a7d29438d43e589c6d625a215c178e050c6abef84baed"
+    },
+    {
+      "filename": "BACO_TD_Skills_v1.1.0.zip",
+      "bytes": 57951,
+      "sha256": "b52ce72d8c699eed0698cc64661c1bff5b2ad96ab92e4ecdfb3e6030e30b773f"
+    },
+    {
+      "filename": "[26-27] Bases d'analyse convexe et optimisation.zip",
+      "bytes": 2301272,
+      "sha256": "345ffde4180871ae0f37820981d09677b8311212bfce6313077bed18bf4acdcf"
+    },
+    {
+      "filename": "the-math-academy-way.pdf",
+      "bytes": 20799080,
+      "sha256": "2c5dab740bfca35869b72910e92be68a7e3f45ecd09fafee9f64f745da385a43"
+    }
+  ],
+  "active_local_baseline": {
+    "version": "1.1.0",
+    "files": 137,
+    "matched_exactly": true,
+    "personal_database_existed": false
+  },
+  "runtime": {
+    "studio": "1.3.0",
+    "renderer": "0.7.1",
+    "archive_sha256": "81549766597b9f56bfc13e3f351036285da3c6d2528f3ccdcb1fe4a332079419",
+    "actual_compiler": true,
+    "doctor_receipt": "quality/v2/runtime-doctor.json",
+    "host_preview_claimed": false
+  },
+  "environment_repairs": [
+    "Used the supplied genuine runtime and recorded pre-existing timeout-only patch.",
+    "Selected the working Chromium binary, rather than the broken system wrapper.",
+    "Resolved missing TeX format/font lookup paths with TEXFORMATS/TEXINPUTS/TEXFONTS/OPENTYPEFONTS; no shell escape or TeX filesystem protections were relaxed."
+  ],
+  "pedagogical_reference": {
+    "title": "The Math Academy Way",
+    "draft": "13 August 2026",
+    "pages": 510,
+    "reviewed_topics": "Precise prerequisites, mastery learning, micro-scaffolding, distributed and mixed practice, retrieval with feedback, targeted remediation, hierarchical repetition.",
+    "limitation": "BACO policies are independent configurable engineering choices, not the Math Academy HSRS algorithm."
+  }
+}

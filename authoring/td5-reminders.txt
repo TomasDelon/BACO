@@ -1,0 +1,12 @@
+[1] td5-spectral theorem Décomposition dans une base propre
+Soit $A\in S^n_{++}$, l’ensemble des matrices symétriques réelles définies positives. Il existe une base orthonormée $(u_i)_{i=1}^n$ telle que $Au_i=\lambda_i u_i$, avec $\lambda_1\ge\cdots\ge\lambda_n>0$. Si $x=\sum_i z_i u_i$,
+\begin{aligned}\|x\|^2&=\sum_i z_i^2,\\\langle Ax,x\rangle&=\sum_i\lambda_i z_i^2,\\\langle A^{-1}x,x\rangle&=\sum_i\frac{z_i^2}{\lambda_i}.\end{aligned}
+
+[2] td5-rayleigh theorem Encadrement de Rayleigh
+Soit $A\in S^n$, de valeurs propres extrêmes $\lambda_n\le\lambda_1$. Pour tout $x\in\mathbb R^n$,
+\lambda_n\|x\|^2\le\langle Ax,x\rangle\le\lambda_1\|x\|^2.
+
+[10] td5-condition definition Conditionnement spectral
+Soit $A\in S^n_{++}$. Son conditionnement est
+c(A)=\frac{\lambda_{\max}(A)}{\lambda_{\min}(A)}\ge1.
+Le cas $c(A)=1$ correspond à $A=\lambda I$ pour un $\lambda>0$.

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "content_version": "2.0.0",
+  "knowledge": [
+    {
+      "id": "cours:cours-d1",
+      "label": "Norme",
+      "source_refs": [
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-d1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "cours:cours-t1",
+      "label": "Équivalence des normes",
+      "source_refs": [
+        {
+          "path": "content/cours.json",
+          "block_id": "cours-t1",
+          "children_only": true,
+          "pdf": "Cours/lectures_temp.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "chapter": 1
+    }
+  ],
+  "competencies": [
+    {
+      "id": "competency:norms",
+      "label": "Comparer et manipuler des normes",
+      "knowledge_ids": [
+        "cours:cours-d1",
+        "cours:cours-t1"
+      ],
+      "prerequisites": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "cours:cours-d1",
+      "target": "cours:cours-t1",
+      "type": "requires",
+      "rationale": "Comparer des normes suppose leur définition."
+    }
+  ],
+  "callout_map": []
+}

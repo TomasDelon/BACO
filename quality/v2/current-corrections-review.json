@@ -1,0 +1,1207 @@
+{
+  "schema_version": 1,
+  "status": "pass-with-documented-source-qualifications",
+  "reviewer": "exercise_mapping",
+  "independence": "This reviewer did not author the pre-existing V1.1 corrections. The new question extraction and context additions were authored by this reviewer and require the separate backend/root review; they are not described as independently approved here.",
+  "scope": "All 52 original exercise statements, all complete V1.1 corrections and all 126 explicit leaf tasks. Mathematical reasoning was read and reconstructed, distinct from structural tests.",
+  "source_materials": [
+    {
+      "path": "/workspace/scratch/321805bb345f/baco-v2-official/[26-27] Bases d'analyse convexe et optimisation/TD/TD1.pdf",
+      "sha256": "bc1e74acc39b3c7f156336730954bee63593bdfbc2dc5e4556bc80e4dedb3fce",
+      "pages_visually_inspected": [
+        1
+      ]
+    },
+    {
+      "path": "/workspace/scratch/321805bb345f/baco-v2-official/[26-27] Bases d'analyse convexe et optimisation/TD/TD2.pdf",
+      "sha256": "c2dbac3a8ad70d116861892e4458caf557e547f4547aa62453f0185ee039614e",
+      "pages_visually_inspected": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "/workspace/scratch/321805bb345f/baco-v2-official/[26-27] Bases d'analyse convexe et optimisation/TD/TD3.pdf",
+      "sha256": "d09aae70d178f70e4268a4bfc8ac91bebbf3273ad6080fc856e712418727023f",
+      "pages_visually_inspected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "/workspace/scratch/321805bb345f/baco-v2-official/[26-27] Bases d'analyse convexe et optimisation/TD/TD4.pdf",
+      "sha256": "f94df873cc387ea44ac470e219fcf50dfc0f9c0822fe06e9c19ccc28960ce5ef",
+      "pages_visually_inspected": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "/workspace/scratch/321805bb345f/baco-v2-official/[26-27] Bases d'analyse convexe et optimisation/TD/TD5.pdf",
+      "sha256": "a3712107b1020a3ba3a655da6e88bc39287ee57fe08ca2c31b11d8eb906af9e6",
+      "pages_visually_inspected": [
+        1,
+        2
+      ]
+    }
+  ],
+  "course_checks": "Canonical course callouts were checked for the used criteria. Original lectures_temp.pdf text confirms section 3.3 uses an open convex domain, the strong-convexity criteria, proper sci coercive existence and the complete closed-convex nonempty projection hypotheses.",
+  "pedagogy_checks": "Course principle before transformation; valid direction of implications; positive divisors and boundary cases; explicit prior results in isolated cards; concise comments and preserved original corrections.",
+  "questions_sha256": "2d593605643905b20afdffb8b10a1b67497d9dafb58c37ce05ffff2a8c330d77",
+  "exercises_reviewed": 52,
+  "explicit_leaves_reviewed": 126,
+  "entries": [
+    {
+      "exercise_id": "td1:e1",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e1:q1",
+        "td1:e1:q2",
+        "td1:e1:q3",
+        "td1:e1:q4",
+        "td1:e1:q5",
+        "td1:e1:q6",
+        "td1:e1:q7"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les sept différentielles ont été reconstruites. La quadratique non symétrique donne (A+Aᵀ)/2 ; la norme traite séparément zéro ; log-sum-exp conserve le dénominateur strictement positif. Pour log det, le développement en colonnes à l’identité puis le produit scalaire de Frobenius donnent X⁻¹ sur Sⁿ₊₊.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-c3",
+        "cours:cours-d10",
+        "cours:cours-d11",
+        "cours:cours-d14",
+        "cours:cours-d2",
+        "cours:cours-t7"
+      ]
+    },
+    {
+      "exercise_id": "td1:e2",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e2"
+      ],
+      "status": "pass",
+      "mathematical_check": "L’ordre J_f(u(x,y)) J_u(x,y) et les deux points d’évaluation ont été contrôlés. Les dimensions et l’identification des quatre dérivées partielles concordent avec l’énoncé.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d14",
+        "cours:cours-t7"
+      ]
+    },
+    {
+      "exercise_id": "td1:e3",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e3:q1",
+        "td1:e3:q2",
+        "td1:e3:q3"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le contre-exemple défini positif à coefficient hors diagonale négatif a une forme quadratique strictement positive. Les signes diagonaux suivent des tests e_i ; deux signes opposés imposent l’indéfinition. Le cas n=1 est distingué.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d26"
+      ]
+    },
+    {
+      "exercise_id": "td1:e4",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e4:q1",
+        "td1:e4:q2",
+        "td1:e4:q3"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les formes quadratiques de A+B, AAᵀ et de la matrice diagonale par blocs ont été développées. La condition de positivité stricte de AAᵀ est le noyau nul de Aᵀ, donc le rang plein en lignes ; les deux sens pour les blocs sont justifiés.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d26",
+        "cours:cours-t16"
+      ]
+    },
+    {
+      "exercise_id": "td1:e5",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e5"
+      ],
+      "status": "pass",
+      "mathematical_check": "La racine spectrale inversible de M est construite puis la séparation, l’homogénéité et l’inégalité triangulaire sont transportées depuis la norme euclidienne. La stricte positivité des valeurs propres justifie l’inversibilité.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-t15",
+        "cours:cours-t16"
+      ]
+    },
+    {
+      "exercise_id": "td1:e6",
+      "source_pdf": "TD1.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+      "units": [
+        "td1:e6:q1",
+        "td1:e6:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "L’encadrement spectral suit d’une base orthonormée et de coefficients carrés positifs. Le sous-niveau est inclus dans la boule de rayon sqrt(alpha/lambda_min), dont le dénominateur est strictement positif.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d5",
+        "cours:cours-p4",
+        "cours:cours-t15",
+        "cours:cours-t16"
+      ]
+    },
+    {
+      "exercise_id": "td2:e1",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e1:q1",
+        "td2:e1:q2",
+        "td2:e1:q3",
+        "td2:e1:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Chaque combinaison affine reste dans la droite, l’hyperplan ou le demi-espace indiqué. Pour les boules ouvertes et fermées, les inégalités stricte et large sont distinguées et les extrémités du segment restent admissibles.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-d18",
+        "cours:cours-d28",
+        "cours:cours-d4"
+      ]
+    },
+    {
+      "exercise_id": "td2:e2",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les témoins des trois opérations, intersection, somme et produit, sont correctement recombinés. La somme ne confond pas somme vectorielle et produit cartésien ; les cas vides n’introduisent pas de témoin inexistant.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-d6"
+      ]
+    },
+    {
+      "exercise_id": "td2:e3",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e3"
+      ],
+      "status": "pass",
+      "mathematical_check": "La preuve conserve la même première coordonnée dans C₁ et C₂. C’est la condition essentielle à la somme partielle ; les deux secondes coordonnées se recombinent avec les mêmes poids.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-d6"
+      ]
+    },
+    {
+      "exercise_id": "td2:e4",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e4:q1",
+        "td2:e4:q2",
+        "td2:e4:q3",
+        "td2:e4:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les quatre identités ont été vérifiées par inclusions et combinaisons finies. Le produit utilise les poids alpha_i beta_j, positifs et de somme un. Le contexte de la seconde inclusion a été réintroduit sans transition réciproque prématurée dans la carte isolée.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d31",
+        "cours:cours-t19",
+        "cours:cours-t20"
+      ]
+    },
+    {
+      "exercise_id": "td2:e5",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e5"
+      ],
+      "status": "pass",
+      "mathematical_check": "Q fournit un contre-exemple stable par demi-somme. Dans le cas fermé, la récurrence sur les points dyadiques, puis la limite de floor(2^k t)/2^k, établissent la convexité sans supposer celle-ci au départ.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-p1"
+      ]
+    },
+    {
+      "exercise_id": "td2:e6",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e6"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "Cauchy-Schwarz donne la borne inférieure ; une translation parallèle à a réalise cette borne. La division par ||a||² exige a non nul. Le cas a=0 et la convention inf(vide)=+infini sont déjà traités dans la correction et sont maintenant explicites au recto.",
+      "qualifications": [
+        {
+          "item_id": "td2:e6",
+          "kind": "necessary-qualification",
+          "text": "\\textbf{Précision de l’énoncé.} On considère d’abord $a\\ne0$, condition nécessaire pour parler d’hyperplans. Dans le cas dégénéré $a=0$, on prend la convention $\\inf\\varnothing=+\\infty$ pour la distance entre ensembles."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-d18",
+        "cours:cours-d3",
+        "cours:cours-t2"
+      ]
+    },
+    {
+      "exercise_id": "td2:e7",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e7"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "Le développement des distances et la complétion du carré ont été recalculés. Le signe de 1-theta² distingue demi-espace, boule fermée et extérieur d’une boule ouverte. La prolongation theta>1, malgré l’intervalle initial de la feuille, est annoncée au recto.",
+      "qualifications": [
+        {
+          "item_id": "td2:e7",
+          "kind": "domain-convention",
+          "text": "\\textbf{Précision de l’énoncé.} Pour la dernière question, prolonger la même définition de $V_\\theta$ aux valeurs $\\theta>1$."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-d18",
+        "cours:cours-d28",
+        "cours:cours-d4"
+      ]
+    },
+    {
+      "exercise_id": "td2:e8",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e8:q1",
+        "td2:e8:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "La convexité des deux cônes de matrices suit des formes quadratiques ; seul le cône semi-défini est déclaré stable par le facteur nul. La fermeture est obtenue par limites, et A+epsilon I approche toute matrice semi-définie positive par des matrices définies positives.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d26",
+        "cours:cours-d28",
+        "cours:cours-d32",
+        "cours:cours-p1"
+      ]
+    },
+    {
+      "exercise_id": "td2:e9",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e9"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le cône normal est une intersection de demi-espaces homogènes fermés. Pour un point extérieur, il est vide selon la définition de la feuille ; cela reste un cône selon la convention vacuement vraie du cours.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-d32",
+        "cours:cours-t3"
+      ]
+    },
+    {
+      "exercise_id": "td2:e10",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e10"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les bornes intérieure et extérieure sur K rendent la jauge finie et séparante. L’homogénéité utilise la symétrie. L’inégalité triangulaire emploie des échelles approchées, sans supposer que l’infimum est atteint ni que K est fermé.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-d28",
+        "cours:cours-d5",
+        "cours:cours-d8"
+      ]
+    },
+    {
+      "exercise_id": "td2:e11",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e11"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les deux inclusions entre la boule unité de la norme 1 et l’enveloppe des quatre points ont été contrôlées. Les sommets sont extrémaux ; chaque autre point, y compris sur une arête, admet une décomposition non triviale.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d31",
+        "cours:cours-d34"
+      ]
+    },
+    {
+      "exercise_id": "td2:e12",
+      "source_pdf": "TD2.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+      "units": [
+        "td2:e12:q1",
+        "td2:e12:q2",
+        "td2:e12:q3",
+        "td2:e12:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le dual est fermé et convexe même sans convexité initiale ; le sens de l’inclusion est inversé. L’autodualité de Lorentz est établie par Cauchy-Schwarz et un point test adapté, avec vecteur nul séparé. Le dual du cône de norme 1 utilise la norme infinie et les vecteurs signés de la base.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-d32",
+        "cours:cours-t2"
+      ]
+    },
+    {
+      "exercise_id": "td3:e1",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e1:q1",
+        "td3:e1:q2",
+        "td3:e1:q3"
+      ],
+      "status": "pass",
+      "mathematical_check": "La définition est appliquée séparément à l’application affine, la norme et le maximum de coordonnées. Le passage au maximum repose sur une même borne valable pour chaque coordonnée.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e2",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e2"
+      ],
+      "status": "pass",
+      "mathematical_check": "La convexité de l’épigraphe découle de Jensen ; la réciproque choisit exactement les points (x,f(x)) et (y,f(y)). Les domaines et les coefficients sont conservés dans les deux sens.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-d35",
+        "cours:cours-d41"
+      ]
+    },
+    {
+      "exercise_id": "td3:e3",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e3"
+      ],
+      "status": "pass",
+      "mathematical_check": "La preuve extrapole au-delà d’un segment, utilise la majoration globale puis fait tendre le coefficient vers zéro. L’échange des deux points donne l’égalité ; la majoration est requise sur tout Rⁿ.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e4",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le niveau max(f(x),f(y)) rend les deux points admissibles dans le même sous-niveau. Les deux sens établissent précisément la quasi-convexité, sans la confondre avec la convexité de f.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d28",
+        "cours:cours-d37",
+        "cours:cours-d38"
+      ]
+    },
+    {
+      "exercise_id": "td3:e5",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e5:q1",
+        "td3:e5:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les poids de la corde sont obtenus en résolvant l’équation affine. Les deux inégalités de pentes résultent de divisions par x-a et b-x strictement positifs ; l’usage des extrémités est correctement restreint.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d21",
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e6",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e6"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le déterminant a été développé avec son signe. Sa positivité équivaut exactement à la borne de la corde au point intermédiaire ; le sens réciproque et les cas limites de Jensen sont traités.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d21",
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e7",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e7"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le sens direct intègre Jensen. La réciproque transforme l’inégalité sur chaque sous-segment, puis construit un intervalle de niveau strictement positif ; la continuité fournit ses extrémités et l’intégrale donne la contradiction. Aucune convexité du résidu n’est supposée.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35",
+        "cours:cours-t5"
+      ]
+    },
+    {
+      "exercise_id": "td3:e8",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e8"
+      ],
+      "status": "pass",
+      "mathematical_check": "L’extrapolation et la combinaison convexe inverse utilisent des poids admissibles. La condition que le point extrapolé reste dans C est conservée ; le choix alpha=(1-t)/t reconstitue Jensen dans la réciproque.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d21",
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e9",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e9"
+      ],
+      "status": "pass",
+      "mathematical_check": "La preuve distingue l’application de la monotonie puis de la convexité de la fonction extérieure. L’intervalle contenant f(C) contient aussi la combinaison des deux valeurs, ce qui justifie la seconde étape.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e10",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e10"
+      ],
+      "status": "pass",
+      "mathematical_check": "Jensen appliqué à -log donne la moyenne géométrique pondérée. Les facteurs nuls et les poids nuls sont isolés, avec convention explicite pour les facteurs de poids nul, avant de passer au cas équipondéré.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d30",
+        "cours:cours-t27"
+      ]
+    },
+    {
+      "exercise_id": "td3:e11",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e11"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les poids 1/p et 1/q et les valeurs a^p et b^q transforment exactement l’inégalité arithmético-géométrique en Young. Le rappel isolé a été restreint à des poids strictement entre zéro et un afin d’éviter tout 0^0 inutile.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-p20"
+      ]
+    },
+    {
+      "exercise_id": "td3:e12",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e12:q1",
+        "td3:e12:q2",
+        "td3:e12:q3",
+        "td3:e12:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les dérivées secondes des trois fonctions scalaires ont été vérifiées avec leurs domaines ; la puissance est prolongée au bord par continuité. Pour x²/y, la forme quadratique de la Hessienne est un carré sur y>0.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d17",
+        "cours:cours-t33"
+      ]
+    },
+    {
+      "exercise_id": "td3:e13",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e13"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les limites unilatérales des quotients de pentes donnent les bornes par f′(a) et f′(b). La croissance de f′ implique la positivité de f″ là où elle existe. Le rappel des pentes possède désormais ses propres variables et hypothèses.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d10",
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e14",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e14"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le changement de variable F(x)=int_0^1 f(tx) dt conserve un intervalle fixe. Jensen s’intègre avec des coefficients indépendants de t ; le domaine x>0 est maintenu.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35"
+      ]
+    },
+    {
+      "exercise_id": "td3:e15",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e15:q1",
+        "td3:e15:q2",
+        "td3:e15:q3",
+        "td3:e15:q4",
+        "td3:e15:q5",
+        "td3:e15:q6",
+        "td3:e15:q7",
+        "td3:e15:q8"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "Les huit preuves ont été reconstruites : identité quadratique du défaut de Jensen ; stricte convexité ; critère du premier ordre ; monotonie forte par intégration ; critère hessien sur un ouvert ; somme ; exemple strict non uniformément fort ; modules de la quadratique. Les erreurs de domaine et de module fixé de la feuille sont explicitement qualifiées. Les questions 7 et 8 sont sur Rⁿ, et la nouvelle portée de g en 6 est annoncée.",
+      "qualifications": [
+        {
+          "item_id": "td3:e15:q3",
+          "kind": "domain-convention",
+          "text": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+        },
+        {
+          "item_id": "td3:e15:q4",
+          "kind": "domain-convention",
+          "text": "Ici, $f\\in C^1(C)$ signifie que $f$ est la restriction à $C$ d’une fonction de classe $C^1$ sur un voisinage ouvert de $C$."
+        },
+        {
+          "item_id": "td3:e15:q5",
+          "kind": "necessary-qualification",
+          "text": "\\textbf{Précision de l’énoncé.} Pour cette question, on suppose $C$ ouvert convexe, comme dans le critère du second ordre du cours."
+        },
+        {
+          "item_id": "td3:e15:q6",
+          "kind": "local-notation",
+          "text": "Dans cette question, $g$ désigne la fonction convexe ajoutée à $f$, et non la fonction auxiliaire de la définition commune."
+        },
+        {
+          "item_id": "td3:e15:q7",
+          "kind": "necessary-qualification",
+          "text": "\\textbf{Précision de l’énoncé.} Dans cette question, $C=\\mathbb R^n$ et la convexité demandée porte sur tout cet espace."
+        },
+        {
+          "item_id": "td3:e15:q8",
+          "kind": "necessary-qualification",
+          "text": "\\textbf{Précision de l’énoncé.} Ici, $C=\\mathbb R^n$. Dans la question reproduite ci-dessous, lire « il existe un module $\\mu>0$ de forte convexité » dans l’équivalence. Déterminer ensuite les modules admissibles et le plus grand d’entre eux."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-c1",
+        "cours:cours-d2",
+        "cours:cours-d35",
+        "cours:cours-d36",
+        "cours:cours-p17",
+        "cours:cours-t16",
+        "cours:cours-t2",
+        "cours:cours-t28",
+        "cours:cours-t31",
+        "cours:cours-t33"
+      ]
+    },
+    {
+      "exercise_id": "td3:e16",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e16"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "La somme des deux inégalités du premier ordre donne la monotonie. La rotation en dimension deux est monotone mais ne peut être un gradient, par incompatibilité des dérivées croisées. La différentiabilité de f, absente de la feuille, est explicitement requise.",
+      "qualifications": [
+        {
+          "item_id": "td3:e16",
+          "kind": "necessary-qualification",
+          "text": "\\textbf{Précision de l’énoncé.} On suppose $f$ différentiable sur $\\mathbb R^n$."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-t31",
+        "cours:cours-t8"
+      ]
+    },
+    {
+      "exercise_id": "td3:e17",
+      "source_pdf": "TD3.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+      "units": [
+        "td3:e17"
+      ],
+      "status": "pass",
+      "mathematical_check": "La fonction est une somme de perspectives scalaires s²/t composées avec des applications affines. Le dénominateur est positif sur le demi-espace considéré ; le segment y reste, ce qui permet d’appliquer la convexité scalaire à chaque terme.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-t28",
+        "cours:cours-t33"
+      ]
+    },
+    {
+      "exercise_id": "td4:e1",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e1"
+      ],
+      "status": "pass",
+      "mathematical_check": "La minoration est démontrée avant la construction de la suite minimisante. Une sous-suite convergente et la continuité produisent le minimum sur le compact non vide, sans utiliser circulairement le résultat à prouver.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d45",
+        "cours:cours-d9",
+        "cours:cours-t4"
+      ]
+    },
+    {
+      "exercise_id": "td4:e2",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e2:q1",
+        "td4:e2:q2",
+        "td4:e2:q3",
+        "td4:e2:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "L’équivalence coercivité/sous-niveaux bornés respecte les quantificateurs. Pour la fonction propre sci, l’infimum éventuellement -infini est traité puis exclu par la propriété de fonction propre. La restriction au fermé se réduit à un compact ; l’exemple vérifie toutes les hypothèses.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d37",
+        "cours:cours-d40",
+        "cours:cours-d43",
+        "cours:cours-d49",
+        "cours:cours-d9",
+        "cours:cours-t4",
+        "cours:cours-t48",
+        "cours:cours-t5"
+      ]
+    },
+    {
+      "exercise_id": "td4:e3",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e3:q1",
+        "td4:e3:q2",
+        "td4:e3:q3",
+        "td4:e3:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le segment près d’un minimum local donne la minimalité globale. L’ensemble des minimiseurs est convexe même s’il est vide ; la stricte convexité donne au plus un point. La convexité forte sur Rⁿ produit une minoration quadratique coercive, puis existence et unicité sur C fermé convexe non vide.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35",
+        "cours:cours-d36",
+        "cours:cours-d44",
+        "cours:cours-d45",
+        "cours:cours-d46",
+        "cours:cours-t48",
+        "cours:cours-t51"
+      ]
+    },
+    {
+      "exercise_id": "td4:e4",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e4:q1",
+        "td4:e4:q2",
+        "td4:e4:q3",
+        "td4:e4:q4",
+        "td4:e4:q5"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les cinq systèmes de gradient nul et leurs Hessiennes ont été recalculés. Les points selles sont justifiés par des directions de signes opposés ; les minimums locaux et globaux sont distingués, notamment pour le premier polynôme non minoré.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-t43",
+        "cours:cours-t45",
+        "cours:cours-t47"
+      ]
+    },
+    {
+      "exercise_id": "td4:e5",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e5:q1",
+        "td4:e5:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les premières n-1 équations imposent x_i=0 sauf éventuellement x_n=-1 ; la dernière dérivée exclut cette exception. La positivité près de zéro établit le minimum local strict ; une direction avec x_n<-1 donne des valeurs arbitrairement négatives, puisque n>=2.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d14",
+        "cours:cours-d44",
+        "cours:cours-d46",
+        "cours:cours-d47"
+      ]
+    },
+    {
+      "exercise_id": "td4:e6",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e6:q1",
+        "td4:e6:q2",
+        "td4:e6:q3",
+        "td4:e6:q4",
+        "td4:e6:q5",
+        "td4:e6:q6"
+      ],
+      "status": "pass",
+      "mathematical_check": "Stationnarité, optimalité sous A semi-définie, compatibilité avec l’image, minoration et coercivité ont été vérifiées séparément. La nécessité de coercivité utilise une direction non positive. L’homogénéisation de f avec une coordonnée supplémentaire traite aussi la coordonnée nulle par continuité.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d14",
+        "cours:cours-d2",
+        "cours:cours-d26",
+        "cours:cours-d47",
+        "cours:cours-d49",
+        "cours:cours-p1",
+        "cours:cours-t15",
+        "cours:cours-t16",
+        "cours:cours-t2",
+        "cours:cours-t43"
+      ]
+    },
+    {
+      "exercise_id": "td4:e7",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e7:q1",
+        "td4:e7:q2",
+        "td4:e7:q3",
+        "td4:e7:q4"
+      ],
+      "status": "pass",
+      "mathematical_check": "Gradient, Hessienne et équations normales concordent. L’égalité des noyaux donne l’égalité des images et l’existence sans hypothèse de rang ; l’unicité équivaut à l’injectivité. La régularisation ajoute lambda||v||² et rend le système inversible.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-c7",
+        "cours:cours-d14",
+        "cours:cours-d2",
+        "cours:cours-d26",
+        "cours:cours-d45",
+        "cours:cours-t33"
+      ]
+    },
+    {
+      "exercise_id": "td4:e8",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e8:q1",
+        "td4:e8:q2",
+        "td4:e8:q3"
+      ],
+      "status": "pass",
+      "mathematical_check": "Une dérivée unilatérale le long d’un segment admissible donne le bon signe de stationnarité, même au bord. La convexité rend cette condition suffisante. Dans l’intérieur les deux directions donnent un gradient nul ; sur un espace affine elles donnent l’orthogonalité à sa direction.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d18",
+        "cours:cours-d51",
+        "cours:cours-t31"
+      ]
+    },
+    {
+      "exercise_id": "td4:e9",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e9"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les variations coordonnées admissibles donnent égalité sur les coordonnées positives et inégalité sur les coordonnées nulles. La réciproque est obtenue par sommation de termes non négatifs. Le rappel de stationnarité est maintenant défini, avec domaine, plutôt qu’affirmé sans condition.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d51"
+      ]
+    },
+    {
+      "exercise_id": "td4:e10",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e10"
+      ],
+      "status": "pass",
+      "mathematical_check": "La direction de la contrainte est ker(aᵀ), et son orthogonal est Vect(a). Les composantes strictement positives de a autorisent les divisions ; l’équivalence des rapports est exactement l’orthogonalité du gradient.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d51",
+        "cours:cours-t11"
+      ]
+    },
+    {
+      "exercise_id": "td4:e11",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        3
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e11:q1",
+        "td4:e11:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Les transferts de masse entre une coordonnée positive et les autres donnent un multiplicateur commun et les inégalités actives. La réciproque est vérifiée par sommation. Le seuil de projection est unique par monotonie stricte au niveau 1 ; l’exemple donne (0.7,0.3,0).",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d30",
+        "cours:cours-d51",
+        "cours:cours-t52"
+      ]
+    },
+    {
+      "exercise_id": "td4:e12",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        4
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e12:q1",
+        "td4:e12:q2",
+        "td4:e12:q3",
+        "td4:e12:q4:a",
+        "td4:e12:q4:b",
+        "td4:e12:q4:c"
+      ],
+      "status": "pass",
+      "mathematical_check": "Existence et unicité viennent de coercivité et stricte convexité. Le signe du critère variationnel a été contrôlé ; deux points tests donnent la non-expansivité. Les trois formules sont obtenues séparément : contraintes coordonnées, distance radiale et orthogonalité affine. Pour l’hyperplan, le coefficient lambda est déterminé par l’appartenance à C, sans saut de calcul.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d1",
+        "cours:cours-d14",
+        "cours:cours-d53",
+        "cours:cours-t11",
+        "cours:cours-t2",
+        "cours:cours-t48",
+        "cours:cours-t51",
+        "cours:cours-t52",
+        "cours:cours-t55"
+      ]
+    },
+    {
+      "exercise_id": "td4:e13",
+      "source_pdf": "TD4.pdf",
+      "pdf_pages": [
+        4
+      ],
+      "source_json_sha256": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+      "units": [
+        "td4:e13:q1",
+        "td4:e13:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Le segment différentie seulement g et utilise la convexité de h, y compris aux valeurs étendues. L’appartenance de x-bar au domaine de h est explicite. Pour la réciproque de (F), le théorème des accroissements finis suffit ; aucune continuité du gradient non donnée n’est ajoutée.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-d35",
+        "cours:cours-d39",
+        "cours:cours-t31"
+      ]
+    },
+    {
+      "exercise_id": "td5:e1",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "units": [
+        "td5:e1:q1",
+        "td5:e1:q2"
+      ],
+      "status": "pass",
+      "mathematical_check": "Cauchy-Schwarz appliqué aux coordonnées spectrales donne la borne inférieure. La borne t+Mm/t<=M+m est sommée sur le spectre ; 4ab<=(a+b)² donne Kantorovich avec le facteur exact. Tous les dénominateurs sont strictement positifs pour x non nul.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-t15",
+        "cours:cours-t2"
+      ]
+    },
+    {
+      "exercise_id": "td5:e2",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "source_json_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "units": [
+        "td5:e2:q1",
+        "td5:e2:q2:a",
+        "td5:e2:q2:b",
+        "td5:e2:q2:c",
+        "td5:e2:q2:d",
+        "td5:e2:q3:a",
+        "td5:e2:q3:b",
+        "td5:e2:q3:c"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "L’expansion quadratique autour de x* justifie les identités. Le pas optimal, la récurrence du gradient et l’orthogonalité sont exacts. Kantorovich donne la contraction ((kappa-1)/(kappa+1))² ; la borne en position et la borne logarithmique d’itérations en découlent avec kappa=1 et l’arrêt exact traités séparément.",
+      "qualifications": [
+        {
+          "item_id": "td5:e2:q3:a",
+          "kind": "iteration-convention",
+          "text": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+        },
+        {
+          "item_id": "td5:e2:q3:a",
+          "kind": "iteration-convention",
+          "text": "L’identité de (2)(d) rappelée ci-dessous s’utilise avant l’arrêt, lorsque $\\nabla f(x_k)\\ne0$ ; après l’arrêt, les erreurs sont nulles."
+        },
+        {
+          "item_id": "td5:e2:q3:b",
+          "kind": "iteration-convention",
+          "text": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+        },
+        {
+          "item_id": "td5:e2:q3:c",
+          "kind": "iteration-convention",
+          "text": "Si le gradient s’annule, on conserve ensuite le minimiseur dans la suite."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-c7",
+        "cours:cours-d26",
+        "cours:cours-p4",
+        "cours:cours-t15",
+        "cours:cours-t7"
+      ]
+    },
+    {
+      "exercise_id": "td5:e3",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "units": [
+        "td5:e3:q1",
+        "td5:e3:q2",
+        "td5:e3:q3"
+      ],
+      "status": "pass-with-explicit-qualifications",
+      "mathematical_check": "L’invariant x_k²=gamma² y_k² donne un pas constant avant arrêt et les deux récurrences signées. Les formules de f et du rapport ont été vérifiées pour gamma de part et d’autre de 1. Pour gamma=1, le quotient n’est plus calculé après l’arrivée à zéro ; le rapport 0/0 n’est pas déclaré égal à zéro.",
+      "qualifications": [
+        {
+          "item_id": "td5:e3:q2",
+          "kind": "iteration-convention",
+          "text": "Le quotient donnant le pas optimal rappelé ci-dessous s’applique seulement si $(x_k,y_k)\\ne(0,0)$. Dès que l’origine est atteinte, on y conserve les itérés suivants sans calculer ce quotient."
+        }
+      ],
+      "course_knowledge_used": [
+        "cours:cours-p4",
+        "cours:cours-t15"
+      ]
+    },
+    {
+      "exercise_id": "td5:e4",
+      "source_pdf": "TD5.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "source_json_sha256": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b",
+      "units": [
+        "td5:e4:q1",
+        "td5:e4:q2",
+        "td5:e4:q3"
+      ],
+      "status": "pass",
+      "mathematical_check": "La diagonalisation de e_{k+1}=(I-tA)e_k donne les conditions nécessaires et suffisantes pour toute initialisation. Le maximum sur les valeurs propres est celui des deux extrémités ; son minimum est en 2/(lambda_max+lambda_min). La comparaison distingue le facteur garanti de la performance effective de chaque méthode.",
+      "qualifications": [],
+      "course_knowledge_used": [
+        "cours:cours-p4",
+        "cours:cours-t15"
+      ]
+    }
+  ]
+}

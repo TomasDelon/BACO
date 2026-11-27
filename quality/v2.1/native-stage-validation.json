@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "version": "2.1.0",
+  "timestamp_utc": "2026-11-27T09:36:18.748505+00:00",
+  "archive_sha256": "bc648432273ef7eab8ace6f7fb61d9af805f39a4b624e8a8f0398d42991a548c",
+  "manifest_sha256": "32b895002f00a29d5dcc2dd9133044510bbdcf6d0aae62208429545109688656",
+  "manifest_files": 531,
+  "tested_application_files_equal": 81,
+  "commands": [
+    {
+      "label": "clean-offline-setup",
+      "exit_code": 0
+    },
+    {
+      "label": "native-unit-tests",
+      "exit_code": 0
+    },
+    {
+      "label": "packaged-adaptive-http",
+      "exit_code": 0
+    }
+  ],
+  "personal_data_touched": false,
+  "installed": false,
+  "location": "Separate native staging directory",
+  "installed_at_validation": false
+}

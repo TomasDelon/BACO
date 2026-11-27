@@ -1,0 +1,28 @@
+{
+  "runtime": "MathReact Studio1.3.0 renderer0.7.1",
+  "runtime_sha256": "81549766597b9f56bfc13e3f351036285da3c6d2528f3ccdcb1fe4a332079419",
+  "chromium": "/tmp/chromium",
+  "tex_format": "Generated xelatex.fmt locally from installed LaTeX base; explicit TEXINPUTS and TEXFONTS for absent system filename index",
+  "executable_modes": "Restored executable bits from runtime ZIP metadata",
+  "renderer_source_changes": [
+    {
+      "path": "runtime/MathReact/build.cjs",
+      "change": "timeout:120000 -> timeout:900000",
+      "beforeSHA256": "4ac6ded7839f9fc685e1ad6d18d941a4cf64b5b223390de24a0ed9f053c82f66",
+      "afterSHA256": "3d038884d0a18af30771d606dc4d44274105ee3ad8f2909c00654c6b787a3a8e"
+    },
+    {
+      "path": "runtime/MathReact/authoring/build.cjs",
+      "change": "timeout:240000 -> timeout:1200000",
+      "beforeSHA256": "351cac81604e146464b39bb38e9bae109827fcd9b3bff86fab972869dd1e47d8",
+      "afterSHA256": "7f19a51b95b70f38aece1d726557115a810ad445d13e2e97036e3e5dd52c9247"
+    },
+    {
+      "path": "kit/mathreact-studio/skills/mathreact-documents/scripts/publish_course.py",
+      "change": "timeout=300 -> timeout=1500",
+      "beforeSHA256": "f69b375d296de8feff7ef4f54b47962ecdde006a0cedc5e7a9ca00cde0288080",
+      "afterSHA256": "fd14ea48e05cbee6059f4caf0899e016b380331bb969570f8fcdee8bed393ab5"
+    }
+  ],
+  "timeout_reason": "Full TD3 hit the 120-second formula-render limit. Only execution time budgets were increased; schema, safety checks, renderer components, styles and validation gates are unchanged."
+}

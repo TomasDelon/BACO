@@ -1,0 +1,7 @@
+{"page":"index","status":"passed","corrections":0,"questionLabels":0,"paragraphOverflows":0}
+{"page":"cours","status":"passed","corrections":0,"questionLabels":0,"paragraphOverflows":0}
+{"page":"td1","status":"passed","corrections":6,"questionLabels":20,"paragraphOverflows":0}
+{"page":"td2","status":"passed","corrections":12,"questionLabels":28,"paragraphOverflows":0}
+{"page":"td3","status":"passed","corrections":17,"questionLabels":36,"paragraphOverflows":0}
+{"page":"td4","status":"passed","corrections":13,"questionLabels":77,"paragraphOverflows":0}
+{"page":"td5","status":"passed","corrections":4,"questionLabels":37,"paragraphOverflows":0}

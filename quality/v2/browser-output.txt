@@ -1,0 +1,10 @@
+{"page":"index","status":"passed"}
+{"page":"cours","status":"passed"}
+{"page":"td1","status":"passed","marks":17}
+{"page":"td2","status":"passed","marks":22}
+{"page":"td3","status":"passed","marks":30}
+{"page":"td4","status":"passed","marks":41}
+{"page":"td5","status":"passed","marks":16}
+{"page":"flashcards","status":"passed"}
+{"page":"revision","status":"passed"}
+PASS real HTTP browser acceptance

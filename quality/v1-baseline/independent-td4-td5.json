@@ -1,0 +1,15 @@
+{
+  "reviewer": "root, independent of td4_page author",
+  "status": "passed",
+  "scope": [
+    "TD4.pdf pages 1–4 visually read; all 13 exercises and solutions",
+    "TD5.pdf pages 1–2 visually read; all 4 exercises and solutions"
+  ],
+  "sourceHashes": {
+    "td4": "9ae920d6e6b037a6e1946c7adddbb6376936642b3621d0754fde9acd2041079d",
+    "td5": "1f0882343a230af30f414d1bcb626deac2b8f91db7bf242abf176753e774c1af"
+  },
+  "criticalFindings": [],
+  "majorFindings": [],
+  "limitations": "Mathematical/source review only; renderer and site interactions checked separately."
+}

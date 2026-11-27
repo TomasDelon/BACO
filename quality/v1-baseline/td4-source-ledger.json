@@ -1,0 +1,941 @@
+{
+  "source": "TD4.pdf de l’archive BACO 26–27 fournie",
+  "source_visual_check": "Les quatre pages ont été rendues et inspectées, notamment signes, exposants, matrices, indices et boule fermée.",
+  "exercise_count": 13,
+  "top_level_tasks": 39,
+  "numbered_subquestions": 36,
+  "unnumbered_exercises": [
+    1,
+    9,
+    10
+  ],
+  "projection_subcases": [
+    "td4-ex12-q4-a",
+    "td4-ex12-q4-b",
+    "td4-ex12-q4-c"
+  ],
+  "entries": [
+    {
+      "id": "td4-ex01-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-1",
+      "target": "Démontrer l’énoncé complet de l’exercice 1",
+      "depends_on": [],
+      "course_refs": "chap. 1, théorèmes 4–5, PDF p. 7–8 ; chap. 4, §4.2, PDF p. 72–73",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex02-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-2",
+      "target": "\\textbf{(1)} Montrer que $f$ est coercive si et seulement si $\\operatorname{Lev}(f,\\alpha)$ est borné pour tout $\\alpha\\in\\mathbb R$.",
+      "depends_on": [],
+      "course_refs": "chap. 3, §3.6, théorème 40, PDF p. 61–62 ; chap. 4, §4.2, théorèmes 48–49, PDF p. 73",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex02-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-2",
+      "target": "\\textbf{(2)} Supposons que $f:\\mathbb R^n\\to(-\\infty,+\\infty]$ est propre, semi-continue inférieurement et coercive. Montrer qu’il existe $x^*\\in\\mathbb R^n$ tel que $f(x^*)=\\min_{x\\in\\mathbb R^n}f(x)$.",
+      "depends_on": [
+        "td4-ex02-q1"
+      ],
+      "course_refs": "chap. 3, §3.6, théorème 40, PDF p. 61–62 ; chap. 4, §4.2, théorèmes 48–49, PDF p. 73",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex02-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-2",
+      "target": "\\textbf{(3)} Supposons que $f:\\mathbb R^n\\to\\mathbb R$ est continue et coercive et soit $S\\subset\\mathbb R^n$ un fermé non vide. Montrer qu’il existe $x^*\\in S$ tel que $f(x^*)=\\min_{x\\in S}f(x)$.",
+      "depends_on": [
+        "td4-ex02-q2"
+      ],
+      "course_refs": "chap. 3, §3.6, théorème 40, PDF p. 61–62 ; chap. 4, §4.2, théorèmes 48–49, PDF p. 73",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex02-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-2",
+      "target": "\\textbf{(4)} Montrer que $f(x,y)=x^2+y^2$ admet un minimum global sur $C=\\{(x,y)\\in\\mathbb R^2:x+y\\le-1\\}$.",
+      "depends_on": [
+        "td4-ex02-q3"
+      ],
+      "course_refs": "chap. 3, §3.6, théorème 40, PDF p. 61–62 ; chap. 4, §4.2, théorèmes 48–49, PDF p. 73",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex03-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-3",
+      "target": "\\textbf{(1)} Montrer que tout minimum local de $f$ sur $C$ est un minimum global.",
+      "depends_on": [],
+      "course_refs": "chap. 3, proposition 18, convexité forte ; chap. 4, théorèmes 50–51 et corollaire 8, PDF p. 74–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex03-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-3",
+      "target": "\\textbf{(2)} Montrer que l’ensemble $\\operatorname{argmin}_C f$ des minimiseurs de $f$ sur $C$ est convexe.",
+      "depends_on": [
+        "td4-ex03-q1"
+      ],
+      "course_refs": "chap. 3, proposition 18, convexité forte ; chap. 4, théorèmes 50–51 et corollaire 8, PDF p. 74–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex03-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-3",
+      "target": "\\textbf{(3)} Si $f$ est strictement convexe, montrer que $f$ admet au plus un minimiseur sur $C$.",
+      "depends_on": [
+        "td4-ex03-q2"
+      ],
+      "course_refs": "chap. 3, proposition 18, convexité forte ; chap. 4, théorèmes 50–51 et corollaire 8, PDF p. 74–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex03-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-3",
+      "target": "\\textbf{(4)} Soit $f:\\mathbb R^n\\to\\mathbb R$ de classe $C^1$ et $\\mu$-fortement convexe, et $C\\subset\\mathbb R^n$ un convexe fermé non vide. Montrer que $f$ est coercive, puis que $f$ admet un unique minimiseur sur $C$.",
+      "depends_on": [
+        "td4-ex03-q3"
+      ],
+      "course_refs": "chap. 3, proposition 18, convexité forte ; chap. 4, théorèmes 50–51 et corollaire 8, PDF p. 74–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex04-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1,
+          2
+        ],
+        "printed_pages": [
+          1,
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-4",
+      "target": "\\textbf{(1)} $f(x,y)=2x^3+3y^2+3x^2y-24y$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.1.2–4.1.3, théorèmes 43–47, PDF p. 69–71",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex04-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1,
+          2
+        ],
+        "printed_pages": [
+          1,
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-4",
+      "target": "\\textbf{(2)} $f(x,y)=x^2+y^2-2x-4y$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.1.2–4.1.3, théorèmes 43–47, PDF p. 69–71",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex04-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1,
+          2
+        ],
+        "printed_pages": [
+          1,
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-4",
+      "target": "\\textbf{(3)} $f(x,y)=x^2-y^2$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.1.2–4.1.3, théorèmes 43–47, PDF p. 69–71",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex04-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1,
+          2
+        ],
+        "printed_pages": [
+          1,
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-4",
+      "target": "\\textbf{(4)} $f(x,y)=x^3+y^3-3x-3y$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.1.2–4.1.3, théorèmes 43–47, PDF p. 69–71",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex04-q5",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          1,
+          2
+        ],
+        "printed_pages": [
+          1,
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-4",
+      "target": "\\textbf{(5)} $f(x,y,z)=-3z^2+2y^2+2xz+2y+1$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.1.2–4.1.3, théorèmes 43–47, PDF p. 69–71",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex05-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-5",
+      "target": "\\textbf{(1)} Montrer que $0_{\\mathbb R^n}$ est le seul point critique de $p$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, définitions 46–48, PDF p. 68–71 ; calcul direct du polynôme",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex05-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-5",
+      "target": "\\textbf{(2)} Montrer que $0_{\\mathbb R^n}$ est minimum local strict de $p$, mais qu’il n’est pas minimum global de $p$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, définitions 46–48, PDF p. 68–71 ; calcul direct du polynôme",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(1)} Montrer que $x^*$ est un point stationnaire si et seulement si $Ax^*=-b$.",
+      "depends_on": [],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(2)} Si $A\\succeq0$, alors $x^*$ est un minimum global si et seulement si $Ax^*=-b$.",
+      "depends_on": [
+        "td4-ex06-q1"
+      ],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(3)} Si $A\\succeq0$, montrer que les assertions suivantes sont équivalentes : \\textbf{(i)} $b\\in\\operatorname{Im}(A)$ ; \\textbf{(ii)} $f$ admet un minimiseur ; \\textbf{(iii)} $f$ est minorée.",
+      "depends_on": [
+        "td4-ex06-q2"
+      ],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(4)} Si $A\\succ0$, alors $x^*=-A^{-1}b$ est un minimum global strict de $f$.",
+      "depends_on": [
+        "td4-ex06-q3"
+      ],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q5",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(5)} Montrer que $f$ est coercive ssi $A\\succ0$.",
+      "depends_on": [
+        "td4-ex06-q4"
+      ],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex06-q6",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-6",
+      "target": "\\textbf{(6)} Montrer que",
+      "depends_on": [
+        "td4-ex06-q5"
+      ],
+      "course_refs": "chap. 1, calcul différentiel et matrices symétriques ; chap. 4, §4.2 et exemple 63, PDF p. 73–75",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex07-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-7",
+      "target": "\\textbf{(1)} Montrer que $f$ est convexe, que $\\nabla f(x)=A^T(Ax-y)$, et que $x^*$ minimise $f$ ssi $A^TAx^*=A^Ty$.",
+      "depends_on": [],
+      "course_refs": "chap. 4, exemple 63, PDF p. 75 ; algèbre linéaire des noyaux et images, démontrée dans la correction",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex07-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-7",
+      "target": "\\textbf{(2)} Montrer que $\\operatorname{Im}(A^TA)=\\operatorname{Im}(A^T)$. En déduire que $f$ admet toujours au moins un minimiseur.",
+      "depends_on": [
+        "td4-ex07-q1"
+      ],
+      "course_refs": "chap. 4, exemple 63, PDF p. 75 ; algèbre linéaire des noyaux et images, démontrée dans la correction",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex07-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-7",
+      "target": "\\textbf{(3)} Montrer que le minimiseur est unique ssi $A$ est injective.",
+      "depends_on": [
+        "td4-ex07-q2"
+      ],
+      "course_refs": "chap. 4, exemple 63, PDF p. 75 ; algèbre linéaire des noyaux et images, démontrée dans la correction",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex07-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-7",
+      "target": "\\textbf{(4)} Soit $\\lambda>0$ et $f_\\lambda(x)=\\frac12\\|Ax-y\\|^2+\\frac\\lambda2\\|x\\|^2$ (régularisation de Tikhonov). Montrer que $f_\\lambda$ admet un unique minimiseur $x_\\lambda=(A^TA+\\lambda I)^{-1}A^Ty$, quelle que soit $A$.",
+      "depends_on": [
+        "td4-ex07-q3"
+      ],
+      "course_refs": "chap. 4, exemple 63, PDF p. 75 ; algèbre linéaire des noyaux et images, démontrée dans la correction",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex08-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-8",
+      "target": "\\textbf{(1)} Montrer que si $x^*$ est un minimum local de $f$ sur $C$, alors $x^*$ est stationnaire.",
+      "depends_on": [],
+      "course_refs": "chap. 4, définition 51 et théorème 52, PDF p. 76–77",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex08-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-8",
+      "target": "\\textbf{(2)} Si de plus $f$ est convexe, montrer que $x^*$ est un minimiseur global de $f$ sur $C$ ssi $x^*$ est stationnaire.",
+      "depends_on": [
+        "td4-ex08-q1"
+      ],
+      "course_refs": "chap. 4, définition 51 et théorème 52, PDF p. 76–77",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex08-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-8",
+      "target": "\\textbf{(3)} Que devient la condition de stationnarité quand $x^*\\in\\operatorname{int}(C)$ ? Quand $C=x_0+V$ est un sous-espace affine ($V$ sous-espace vectoriel) ?",
+      "depends_on": [
+        "td4-ex08-q2"
+      ],
+      "course_refs": "chap. 4, définition 51 et théorème 52, PDF p. 76–77",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex09-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-9",
+      "target": "Démontrer l’énoncé complet de l’exercice 9",
+      "depends_on": [],
+      "course_refs": "chap. 4, exemple 64, PDF p. 77 ; exercice 8",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex10-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-10",
+      "target": "Démontrer l’énoncé complet de l’exercice 10",
+      "depends_on": [],
+      "course_refs": "chap. 4, stationnarité, PDF p. 76–77 ; exercice 8(3)",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex11-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-11",
+      "target": "\\textbf{(1)} Montrer que $x^*\\in\\Delta_n$ minimise $f$ sur $\\Delta_n$ ssi il existe $\\lambda\\in\\mathbb R$ tel que",
+      "depends_on": [],
+      "course_refs": "chap. 4, théorème 52 et exemple 64, PDF p. 76–77 ; exercices 1, 3 et 8",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex11-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-11",
+      "target": "\\textbf{(2)} Soit $z\\in\\mathbb R^n$ et $f(x)=\\frac12\\|x-z\\|^2$. Montrer que la projection de $z$ sur $\\Delta_n$ est $x_i^*=(z_i-\\tau)_+:=\\max(z_i-\\tau,0)$, où $\\tau\\in\\mathbb R$ est tel que $\\sum_i(z_i-\\tau)_+=1$. Calculer cette projection pour $z=(0.9,0.5,0.1)$.",
+      "depends_on": [
+        "td4-ex11-q1"
+      ],
+      "course_refs": "chap. 4, théorème 52 et exemple 64, PDF p. 76–77 ; exercices 1, 3 et 8",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex12-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-12",
+      "target": "\\textbf{(1)} Montrer que $p_C(x)$ existe et est unique.",
+      "depends_on": [],
+      "course_refs": "chap. 4, §4.4, théorèmes 54–56 et exemple 66, PDF p. 81–83",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex12-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-12",
+      "target": "\\textbf{(2)} Montrer que $p=p_C(x)$ ssi $p\\in C$ et $\\langle x-p,y-p\\rangle\\le0$ pour tout $y\\in C$.",
+      "depends_on": [
+        "td4-ex12-q1"
+      ],
+      "course_refs": "chap. 4, §4.4, théorèmes 54–56 et exemple 66, PDF p. 81–83",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex12-q3",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-12",
+      "target": "\\textbf{(3)} Montrer que $p_C$ est $1$-lipschitzienne : $\\|p_C(x)-p_C(x^{\\prime})\\|\\le\\|x-x^{\\prime}\\|$.",
+      "depends_on": [
+        "td4-ex12-q2"
+      ],
+      "course_refs": "chap. 4, §4.4, théorèmes 54–56 et exemple 66, PDF p. 81–83",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex12-q4",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-12",
+      "target": "\\textbf{(4)} Calculer $p_C$ pour \\textbf{(a)} $C=\\mathbb R^n_+$ ; \\textbf{(b)} $C=\\overline B(0,r)$, $r>0$ ; \\textbf{(c)} $C=\\{y:\\langle a,y\\rangle=b\\}$, $a\\ne0$.",
+      "depends_on": [
+        "td4-ex12-q3"
+      ],
+      "course_refs": "chap. 4, §4.4, théorèmes 54–56 et exemple 66, PDF p. 81–83",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex13-q1",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-13",
+      "target": "\\textbf{(1)} Montrer que $\\bar x$ minimise $f$ sur $\\mathbb R^n$ si et seulement si $\\bar x\\in\\operatorname{dom}(h)$ et",
+      "depends_on": [],
+      "course_refs": "chap. 3, inégalité du gradient et monotonie, §3.3 ; exercices 8 et 13(1), dérivation directe et accroissements finis",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-ex13-q2",
+      "source": {
+        "file": "TD4.pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          4
+        ]
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données et hypothèses conservées dans les blocs précédant correction-13",
+      "target": "\\textbf{(2)} Vérifier que (E) est équivalente à",
+      "depends_on": [
+        "td4-ex13-q1"
+      ],
+      "course_refs": "chap. 3, inégalité du gradient et monotonie, §3.3 ; exercices 8 et 13(1), dérivation directe et accroissements finis",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour correction originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-minimum",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Minimum et minimiseur",
+      "depends_on": [],
+      "course_refs": "définitions 44–46, PDF p. 67–68",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-compact",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Compacité séquentielle",
+      "depends_on": [],
+      "course_refs": "théorème 4, PDF p. 7",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-level",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Domaine et sous-niveau",
+      "depends_on": [],
+      "course_refs": "domaine et sous-niveaux, chap. 3 §3.4–3.6",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-convex-gradient",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Inégalité du gradient",
+      "depends_on": [],
+      "course_refs": "théorème 31, chap. 3 §3.3.1",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-hessian-test",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Classer un point critique",
+      "depends_on": [],
+      "course_refs": "théorèmes 45 et 47, PDF p. 70–71 ; critère de Sylvester, chap. 1",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td4-direction",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chapitres 1, 3 et 4, selon titre du rappel"
+      },
+      "statement_status": "reformulation pédagogique fidèle",
+      "givens": "Cadre explicite dans le callout",
+      "target": "Dérivée le long d’un segment",
+      "depends_on": [],
+      "course_refs": "dérivée directionnelle, chap. 1 §1.3",
+      "provenance": "SOURCE, formulation compacte",
+      "status": "vérifié sur le texte du cours",
+      "rights": "non diffusé publiquement"
+    }
+  ]
+}

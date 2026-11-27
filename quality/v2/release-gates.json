@@ -1,0 +1,175 @@
+{
+  "version": "2.0.0",
+  "contract": "Final approved BACO R2",
+  "date": "2026-11-27",
+  "status": "passed",
+  "scope": "Complete application and corpus candidate; native installation is separately verified after this archive passes.",
+  "gates": [
+    {
+      "id": "A01",
+      "status": "passed",
+      "title": "Exercise and explicit leaf coverage",
+      "evidence": [
+        "quality/question-coverage.json",
+        "quality/v2/question-structural-review.json",
+        "quality/v2/independent-question-review.json"
+      ]
+    },
+    {
+      "id": "A02",
+      "status": "passed",
+      "title": "Callout, competency and reviewed complexity coverage",
+      "evidence": [
+        "quality/v2/content-validation.json",
+        "quality/v2/independent-card-review.json",
+        "quality/content-pressure-structural.json"
+      ]
+    },
+    {
+      "id": "A03",
+      "status": "passed",
+      "title": "Stable identity, sources, graph and retirement",
+      "evidence": [
+        "quality/v2/content-validation.json",
+        "quality/v2/independent-registration-review.json",
+        "quality/v2/unit-tests.txt",
+        "quality/v2/full-corpus-update.json"
+      ]
+    },
+    {
+      "id": "A04",
+      "status": "passed",
+      "title": "Independent mathematics and pedagogy review",
+      "evidence": [
+        "quality/v2/independent-card-review.json",
+        "quality/v2/independent-question-review.json",
+        "quality/v2/current-corrections-review.json",
+        "quality/v2/independent-registration-review.json"
+      ]
+    },
+    {
+      "id": "A05",
+      "status": "passed",
+      "title": "Every dot cycle and persistent state",
+      "evidence": [
+        "quality/v2/browser/acceptance.json",
+        "quality/v2/vertical-slice.json",
+        "quality/v2/unit-tests.txt"
+      ]
+    },
+    {
+      "id": "A06",
+      "status": "passed",
+      "title": "Failed writes, idempotency, stale tabs and atomicity",
+      "evidence": [
+        "quality/v2/browser/acceptance.json",
+        "quality/v2/unit-tests.txt"
+      ]
+    },
+    {
+      "id": "A07",
+      "status": "passed",
+      "title": "Actual FSRS and complexity-aware card policies",
+      "evidence": [
+        "quality/v2/unit-tests.txt",
+        "quality/v2/full-corpus-update.json",
+        "quality/dependency-provenance.json"
+      ]
+    },
+    {
+      "id": "A08",
+      "status": "passed",
+      "title": "Complexity-aware exercise policies",
+      "evidence": [
+        "quality/v2/unit-tests.txt",
+        "quality/v2/full-corpus-update.json",
+        "quality/v2/browser/acceptance.json"
+      ]
+    },
+    {
+      "id": "A09",
+      "status": "passed",
+      "title": "Front/back content, reveal and review interactions",
+      "evidence": [
+        "quality/v2/fragment-rendering.json",
+        "quality/v2/all-fragments.json",
+        "quality/v2/browser/acceptance.json"
+      ]
+    },
+    {
+      "id": "A10",
+      "status": "passed",
+      "title": "Five prerequisite trees and optional remediation",
+      "evidence": [
+        "quality/v2/all-fragments.json",
+        "quality/v2/content-validation.json",
+        "quality/v2/unit-tests.txt"
+      ]
+    },
+    {
+      "id": "A11",
+      "status": "passed",
+      "title": "Original mathematics, controls and static behavior",
+      "evidence": [
+        "quality/v2/integration.json",
+        "quality/v2/legacy-static/site-browser-last-run.json",
+        "quality/v2/browser/acceptance.json"
+      ]
+    },
+    {
+      "id": "A12",
+      "status": "passed",
+      "title": "Nine pages, two widths, copying and offline behavior",
+      "evidence": [
+        "quality/v2/browser/acceptance.json",
+        "quality/v2/all-fragments.json",
+        "quality/v2/static-reading.json"
+      ]
+    },
+    {
+      "id": "A13",
+      "status": "passed",
+      "title": "Loopback security and strict API/static access",
+      "evidence": [
+        "quality/v2/unit-tests.txt",
+        "quality/v2/backend-operations.md"
+      ]
+    },
+    {
+      "id": "A14",
+      "status": "passed",
+      "title": "Replacement, backup, interruption and policy upgrades",
+      "evidence": [
+        "quality/v2/full-corpus-update.json",
+        "quality/v2/rebuild-determinism.json",
+        "quality/v2/authoring-rebuild.json",
+        "quality/v2/unit-tests.txt"
+      ]
+    },
+    {
+      "id": "A15",
+      "status": "passed",
+      "title": "Clean launcher and complete verified archive",
+      "evidence": [
+        "quality/v2/unit-tests.txt",
+        "quality/v2/independent-release-source-review.json",
+        "quality/v2/source-provenance.json",
+        "VALIDATION.md"
+      ],
+      "archive_checks": [
+        "required files present",
+        "no personal SQLite or cache files",
+        "safe unique member paths",
+        "CRC integrity",
+        "every member length and SHA-256",
+        "manifest byte equality"
+      ]
+    }
+  ],
+  "independent_final_evidence_review": {
+    "agent": "exercise_mapping",
+    "result": "A01-A14 supported; A15 requires final package verification; device activation remains separate."
+  },
+  "local_installation_claimed": false,
+  "archive_verification": "Performed by scripts/package_release.py, including a final verification after gate finalization. Exact archive digest is in the separate .verification.json receipt."
+}

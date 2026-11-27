@@ -1,0 +1,181 @@
+{
+  "version": "2.1.0",
+  "status": "passed",
+  "date": "2026-11-27",
+  "contract": "Final approved R2 acceptance IDs, extended by subsequent approved 2.1 features and 126 per-question controls. Historical v2 evidence is not a current pass.",
+  "evidence_scope": "Separate mathematical review, compilation, actual browser tests, backend tests, archive checks and native installation/publication receipts.",
+  "gates": [
+    {
+      "id": "A01",
+      "status": "passed",
+      "pass_condition": "Original 52 exercises and all 126 semantic review units retain exact statements, context and corrections.",
+      "evidence": [
+        "quality/v2.1/original-content-validation.json",
+        "quality/v2.1/pedagogical-coverage.json"
+      ]
+    },
+    {
+      "id": "A02",
+      "status": "passed",
+      "pass_condition": "Original 345 callout mappings and all 24 competencies remain covered. Original and new items have explicit complexity and item-specific rationale; strict loader rejects missing metadata.",
+      "evidence": [
+        "quality/v2.1/original-content-validation.json",
+        "quality/v2.1/pedagogical-coverage.json",
+        "quality/v2.1/independent-pedagogical-review.json",
+        "quality/v2.1/unit-tests.json"
+      ]
+    },
+    {
+      "id": "A03",
+      "status": "passed",
+      "pass_condition": "Stable identities, exact source references, prerequisite DAG, canonical anchors, retirement history and additive practice revisions are checked.",
+      "evidence": [
+        "quality/v2.1/original-content-validation.json",
+        "quality/v2.1/full-corpus-update.json",
+        "quality/v2.1/unit-tests.json"
+      ]
+    },
+    {
+      "id": "A04",
+      "status": "passed",
+      "pass_condition": "Every new practice answer and original-TD hint pack independently reviewed against exact canonical sources, including objective keys, hypotheses and complexity rationales.",
+      "evidence": [
+        "quality/v2.1/independent-pedagogical-review.json",
+        "quality/v2.1/independent-pedagogical-review.md",
+        "quality/v2.1/pedagogical-content-audit.md"
+      ]
+    },
+    {
+      "id": "A05",
+      "status": "passed",
+      "pass_condition": "All 126 TD dots cycle through four states, persist across reload/restart/profile, create marks without invented attempts and use no browser progress storage.",
+      "evidence": [
+        "quality/v2.1/legacy-browser/acceptance.json",
+        "quality/v2.1/unit-tests.json"
+      ]
+    },
+    {
+      "id": "A06",
+      "status": "passed",
+      "pass_condition": "Failed writes remain visible, exact UUID retries are once-only, stale tabs resynchronize safely, invalid requests fail, and histories/state roll back atomically.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/adaptive-code-review.md",
+        "quality/v2.1/adaptive-ui/result.json",
+        "quality/v2.1/legacy-browser/acceptance.json"
+      ]
+    },
+    {
+      "id": "A07",
+      "status": "passed",
+      "pass_condition": "Actual FSRS state/due and five complexity policies, learning minutes, spaced growth, early limits, reset, production fuzz, quota and due priority remain intact. Ungraded exposure guard preserves completed minute reviews.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/full-corpus-update.json"
+      ]
+    },
+    {
+      "id": "A08",
+      "status": "passed",
+      "pass_condition": "Original exercise scheduling for all five complexities, early/spaced behavior, 90-day cap, manual resets, unmark/history, atomic review/dot state and local-day/DST semantics pass. Additive practice never grants independent credit for hints, guided work or ungraded cross-session exposure.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/adaptive-code-review.md"
+      ]
+    },
+    {
+      "id": "A09",
+      "status": "passed",
+      "pass_condition": "Fronts do not leak answers; complete correction order, source figures, start/next collapse, reveal-before-rating, keyboard and focus are verified across original and added content.",
+      "evidence": [
+        "quality/v2.1/practice-rendering.json",
+        "quality/v2.1/independent-pedagogical-review.json",
+        "quality/v2.1/adaptive-ui/result.json",
+        "quality/v2.1/adaptive-fragments/result.json"
+      ]
+    },
+    {
+      "id": "A10",
+      "status": "passed",
+      "pass_condition": "Five prerequisite trees remain collapsed, links and shared identities remain exact. New frontier and targeted remediation use direct evidence without synthetic prerequisite grades.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/legacy-browser/acceptance.json"
+      ]
+    },
+    {
+      "id": "A11",
+      "status": "passed",
+      "pass_condition": "The explicitly approved component replaces 52 exercise-wide correction controls with 126 independent question controls, preserving global controls, all original mathematical bytes, figures, callouts and typography.",
+      "evidence": [
+        "quality/v2.1/questions-browser/validation.json",
+        "quality/v2.1/original-content-validation.json",
+        "quality/v2.1/static-check.json",
+        "quality/v2.1/legacy-browser/acceptance.json",
+        "quality/questions/integration.json"
+      ]
+    },
+    {
+      "id": "A12",
+      "status": "passed",
+      "pass_condition": "Nine-page navigation, 1100/390px layouts, formula copy, no global overflow, no page errors, no external study requests and no browser progress storage.",
+      "evidence": [
+        "quality/v2.1/questions-browser/validation.json",
+        "quality/v2.1/legacy-browser/acceptance.json",
+        "quality/v2.1/adaptive-ui/result.json",
+        "quality/v2.1/adaptive-fragments/result.json"
+      ]
+    },
+    {
+      "id": "A13",
+      "status": "passed",
+      "pass_condition": "Loopback, Host/Origin/token, request validation, traversal/symlinks, escaped notes, static allowlist and no DB/raw-bank/source routes are enforced. Runtime math is trusted precompiled output with exact source digests.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/adaptive-code-review.md"
+      ]
+    },
+    {
+      "id": "A14",
+      "status": "passed",
+      "pass_condition": "Replacement and content/policy metadata updates preserve original learning records. Additive schema migration backs up first and rolls back safely; exact old nine-table and current seventeen-table fixture data survive restore.",
+      "evidence": [
+        "quality/v2.1/full-corpus-update.json",
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/full-practice-restore.json"
+      ]
+    },
+    {
+      "id": "A15",
+      "status": "passed",
+      "pass_condition": "Clean offline launcher, complete public candidate, locks/sources/skills/tests, current evidence, manifests and archive integrity. Native installation and public publication remain separate postconditions.",
+      "evidence": [
+        "quality/v2.1/unit-tests.json",
+        "quality/v2.1/public-selection.json",
+        "quality/v2.1/native-stage-validation.json"
+      ],
+      "archive_checks": [
+        "required current files present",
+        "private source exclusions",
+        "no personal SQLite or cache files",
+        "no nested runtime/archive or credential-like files",
+        "safe unique member paths",
+        "CRC integrity",
+        "every member length and SHA-256",
+        "manifest byte equality"
+      ]
+    }
+  ],
+  "postconditions": {
+    "local_installation": {
+      "status": "passed",
+      "evidence": "quality/v2.1/native-installation.json"
+    },
+    "public_github_publication": {
+      "verification": "Separate release transport receipt, verified after publication.",
+      "repository": "https://github.com/TomasDelon/BACO",
+      "release": "https://github.com/TomasDelon/BACO/releases/tag/v2.1.0"
+    }
+  },
+  "archive_verification": "A preliminary archive and the final archive were verified. The external .verification.json records the final archive digest."
+}

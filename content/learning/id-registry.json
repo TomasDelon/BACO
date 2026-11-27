@@ -1,0 +1,3397 @@
+{
+  "schema_version": 1,
+  "content_version": "2.0.0",
+  "items": {
+    "recall:cours-d1": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9f7bc32fc56f166d22c91f183cb2b2bc18b5da7c3cd2ad1ec0a0c86bcea5c6d2"
+    },
+    "recall:cours-t1": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8de9b4a45db3af9593f0ff600939ad46e392b823bb19c2531f00506f0094c177"
+    },
+    "recall:norm-comparison-explicit": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "49b4c4b396b7b6c8d485f781da172e798e4fa152d2d468053a820600262f3d44"
+    },
+    "understanding:norm-comparison": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "eea5dd2e4660f7ad7fdf29806c7d1a9378207dba62eb510bd57d371c1eafdef5"
+    },
+    "recall:cours-d2": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "25abae1fa759119e5f6cd0964884f3323113e739ce0573fa85c9966c6d6d2109"
+    },
+    "recall:squared-norm-sum": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "96cb34cb7910f5c0180869bf6ef2f15696d8bb92d7f1ae1bd079e95be5055b0e"
+    },
+    "recall:cours-t2": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a2f5a4c1bb9d2e822caafa3e175e77af4dcc4db69e36a6039aee3bbfc535b618"
+    },
+    "understanding:cauchy-equality": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0386418fea7b62172023b58a251b41cce7c16b5922c5c0399e449cc824ab7f17"
+    },
+    "recall:cours-d3": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d699566ef2b301e2007616aa73ef68a4aea4d0b2f20890f29874674b94711f86"
+    },
+    "recall:cours-d4": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0be26ee548ee98dcf76b6f8c9be4205e8c840ad6e66ab15e7ebe6939bc12199a"
+    },
+    "recall:cours-d5": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2bdca277e151d7d8239874e7e3b961aa234e3da5fb7188a8da90a4dc60cfc2a6"
+    },
+    "recall:ball-translation": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bf2e1ea71c744a057d0139d489520e30c9d2253fba37527b623ec26898a1a9a4"
+    },
+    "recall:cours-d6": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2aab22148386d64159f0f68b40716135ac732d24745607f03f1957ed7c6e1ed0"
+    },
+    "recall:cours-d7": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3e9ce19a3aa64de6cd8830554bab97e26b24c2fb47cbc6055faa2ceb324d6c6e"
+    },
+    "recall:cours-t3": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f15a2fd549a90c87f4232129f2d5073732306786fe0b555bf823fae2e68e1073"
+    },
+    "understanding:open-intersection": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cbe9810df36e649fc2f7c738f7fbf1065b92dd67f5b402e035117f63675f867b"
+    },
+    "recall:cours-p1": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5cb99e0067f840f76dfa294d24f484a7d0e12c978bf059a4078840e155614079"
+    },
+    "recall:cours-d8": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "71cc4d9162bdc16a6ecaa0d9e286ce0a87d99a0b0ced37e6eb9c0d5356a5c76b"
+    },
+    "recall:topological-minimality": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3447e2d17527ea3687c78df52d529b8653aae1c354684e4ea0542962c048429c"
+    },
+    "recall:cours-d9": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fcdf4df7965393494f55178d6b6bcd9b8a334cb00efd9177cea41f1a583390e0"
+    },
+    "recall:cours-t4": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3e09f40a2cee7dc725f9a9bc051672e8d998988f59ee752bae3dad542e70659b"
+    },
+    "recall:cours-t5": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6075639c43f152e0c39fc14ae5fa2cd1bbd4bd86981f57eb45eba373aa884c16"
+    },
+    "recall:cours-d10": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3b98e231c5f177c61e8ff0ace693a0ba3e2c9d3eab4454786baa4fb5f646fd54"
+    },
+    "recall:cours-d11": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ad76f104837507ae30b6f0a7b63d8fa5089c7353c849fe1aa31c5ab333f32ec0"
+    },
+    "recall:cours-d12": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "908fe008492dc9eec08e3f97416af2abbbcf31dc649bd406be9d983d3389568e"
+    },
+    "recall:cours-d13": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b2e680c22f0d57557c8d684c6a740e86835be56515e45bc925f333624b1efd3b"
+    },
+    "recall:cours-d14": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "81992923f95e154673e55ca2214d876bf81c630216d6aeb9de78522f02c24c52"
+    },
+    "recall:cours-p2": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b0126cf29e7d375077ecdd101eef8392a53d123e85b2f8d36803768d0ff4c131"
+    },
+    "understanding:direction-not-linear": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3fdbeaf0ef69eebfbf7c2dd9cf10a43f102a55cb4d7ff6d0e71a043ef81dda91"
+    },
+    "understanding:quadratic-nonsymmetric": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0d591fb6c001b214107b1b522a4482b2795ea0b0e9e3d3560fcf66747c3989d4"
+    },
+    "understanding:steepest-direction": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3a94b7bc45b48f92231b1745ce0d1a254b325ce3f96250696f8141f346fbcd10"
+    },
+    "recall:cours-d15": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6ae8e6309e1bd05359906f8326a33d9419bceaf4aa6beb4bcfb56f79f197618b"
+    },
+    "recall:cours-t6": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c9ce4ded11250e6e0a2a352c08ea1baa6444ce947c9bafed859ac2ecf8fd551b"
+    },
+    "recall:cours-t7": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "98e15b7030ee4da5fbf575954f81632fdb8d15305345d68357f929b16e3d31ba"
+    },
+    "understanding:chain-dimensions": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d8b5a8c2718678453e256176ec16f8e871362725cf2d57a17f23271d5b40af5c"
+    },
+    "recall:cours-c1": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c9bd458295de97b73f5b4a88e8361e97858fda6b958fc2a1e08eca73c1a5f571"
+    },
+    "understanding:optimal-step-orthogonality": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0684b524ea7d5566bc7fc14ea2097d591fb8fc14633a99f20de45825828ff1da"
+    },
+    "recall:cours-d16": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2ce29906157ee72d41bce91a57316a0f87213cd3a3d6ace4fcac2c54e839bcd2"
+    },
+    "recall:cours-d17": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d13bbcfa347458d2e71184e3f3ba658a2b9fde5c5294340a8f22b1a05f3afeee"
+    },
+    "recall:cours-t8": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9894b0d26e9fc7be0bb6aff3237658a0f3c697a35bf4aa9d3099bd0af07d0e3b"
+    },
+    "recall:cours-c2": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "27b4da1f0df6f4b6e4d789c3e318b55299915a24a2e72336c6fb8013456dc42b"
+    },
+    "recall:cours-t9": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a28626b8f5dc2a0015e913e19f200117a0f1652a3d62e999726cc489e432c170"
+    },
+    "recall:taylor-first-local": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "50c04c810321f421c959e466abce118c0c5bfae0e614e0cd1523ea474e40be3a"
+    },
+    "recall:taylor-mean-value": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "88f2ce8ce1e118d301ad36708ded3ec9c5b0cd3941c500583d3c1df361978c54"
+    },
+    "recall:cours-t10": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7a6cd35d1418ce3f866278405d37134531ef4e8709189a2a3dd6da57124ca7a4"
+    },
+    "recall:taylor-second-local": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ddaaab9b3a60ea3a873c107e48a26a2c4e1da41f97f49262f23a9074d0d2e10b"
+    },
+    "recall:taylor-second-mean": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3d2b686d53e857b890a4acf2cfdf461a7b75d5dded8a0973692e06d8f6987035"
+    },
+    "recall:cours-d18": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2e0ad5689a8d9698818af080bb01aa640a29d388a3dcf413d599d43ba446d04f"
+    },
+    "recall:cours-t11": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7d1ad55f9baae7f9801b2809af6b8b88931d147a8d87a9ec81ce2a6246128bfe"
+    },
+    "understanding:affine-solutions": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f7302f81fbe99faed4c5f0503e386c8c50bdfbc72996e1bd79459815d8005b7b"
+    },
+    "recall:cours-d19": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2ef9965d3e0b729c365e4f4da204cce9b43fbe53b934da9d9ee3b810ce074cd8"
+    },
+    "recall:cours-d20": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fcc626e541ff139f0a86a5285729887e8929413cf80097953a71f29ff037c125"
+    },
+    "recall:cours-d21": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "27586c03ef91033cf64e5d431e3d026380d9ad99c6ed9390cd59a04bebab8e70"
+    },
+    "recall:cours-d22": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "055670d74dfd7c2cdf68beff5a905c594a2ea3d838403ea4cb7f332c06600af5"
+    },
+    "recall:cours-t12": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "456ac580cdc8ea1e78a4f92b7101312f9799d5c362775e4626fc4e8983b854ed"
+    },
+    "recall:cours-t13": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "041c8d2d9b69952462396425f6a41715fc1e4caf4ed5c562ee8398302a1f737b"
+    },
+    "recall:cours-d23": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "78a8041c599355d12b9f7abe0a051fa7048877401fab9f1c56f9a664e5f35825"
+    },
+    "recall:affine-hull-combinations": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1afe9def3cd6b19e0bc7aa2a3ebd280577b5384e13e729e6c6378bca9bd3be8e"
+    },
+    "recall:cours-t14": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ca28cb01f3a3e296793c905a820f2dc114db2a0eb2dc3b9e3e18377bd86ba51f"
+    },
+    "recall:cours-d24": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "98e1aab9d168cf67ed1343c13402b0f61da4226c703a56c107407be13dfd7e05"
+    },
+    "recall:affine-augmented-vectors": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c9f75c8ea2464cb554afdb9c207558ca3d862d9a1749561988b330ecd82f3b3d"
+    },
+    "recall:cours-p3": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8a5a7ceb9ba176e5314029bfb5f0016061142bb2a45fa1c9dc0043c73d058f89"
+    },
+    "recall:cours-d25": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "351f5b158527cbb3830e7a2ff06618ea4b73a883679964338ca5495c474769d9"
+    },
+    "recall:cours-t15": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7a0269fe257ad8ebe0252c8bc0fa7de98e674b254991c6670007b3ad098e515e"
+    },
+    "understanding:conditioning-one-step": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4ec3234a3e9dce5ab84f5628422a595bd7731e28f2211c316469722a401223d8"
+    },
+    "understanding:kantorovich-weight-choice": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "aed13723a9abe029b1c6f362442ea2477519a583bc5ad64224e133aec47e207a"
+    },
+    "recall:cours-c3": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "28a42a03997a4886993ad1d4cc3f54ef4d8ff5b9f93a5b0a6cf015537a8d2cfc"
+    },
+    "recall:cours-p4": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cf9e352e96646e760bf53f2b51fa0014a2b5c503789dc24cb35c07366b63f074"
+    },
+    "understanding:constant-step-boundary": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d8954cf21b16a07269dd0d9e93c6fdc1ee1b6d40e4af2693cdb0552da8b191a9"
+    },
+    "understanding:rayleigh-attainment": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d1987c11aee0399002a356b8a13b6619eb8c4b991761933768d26125cd2950e4"
+    },
+    "recall:cours-d26": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bf8c636a29cd8500fc2a34e37ccccdcc46870041e59dd40d724bac1365d9b9d7"
+    },
+    "recall:loewner-order": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1221fdcaa24a96c367f3251e4fe3ebca8198d56ba17edf813c336731c665933b"
+    },
+    "recall:cours-p5": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e5f2cdcc8f141ab741cb99c59ba0ac33c36678f03e0c5739a8d33d1487698478"
+    },
+    "recall:cours-p6": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dcd22619263005e845cd6fd2c42e11761e5054e1bb1c4cf4252fa4a3c2673877"
+    },
+    "recall:cours-t16": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a1e61e93c76562b90b4d4351cc297400aa93243bacd8d145466eb920c2849b40"
+    },
+    "recall:cours-c4": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dc8ac4cbcb6d2192406ff5ea3cf9505c30bfc6c0b7094afa2d2986c15c31b9e3"
+    },
+    "recall:positive-trace-det": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c09a03496251808be0ec929f7161d1c9326eb7fc1806993af8879786ce7051ab"
+    },
+    "recall:cours-t17": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "12844e189a2b61cd334d7db5b00c16e4067e5c7020f85732e42d14916fd86b15"
+    },
+    "understanding:sylvester-semidefinite": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "69a1c78cecfddb13869108478b4e17e86c14db957e768f5c582702012d9c7419"
+    },
+    "understanding:symmetric-two-by-two": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c5f01651845a8193b388bcf1a1e60a106a4ab9666e04ea341e1cc3cc5b4e9869"
+    },
+    "recall:cours-d27": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d1001aa91f874fd5384f4410cc65e835047f609ce37de8230d7bd96e64faf952"
+    },
+    "recall:cours-p7": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "075f14e0494abbb079328049bee3553e488d7c1e753b79b3817594916890b6b7"
+    },
+    "understanding:liminf-oscillation": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "69d930813390a52fed20be29baae1d498283f2ad0e86446203a9f97c4b237a00"
+    },
+    "recall:cours-p8": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "975f6eb2f6ddeeb978dbed4fb6eb536b60c77462a5193b658252c5ee45109923"
+    },
+    "recall:liminf-epsilon": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a351d5f64fdb34ee350bdf66f396878959ab3b6fd4d2da30c2af7c60910b2dad"
+    },
+    "recall:liminf-eventual-order": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0a5c4edcc942079e8c792c78d5d355b724f2f2f842b8b390c55dc846f1788c8b"
+    },
+    "recall:liminf-negation": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6acc741c4e777be87bd1df78f73141e41b66fdb1b51d655dc04d2f1272436e0f"
+    },
+    "recall:cours-d28": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "794eedca7eb29eb62e6845dfead5582290ffaed22cba8f0528b24e47da17dbea"
+    },
+    "understanding:gauge-triangle": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9f4319f5b6776604a6cca69e1347b2586f823210a0e19cbcc233ec7c9021d5dd"
+    },
+    "understanding:sphere-not-convex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8f1619debc82a17707bd7d23aca8c41b5e05e326cb1a4407ffa534fe8eb8b9ae"
+    },
+    "recall:cours-d29": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c4c90156a659033b18f97f03b82c6f6571912edd5c6b920357953ac7fa2fc0d2"
+    },
+    "recall:cours-t18": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5f6ff0bba574b8c41112ca99e6e8aa7d9d2c90d0a8c7a3396eb877ed233b4e0b"
+    },
+    "understanding:affine-image": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7f90cda7f4f4f1e222404bc0cabf0ee44f889da8bcfca3822f071d358298e29c"
+    },
+    "understanding:convex-union": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8414ea1266825a82399c2d0826bda13f4a61d0f3ab1c2be42e3c41897f71b9d9"
+    },
+    "understanding:polyhedron-convex-closed": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8a19d026b5ca6cec440b6f82f993240209a5df981c64edaf09f35ab5db098d70"
+    },
+    "recall:cours-d30": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "58b02dafb62565b924c0b0d3b3f8295c761e90e115764695d0da1be4ad0281e2"
+    },
+    "recall:cours-t19": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7b8e8ad31342c0753bcf3ed32613ea0ce71e57964c27a36ab341c0c2379ed6a7"
+    },
+    "recall:cours-d31": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fbeeff763490b0141acfe717072bf158c78b13ed0b62efa20435696ea40d6af3"
+    },
+    "recall:cours-t20": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e2caab30442d88856de01a35f5379d1c6619e8005827dd841eee216563c7fd55"
+    },
+    "understanding:minimal-hull-two-inclusions": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e3274874c1cf5d87a92f7e2ceea460717d0654e964f72cf0f0ca533b286de226"
+    },
+    "recall:cours-t21": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "151d20a8f203af58c37ac8c068d1815509fc12182ce5afa5d0066d3dd032894c"
+    },
+    "understanding:caratheodory-zero-weight": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0e7a6c1f14c70cb9cc81871a564473280e7051e106b39f33da1dc8f7a51c1fae"
+    },
+    "recall:cours-p9": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a67c80f7919aa5e22ad2c10a9f57bcd9c43d90220cd066a4633d2499a543c730"
+    },
+    "understanding:closed-hull-limit": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3c303c431fd8b4233cb8ea5cec16d14ad2c2c31e50cbf37127247453d0424b0f"
+    },
+    "understanding:compact-hull-finite-domain": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7c775ec5ff4731685cb3f23d3dde9ab583bf5f64afe553bef9df7b8b6605b622"
+    },
+    "recall:cours-t22": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fa569c1a74ac8a01284a4d8c8c180e8e48dce52c78f2f51c8406c05694d43d6f"
+    },
+    "understanding:closure-convex-limit": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "72106e94e4fd27f63f12efd6e8acfe5059fb56b59841f0d4f9e5f6479549cc70"
+    },
+    "recall:cours-l1": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "02111757c2c350044ea24535357ac1052f8042df45054478cf15810cea6d534d"
+    },
+    "recall:cours-t23": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bf9f1289a8e672e86ca2820f09e085d0efb187852a6b0289a08859f441760819"
+    },
+    "recall:cours-p10": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "281103e33852bb1fc725881c37b5efebddde052148f7cd14a2c6c066015e7e2a"
+    },
+    "understanding:relative-interior": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0b430377f1581214360a79af428f386c610d58096b0e97e21405255a9f6ead16"
+    },
+    "understanding:segment-interior-endpoint": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1330cb966c5a54e6cb3da9093ed6fcdaedb19dd1116f87a17891522634902984"
+    },
+    "recall:cours-d32": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2316d9f2ceea0679f01155373b8d2efc48252983d82927711afe53c20f38e779"
+    },
+    "recall:cours-p11": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8fe6a37997ec0f99ab11777aa91ac37e4466ad8d01669878809eb2b75f169358"
+    },
+    "understanding:cone-addition": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7085dee4a724ada4822ee7a6f9fb113f0dc0d99715f49636a5f26bbbffd7836e"
+    },
+    "understanding:dual-cone-inclusion": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5c264dbbfe8e3b635ba148dd6bf1625a9f61c6fca4925c64bdd12a4bdb5b9f4e"
+    },
+    "understanding:normal-cone-interior": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f7c1302459abaf5d4d04819674ec0e8be5094c2fcebe25fb6980910fe2f3d518"
+    },
+    "recall:cours-d33": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "737441d368ba1d44dcb77937a844e40fd59124b659140aa48b7aa6c2d2773546"
+    },
+    "recall:cours-d34": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b4b093a5c199a5d212b305496d9cb810de636cd6a211ec442cc3cf24fb7320c0"
+    },
+    "understanding:matrix-extreme-rank": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "557c6ccd535cb8f33dc81fee821d6a21ac82e9798d6de70ae14c067ddd7a6ef4"
+    },
+    "understanding:orthogonal-spectral-extreme": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1931b541365fbf2b63d982a4efafeca53202c92abd0daec953ca6e03e54114fa"
+    },
+    "recall:affine-extreme-transport": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0122148d387d73700f7e4036030fe992f0f7e1504314c3daea5636ad505ad437"
+    },
+    "recall:cours-p12": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "616e8b4d671759693613e8fc275a10c1c28592bd81d8e9e22f0c20aa7a37b3f4"
+    },
+    "recall:exposed-extreme": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1139bdf86a9c0c9cf0dc667fde6f0dc56d2934ccd58b778dbf8eea5f1fa4608b"
+    },
+    "recall:extreme-nested-convexes": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "458a075ba739631ba7fd1498df636cc9e6e77b37b36195acf58221e718d806a1"
+    },
+    "understanding:exposed-vs-extreme": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1e06f07b16bda3801a24cbfa3acafb1b066834a8fb177a0f62c79ebb50e497bc"
+    },
+    "understanding:extreme-ball-one": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f9e98c87f41ae9c9d735fe8a07ae36ebfa8d6f95286f074b45e88e1de14e223c"
+    },
+    "understanding:extreme-midpoint-test": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7c9a9c7963f6a8675a32a0345dca69d02df1b910f058a8b6229c347d6b0a18d2"
+    },
+    "recall:cours-p13": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dbfc92a6bdafaeec3460085db962d84d0ddec0838f89f238240ef1cf3f9118e2"
+    },
+    "recall:cours-p14": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8daf63748bf060b2df57722399d6a64426297c266f0af399e8b7a4ee27898046"
+    },
+    "understanding:farthest-extreme": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "549b9b87a95aea0924fe2628f350eeeae8aed73ab7416e6c426bcb8dee2a831d"
+    },
+    "recall:cours-t24": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f4f264f95c61a3c85c80c7372b608b04447d58b63648b15ed8d09f1ac32b6e61"
+    },
+    "recall:cours-c5": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2c19e24b4ca7e4fcde64139add20316ce884825bc0b74fb4b8bcbd773e649cf3"
+    },
+    "recall:cours-p15": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6f4ed7ba4dafd3568eb6652a2e7bff47070322a79a8745ac89bb049efa7d260d"
+    },
+    "understanding:indispensable-generator": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a039768cb85b347a93878920892688bdeee91edb269c469eb9f4bb21d86c8a1b"
+    },
+    "recall:cours-t25": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2b95cc9d8237bbbd5383b749a98e472c02ad772c899744d0805f97199988af90"
+    },
+    "understanding:bistochastic-two-by-two": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cce0fdbeb34c2c675dcab351518fa0c0e301367c688ebbed98ded44fa978181c"
+    },
+    "understanding:minkowski-hypothesis": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "89f11fbba2ac2bc0622a97d54ab062029126138f0e8888b64fdcaadd9b8ba558"
+    },
+    "recall:cours-t26": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4e378fbaa8d76e9293d1f0f338c30757eded49383ea608227c55685adce22d21"
+    },
+    "recall:concavity-definition": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ba8285c05bbbb99bc099ad4869b876cd00a0b50440a3245862755f5a1e8065f0"
+    },
+    "recall:cours-d35": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6e7691b65c7405e81771b0806a919c07300c7938ac3f858b3edf1d84f31dfa7f"
+    },
+    "recall:strict-convex-definition": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "995a2c8d67ea59ef8202b17276143b45406e4de764852f30aeeded6fb9633211"
+    },
+    "understanding:norm-not-strict": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fd69bf34edf77ce57399539b87a2185b8e67cf17c6a3638c08f978a8c6deabcd"
+    },
+    "recall:cours-t27": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "14266d3919b1d0d8a0ffe59861bb2f279e136bbd5ded6606af0826077cdf801b"
+    },
+    "understanding:barycenter-normalization": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "822d8e623b94c54d5d3eec745f585124f4423be88ddf0220f18d5e6d455ad481"
+    },
+    "recall:cours-c6": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "54a9098ab883252239837b5641f347fe4743bb58b3dd34b7f9072b661634e9fa"
+    },
+    "recall:cours-t28": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0187e62bebda240ba9f9e373760051f69f00764beb99f2c0b0308d1da6e85edd"
+    },
+    "understanding:maximum-convex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dca7e8334e86db62730a71239f41ac2f2be21e8a936af604590cd894548ce6e4"
+    },
+    "understanding:minimum-not-convex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "04c1367cbb0f873cb4262b20b3fd1b4a6091038fb52fc0d250a701023b3e3083"
+    },
+    "understanding:product-convex-failure": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e83d1ab978fc99158e0daab80767a6b522321786c240100d22345d57b4cc3b64"
+    },
+    "recall:cours-t29": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cdbc155dbc210e1bf9fe97b824df8c52d40f2c4ed9012f01c35943a7bce4644e"
+    },
+    "understanding:composition-monotonicity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e65cf11dc6f4fff13e553e3c07436c2eecd265dc101687da560f509f677a9846"
+    },
+    "recall:cours-t30": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9c1810daaf741c40861621616e6d24bbce55b12b670442ed593a225be3ac1513"
+    },
+    "understanding:partial-infimum-epsilon": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "28f12943c7d9c4d48f4179520750c918f0171cebd7536b3eadca04e1fe4b79cb"
+    },
+    "recall:cours-l2": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "254450bf18528d794c20258d5679b993f0a81c630549c652fd369cf7708ef2e9"
+    },
+    "understanding:beyond-chord-identity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "499d0314771dd3b0a133c711ebb50132ef1e63b0ec21e9108518fefe82c19a01"
+    },
+    "recall:cours-t31": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ccbb8efcec8f00742ce5e9ae2a678ed22e6884b633d4af18a29a5338a4fb5311"
+    },
+    "understanding:first-order-limit": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a6909e33e7eec2931d0be53d6ee07439a8e95ecb42d145fe6a54f8464a83bb3e"
+    },
+    "recall:cours-c7": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2737646ec83e25a4a5732490badfd680367c228cb64370b42d871aba4ec51a6a"
+    },
+    "recall:cours-p16": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "62a018c2e9f36a5874bfe0ac5b7d1f68f72a0157addf410834357c1d4d22434e"
+    },
+    "understanding:strict-tangent": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b2668c6f82f7ce381f7d710c25ca23345bba6a26ea63b8f6fcb4addddd773330"
+    },
+    "recall:cours-t32": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2b1b023de8d7a392ec12966797cb848899383b30e63d40dfefe0297d0d0809f2"
+    },
+    "recall:strict-gradient-monotone": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "516286af54a1c92e96db5763169747bb41dca4151e3337183171beb65c5157dc"
+    },
+    "understanding:gradient-monotonicity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2d920c7094539e5f83cf371c91031462909af07b1b8175e2886f87284245b10f"
+    },
+    "recall:cours-t33": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "68bfa501819cd48e6526d37e2da19a9f5bb0140e4b1d4654641efbc0507efb79"
+    },
+    "understanding:hessian-global": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "52458f440a19bde8d151e2f6d0d27e91826a08bd2ed6e15037766e1980d4084b"
+    },
+    "understanding:logsumexp-translation": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5c3b3af3be54e90970af575023c13b62bdf6f704456b7144d22a32f12d0e99b7"
+    },
+    "understanding:quadratic-over-linear": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2c01d873e70f1826c6c21092d869a484592363426da690ec9466cdcadcf8e93e"
+    },
+    "recall:cours-p17": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "91ef6d8806151aaca1064325f8eae5effee4062247755b32ce2180f13938a463"
+    },
+    "understanding:quadratic-kernel": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bb2a9eaa626cb6b6e841d6c0c217ce626f1126d90a2687f37ec68fefe991c2f4"
+    },
+    "understanding:strict-hessian-converse": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b6b1c15d6a2c336357447c7b8a9f333870cceb4b918785657ab1f73e8dfc5d10"
+    },
+    "recall:cours-d36": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a69704aada3b10d2cab4fbd61006551970e443ddcfd563b98187daf0372e146d"
+    },
+    "recall:cours-p18": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "568bb186c196210eb1382636924ede560c1667d33e5edcf9f13b83d65cf07195"
+    },
+    "understanding:strict-not-strong": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "12b31819bf612fb01f36856cc1492f920bfecbfe39eb0354bfee91778180d84a"
+    },
+    "understanding:strong-shift": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "760a4d9bcbb478e5498b3ceee78fb4378f314cd126027567afca2e9fcc835fad"
+    },
+    "recall:cours-t34": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "74974c7519d412829b7eb6499114b1a95c9da5b31294cf5a3a2d8f3338984da7"
+    },
+    "recall:cours-t35": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d2d68bb8c8c7ab03ddd4fcb16d80a9eac9044643693f63b7f439ce6e59038f8d"
+    },
+    "understanding:convex-boundary-continuity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f533a751b6a9baf21ef6f561d163641b4a4897d6a1d5ff57e608e22c164150fc"
+    },
+    "recall:cours-t36": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "51b906712be62d3ed74d49d39b7d2889b407c976cfc21f25365e05e1157153b8"
+    },
+    "recall:directional-convex-bound": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e48e47797232bf3b71a05ffeb7de1d2400cacd4f9d3b6f74e57e11b903052051"
+    },
+    "understanding:convex-slope-monotonicity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ae98ccaca506dd646fff4ca255e316cdd7bf569fe3b0dc48b3a1acefd701e825"
+    },
+    "recall:cours-d37": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0214d519c071938b06b4fe0afb9c8654f8947de293447e736fb8d343c6c1975e"
+    },
+    "recall:cours-t37": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b7458011139256979d84b901d0e8eec0921a1464448528075cc0f12b1a01323f"
+    },
+    "recall:cours-d38": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "44c51065d7a9d658c576a029156e29a6d6862a6d19493cccdee0fe3f17119d4a"
+    },
+    "recall:cours-p19": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "75eb282d5829f2a7b73ea0f9af84dd618ebd2d40fb9617c73ae3f14b995e40cb"
+    },
+    "understanding:sublevel-vs-convex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e93140c63186db43e8f3620a3b7a78126fd078a01632eb06e5b6829fb07522fb"
+    },
+    "recall:cours-d39": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d5b7e11f1dca77afa3a5669c3991d5aca84e8bba78827f7ccbdd61d303e90507"
+    },
+    "recall:cours-d40": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "254648677659acc031f5d966aeb751bbf4bd0bc0c8ef5a4812d1b2729bd3fc53"
+    },
+    "recall:cours-d41": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "47067fbfd7d147de1f82595129f236bb5c444fc6ea9fc445f567a20970e37584"
+    },
+    "understanding:indicator-encoding": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1a89d9fb3de344d2cac92490afbb9b394b6b4c2efb0e06e6bfe73c0bb93d72d1"
+    },
+    "recall:cours-t38": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "32a9d2ddf4069d758116939636d34a667e08a0fce5f2e59410e78f6dd24b96e5"
+    },
+    "understanding:epigraph-segment": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c58dc58ee8c41b80c57d17604f82722547a92772a14d97331bda1fb4607133f5"
+    },
+    "recall:cours-t39": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "973adb181c61ecaad458ede565443ea1bdcd95cf563215eb53c1550b83cb4669"
+    },
+    "recall:supremum-empty": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "da095e86377b56621383af91353ee4a6104a31c0fc3b5e5ffed551a1cf93805d"
+    },
+    "understanding:support-convex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a890e791e17839e81c0243a7f8356a2e1be4b1cbe439573f8835f37ea91895c5"
+    },
+    "recall:cours-d42": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "589b7b4b9058d2c267c2bf93f28a259828c9e4fe31911e64aedd4ae724655189"
+    },
+    "recall:cours-d43": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9affb0d94401197d0018b4580982625587f6096b329f05e8214b004f2a2bb03b"
+    },
+    "recall:gamma-zero": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "87c2d6ba065aec39f4e88acd1c139855f9e05ebdd4927fd30dc8f01b83b9a1f7"
+    },
+    "recall:cours-t40": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "77e615a7d562a1e4b684a8764d20bf1898636ba5e68693b6a48e0ed83a18b5cf"
+    },
+    "understanding:closed-linear-image": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "23952091c4cfd215fba2bd2b04ccc4ea6f4fef6f7d921669c2fa255e70faaf2c"
+    },
+    "understanding:lsc-jump-direction": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "83537683a7057cd03f730c664959e9838d7ca2d7a55b097b0b6edc809c921fed"
+    },
+    "recall:cours-t41": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "15153e8b45226022854cc4fb2a8879cc30ea638035f2b96ba00762acd1ea1b65"
+    },
+    "understanding:interior-maximum": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "81a4aaa7070ee9d7cc0bed5264379cbfb3ea92439292a89d347a4fc7cd7a315a"
+    },
+    "recall:cours-t42": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "594b2c65a46eaaeb4c1e27aabf6d3fc9dc330a1146f82fca6106e923d235219d"
+    },
+    "understanding:entropy-extrema": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "60a6805c6465ed0d666519183a05acb5fcba14e6e3d124645a73f42855898557"
+    },
+    "understanding:maximum-not-minimum-vertex": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3dedb07dff3fd1e557b5dc1741c77144ec93bada82bc882196ca718aecca0dac"
+    },
+    "recall:cours-p20": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6b41b7c93d4c36a97b997f1c742f8921b76c43d22890c38e0ef9c55dee22e741"
+    },
+    "understanding:weighted-ag": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a1bf1305c191555c0fd4a1d701da577fa66ca13f050cc76a68aa9a7cc63eed07"
+    },
+    "recall:cours-p21": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a981b9c41fd99baf0566c49aedc70364da3215316512a7320ece056fdedfa2b3"
+    },
+    "understanding:young-from-ag": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e95ab21b1c3ec2876e30c33c2ea514837ee1bd17129944c353a0da2e164d8564"
+    },
+    "recall:cours-p22": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d9e40335c445bbef5f28229758a0a27c3558aa6aaf227cbdea4c4acaf5803ad6"
+    },
+    "understanding:holder-normalization": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d7885a9c4985e23c22fc996288a06d3209e6b1ede652388d5b3441bea483e60f"
+    },
+    "recall:cours-p23": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e41fc7dba35f96ca23d934b8a199560293b21de2bd541da59e83c0d9d2c44c94"
+    },
+    "understanding:minkowski-normalization": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "abcf3ff6deb4c1c9bbfd87861a3eb506b1f3170d9588344d4e54681a3ec071cd"
+    },
+    "recall:cours-d44": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "59a107645d08d758e974657176da713ccb52ac7f32da14b2ebeb8635d6459d07"
+    },
+    "recall:cours-d45": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a31e5ef3900eb40119ee20c39460c8e63eefc31b52d76cfaa64827ec94a2bbd7"
+    },
+    "understanding:infimum-not-attained": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c18a92e816bb0aa626b46e375b246ef904d05a506bb735933cfa77c22f6fa3bf"
+    },
+    "recall:cours-d46": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f6f6cacb4c2c4fe47d27bccc5695b8a9dc910fec3eb884d80ff43afc3f29bf9c"
+    },
+    "recall:cours-p24": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "479d424cb2a7d8eca82ef21d05c2715c44e45db35420b1f4d49d0bbd7a2037f2"
+    },
+    "recall:cours-t43": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4f7b3caa9b6429a3b1fc07d7f86f563208abf0204da9edb303583f121d0de834"
+    },
+    "understanding:fermat-interior": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9195bc68f9ce5b12b3d366803d2f69e150e16dd65c065a148e2532af4841cd13"
+    },
+    "recall:cours-d47": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2d16ec4397161a76501ed7de7bce3a5381b0fe78d662c4ce0c7507b3c1656c25"
+    },
+    "understanding:stationary-not-optimal": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "20e13946f5fc51b830745dc53591c9e29f9251b0b87cb7ee8c9304b9c5cbfac7"
+    },
+    "recall:cours-t44": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "94b50df5debf2d374a0bec4a3abbd1f14ca3ec03bc2cdd2e70c0ad4cb885e0b4"
+    },
+    "understanding:necessary-second-direction": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fdab34fb54fbaebef51a25525387c51d148ea7175da3c9df3a6f7fab9cd6450e"
+    },
+    "recall:cours-t45": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "33d3b9c75ca1c91b4c594a5471dbde51b7d679c3f416cdb05570384e7da80e5e"
+    },
+    "understanding:singular-hessian-inconclusive": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6d109c7b35cfd0dabcd15b3b546db7363256fb0c48e625afac4f2847b840a232"
+    },
+    "understanding:sufficient-second-remainder": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ec0d37b7f353f8b1c876664d8b02b8d5f9fb4b54a795a8d7b9ccbb4b42926946"
+    },
+    "recall:cours-t46": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d32da2f3836ae9e6190d9425fc41fc08acebccf89e65914a34f6547929be2ed6"
+    },
+    "recall:cours-d48": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "04f187e692bf2e4243ed02586229424ee1dd7af7f8911a14c14ae9925d5f4bd0"
+    },
+    "recall:cours-t47": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bd43b7a0ca0c233264c067d47285cf59c713e1ff5e7fb9579cf907b4e05dca44"
+    },
+    "understanding:saddle-directions": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a1759c6e5aad6317f43b9dd6e50d2fe56498272fda48109d4d760f896550f2fb"
+    },
+    "recall:cours-d49": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "114daa4c53610c3546b8bfaa5c01b9594cd00c9881a0aabceaf6f956ef1cdd45"
+    },
+    "understanding:coercivity-directions": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "28b92ddeef0ef5c34c1a7899cadb7bb760199abd6bf8f5bf559f5ed338c86ad2"
+    },
+    "recall:cours-t48": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ea773d9282c3bab29f0f4cc481c034a80e16a6c4cac9cd9500b3e8fc13994eca"
+    },
+    "understanding:coercivity-compact-reduction": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8e1f9126b4633cab153990d8bd469c2276b71764f2d977ceea53b5c9ecf8fd9b"
+    },
+    "recall:cours-t49": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "818457c1efd41dca311488c7318908a9942761426d78f4d2255bef5b8db615c0"
+    },
+    "understanding:lsc-minimizing-sequence": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "35d447b1b0d9e9d4b001f57e90cd584066c549facd9b1d4764845ce1b2f45536"
+    },
+    "recall:cours-d50": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "04c3244ca70a44ffa3069805c5066c1630b0b5db07c6e03323e7a646f5b4abed"
+    },
+    "understanding:convex-equality-constraint": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dc4fbd12ad02ccf2001a99f9d5df2f4b86e9b465f1b683b957b2104e4573e1bb"
+    },
+    "recall:cours-t50": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6778748b3954e859f6ac146ddfd28e8e8564d22360bee2e797032c8a337588f5"
+    },
+    "understanding:local-global-segment": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "406ba75180e68cf3f5120168e7ef9e2ffb143c6c2b8920b18cae87ec52a1ba0e"
+    },
+    "recall:cours-t51": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "60af0696aac3d34f33b28090a38d6f422016896982158908b797034ee4a2e0f3"
+    },
+    "understanding:least-squares-rank": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1767ee48e69ab67ecbbb8a883c2f94fe0a87f8b3b77b1a7f0f6c343291bc2695"
+    },
+    "understanding:unique-is-not-existing": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f321fe72ad8444e60ba67ba5ae109751f9d515bad0466d43b9d8f0104b764707"
+    },
+    "recall:cours-c8": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1e10b03ab816389407a25b88e3c722828d06bdaffd15550d0831700ace7e156f"
+    },
+    "understanding:strong-coercivity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "065225f2a9d17d9d581ee05e2df0ec825723132fe9da99e4a33425420318df26"
+    },
+    "recall:cours-d51": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0af15350fe297a1542bfa86ed3d3087ddf358716975e1cfd5b340e6fed44a5f4"
+    },
+    "recall:cours-t52": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "49d1b3a436545462905e3acbfa63b258a1f6ffe92986e20b7edd898a90ad40c1"
+    },
+    "understanding:boundary-stationarity": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4d6fb0ca9d179e5de45f9837002f9a20946994f44af4f4b85b2b17e7072f54c9"
+    },
+    "recall:cours-d52": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4f553911e28c68dd1d2268ef05758890cd24019f4bd7e32ac46505064bffb2bf"
+    },
+    "understanding:smooth-curvature": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "54a8e6697744d57a10de90698ff0a0979d31d52225ffcff942acba89e6a7e0d8"
+    },
+    "recall:cours-l3": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "14452c337e960d41e2a8ed96e6536a564da563e78bf2457039770d01c6d110d5"
+    },
+    "understanding:descent-step": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9759a3fbd84471b2d1cd3583290a95106d120e023992547039f097139122d1d4"
+    },
+    "recall:cours-t53": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c961eb16b77191af19132d713dd0c1bda872cd071d56c013f0b8bb38f9a7f5d2"
+    },
+    "recall:gradient-position-bound": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "477a897819bf53a32fa59448054d68f2fa24f903ed30d4614c12af100c9761ec"
+    },
+    "recall:gradient-value-bounds": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dbd25ed3a1e6b2ec33bf66ec546a1c6a294b7a3f813e8c0b2265b637e2d78c2b"
+    },
+    "understanding:small-gradient-guarantee": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cd753e5eba4eb3fd3e25346828dbb573eab91da62a8b58dff20ba07d883ac07a"
+    },
+    "recall:cours-p25": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "44d57b3419e2703935fc2b19bcbb405fe38b666affab5947f10be351ecf6f6bf"
+    },
+    "understanding:linear-optimum-face": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9b37b07539f11ecce6819a1db2e54e1baba47da30b6f35db24f16059bc3410b9"
+    },
+    "recall:cours-t54": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "519df359df11cb716e436bcdba18c6f50516155c8a86872cd9885d88f5c64d5e"
+    },
+    "understanding:projection-hypotheses": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9598229138635fba72eca6a16eae0a3b5578aea106111a2ec76548d123d823b1"
+    },
+    "recall:cours-d53": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0a06a47d7592cc46c2df4ac41b5e0fefe454bddc163ef27eba5d91ca1adeed6b"
+    },
+    "recall:projection-fixed-set": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "23908f759e5ea1b606e474e133c4cf696002d566a317e77a6df99534ee407964"
+    },
+    "recall:cours-t55": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d76cb2c25724bb7b6227d3652d9a6b62add089a8e50c6eb081226cc25c609cd8"
+    },
+    "understanding:projection-hyperplane-form": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "fa4e307d7a27bc11f889542b5bd9ba9851ff30c932f7bcda3d6a7a9bac59ea98"
+    },
+    "understanding:projection-sign": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ba20a3c6680b5991a34f9f24c3634d3ef22c69d386b820507aa8e7ff7076f5bf"
+    },
+    "understanding:separation-from-projection": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "46edf0a7adff376726d90d5def274debdc714836da713f24e977b7cb7e121ff0"
+    },
+    "recall:cours-t56": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e032891ff6185261c3fea70f054a449fc59761f9d530dff196ee54ff50f418e3"
+    },
+    "recall:projection-lipschitz": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ce3d4e689d052360173eaa53421f83db73271aee9e1ded57914acbb520b3de81"
+    },
+    "understanding:projection-nonexpansive": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6f721c1943adf776329803b1bd7d35a24007f3f223c38fe786712f4e07ec3733"
+    },
+    "recall:cours-p26": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8cd5af199309fb471e625c00022af1fdc37fdfd454ab7295b6040ebbb0ff06e7"
+    },
+    "understanding:projected-fixed-point": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "77f1af02a9970099cc53caddb2e0490a5cec0d77026a528fec3ddfe22418d032"
+    },
+    "recall:cours-projected-gradient": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "43f33e1a8439edd9c3c9412e28c97b8247a52d6c9b0668e37b9c5e7f0f836d1c"
+    },
+    "understanding:projected-step-feasibility": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "58d3facfe01cdd6218b5d1c07bfaa673c321add544d3ea1ea77d05a1d04506cb"
+    },
+    "recall:td5:td5-spectral": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d7525bd7e904eabed5085a824fbbdfd87f3837c14b5e5ab94f2d17163dea8f8a"
+    },
+    "recall:td2:convex-proof": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1519b7b5ee9fbdd1b43b4914233b6256d702947752fc9b6c9dbc690a54ca397b"
+    },
+    "recall:td1:method-linear": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "05fad99703f0d49ef6b76ce4078b806d5e7cabed0348f656b9b8f4b36658c493"
+    },
+    "recall:td5:td5-condition": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "02e780e05f20fe7b49e403fdd29d4249405c4392f0cb8ff8f8ced51909051e85"
+    },
+    "recall:td4:td4-convex-gradient": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7152d4ec47533232442e59e6ddc7ca23550542ed67171b1dbb58565928e98941"
+    },
+    "recall:td2:distance-sets": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8639447b3730252f94f7fa88e57c646a591273969b2cc843706268cba67f8aeb"
+    },
+    "recall:td4:td4-direction": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c946bfe265f55471fadaa294588ddc3650156de737804b799a26dbd27ced6f29"
+    },
+    "recall:liminf-cluster-values": {
+      "type": "card",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "81756448221a99d98134af79c1ba5d3d6b015e35cfe165cd9b4d3b427911a8a1"
+    },
+    "td1:e1:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bbd31d31bbae8344cfd30244ea439e273f5da43f0d6236897dfd69ecd23c5c30"
+    },
+    "td1:e1:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1c09ab25763799eb4f0cc3d2aa1d2c1d42b092c670e21bcbc69c4e47e5b0c333"
+    },
+    "td1:e1:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4e4ce497d11a249db1d6b21a52a92cd4878376b78c27a2ab882178789ae4c73a"
+    },
+    "td1:e1:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f68a7b8af6581f804385c7a38ecdf2bc835ac6ea0a85f5fd6d45e60d87482dd6"
+    },
+    "td1:e1:q5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8358619a1531d196889ac9f2c76fa7147f48588ef850991401ddb5fd11743f38"
+    },
+    "td1:e1:q6": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6d236462660d2237aa9d3b09dbb0b17744b97efce8dbdd99a44d87af6b0de018"
+    },
+    "td1:e1:q7": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2231f6b7398e692412904c1dfc06c9f0032232a648257d1b369e9e9f1095514e"
+    },
+    "td1:e2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d84dbcaa2094f7607564dfbf101d4f15a10f8b0e01d5623e60c6db9a743cb7ff"
+    },
+    "td1:e3:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "439b891603797e6c0e2a62a09209b591063addd60a837fc078504a176267f0bd"
+    },
+    "td1:e3:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a55a4f824867a7a3afad1304aed1c2f4501eff8b6c3f66617fdb77cdd72e1c2a"
+    },
+    "td1:e3:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9494e76a095c2d7a8887162ddf95f102ca6a9e1ad831794ad00f715fd40e715b"
+    },
+    "td1:e4:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "281a9dbeb1d85597f4e43c782caac62311f6882b025e7f44409b0dab44b68542"
+    },
+    "td1:e4:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "97f09a8be9fd0c9846afc5c7f06b84d04625d52df5093469abbf62087cba42b4"
+    },
+    "td1:e4:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "81874b8a3aad756b217b17319623a4c1846e04ecf223ce352af8e33ce4439d6e"
+    },
+    "td1:e5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c23319b4146eea89b9002b668ce4722e6be61f65472c56f37f5cb3edb2142160"
+    },
+    "td1:e6:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "10de9807a429222e84bf0827e34eafc18ab0c8c8d960deff60447b5d38bf290e"
+    },
+    "td1:e6:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "509a8c09b79a06a5af6142970690348f7d17aa4f5792faab708684386f9332fe"
+    },
+    "td2:e1:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9f522a4736f6f317aefb9a76af2254494b8dcfbd34318a7682fc60b19037e45d"
+    },
+    "td2:e1:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b02e7dab9871773551a5496f4b7e90b74ba8634655239ef461a830535187260d"
+    },
+    "td2:e1:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2c44337bf5e5245d879347ff4ea41fb06829ca913bf28986c8760ffcc55eb8ed"
+    },
+    "td2:e1:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d7e88885047343fd54ddd99a56cba979223ba901cf2151195cac51e88d530985"
+    },
+    "td2:e2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "599445824f6522f337b6cc9416afd184c2579ef92d41613949fcead6a1b693ec"
+    },
+    "td2:e3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f133f7890873c40189dbf632cbe80350ecc55a4130e6de02d484db67517294fa"
+    },
+    "td2:e4:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c72a1b6a443f4b447665aa612b1d314770531582269728085bd17f60c39970bf"
+    },
+    "td2:e4:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e0606c8a9492727fdb7a47700f2fc2362fc384a44959baec8104737d0b198e61"
+    },
+    "td2:e4:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "58c58d3ac70b90933cb742492392de9986c807725ffed158a7d32db08cd9ab4d"
+    },
+    "td2:e4:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d48b9c468c1ed32128a88519fe096530e82f1b6330bb1d0f5571bb1490186f72"
+    },
+    "td2:e5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6f083abdb0f44ff48d7369e754e45964c7202d4e1c81dced43782879722d9b17"
+    },
+    "td2:e6": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "39b146ce8d780481130935c483978fd7e6d54d6c34239a1b265483505701b4ca"
+    },
+    "td2:e7": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f686e2eca50430bca2444794a958dcba4664b2c3861f1b62e39c5bbca46bb0e7"
+    },
+    "td2:e8:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "72ed4e5b760dc4101819815e515354bfa3bf0a7a0ebfa994700c5dca1608e25f"
+    },
+    "td2:e8:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dbb2c55edbf56c830a57f270a7c8082df0fbad810fb4946461f983e3d4395430"
+    },
+    "td2:e9": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ae2b487edf6c32036effcdd1370fa3a912aafb59c51dc22159cb9c6bc6401f37"
+    },
+    "td2:e10": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c43732456901f03e15550ee1c732395280bff3606a0a7378c733cb53a59568f7"
+    },
+    "td2:e11": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d6ed0fefc55d885695553165515c7341f3b8833a246cfd203d3b458d04805555"
+    },
+    "td2:e12:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b5cd2feef4a138e3aa8193f835504c45ce96ae50d503a4ec5f4bbc9ffbd8c1af"
+    },
+    "td2:e12:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b20b7dc6547934a4db2a79cd44668b3450fd86ddfaf1ddbb64a7afbf99162eb5"
+    },
+    "td2:e12:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9893d4042189dbbd3303e220b2afa53d67aab304091e09dc004893acc175e3e0"
+    },
+    "td2:e12:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c282695db39577364e57b87f14080a4b7b9feb991b9af4ffc2b4f8b2e2ae237a"
+    },
+    "td3:e1:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "6ce151e93726b723232ab337d1f71fc083b0af1f03d7acecc8235374b9faacfe"
+    },
+    "td3:e1:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "93c1d0c7527212076b5f5262822741199232fd2dcd4772c7ff1955a5d946be3f"
+    },
+    "td3:e1:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4493d3e6a38a4a7ccda6d39b4c9c60bfe0a4f4d5d7fa4eb97245d79c2552a151"
+    },
+    "td3:e2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "28c8691d33a31ebeff26e00cbdc83173633ef61d9fbdfd5f98166e14943195d4"
+    },
+    "td3:e3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9799250ba789bf6480463902395910d4428045cb6464b6ec35bff7863398ad61"
+    },
+    "td3:e4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e37b0cf5497b04cfdb5a796ce7464ab52b3968f9bd153dec65085ad39fba6c83"
+    },
+    "td3:e5:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5b3e7f9fc0a62af646fbbe2ff1fc38f80ce1bcb578e3cff948422165573136a3"
+    },
+    "td3:e5:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e08f6404d3e8ecf06cf712ce26cba0c57c10c47a2fe7b0f6f97fa90070d031a2"
+    },
+    "td3:e6": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5dd9240b73b8bab6facbdda19ebf15762030fb2b4cb055698e0a1dd64308e983"
+    },
+    "td3:e7": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "692cbf9e1f32f806a475e21090e9d5b7f3cb80b31ae1087915564fe6953f7243"
+    },
+    "td3:e8": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "23c4b231dad0d3e30205009a6947a662863efdc8f936eee07e0a218d631869ed"
+    },
+    "td3:e9": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d5a6926e56424885369bca983ff1baed109a138ee296f8fd5519ff401cae13b0"
+    },
+    "td3:e10": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0560d69b01b673703c00cd61e127fcd8131c0d8bf38227c2be128133e1383f9a"
+    },
+    "td3:e11": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "14b893038abdaf8035c40dbd5bd8c23ea092da9883b8ac39fa7082385e0887cd"
+    },
+    "td3:e12:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f2bef1021de914dab0e3b854bd7b352849200d45e833261c9b665bc00ceaa7e3"
+    },
+    "td3:e12:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cbf785fc3f7342811d442bb1318d6a4c5498b73929b05a070681f6f06b5c16b2"
+    },
+    "td3:e12:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d743e7528cbdb7bd9ee1c6d0976d45c6d9e399fbbea51a30d60e12c2407c127f"
+    },
+    "td3:e12:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "10af476d863c6efbbec9cfa9d764a7f9b94fa5962b2216152e961088676ad5ec"
+    },
+    "td3:e13": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "79ee63eac0b5d9b12c7928e78f9447502aea742f6658454f080dfb15dc0749c3"
+    },
+    "td3:e14": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c46766890f2d12af265a1d8260c3186a981945465fbcb05cedd5b2a9f3f5e834"
+    },
+    "td3:e15:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b974db8af65d21df92e13fa5069d147215c4eb19cc99ae6bf1658fb763b2b3cd"
+    },
+    "td3:e15:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "34712580bc40140eed910bb5c36f1313c1c9bb54ad73f8672d168ff39ee2731c"
+    },
+    "td3:e15:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "23b630ea480b1315f034789c0a2c0d1eb7605cc77e3bb3dc296f663edc588cb1"
+    },
+    "td3:e15:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b5d4cad27c656a2e7a5495edae98b8183c4498b8f1f0c34f728f2e810b384813"
+    },
+    "td3:e15:q5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3279c00bb2e7d727d6537c3f791e2b282cf16561243dc1839df509ce9d2c3f83"
+    },
+    "td3:e15:q6": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1cbe6a76c96cf7ab32d0160ff135dd40aefab17cb0f148af29317ab7a0eb1150"
+    },
+    "td3:e15:q7": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3ef607d91e1e8ffba63355a0fa7e7c0b346bf8943d087c8318c89bd2d77bbe6f"
+    },
+    "td3:e15:q8": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ba9223f9196f55e589e39615a6fd901ebec18680f62bd0a6b1b79f8e6bba3ca4"
+    },
+    "td3:e16": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "776cd4759b9c190439aba5b85aa53fc34e8e5710985e1b439859168fa75cca3a"
+    },
+    "td3:e17": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bcd7c01134d8bac25df41a8b9de19c0ecf2aa2933da68c60b7d9c3c3fb8ad305"
+    },
+    "td4:e1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2936737f531942dea020c8eef52882e1d02f4389401072d226c88565e4109a97"
+    },
+    "td4:e2:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "61d1f0f8364c280dbbc0d70ab0b30af8a8940195e2a145c265372f55c71b657f"
+    },
+    "td4:e2:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8ce0cbea2d285a2cb92c5e6dab7098e75d382a19af65083fa953aa7aa751b769"
+    },
+    "td4:e2:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c0ce66c68a07f22e77f6906df5215e3cf11c5bf6808c5408757c4226d23a5dda"
+    },
+    "td4:e2:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4aeb00ea4e46c76811da4a4382bbccffc0d44533e594554fce265451d2ed8a09"
+    },
+    "td4:e3:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "9eeb7d1297c5f8c7e74afef7fe4c0b245c3f98cdca0b380edb8cdd1100f52c3a"
+    },
+    "td4:e3:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "5b65e2f0cc63dff861ea36b43a019d400617400e266d35561c3812990929f306"
+    },
+    "td4:e3:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a06bf496849c899eecc9e94cd29417098b1a00931751355887ade6b55ee1f698"
+    },
+    "td4:e3:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "80c9cd994d8eb6d402d3878b11256b8269ab50f8e6303638e426ce231c70b883"
+    },
+    "td4:e4:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0042039aad01d3e07bead2c4e6e02cfe80009f30debcc3f3ad6296e6f1df8edd"
+    },
+    "td4:e4:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8ab458529346df0196d1bba73c3ab703e899515ec5110539c3184b9878e8760d"
+    },
+    "td4:e4:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "f22d2b64b92839927095c714ccd61935849d4322f4dd9c373b00048d439da3ad"
+    },
+    "td4:e4:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "55f7d41e426aacb6953402375ca90ea61483d830f49e651a668cd720c0d3efe8"
+    },
+    "td4:e4:q5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "711d0bacd8ed14ea756ce72dac0949aa8f724fc8e52ff08be20eb3afeda1f230"
+    },
+    "td4:e5:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "201a1ce3987904fd52dfd93c75e15c553e7f3b751a7bd0ad7b485c174b4c345b"
+    },
+    "td4:e5:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "386adf9601eeafd16d8c9a2b768512d3f2a6419c840f26879a87df314918f61b"
+    },
+    "td4:e6:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "4723cfa3252caa3876f41f13ff19e813b738ec35f0226270bd830dd4aa602bae"
+    },
+    "td4:e6:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "77e4cc4fea764956e0b643ec56607674d29b7856a3201fccd6b006e3527976ec"
+    },
+    "td4:e6:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "521a996ca194bab44f35f0bab05c69c54893aea12fb07c9cd555bb31c1406dbf"
+    },
+    "td4:e6:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "890189a099f8ea35f9117da3a157693839378db7106c0fe30ff25bf9ba01f0b9"
+    },
+    "td4:e6:q5": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "87fda686f8a401f7a3c65983e820f595d27553fb0aa62525025bc9ed7d78f5f9"
+    },
+    "td4:e6:q6": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "afe8e4cfa483cf40fa5ac7e550d069d938f637c6e396332199de7679fb372a53"
+    },
+    "td4:e7:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "54b8efc396b355a97a28136518b2e1603a6d66d88c07978778e6b46af46e7a69"
+    },
+    "td4:e7:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1b23ba22f2f8458f14eb004551221e680d62dc2596dc37d55f7a8d047cf0738d"
+    },
+    "td4:e7:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d5a5bc17bd16a914539dd4295a537d2e824514e598762938fa9018b45b5e0955"
+    },
+    "td4:e7:q4": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1072775ac5fe2fcfd9afd6c51c639aa6788a90568f65643174aca66c7d071230"
+    },
+    "td4:e8:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "acc699e0c4121abd740b770f73b27903821815e832c1abccdd9e092445cf2894"
+    },
+    "td4:e8:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e997e54d224d8bb0605a53ae8bfec0ce57d96ba0044afed96df1a20e357c7e98"
+    },
+    "td4:e8:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8ac02081d7aab22f58d0ef2cb931d06a0e68bcc6e3cf5ababbd50e1f82c58e07"
+    },
+    "td4:e9": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "1766ba6ade364bcd497099b9a7c5da8686d57905cbda34dd89812a62a8f83007"
+    },
+    "td4:e10": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "53e1105d5e253ac40c667768f6363c6b141b371f8bb30d420bff135db1aa449c"
+    },
+    "td4:e11:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "8b58a25c7522b59a752b9350db3345b39fd1e8aee2e7147453ef173256a5775c"
+    },
+    "td4:e11:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3fd033db16d1f503854409abcb7dd7f34dc0069b793eb1ac6d7cbd223a8e8e09"
+    },
+    "td4:e12:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7630ee19fd8bc4da489017e5d128cf59ed05042359999b0ef793a7553d114dc6"
+    },
+    "td4:e12:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "68bcb829cb20f31f0542dd32b320a93557da2b93037260f03506df26f53e8bfe"
+    },
+    "td4:e12:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "84e0d989c19ed0a8c926284df8aff312779f029201072307c97dc5f639cace7b"
+    },
+    "td4:e12:q4:a": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "2cc812acb1c15b7f71355e7d38f353a4f5dbc1275ccf66950862235e5fb75c69"
+    },
+    "td4:e12:q4:b": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "93949abb173f27a4d1e9c74d39327a2e969f060be5005a56a76d5540ecb99b98"
+    },
+    "td4:e12:q4:c": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ac5c224c62abc80439b42479ad7a8665dcec02e4f1f00ebc910096b574837f0f"
+    },
+    "td4:e13:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "64783765fb03ceaef132f54cee8e2e96f094d65048c71c858316eb5e99088b52"
+    },
+    "td4:e13:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "47ee3d36ed0ef19b65bf872b565c052877396078a548bb585a23446ccb86dd36"
+    },
+    "td5:e1:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cbe6fc9a8e41792615f9186b3eb2d248f79f1472696e0cc2df7ce2e7e42b7d52"
+    },
+    "td5:e1:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3dbfdb319089817fd3c47afedbf4b177deb49e8a289a8a3ecc3d8763fc101309"
+    },
+    "td5:e2:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "740030603906fde782acd54f6f155e356a2f5ac7f22f58a193902620babea402"
+    },
+    "td5:e2:q2:a": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "c5778a75270169d3d7330045e44e206ebdfda2bd13dd38bbca2bfc9d1838efbb"
+    },
+    "td5:e2:q2:b": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "7f9ba606947f3feb88235fd610a6b325bf75f0f0cdff0fdadc63fcb89d4ae128"
+    },
+    "td5:e2:q2:c": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "ab9738b72e0d279f2a4d2c919b5c1616eb0eb812cfde4529386a6ab0fa804954"
+    },
+    "td5:e2:q2:d": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "a864c7090a8b18b8341a9541a01c1ea3120665340156d2db220f2d5657fbcb01"
+    },
+    "td5:e2:q3:a": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "e45d31c70f730b46f2bd0c8bd160a13107d4e9efe5702bdde3210cfeddbcd2fc"
+    },
+    "td5:e2:q3:b": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "cc707ac59d9065f5e0145ce150ab351b682e9fe9031c1e8091aa8411a2050d63"
+    },
+    "td5:e2:q3:c": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "bb08389eace23a0ff1c8796d74b269e654067d4b35c98d9849eb64ed96e97b3b"
+    },
+    "td5:e3:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "b16e4526a0d4c2ef72d98a3c251259b39c5e0f2e861f7bd7126ddec91469cc0f"
+    },
+    "td5:e3:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "dcc93b02ce67a503b0176fd125930aa9b02f83f71861f3c1a01e56b8c5de0bd8"
+    },
+    "td5:e3:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "d7ba9a3dd6039067aebe5f8c89607f7b0ad30d50c86d3db6ba1d187b9dcc63ad"
+    },
+    "td5:e4:q1": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "3bdc26eb047570c3a6f8a774cdd43e454476dc5cfbff849e4ccae622007dc133"
+    },
+    "td5:e4:q2": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "94ee933498560c9ca9ec07867ee3418283c873de41676b834472f8c99a73dfbf"
+    },
+    "td5:e4:q3": {
+      "type": "exercise",
+      "status": "active",
+      "revision": "1",
+      "semantic_hash": "0cbc5a8af4bbe57d7f71d29358b253495473df0c1aac460a938b98d5714a786b"
+    }
+  },
+  "nodes": {
+    "external:vector-spaces": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:matrix-operations": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:linear-maps": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:orthogonal-complements": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:real-limits": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:real-order": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "external:one-variable-calculus": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d1": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t1": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d2": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t2": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d3": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d4": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d5": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d6": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d7": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t3": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p1": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d8": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d9": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t4": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t5": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d10": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d11": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d12": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d13": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d14": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p2": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d15": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t6": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t7": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c1": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d16": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d17": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t8": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c2": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t9": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t10": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d18": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t11": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d19": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d20": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d21": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d22": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t12": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t13": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d23": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t14": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d24": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p3": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d25": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t15": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c3": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p4": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d26": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p5": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p6": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t16": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c4": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t17": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d27": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p7": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p8": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td1:method-linear": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d28": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d29": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t18": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d30": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t19": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d31": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t20": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t21": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p9": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t22": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-l1": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t23": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p10": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d32": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p11": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d33": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d34": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p12": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p13": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p14": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t24": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c5": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p15": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t25": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t26": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td2:convex-proof": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td2:distance-sets": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d35": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t27": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c6": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t28": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t29": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t30": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-l2": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t31": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c7": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p16": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t32": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t33": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p17": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d36": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p18": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t34": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t35": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t36": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d37": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t37": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d38": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p19": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d39": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d40": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d41": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t38": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t39": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d42": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d43": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t40": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t41": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t42": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p20": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p21": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p22": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p23": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d44": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d45": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d46": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p24": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t43": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d47": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t44": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t45": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t46": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d48": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t47": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d49": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t48": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t49": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d50": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t50": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t51": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-c8": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d51": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t52": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d52": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-l3": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t53": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p25": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t54": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-d53": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t55": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-t56": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-p26": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "cours:cours-projected-gradient": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td5:td5-spectral": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td5:td5-condition": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td4:td4-convex-gradient": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "td4:td4-direction": {
+      "type": "knowledge",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:norms": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:topology": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:differentiate": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:matrix-calculus": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:quadratic-forms": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:spectral-sign": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:affine-geometry": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:convex-sets": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:convex-hull": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:cones": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:extreme-points": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:convex-functions": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:differential-convexity": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:strict-strong-convexity": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:quasiconvexity": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:extended-functions": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:inequalities": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:existence-minima": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:optimality": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:projection": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:gradient-descent": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:projected-gradient": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:duality": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    },
+    "competency:separation": {
+      "type": "competency",
+      "status": "active",
+      "revision": "1"
+    }
+  },
+  "source_sha256": {
+    "content/cours.json": "eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77",
+    "content/td1.json": "de8043431d6b768b972f2d2c08bd1dd0d38b9244b8887defae3aa77cc665c250",
+    "content/td2.json": "32cfd6146d0bd0c2e6c1f1430c1d56dd19ec735bf92489ad2f76df7c0b7274e5",
+    "content/td3.json": "0495488d871b6052abe4bcb08bb5f25d64ba65ff44bd5e9c6b15f48e91846638",
+    "content/td4.json": "252f462d98da763b295db47ad5883bfe4951b5a80189624aac44cae39a665689",
+    "content/td5.json": "d673c1717cbd439b929db541940e35ca04f1068c9379204b45874ec16717892b"
+  },
+  "retired_ids": [],
+  "aliases": {}
+}

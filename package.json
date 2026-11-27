@@ -1,0 +1,21 @@
+{
+  "name": "ensimag-baco",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build_site.py",
+    "build:controls": "node scripts/build.cjs",
+    "test": "python3 scripts/check.py",
+    "test:browser": ".venv/bin/python tests/run_browser.py",
+    "test:learning": ".venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v",
+    "test:adaptive": "BACO_ADAPTIVE_UI=1 .venv/bin/python tests/run_browser.py --script tests/adaptive_ui.cjs --port 18776",
+    "test:adaptive-fragments": "BACO_ADAPTIVE_UI=1 .venv/bin/python tests/run_browser.py --script tests/adaptive_fragments.cjs --port 18777"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

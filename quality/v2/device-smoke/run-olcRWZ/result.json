@@ -1,0 +1,81 @@
+{
+  "status": "failed",
+  "origin": "http://127.0.0.1:18769",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "chromeExecutable": "/tmp/chromium",
+  "nativeSandbox": false,
+  "output": "/workspace/scratch/321805bb345f/BACO-V2/quality/v2/device-smoke/run-olcRWZ",
+  "checks": [
+    {
+      "name": "isolated-origin-and-pristine-state",
+      "status": "passed",
+      "appVersion": "2.0.0"
+    },
+    {
+      "name": "nested-td4-mark-creates-no-attempt",
+      "status": "passed",
+      "item": "td4:e12:q4:c"
+    },
+    {
+      "name": "reload-retains-committed-mark",
+      "status": "passed"
+    }
+  ],
+  "layouts": [
+    {
+      "page": "td4-mark",
+      "viewport": 1100,
+      "documentWidth": 1085,
+      "bodyWidth": 1085,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "errors": []
+    },
+    {
+      "page": "td4-mark",
+      "viewport": 390,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "errors": []
+    }
+  ],
+  "screenshots": [
+    "td4-mark-1100.png",
+    "td4-mark-390.png"
+  ],
+  "runtimeErrors": [],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "httpFailures": [],
+  "externalRequests": [],
+  "incidentalRequests": [],
+  "mutations": [
+    {
+      "url": "http://127.0.0.1:18769/api/v1/exercises/td4%3Ae12%3Aq4%3Ac/mark",
+      "method": "PUT"
+    }
+  ],
+  "application": {
+    "appVersion": "2.0.0",
+    "contentVersion": "2.0.0",
+    "timezone": "Europe/Paris"
+  },
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "HeadlessChrome/158.0.8127.0",
+    "revision": "@df5c5abe6527926adf7ebf8540a8e6a0f9df7945",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "jsVersion": "15.8.62"
+  },
+  "error": {
+    "message": "Runtime.evaluate: {\"code\":-32000,\"message\":\"Object reference chain is too long\"}",
+    "stack": "Error: Runtime.evaluate: {\"code\":-32000,\"message\":\"Object reference chain is too long\"}\n    at WebSocket.<anonymous> (/workspace/scratch/321805bb345f/BACO-V2/tests/device_smoke.cjs:64:43)\n    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:869:20)\n    at WebSocket.dispatchEvent (node:internal/event_target:810:26)\n    at fireEvent (node:internal/deps/undici/undici:14527:14)\n    at #onMessage (node:internal/deps/undici/undici:15867:9)\n    at Object.onMessage (node:internal/deps/undici/undici:15574:76)\n    at websocketMessageReceived (node:internal/deps/undici/undici:14531:15)\n    at node:internal/deps/undici/undici:15276:21\n    at node:internal/deps/undici/undici:15047:11\n    at afterWrite (node:internal/streams/writable:712:5)"
+  },
+  "cleanup": {
+    "ownedBrowserExited": true,
+    "ownedProfileRemoved": true
+  }
+}

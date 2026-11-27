@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "concept": "td3-convexite",
+      "mode": "static",
+      "reason": "La corde au-dessus du graphe donne un sens géométrique exact à l’inégalité de définition.",
+      "figures": [
+        "td3-corde"
+      ],
+      "provenance": "Exemple géométrique original q(t)=t², ajouté à des fins pédagogiques."
+    },
+    {
+      "concept": "td3-quasiconvexite",
+      "mode": "text-only",
+      "reason": "Le rappel donne uniquement la définition par sous-niveaux ; une figure ou le critère segmentaire ferait ici doublon avec la preuve de l’exercice4."
+    },
+    {
+      "concept": "td3-simplexe",
+      "mode": "text-only",
+      "reason": "Les contraintes de positivité et de somme1 suffisent pour identifier les poids de Jensen ; le simplexe géométrique n’est pas l’objet de ces exercices."
+    },
+    {
+      "concept": "td3-jensen",
+      "mode": "text-only",
+      "reason": "Le passage de deux à plusieurs poids est visible directement dans la formule ; une figure n’apporterait pas de condition supplémentaire."
+    },
+    {
+      "concept": "td3-ordre-un",
+      "mode": "text-only",
+      "reason": "La minoration affine est le critère opérationnel nécessaire ; le dessin de corde précédent fournit déjà le contexte géométrique sans révéler la question13."
+    },
+    {
+      "concept": "td3-ordre-deux",
+      "mode": "text-only",
+      "reason": "Le signe de la forme quadratique doit être contrôlé dans toutes les directions ; un dessin2D ne remplacerait pas ce critère."
+    },
+    {
+      "concept": "td3-stricte",
+      "mode": "text-only",
+      "reason": "Les restrictions x≠y et λ∈(0,1) sont la distinction à lire ; le schéma de corde initial en fournit déjà une illustration générale."
+    }
+  ]
+}

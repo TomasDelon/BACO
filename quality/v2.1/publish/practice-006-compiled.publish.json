@@ -1,0 +1,127 @@
+{
+  "status": "complete",
+  "source": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-006.json",
+  "completedStages": [
+    "visual_coverage",
+    "editable_sources",
+    "doctor",
+    "build",
+    "browser_validate",
+    "content_reconcile"
+  ],
+  "htmlValidated": true,
+  "hostPreviewVerified": false,
+  "sourceReview": false,
+  "mathematicalReview": false,
+  "inputSHA256": "645f28a6553983fe7ab54cb9733f8a0e46934de84e8753034a3a804cae62f9a5",
+  "visualCoverage": {
+    "scope": "illustrated",
+    "concepts": 0,
+    "reviewed": 0,
+    "illustratedConcepts": 0,
+    "textOnlyConcepts": 0,
+    "figures": 0,
+    "pedagogicalReviewVerified": false,
+    "inputSHA256": "645f28a6553983fe7ab54cb9733f8a0e46934de84e8753034a3a804cae62f9a5"
+  },
+  "execution": [
+    {
+      "stage": "doctor",
+      "command": [
+        "node",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/runtime/authoring/cli.cjs",
+        "doctor"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"node\": \"v22.22.1\",\n  \"platform\": \"linux-x64\",\n  \"modules\": {\n    \"react\": true,\n    \"react-dom\": true,\n    \"esbuild\": true,\n    \"playwright\": true,\n    \"mathjax-full\": true,\n    \"@xmldom/xmldom\": true\n  },\n  \"fonts\": true,\n  \"python\": true,\n  \"tex\": true,\n  \"browser\": true,\n  \"ready\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "build",
+      "command": [
+        "node",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/runtime/authoring/cli.cjs",
+        "build",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.json",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"output\":\"/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.html\",\"kitVersion\":\"0.7.1\",\"designHash\":\"101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f\",\"document\":\"practice-006\",\"pages\":4,\"chapters\":0,\"calloutCounters\":{\"proof\":40},\"illustrations\":0,\"images\":0,\"splits\":[],\"validation\":{\"componentDesign\":[],\"pages\":4,\"overflow\":[],\"toc\":true,\"chapterStarts\":true,\"chapters\":0,\"duplicates\":[],\"geometry\":[],\"hydrationErrors\":[],\"brokenImages\":[],\"badgeGeometry\":[],\"automaticCalloutNumbers\":true,\"contentsPolicy\":true,\"calloutCounters\":{\"proof\":40},\"contentsTitles\":1,\"figureChrome\":0},\"offline\":true,\"errors\":[]}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "browser_validate",
+      "command": [
+        "node",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/runtime/authoring/cli.cjs",
+        "validate",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"componentDesign\":[],\"pages\":4,\"overflow\":[],\"toc\":true,\"chapterStarts\":true,\"chapters\":0,\"duplicates\":[],\"geometry\":[],\"hydrationErrors\":[],\"brokenImages\":[],\"badgeGeometry\":[],\"automaticCalloutNumbers\":true,\"contentsPolicy\":true,\"calloutCounters\":{\"proof\":40},\"contentsTitles\":1,\"figureChrome\":0,\"offline\":true,\"mobileWidth\":390,\"errors\":[]}\n",
+      "stderr": ""
+    },
+    {
+      "stage": "content_reconcile",
+      "command": [
+        "node",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/kit/mathreact-studio/skills/mathreact-documents/scripts/verify_delivery.cjs",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/runtime",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.json",
+        "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/mathreact-publish-kjpi71nz/practice-006-compiled.html"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"status\":\"passed\",\"callouts\":40,\"displayEquations\":1,\"codeBlocks\":0,\"stableExplicitIds\":true,\"sourceReview\":false,\"mathematicalReview\":false}\n",
+      "stderr": ""
+    }
+  ],
+  "content": {
+    "status": "passed",
+    "callouts": 40,
+    "displayEquations": 1,
+    "codeBlocks": 0,
+    "stableExplicitIds": true,
+    "sourceReview": false,
+    "mathematicalReview": false
+  },
+  "build": {
+    "kitVersion": "0.7.1",
+    "designHash": "101289f2f9e8ed0ec9f96082539668f3a2d39d9cd05c636a8f2c2ace1783585f",
+    "document": "practice-006",
+    "pages": 4,
+    "chapters": 0,
+    "calloutCounters": {
+      "proof": 40
+    },
+    "illustrations": 0,
+    "images": 0,
+    "splits": [],
+    "validation": {
+      "componentDesign": [],
+      "pages": 4,
+      "overflow": [],
+      "toc": true,
+      "chapterStarts": true,
+      "chapters": 0,
+      "duplicates": [],
+      "geometry": [],
+      "hydrationErrors": [],
+      "brokenImages": [],
+      "badgeGeometry": [],
+      "automaticCalloutNumbers": true,
+      "contentsPolicy": true,
+      "calloutCounters": {
+        "proof": 40
+      },
+      "contentsTitles": 1,
+      "figureChrome": 0
+    },
+    "offline": true,
+    "errors": []
+  },
+  "html": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-006-compiled.html",
+  "markdown": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-006-compiled.md",
+  "json": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-006-compiled.json",
+  "visualPlan": "/home/tomas/Workspace/ENSIMAG-BACO/BACO_2.1_build_20261127/candidate/BACO/build/practice/practice-006-compiled.visual-plan.json",
+  "htmlSHA256": "d442d7b4fde36025e27dc416d4e1222c6edfc5c0f1d5818604533d93bbcb2349"
+}

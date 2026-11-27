@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "scope": "Executed negative structural fixtures; no claim of automated mathematical review. Temporary copies only, no production registry or student data altered.",
+  "results": [
+    {
+      "id": "P08-source-stale",
+      "fixture": "Canonical theorem changed while old source span checksum was retained.",
+      "result": "rejected",
+      "observed_error": "Stale source span {'path': 'content/cours.json', 'block_id': 'cours-d1', 'anchor': 'cours-d1', 'source_sha256': 'eeb0bc6869c8f3947cd6d70a4278cc075ce182db9ab74b936ef784b21a058b77', 'pdf': 'Cours/lectures_temp.pdf', 'pdf_pages': [5], 'sha256': '7b5d72ebf150cdd2e62edd55753ffb5a0d1413152c0a804085118428b082e78a', 'children_only': True}"
+    },
+    {
+      "id": "P08-semantic-unversioned",
+      "fixture": "A source-derived answer was changed while keeping its semantic revision.",
+      "result": "rejected",
+      "observed_error": "Unversioned semantic edit understanding:norm-comparison"
+    },
+    {
+      "id": "P15-complexity-unreviewed",
+      "fixture": "Integer complexity present but actual review flag removed.",
+      "result": "rejected",
+      "observed_error": "Complexity not reviewed recall:cours-d1"
+    },
+    {
+      "id": "P15-complexity-out-of-range",
+      "fixture": "Intrinsic complexity set to 0 outside the approved scale.",
+      "result": "rejected",
+      "observed_error": "Invalid complexity recall:cours-d1"
+    },
+    {
+      "id": "P03-unresolved-prerequisite",
+      "fixture": "Question references an invented course anchor.",
+      "result": "rejected",
+      "observed_error": "Unresolved prerequisites cours:not-a-source on recall:cours-d1"
+    },
+    {
+      "id": "P03-cycle",
+      "fixture": "Dependency reversal creates a cycle between a norm and equivalence of norms.",
+      "result": "rejected",
+      "observed_error": "Prerequisite cycle at cours:cours-d1"
+    }
+  ]
+}

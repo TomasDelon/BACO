@@ -1,0 +1,19 @@
+test_actual_fsrs_result_state_and_log_unchanged (test_scheduling.SchedulingTests.test_actual_fsrs_result_state_and_log_unchanged) ... ok
+test_all_exercise_manual_and_first_review_intervals (test_scheduling.SchedulingTests.test_all_exercise_manual_and_first_review_intervals) ... ok
+test_custom_policy_respects_exercise_ceiling_for_every_grade (test_scheduling.SchedulingTests.test_custom_policy_respects_exercise_ceiling_for_every_grade) ... ok
+test_early_exercise_success_preserves_earlier_due (test_scheduling.SchedulingTests.test_early_exercise_success_preserves_earlier_due) ... ok
+test_exercise_orange_red_and_manual_reset_mastery (test_scheduling.SchedulingTests.test_exercise_orange_red_and_manual_reset_mastery) ... ok
+test_exercise_spaced_green_sequences_and_ninety_day_cap (test_scheduling.SchedulingTests.test_exercise_spaced_green_sequences_and_ninety_day_cap) ... ok
+test_first_easy_each_complexity_and_production_fuzzing (test_scheduling.SchedulingTests.test_first_easy_each_complexity_and_production_fuzzing) ... ok
+test_hard_is_correct_and_again_resets_after_mastery (test_scheduling.SchedulingTests.test_hard_is_correct_and_again_resets_after_mastery) ... ok
+test_huge_counter_is_bounded_before_exponentiation (test_scheduling.SchedulingTests.test_huge_counter_is_bounded_before_exponentiation) ... ok
+test_invalid_metadata_and_clock_fail_before_fsrs (test_scheduling.SchedulingTests.test_invalid_metadata_and_clock_fail_before_fsrs) ... ok
+test_local_midnight_and_dst_dates (test_scheduling.SchedulingTests.test_local_midnight_and_dst_dates) ... ok
+test_minute_learning_graduation_relearning_preserved (test_scheduling.SchedulingTests.test_minute_learning_graduation_relearning_preserved) ... ok
+test_production_fuzzing_later_caps_are_hard_bounds (test_scheduling.SchedulingTests.test_production_fuzzing_later_caps_are_hard_bounds) ... ok
+test_repeated_early_and_same_day_reviews_never_expand_tier (test_scheduling.SchedulingTests.test_repeated_early_and_same_day_reviews_never_expand_tier) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.041s
+
+OK

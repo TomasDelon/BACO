@@ -1,0 +1,324 @@
+{
+  "source": "TD5.pdf de l’archive BACO 26–27 fournie",
+  "source_visual_check": "Les deux pages PNG du document ont été inspectées, paramètres grecs, puissances et indices compris.",
+  "exercise_count": 4,
+  "numeric_subquestions": 11,
+  "lettered_subparts": 7,
+  "leaf_tasks": 16,
+  "notes": [
+    "Exercice 3 : le raccourci f(x_k) est conservé dans l’énoncé puis explicité comme f(x_k,y_k) dans la correction.",
+    "Les cas de gradient nul, conditionnement 1 et gamma=1 sont traités sans utiliser un quotient 0/0."
+  ],
+  "entries": [
+    {
+      "id": "td5-ex01-q1",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-1",
+      "target": "Borne inférieure par Cauchy–Schwarz",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex01-q2",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-1",
+      "target": "Inégalité de Kantorovich avec indication fournie",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q1",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Existence, unicité et identités quadratiques",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q2a",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Pas optimal explicite",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q2b",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Évolution du gradient",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q2c",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Orthogonalité des gradients",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q2d",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Identité exacte de décroissance",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q3a",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Borne géométrique sur les valeurs",
+      "depends_on": [
+        "td5-ex01-q2"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q3b",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Borne sur la distance au minimiseur",
+      "depends_on": [
+        "td5-ex01-q2"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex02-q3c",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 1,
+        "printed_page": 1
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-2",
+      "target": "Nombre suffisant d’itérations",
+      "depends_on": [
+        "td5-ex01-q2"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex03-q1",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-3",
+      "target": "Expression du pas depuis le point courant",
+      "depends_on": [
+        "td5-ex02-q2a"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex03-q2",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-3",
+      "target": "Forme fermée de la suite, y compris gamma=1",
+      "depends_on": [
+        "td5-ex02-q2a"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex03-q3",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-3",
+      "target": "Valeur et rapport ; comparaison à la borne générale",
+      "depends_on": [
+        "td5-ex02-q2a"
+      ],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex04-q1",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-4",
+      "target": "Récurrence sur l’erreur",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex04-q2",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-4",
+      "target": "Condition nécessaire et suffisante de convergence pour tout départ",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-ex04-q3",
+      "source": {
+        "file": "TD5.pdf",
+        "pdf_page": 2,
+        "printed_page": 2
+      },
+      "statement_status": "exact-privé",
+      "givens": "Données intégrales dans content/td5.json, bloc exo-4",
+      "target": "Borne en norme et meilleur pas constant",
+      "depends_on": [],
+      "course_refs": "lectures_temp.pdf, PDF p. 15–17, 69–75, 78–79, 83–84 ; calculs de convergence démontrés dans la correction, non attribués à un chapitre absent",
+      "provenance": "SOURCE pour énoncé ; DERIVED pour solution originale",
+      "status": "rédigé et autovérifié ; relecture indépendante à effectuer",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-spectral",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chap. 1 §1.5, théorème 15 et corollaire 4, PDF p. 15–17"
+      },
+      "statement_status": "reformulation compacte fidèle",
+      "target": "Décomposition dans une base propre",
+      "depends_on": [],
+      "course_refs": "chap. 1 §1.5, théorème 15 et corollaire 4, PDF p. 15–17",
+      "provenance": "SOURCE",
+      "status": "vérifié sur le cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-rayleigh",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chap. 1 §1.5, proposition 4, PDF p. 15"
+      },
+      "statement_status": "reformulation compacte fidèle",
+      "target": "Encadrement de Rayleigh",
+      "depends_on": [],
+      "course_refs": "chap. 1 §1.5, proposition 4, PDF p. 15",
+      "provenance": "SOURCE",
+      "status": "vérifié sur le cours",
+      "rights": "non diffusé publiquement"
+    },
+    {
+      "id": "td5-condition",
+      "source": {
+        "file": "lectures_temp.pdf",
+        "section": "chap. 4 §4.3.3, remarque 71, PDF p. 78"
+      },
+      "statement_status": "reformulation compacte fidèle",
+      "target": "Conditionnement spectral",
+      "depends_on": [],
+      "course_refs": "chap. 4 §4.3.3, remarque 71, PDF p. 78",
+      "provenance": "SOURCE",
+      "status": "vérifié sur le cours",
+      "rights": "non diffusé publiquement"
+    }
+  ]
+}

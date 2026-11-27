@@ -1,0 +1,4 @@
+[1127/004439.308101:ERROR:../net/base/address_tracker_linux.cc:224] Could not create NETLINK socket: Operation not permitted (1)
+
+DevTools listening on ws://127.0.0.1:41145/devtools/browser/07747cf6-5147-41ba-b371-5780860ed7c3
+[1127/004439.334275:WARNING:../sandbox/policy/linux/sandbox_linux.cc:405] InitializeSandbox() called with multiple threads in process gpu-process.
